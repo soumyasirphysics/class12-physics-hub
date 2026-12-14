@@ -11,33 +11,92 @@
   "laws": [
     {
       "id": "law-1",
-      "title": "Snell's Law of Refraction",
+      "title": "Laws of Reflection & New Cartesian Sign Convention",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. Angle of incidence equals angle of reflection ($\\angle i = \\angle r$). 2. Incident ray, reflected ray, and normal lie in the same plane. Sign rule: All distances are measured from the pole/optical centre; distances along incident light are positive ($+$), opposite are negative ($-$).",
+      "note": "Always state the sign convention at the start of any 3M/5M mirror or lens derivation."
+    },
+    {
+      "id": "law-2",
+      "title": "Snell's Law & Principle of Reversibility",
       "marks": "2M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "statement": "Ratio of sine of angle of incidence to sine of angle of refraction is constant: $$\\frac{\\sin i}{\\sin r} = \\frac{\\mu_2}{\\mu_1}$$",
-      "note": "Frequency remains unchanged across media."
+      "statement": "For a given pair of media and wavelength, the ratio of the sine of angle of incidence to the sine of angle of refraction is constant: $$\\frac{\\sin i}{\\sin r} = {^1\\mu_2} = \\frac{\\mu_2}{\\mu_1} = \\frac{v_1}{v_2} = \\frac{\\lambda_1}{\\lambda_2}$$ By reversibility of light path: ${^1\\mu_2} \\times {^2\\mu_1} = 1$.",
+      "note": "Frequency remains unchanged during refraction; Snell ratio is indeterminate at normal incidence ($i = 0^\\circ$)."
     },
     {
-      "id": "law-2",
-      "title": "Dispersive Power of a Prism",
+      "id": "law-3",
+      "title": "Total Internal Reflection (TIR) & Critical Angle",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "When a light ray travels from an optically denser medium to a rarer medium at an angle of incidence greater than the critical angle ($i > i_c$), it reflects completely back into the denser medium: $$\\sin i_c = \\frac{\\mu_{\\text{rarer}}}{\\mu_{\\text{denser}}} = \\frac{1}{\\mu}$$",
+      "note": "Write BOTH mandatory conditions for full marks: (1) Ray goes denser to rarer, (2) $i > i_c$."
+    },
+    {
+      "id": "law-4",
+      "title": "Optical Fibres (Working Principle & Uses)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "An optical fibre transmits light signals over long distances via repeated Total Internal Reflection inside a high-index glass **core** ($\\mu_1$) surrounded by a lower-index **cladding** ($\\mu_2 < \\mu_1$).",
+      "note": "Applications: High-speed telecommunication, medical endoscopy, and decorative light pipes."
+    },
+    {
+      "id": "law-5",
+      "title": "Power of a Lens & Thin Lenses in Contact",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Power measures the converging or diverging ability of a lens, defined as the reciprocal of focal length in metres: $$P = \\frac{1}{f(\\text{in m})}$$ For thin lenses kept in contact: $P = P_1 + P_2 + \\dots$ and $m = m_1 \\times m_2$.",
+      "note": "SI unit: Dioptre ($\\text{D} = \\text{m}^{-1}$). Positive for converging lens, negative for diverging lens."
+    },
+    {
+      "id": "law-6",
+      "title": "Angular Dispersion & Dispersive Power",
       "marks": "2M",
       "boards": [
         "ISC",
         "WBCHSE"
       ],
-      "statement": "Ratio of angular dispersion to mean deviation: $$\\omega = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$$",
-      "note": "Only for ISC & WBCHSE (deleted from CBSE)."
+      "statement": "Angular dispersion is $\\theta = \\delta_v - \\delta_r = (\\mu_v - \\mu_r)A$. Dispersive power $\\omega$ is the ratio of angular dispersion to mean deviation ($\\delta_y$): $$\\omega = \\frac{\\delta_v - \\delta_r}{\\delta_y} = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$$",
+      "note": "ISC & WBCHSE syllabus (excluded from CBSE). Depends strictly on prism material, not angle $A$."
+    },
+    {
+      "id": "law-7",
+      "title": "Condition for Achromatism (Dispersion without Deviation)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "For two thin prisms combined in opposition to produce zero net dispersion (achromatic combination): $$(\\mu_v - \\mu_r)A + (\\mu_v' - \\mu_r')A' = 0 \\implies \\omega \\delta + \\omega' \\delta' = 0$$ For two thin lenses in contact to be achromatic: $$\\frac{\\omega_1}{f_1} + \\frac{\\omega_2}{f_2} = 0$$",
+      "note": "ISC & WBCHSE syllabus. Requires one crown glass and one flint glass element of opposite signs."
     }
   ],
   "derivations": [
     {
       "id": "der-1",
-      "title": "Prism Formula (Minimum Deviation)",
-      "marks": "3M–5M",
+      "title": "Mirror Formula (Concave Mirror, Real Image)",
+      "marks": "3M",
       "priority": "Tier 1",
       "boards": [
         "CBSE",
@@ -47,18 +106,243 @@
       "steps": [
         {
           "mark": "1M",
-          "label": "Prism Geometry",
-          "math": "$$r_1 + r_2 = A \\quad \\text{and} \\quad \\delta = i + e - A$$"
+          "label": "Ray Diagram & Similar Triangles",
+          "math": "Object $AB$ placed beyond $C$ forms real inverted image $A'B'$ between $F$ and $C$. From similar $\\triangle A'B'F$ and $\\triangle MPF$: $$\\frac{A'B'}{AB} = \\frac{B'F}{PF} = \\frac{PB' - PF}{PF} \\quad \\text{--- (1)}$$"
         },
         {
           "mark": "1M",
-          "label": "Minimum Deviation Condition",
-          "math": "At $\\delta = \\delta_m$: $i = e$ and $r_1 = r_2 = \\frac{A}{2}$"
+          "label": "Pole Reflection Similar Triangles",
+          "math": "From similar $\\triangle A'B'P$ and $\\triangle ABP$: $$\\frac{A'B'}{AB} = \\frac{PB'}{PB} \\quad \\text{--- (2)}$$"
         },
         {
           "mark": "1M",
-          "label": "Apply Snell Law",
-          "math": "$$\\boxed{\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}}$$"
+          "label": "Equate, Apply Sign Convention & Divide by $uvf$",
+          "math": "Equating (1) & (2) with $PB = -u$, $PB' = -v$, $PF = -f$: $$\\frac{-v - (-f)}{-f} = \\frac{-v}{-u} \\implies \\frac{v - f}{f} = \\frac{v}{u} \\implies \\boxed{\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Refraction at a Convex Spherical Surface (Rarer to Denser)",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Geometry & Paraxial Approximation",
+          "math": "Point object $O$ in medium $\\mu_1$ forms real image $I$ in denser medium $\\mu_2$ (pole $P$, centre $C$, incidence point $M$, perpendicular $MN$ to axis). For small angles: $$\\alpha \\approx \\frac{MN}{OM}, \\quad \\beta \\approx \\frac{MN}{MI}, \\quad \\gamma \\approx \\frac{MN}{MC}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Exterior Angle Relations",
+          "math": "From $\\triangle MOC$ and $\\triangle MIC$: $$i = \\alpha + \\gamma \\quad \\text{and} \\quad \\gamma = r + \\beta \\implies r = \\gamma - \\beta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Small-Angle Snell Law",
+          "math": "$\\mu_1 \\sin i = \\mu_2 \\sin r \\implies \\mu_1 i = \\mu_2 r \\implies \\mu_1(\\alpha + \\gamma) = \\mu_2(\\gamma - \\beta)$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute Distances & Sign Convention",
+          "math": "With $OM \\approx -u$, $MI \\approx +v$, $MC \\approx +R$: $$\\mu_1\\left(\\frac{1}{-u} + \\frac{1}{R}\\right) = \\mu_2\\left(\\frac{1}{R} - \\frac{1}{v}\\right) \\implies \\boxed{\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Lens Maker's Formula (Thin Convex Lens)",
+      "marks": "5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Setup & Assumptions",
+          "math": "Thin lens of refractive index $\\mu_2$ placed in medium $\\mu_1$ with radii $R_1, R_2$. Assume thin lens, small aperture, and paraxial rays."
+        },
+        {
+          "mark": "1M",
+          "label": "Refraction at Surface 1 ($ABC$)",
+          "math": "Object at $u$ forms intermediate image $I_1$ at $v_1$: $$\\frac{\\mu_2}{v_1} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R_1} \\quad \\text{--- (1)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Refraction at Surface 2 ($ADC$)",
+          "math": "$I_1$ acts as virtual object for second surface forming final image $I$ at $v$: $$\\frac{\\mu_1}{v} - \\frac{\\mu_2}{v_1} = \\frac{\\mu_1 - \\mu_2}{R_2} \\quad \\text{--- (2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Add Equations (1) & (2)",
+          "math": "Eliminating $\\frac{\\mu_2}{v_1}$ and dividing by $\\mu_1$ (with $\\mu = \\mu_2/\\mu_1$): $$\\frac{1}{v} - \\frac{1}{u} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Principal Focus Condition",
+          "math": "For $u = \\infty$, $v = f$: $$\\boxed{\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Equivalent Focal Length of Two Thin Lenses in Contact",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Image by First Lens $L_1$ (focal length $f_1$)",
+          "math": "Object at $u$ forms intermediate image $I_1$ at $v_1$: $$\\frac{1}{v_1} - \\frac{1}{u} = \\frac{1}{f_1} \\quad \\text{--- (1)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Image by Second Lens $L_2$ (focal length $f_2$)",
+          "math": "$I_1$ acts as virtual object for $L_2$ forming final image $I$ at $v$: $$\\frac{1}{v} - \\frac{1}{v_1} = \\frac{1}{f_2} \\quad \\text{--- (2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Add (1) & (2) and Compare with Single Equivalent Lens",
+          "math": "$$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f_1} + \\frac{1}{f_2} \\implies \\boxed{\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2}} \\quad \\text{and} \\quad P = P_1 + P_2$$"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Prism Formula (Refractive Index at Minimum Deviation)",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Ray Diagram & Quadrilateral Geometry",
+          "math": "Inside prism $ABC$ of refracting angle $A$, normals at $Q$ and $R$ give: $$r_1 + r_2 = A \\quad \\text{--- (1)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Total Angle of Deviation $\\delta$",
+          "math": "Exterior angle of $\\triangle QMR$: $$\\delta = (i - r_1) + (e - r_2) = (i + e) - A \\quad \\text{--- (2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Condition for Minimum Deviation ($\\delta = \\delta_m$)",
+          "math": "Ray passes symmetrically parallel to base: $i = e$ and $r_1 = r_2 = r$. Thus: $$r = \\frac{A}{2} \\quad \\text{and} \\quad i = \\frac{A + \\delta_m}{2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Snell Law at First Refracting Face",
+          "math": "$$\\boxed{\\mu = \\frac{\\sin i}{\\sin r} = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Magnifying Power of a Compound Microscope",
+      "marks": "5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "Labelled Ray Diagram",
+          "math": "Small objective ($f_o$) forms real, inverted, magnified image $A'B'$ inside focus $F_e$ of eyepiece ($f_e$). Eyepiece forms final virtual inverted image $A''B''$ at $D = 25\\text{ cm}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Definition of Angular Magnification",
+          "math": "$$M = \\frac{\\beta}{\\alpha} \\approx \\frac{\\tan \\beta}{\\tan \\alpha} = \\frac{A'B'/u_e}{AB/D} = \\left(\\frac{A'B'}{AB}\\right)\\left(\\frac{D}{u_e}\\right) = m_o \\times m_e$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Objective Magnification $m_o$",
+          "math": "From similar triangles: $$m_o = \\frac{v_o}{-u_o} \\approx \\frac{L}{f_o} \\quad (\\text{when object is very close to } F_o)$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Final Cases (Near Point $D$ vs. Normal Adjustment $\\infty$)",
+          "math": "Using lens formula for eyepiece ($v_e = -D$): $m_e = 1 + \\frac{D}{f_e}$. Hence: $$\\boxed{M_D = \\frac{v_o}{u_o}\\left(1 + \\frac{D}{f_e}\\right)} \\quad \\text{and} \\quad \\boxed{M_\\infty = \\frac{L}{f_o}\\cdot\\frac{D}{f_e}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Magnifying Power of an Astronomical Refracting Telescope",
+      "marks": "5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "Labelled Ray Diagram (Normal Adjustment)",
+          "math": "Parallel rays from distant object focus at common focus $F_o = F_e$ forming inverted image $A'B'$. Eyepiece sends final parallel beam to eye (image at $\\infty$)."
+        },
+        {
+          "mark": "1M",
+          "label": "Angular Magnification Formula",
+          "math": "$$M = \\frac{\\beta}{\\alpha} \\approx \\frac{\\tan \\beta}{\\tan \\alpha}$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Substitute Angles from $\\triangle A'B'O_1$ & $\\triangle A'B'O_2$",
+          "math": "$\\tan \\alpha = \\frac{A'B'}{f_o}$ and $\\tan \\beta = \\frac{A'B'}{-f_e}$. Therefore: $$\\boxed{M_\\infty = -\\frac{f_o}{f_e}}, \\quad L = f_o + f_e$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Image at Near Point ($D = 25\\text{ cm}$)",
+          "math": "Using $\\frac{1}{u_e} = \\frac{1}{f_e} + \\frac{1}{D}$: $$\\boxed{M_D = -\\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Focal Length of Convex Lens by Displacement Method",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Two Conjugate Positions",
+          "math": "For fixed object-screen distance $D > 4f$, sharp images form at two lens positions separated by $d$: $u_1 + v_1 = D$ and $v_1 - u_1 = d$."
+        },
+        {
+          "mark": "1M",
+          "label": "Express $u_1$ and $v_1$ in terms of $D$ and $d$",
+          "math": "Solving simultaneously: $$u_1 = \\frac{D - d}{2}, \\quad v_1 = \\frac{D + d}{2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute in Thin Lens Formula",
+          "math": "$$\\frac{1}{f} = \\frac{1}{v_1} - \\frac{1}{-u_1} = \\frac{2}{D+d} + \\frac{2}{D-d} \\implies \\boxed{f = \\frac{D^2 - d^2}{4D}}$$"
         }
       ]
     }
@@ -66,25 +350,183 @@
   "diagrams": [
     {
       "id": "dia-1",
-      "title": "Refraction through a Glass Prism",
+      "title": "Refraction & Deviation through a Glass Prism",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Arrowheads on incident, refracted, and emergent rays; dashed normals N1 & N2 perpendicular to faces AB and AC; deviation angle δ clearly marked.",
+      "svg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-p' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='220' fill='#ffffff'/><polygon points='210,28 110,192 310,192' fill='#eff6ff' stroke='#0f172a' stroke-width='2.2'/><line x1='50' y1='156' x2='154' y2='120' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-p)'/><line x1='154' y1='120' x2='266' y2='120' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-p)'/><line x1='266' y1='120' x2='370' y2='156' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-p)'/><line x1='154' y1='120' x2='242' y2='90' stroke='#64748b' stroke-width='1.4' stroke-dasharray='5,4'/><line x1='266' y1='120' x2='178' y2='90' stroke='#64748b' stroke-width='1.4' stroke-dasharray='5,4'/><line x1='118' y1='98' x2='210' y2='154' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='3,3'/><line x1='302' y1='98' x2='210' y2='154' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='3,3'/><text x='205' y='21' font-size='13' font-weight='bold' fill='#0f172a'>A</text><text x='94' y='198' font-size='13' font-weight='bold' fill='#0f172a'>B</text><text x='316' y='198' font-size='13' font-weight='bold' fill='#0f172a'>C</text><text x='118' y='140' font-size='12' font-weight='bold' fill='#1e3a8a'>i</text><text x='174' y='116' font-size='11' fill='#0f172a'>r₁</text><text x='236' y='116' font-size='11' fill='#0f172a'>r₂</text><text x='294' y='140' font-size='12' font-weight='bold' fill='#1e3a8a'>e</text><text x='206' y='88' font-size='13' font-weight='bold' fill='#dc2626'>δ</text><text x='103' y='94' font-size='11' fill='#dc2626'>N₁</text><text x='304' y='94' font-size='11' fill='#dc2626'>N₂</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "i - δ Graph (Angle of Deviation vs. Angle of Incidence)",
       "marks": "2M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "checklist": "Draw arrowheads on all rays, mark normals N1 and N2, and show deviation angle δ.",
-      "svg": "<svg viewBox='0 0 320 180' xmlns='http://www.w3.org/2000/svg'><polygon points='160,20 80,155 240,155' fill='#eff6ff' stroke='#0f172a' stroke-width='2'/><line x1='35' y1='120' x2='118' y2='90' stroke='#1e3a8a' stroke-width='2'/><line x1='118' y1='90' x2='202' y2='90' stroke='#1e3a8a' stroke-width='2'/><line x1='202' y1='90' x2='285' y2='120' stroke='#1e3a8a' stroke-width='2'/><text x='155' y='15' font-size='12' font-weight='bold'>A</text><text x='68' y='162' font-size='12' font-weight='bold'>B</text><text x='245' y='162' font-size='12' font-weight='bold'>C</text></svg>"
+      "checklist": "Check: Asymmetric U-shape (steeper on left, gentler on right); mark minimum deviation δm at i = e; show two angles i1 and i2 for any δ > δm.",
+      "svg": "<svg viewBox='0 0 380 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='380' height='220' fill='#ffffff'/><line x1='55' y1='182' x2='350' y2='182' stroke='#0f172a' stroke-width='2' marker-end='url(#arr-g)'/><line x1='55' y1='182' x2='55' y2='20' stroke='#0f172a' stroke-width='2' marker-end='url(#arr-g)'/><path d='M 95,42 C 115,118 145,142 182,142 C 235,142 285,105 330,68' fill='none' stroke='#2563eb' stroke-width='2.6'/><line x1='55' y1='142' x2='182' y2='142' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,4'/><line x1='182' y1='142' x2='182' y2='182' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,4'/><circle cx='182' cy='142' r='4' fill='#dc2626'/><line x1='55' y1='96' x2='290' y2='96' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='115' y1='96' x2='115' y2='182' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='290' y1='96' x2='290' y2='182' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><text x='28' y='146' font-size='12' font-weight='bold' fill='#dc2626'>δₘ</text><text x='36' y='100' font-size='12' fill='#475569'>δ</text><text x='169' y='198' font-size='11' font-weight='bold' fill='#dc2626'>i = e</text><text x='109' y='197' font-size='11' fill='#475569'>i₁</text><text x='285' y='197' font-size='11' fill='#475569'>i₂</text><text x='220' y='214' font-size='12' font-weight='bold' fill='#0f172a'>Angle of Incidence (i)</text><text x='14' y='34' font-size='12' font-weight='bold' fill='#0f172a'>δ</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Refraction at a Convex Spherical Surface (Rarer to Denser)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Shade denser medium μ2, draw normal CN through centre of curvature C, mark angles i, r, α, β, γ and distances u, v, R.",
+      "svg": "<svg viewBox='0 0 420 210' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-s' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='210' fill='#ffffff'/><path d='M 213,38 A 90,90 0 0,0 213,192 L 405,192 L 405,38 Z' fill='#eff6ff' stroke='none'/><path d='M 213,38 A 90,90 0 0,0 213,192' fill='none' stroke='#0f172a' stroke-width='2.3'/><line x1='15' y1='115' x2='405' y2='115' stroke='#334155' stroke-width='1.5'/><line x1='60' y1='115' x2='195' y2='65' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-s)'/><line x1='195' y1='65' x2='365' y2='115' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-s)'/><line x1='145' y1='32' x2='270' y2='115' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='195' y1='65' x2='195' y2='115' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><circle cx='60' cy='115' r='3.2' fill='#b91c1c'/><circle cx='180' cy='115' r='3' fill='#0f172a'/><circle cx='270' cy='115' r='3' fill='#dc2626'/><circle cx='365' cy='115' r='3.2' fill='#15803d'/><text x='54' y='133' font-size='12' font-weight='bold' fill='#b91c1c'>O</text><text x='169' y='131' font-size='12' font-weight='bold' fill='#0f172a'>P</text><text x='266' y='133' font-size='12' font-weight='bold' fill='#dc2626'>C</text><text x='362' y='133' font-size='12' font-weight='bold' fill='#15803d'>I</text><text x='197' y='59' font-size='12' font-weight='bold' fill='#0f172a'>M</text><text x='134' y='28' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='158' y='69' font-size='12' font-weight='bold' fill='#1e3a8a'>i</text><text x='228' y='88' font-size='12' font-weight='bold' fill='#1e3a8a'>r</text><text x='86' y='111' font-size='11' fill='#0f172a'>α</text><text x='246' y='111' font-size='11' fill='#0f172a'>γ</text><text x='324' y='111' font-size='11' fill='#0f172a'>β</text><text x='82' y='54' font-size='12' font-weight='bold' fill='#475569'>μ₁ (Rarer)</text><text x='300' y='54' font-size='12' font-weight='bold' fill='#1d4ed8'>μ₂ (Denser)</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Compound Microscope (Final Image at Least Distance D)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Small objective lens, larger eyepiece; real inverted image A'B' must fall INSIDE focus Fe of eyepiece; dashed back-extensions meet at virtual inverted final image A''B''.",
+      "svg": "<svg viewBox='0 0 440 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-m' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0369a1'/></marker></defs><rect width='440' height='220' fill='#ffffff'/><line x1='15' y1='115' x2='425' y2='115' stroke='#334155' stroke-width='1.4'/><path d='M 110,72 Q 120,115 110,158 Q 100,115 110,72 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><path d='M 320,38 Q 334,115 320,192 Q 306,115 320,38 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><line x1='55' y1='115' x2='55' y2='100' stroke='#b91c1c' stroke-width='2.4'/><line x1='245' y1='115' x2='245' y2='152' stroke='#15803d' stroke-width='2.2'/><line x1='165' y1='115' x2='165' y2='192' stroke='#7c3aed' stroke-width='2.4' stroke-dasharray='4,2'/><line x1='55' y1='100' x2='110' y2='100' stroke='#0369a1' stroke-width='1.7' marker-end='url(#arr-m)'/><line x1='110' y1='100' x2='245' y2='152' stroke='#0369a1' stroke-width='1.7'/><line x1='55' y1='100' x2='245' y2='152' stroke='#0369a1' stroke-width='1.7'/><line x1='245' y1='152' x2='320' y2='152' stroke='#0369a1' stroke-width='1.7'/><line x1='320' y1='152' x2='405' y2='130' stroke='#0369a1' stroke-width='1.7' marker-end='url(#arr-m)'/><line x1='245' y1='152' x2='405' y2='73' stroke='#0369a1' stroke-width='1.7' marker-end='url(#arr-m)'/><line x1='165' y1='192' x2='245' y2='152' stroke='#7c3aed' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='165' y1='192' x2='320' y2='152' stroke='#7c3aed' stroke-width='1.3' stroke-dasharray='4,3'/><text x='46' y='94' font-size='11' font-weight='bold' fill='#b91c1c'>AB</text><text x='86' y='64' font-size='11' font-weight='bold' fill='#0f172a'>Objective</text><text x='295' y='30' font-size='11' font-weight='bold' fill='#0f172a'>Eyepiece</text><text x='249' y='165' font-size='11' font-weight='bold' fill='#15803d'>A'B'</text><text x='134' y='204' font-size='11' font-weight='bold' fill='#7c3aed'>A''B'' (at D)</text><text x='408' y='108' font-size='11' font-weight='bold' fill='#0f172a'>Eye</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Astronomical Refracting Telescope (Normal Adjustment)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Large-aperture objective, small eyepiece; parallel incident rays meet at common focus Fo = Fe; final rays leave eyepiece strictly parallel (image at infinity); show L = fo + fe.",
+      "svg": "<svg viewBox='0 0 440 210' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-t' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0369a1'/></marker></defs><rect width='440' height='210' fill='#ffffff'/><line x1='15' y1='105' x2='425' y2='105' stroke='#334155' stroke-width='1.4'/><path d='M 100,25 Q 116,105 100,185 Q 84,105 100,25 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='2'/><path d='M 330,52 Q 340,105 330,158 Q 320,105 330,52 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><line x1='20' y1='61' x2='100' y2='75' stroke='#0369a1' stroke-width='1.8' marker-end='url(#arr-t)'/><line x1='20' y1='91' x2='100' y2='105' stroke='#0369a1' stroke-width='1.8' marker-end='url(#arr-t)'/><line x1='100' y1='75' x2='330' y2='156' stroke='#0369a1' stroke-width='1.8'/><line x1='100' y1='105' x2='330' y2='144' stroke='#0369a1' stroke-width='1.8'/><line x1='260' y1='132' x2='330' y2='105' stroke='#0369a1' stroke-width='1.5'/><line x1='330' y1='156' x2='415' y2='123' stroke='#0369a1' stroke-width='1.8' marker-end='url(#arr-t)'/><line x1='330' y1='144' x2='415' y2='111' stroke='#0369a1' stroke-width='1.8' marker-end='url(#arr-t)'/><line x1='330' y1='105' x2='415' y2='72' stroke='#0369a1' stroke-width='1.8' marker-end='url(#arr-t)'/><line x1='260' y1='105' x2='260' y2='132' stroke='#15803d' stroke-width='2.4'/><line x1='100' y1='194' x2='330' y2='194' stroke='#dc2626' stroke-width='1.4'/><text x='72' y='18' font-size='11' font-weight='bold' fill='#0f172a'>Objective (fₒ)</text><text x='300' y='44' font-size='11' font-weight='bold' fill='#0f172a'>Eyepiece (fₑ)</text><text x='246' y='98' font-size='11' font-weight='bold' fill='#15803d'>Fₒ, Fₑ</text><text x='184' y='189' font-size='11' font-weight='bold' fill='#dc2626'>L = fₒ + fₑ</text><text x='362' y='162' font-size='10' fill='#475569'>To image at ∞</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Cassegrain Reflecting Telescope",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Parabolic primary concave mirror with central hole, convex secondary mirror near primary focus, parallel rays converge through hole to eyepiece.",
+      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-c' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1d4ed8'/></marker></defs><rect width='420' height='200' fill='#ffffff'/><line x1='20' y1='100' x2='405' y2='100' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='4,3'/><path d='M 310,28 Q 345,56 348,88' fill='none' stroke='#0f172a' stroke-width='4'/><path d='M 348,112 Q 345,144 310,172' fill='none' stroke='#0f172a' stroke-width='4'/><path d='M 145,74 Q 164,100 145,126' fill='none' stroke='#b91c1c' stroke-width='3.5'/><path d='M 378,84 Q 385,100 378,116 Q 371,100 378,84 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.6'/><line x1='30' y1='52' x2='328' y2='52' stroke='#1d4ed8' stroke-width='1.9' marker-end='url(#arr-c)'/><line x1='328' y1='52' x2='153' y2='86' stroke='#1d4ed8' stroke-width='1.9' marker-end='url(#arr-c)'/><line x1='153' y1='86' x2='376' y2='100' stroke='#1d4ed8' stroke-width='1.8'/><line x1='30' y1='148' x2='328' y2='148' stroke='#1d4ed8' stroke-width='1.9' marker-end='url(#arr-c)'/><line x1='328' y1='148' x2='153' y2='114' stroke='#1d4ed8' stroke-width='1.9' marker-end='url(#arr-c)'/><line x1='153' y1='114' x2='376' y2='100' stroke='#1d4ed8' stroke-width='1.8'/><text x='228' y='24' font-size='11' font-weight='bold' fill='#0f172a'>Parabolic Primary Mirror</text><text x='86' y='66' font-size='11' font-weight='bold' fill='#b91c1c'>Convex Secondary</text><text x='352' y='134' font-size='11' font-weight='bold' fill='#0f172a'>Eyepiece</text></svg>"
     }
   ],
   "formulas": [
     {
       "id": "for-1",
-      "name": "Thin Lens Formula & Power",
-      "expr": "$$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}, \\quad P = \\frac{1}{f(\\text{in m})}$$",
-      "units": "Power P in Dioptre (D)",
+      "name": "Mirror Formula & Transverse Magnification",
+      "expr": "$$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}, \\quad f = \\frac{R}{2}, \\quad m = -\\frac{v}{u} = \\frac{f}{f-u} = \\frac{f-v}{f}$$",
+      "units": "$f, u, v, R$ in m or cm; $m < 0$ for real inverted image",
       "boards": [
         "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Snell Law, Apparent Depth & Normal Shift",
+      "expr": "$$\\mu = \\frac{\\sin i}{\\sin r} = \\frac{c}{v} = \\frac{\\text{Real depth}}{\\text{Apparent depth}}, \\quad \\text{Shift} = t\\left(1 - \\frac{1}{\\mu}\\right)$$",
+      "units": "$\\mu$ dimensionless; $c = 3 \\times 10^8\\text{ m/s}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Critical Angle for Total Internal Reflection",
+      "expr": "$$\\sin i_c = \\frac{\\mu_{\\text{rarer}}}{\\mu_{\\text{denser}}} = \\frac{1}{\\mu}$$",
+      "units": "Valid only for denser $\\to$ rarer ray; $i_c \\approx 42^\\circ$ (glass-air), $24.4^\\circ$ (diamond)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Refraction at a Spherical Surface",
+      "expr": "$$\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$$",
+      "units": "Ray travels from medium $\\mu_1$ to medium $\\mu_2$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Lens Maker's Formula & Liquid Immersion Ratio",
+      "expr": "$$\\frac{1}{f} = \\left(\\frac{\\mu_g}{\\mu_m} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) \\implies \\frac{f_l}{f_a} = \\frac{\\mu_g - 1}{(\\mu_g/\\mu_l) - 1}$$",
+      "units": "In air $\\mu_m = 1$; for equiconvex lens $R_1 = +R, R_2 = -R$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Thin Lens Formula, Power & Combination in Contact",
+      "expr": "$$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}, \\quad m = +\\frac{v}{u}, \\quad P = \\frac{1}{f(\\text{m})} = \\frac{100}{f(\\text{cm})}, \\quad \\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2}$$",
+      "units": "Power $P$ in Dioptre ($\\text{D}$); net magnification $m = m_1 m_2$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Prism Relations (General, Minimum Deviation & Thin Prism)",
+      "expr": "$$r_1 + r_2 = A, \\quad \\delta = i + e - A, \\quad \\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}, \\quad \\delta_{\\text{thin}} = (\\mu - 1)A$$",
+      "units": "Thin prism relation holds when $A \\le 10^\\circ$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Simple & Compound Microscope Magnification",
+      "expr": "$$M_{\\text{simple}} = 1 + \\frac{D}{f} \\;(\\text{at } D), \\quad M_{\\text{comp}} = \\frac{v_o}{u_o}\\left(1 + \\frac{D}{f_e}\\right) \\;\\text{or}\\; \\frac{L}{f_o}\\frac{D}{f_e}$$",
+      "units": "$D = 25\\text{ cm}$; tube length $L = v_o + u_e$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Astronomical Telescope (Normal & Near Point)",
+      "expr": "$$M_\\infty = -\\frac{f_o}{f_e}\\; (L = f_o + f_e), \\qquad M_D = -\\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right)$$",
+      "units": "Objective has large $f_o$ & large aperture for high light-gathering power",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Dispersive Power & Displacement Method",
+      "expr": "$$\\omega = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1}, \\qquad f = \\frac{D^2 - d^2}{4D}, \\qquad I = \\sqrt{I_1 I_2}$$",
+      "units": "ISC & WBCHSE specific; $D > 4f$ required for real images",
+      "boards": [
         "ISC",
         "WBCHSE"
       ]
@@ -93,14 +535,69 @@
   "traps": [
     {
       "id": "trp-1",
-      "title": "Power Unit Trap",
+      "title": "Immersed Lens Nature Flip",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "mistake": "Putting focal length in cm directly into P = 1/f.",
-      "fix": "Use $P = \\frac{100}{f(\\text{in cm})}$ whenever focal length is in cm."
+      "mistake": "Assuming a convex lens stays converging when dipped in any transparent liquid.",
+      "fix": "If $\\mu_{\\text{liquid}} > \\mu_{\\text{lens}}$, $(\\mu_g/\\mu_l - 1) < 0$: a convex lens flips into a **diverging** lens! If $\\mu_{\\text{liquid}} = \\mu_{\\text{lens}}$, it becomes invisible ($f = \\infty$)."
+    },
+    {
+      "id": "trp-2",
+      "title": "Mirror vs. Lens Magnification Sign",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $m = -v/u$ for lenses or $m = +v/u$ for mirrors during fast numericals.",
+      "fix": "Mirror: $m = -v/u$ (minus). Lens: $m = +v/u$ (plus). Sanity check: a real inverted image ALWAYS gives negative $m$ in both!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Cutting a Lens Vertically vs. Horizontally",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Thinking cutting an equiconvex lens into two halves always doubles focal length.",
+      "fix": "Cut **vertically** (perpendicular to principal axis): $f' = 2f$, power halves ($P/2$). Cut **horizontally** (along principal axis): focal length stays **$f$**, only image intensity drops to half!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Power in Dioptre Unit Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Substituting focal length in centimetres directly into $P = 1/f$.",
+      "fix": "Convert $f$ to metres first, or directly use $P = \\frac{100}{f(\\text{in cm})}$."
+    },
+    {
+      "id": "trp-5",
+      "title": "Covering Half the Aperture of a Lens",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing that covering the lower half of a lens with black paper makes half the image disappear.",
+      "fix": "The **complete image** still forms at the exact same position! Because fewer rays reach the screen, only the **brightness/intensity** decreases to half."
+    },
+    {
+      "id": "trp-6",
+      "title": "Reflecting vs. Refracting Telescope Advantages",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing only \"mirrors are cheaper\" in 2M board comparison questions.",
+      "fix": "Always write the 3 scoring keywords: (1) **No chromatic aberration**, (2) **No spherical aberration** (parabolic mirror), (3) **High resolving power & easy mechanical support** from the back."
     }
   ],
   "drills": [
@@ -112,15 +609,140 @@
         "ISC",
         "WBCHSE"
       ],
-      "q": "A convex lens ($\\mu = 1.5, f = 20\\text{ cm}$) is dipped in a liquid of $\\mu = 1.6$. It behaves as:",
+      "q": "A biconvex lens ($\\mu = 1.5$) of focal length $20\\text{ cm}$ in air is completely immersed in a liquid of refractive index $1.6$. It will now behave as:",
       "options": [
-        "Converging lens",
-        "Diverging lens",
-        "Plane glass",
-        "Mirror"
+        "Converging lens of $f = +160\\text{ cm}$",
+        "Diverging lens of $f = -160\\text{ cm}$",
+        "Plane glass plate ($f = \\infty$)",
+        "Converging lens of $f = +20\\text{ cm}$"
       ],
       "ans": 1,
-      "exp": "Since liquid index is higher than lens index, focal length turns negative (diverging)."
+      "exp": "$\\frac{f_l}{f_a} = \\frac{1.5 - 1}{(1.5/1.6) - 1} = \\frac{0.5}{-1/16} = -8 \\implies f_l = -8 \\times 20 = -160\\text{ cm}$ (diverging)."
+    },
+    {
+      "id": "drl-2",
+      "type": "MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An equiconvex lens of focal length $15\\text{ cm}$ is cut into two identical plano-convex lenses along a plane perpendicular to its principal axis. The focal length of each half is:",
+      "options": [
+        "$7.5\\text{ cm}$",
+        "$15\\text{ cm}$",
+        "$30\\text{ cm}$",
+        "$\\infty$"
+      ],
+      "ans": 2,
+      "exp": "Original: $\\frac{1}{f} = (\\mu-1)\\frac{2}{R}$. Each plano-convex half has $R_2 = \\infty$, so $\\frac{1}{f'} = (\\mu-1)\\frac{1}{R} = \\frac{1}{2f} \\implies f' = 2f = 30\\text{ cm}$."
+    },
+    {
+      "id": "drl-3",
+      "type": "MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A ray of light enters normally on one of the equal faces of a $45^\\circ\\text{-}90^\\circ\\text{-}45^\\circ$ glass prism. The minimum refractive index of glass for total internal reflection at the hypotenuse is:",
+      "options": [
+        "$1.33$",
+        "$1.414$",
+        "$1.50$",
+        "$1.732$"
+      ],
+      "ans": 1,
+      "exp": "Angle of incidence on the hypotenuse is $i = 45^\\circ$. For TIR, $\\sin 45^\\circ \\ge \\frac{1}{\\mu} \\implies \\mu \\ge \\sqrt{2} \\approx 1.414$."
+    },
+    {
+      "id": "drl-4",
+      "type": "MCQ (Numerical)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An astronomical refracting telescope in normal adjustment has magnifying power $5$ and distance between objective and eyepiece is $36\\text{ cm}$. The focal lengths $f_o$ and $f_e$ are:",
+      "options": [
+        "$f_o = 30\\text{ cm}, f_e = 6\\text{ cm}$",
+        "$f_o = 24\\text{ cm}, f_e = 12\\text{ cm}$",
+        "$f_o = 36\\text{ cm}, f_e = 7.2\\text{ cm}$",
+        "$f_o = 25\\text{ cm}, f_e = 5\\text{ cm}$"
+      ],
+      "ans": 0,
+      "exp": "$|M| = f_o / f_e = 5 \\implies f_o = 5f_e$. Also $L = f_o + f_e = 36 \\implies 6f_e = 36 \\implies f_e = 6\\text{ cm}$ and $f_o = 30\\text{ cm}$."
+    },
+    {
+      "id": "drl-5",
+      "type": "Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> A cut diamond sparkles brilliantly compared to glass of the same shape. <b>Reason (R):</b> Diamond has a very high refractive index ($\\approx 2.42$) and a very small critical angle ($\\approx 24.4^\\circ$).",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Because $i_c \\approx 24.4^\\circ$ is very small, light entering a properly cut diamond undergoes multiple total internal reflections before emerging."
+    },
+    {
+      "id": "drl-6",
+      "type": "Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> If the lower half of a convex lens is covered with opaque black paper, only the upper half of the image is formed on the screen. <b>Reason (R):</b> Light rays from every point of the object pass through all parts of the lens.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 3,
+      "exp": "Assertion is FALSE: the full image is still formed with reduced brightness, because Reason is TRUE—rays from every object point still pass through the uncovered upper half."
+    },
+    {
+      "id": "drl-7",
+      "type": "Competency MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Two thin lenses of power $+5\\text{ D}$ and $-3\\text{ D}$ are placed in contact. The combination behaves as a:",
+      "options": [
+        "Diverging lens of focal length $-50\\text{ cm}$",
+        "Converging lens of focal length $+50\\text{ cm}$",
+        "Converging lens of focal length $+12.5\\text{ cm}$",
+        "Diverging lens of focal length $-20\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "Net power $P = P_1 + P_2 = +5 + (-3) = +2\\text{ D}$. Equivalent focal length $F = \\frac{100}{+2} = +50\\text{ cm}$ (converging)."
+    },
+    {
+      "id": "drl-8",
+      "type": "MCQ (Numerical)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the lens displacement method, the distance between object and screen is $100\\text{ cm}$ and the separation between the two lens positions giving sharp images is $20\\text{ cm}$. The focal length of the lens is:",
+      "options": [
+        "$20\\text{ cm}$",
+        "$24\\text{ cm}$",
+        "$25\\text{ cm}$",
+        "$30\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "Using $f = \\frac{D^2 - d^2}{4D} = \\frac{100^2 - 20^2}{4 \\times 100} = \\frac{9600}{400} = 24\\text{ cm}$."
     }
   ]
 }
