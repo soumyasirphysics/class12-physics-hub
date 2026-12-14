@@ -1,0 +1,82 @@
+{
+  "id": "ch09-ray-optics",
+  "number": 9,
+  "title": "Ray Optics & Optical Instruments",
+  "unit": "Unit VI: Optics",
+  "weightage": {
+    "CBSE": 9,
+    "ISC": 10,
+    "WBCHSE": 9
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Snell's Law of Refraction",
+      "marks": "2M",
+      "boards": ["CBSE", "ISC", "WBCHSE"],
+      "statement": "Ratio of sine of angle of incidence to sine of angle of refraction is constant: $$\\frac{\\sin i}{\\sin r} = \\frac{\\mu_2}{\\mu_1}$$",
+      "note": "Frequency does not change during refraction."
+    },
+    {
+      "id": "law-2",
+      "title": "Dispersive Power of a Prism",
+      "marks": "2M",
+      "boards": ["ISC", "WBCHSE"],
+      "statement": "Ratio of angular dispersion to mean deviation: $$\\omega = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$$",
+      "note": "Only for ISC & WBCHSE (deleted from CBSE)."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Prism Formula (Minimum Deviation)",
+      "marks": "3M–5M",
+      "priority": "Tier 1",
+      "boards": ["CBSE", "ISC", "WBCHSE"],
+      "steps": [
+        { "mark": "1M", "label": "Prism Geometry", "math": "$$r_1 + r_2 = A \\quad \\text{and} \\quad \\delta = i + e - A$$" },
+        { "mark": "1M", "label": "Minimum Deviation Condition", "math": "At $\\delta = \\delta_m$: $i = e$ and $r_1 = r_2 = \\frac{A}{2}$" },
+        { "mark": "1M", "label": "Apply Snell's Law", "math": "$$\\boxed{\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}}$$" }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Refraction through a Glass Prism",
+      "marks": "2M",
+      "boards": ["CBSE", "ISC", "WBCHSE"],
+      "checklist": "Draw arrowheads on all rays, mark normals N1 and N2, and show deviation angle δ.",
+      "svg": "<svg viewBox='0 0 320 180' xmlns='http://www.w3.org/2000/svg'><polygon points='160,20 80,155 240,155' fill='#eff6ff' stroke='#0f172a' stroke-width='2'/><line x1='35' y1='120' x2='118' y2='90' stroke='#1e3a8a' stroke-width='2'/><line x1='118' y1='90' x2='202' y2='90' stroke='#1e3a8a' stroke-width='2'/><line x1='202' y1='90' x2='285' y2='120' stroke='#1e3a8a' stroke-width='2'/><text x='155' y='15' font-size='12' font-weight='bold'>A</text><text x='68' y='162' font-size='12' font-weight='bold'>B</text><text x='245' y='162' font-size='12' font-weight='bold'>C</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Thin Lens Formula & Power",
+      "expr": "$$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}, \\quad P = \\frac{1}{f(\\text{in m})}$$",
+      "units": "Power P in Dioptre (D)",
+      "boards": ["CBSE", "ISC", "WBCHSE"]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Power Unit Trap",
+      "boards": ["CBSE", "ISC", "WBCHSE"],
+      "mistake": "Putting focal length in cm directly into P = 1/f.",
+      "fix": "Use $P = \\frac{100}{f(\\text{in cm})}$ whenever focal length is in cm."
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "MCQ",
+      "boards": ["CBSE", "ISC", "WBCHSE"],
+      "q": "A convex lens ($\\mu = 1.5, f = 20\\text{ cm}$) is dipped in a liquid of $\\mu = 1.6$. It behaves as:",
+      "options": ["Converging lens", "Diverging lens", "Plane glass", "Mirror"],
+      "ans": 1,
+      "exp": "Since $\\mu_{\\text{liquid}}$ is greater than $\\mu_{\\text{lens}}$, focal length turns negative (diverging)."
+    }
+  ]
+}
