@@ -19,7 +19,7 @@
         "WBCHSE"
       ],
       "statement": "Ratio of sine of angle of incidence to sine of angle of refraction is constant: $$\\frac{\\sin i}{\\sin r} = \\frac{\\mu_2}{\\mu_1}$$",
-      "note": "Frequency remains unchanged across media. (Verified)"
+      "note": "Frequency remains unchanged across media."
     },
     {
       "id": "law-2",
