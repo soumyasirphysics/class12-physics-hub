@@ -551,6 +551,35 @@
           "math": "$$K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = \\frac{1}{2}m\\left(\\frac{qBR}{m}\\right)^2 = \\boxed{\\frac{q^2 B^2 R^2}{2m}}$$"
         }
       ]
+    },
+    {
+      "id": "der-16",
+      "title": "Magnetic Dipole Moment of a Revolving Electron, Gyromagnetic Ratio & Bohr Magneton",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-bm1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch4-bm2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch4-bm3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='410' height='185' fill='#ffffff'/><ellipse cx='140' cy='96' rx='82' ry='30' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><circle cx='140' cy='96' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='131' y='100' font-size='10' font-weight='bold' fill='#dc2626'>+e</text><circle cx='222' cy='96' r='5.5' fill='#1e3a8a'/><line x1='140' y1='88' x2='140' y2='24' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch4-bm1)'/><line x1='140' y1='104' x2='140' y2='168' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch4-bm2)'/><line x1='222' y1='96' x2='212' y2='72' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-ch4-bm3)'/><line x1='140' y1='96' x2='222' y2='96' stroke='#0f172a' stroke-width='1.3' stroke-dasharray='3,3'/><text x='148' y='36' font-size='11' font-weight='bold' fill='#15803d'>L (↑)</text><text x='148' y='162' font-size='11' font-weight='bold' fill='#dc2626'>m (↓ opposite to L)</text><text x='176' y='92' font-size='11' font-weight='bold' fill='#0f172a'>r</text><text x='228' y='88' font-size='11' font-weight='bold' fill='#1e3a8a'>e⁻ (v)</text><text x='254' y='52' font-size='11' font-weight='bold' fill='#0f172a'>m = evr / 2</text><text x='254' y='78' font-size='11' font-weight='bold' fill='#1e3a8a'>m = -(e / 2mₑ) L</text><text x='254' y='108' font-size='11' font-weight='bold' fill='#dc2626'>μB = eh / (4πmₑ)</text><text x='254' y='130' font-size='10' font-weight='bold' fill='#475569'>= 9.27 × 10⁻²⁴ A m²</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Equivalent Current & Orbital Magnetic Moment",
+          "math": "Consider an electron ($-e$, mass $m_e$) revolving in a circular orbit of radius $r$ with speed $v$ (time period $T = \\frac{2\\pi r}{v}$). Equivalent circulating current is $I = \\frac{e}{T} = \\frac{ev}{2\\pi r}$. Orbital magnetic dipole moment: $$m = IA = \\left(\\frac{ev}{2\\pi r}\\right)(\\pi r^2) = \\boxed{\\frac{evr}{2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Relation with Angular Momentum & Gyromagnetic Ratio",
+          "math": "Since orbital angular momentum is $L = m_e v r \\implies vr = \\frac{L}{m_e}$: $$m = \\frac{e}{2m_e}L \\implies \\boxed{\\vec{m} = -\\frac{e}{2m_e}\\vec{L}}$$ *(Negative sign because $-e$ makes conventional current opposite to electron motion.)* **Gyromagnetic ratio:** $\\frac{m}{L} = \\frac{e}{2m_e} \\approx 8.8 \\times 10^{10}\\text{ C kg}^{-1}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Bohr Magneton ($\\mu_B$)",
+          "math": "By Bohr's quantisation rule, $L = \\frac{nh}{2\\pi}$. For the ground state ($n = 1$), the minimum orbital magnetic moment is called the **Bohr magneton**: $$\\boxed{\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2}$$"
+        }
+      ]
     }
   ],
   "diagrams": [
@@ -790,6 +819,17 @@
       "expr": "$$f_c = \\frac{qB}{2\\pi m}, \\qquad K_{\\max} = \\frac{q^2 B^2 R^2}{2m}$$",
       "units": "ISC & WBCHSE syllabus ($R$ = radius of Dees)",
       "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "Revolving Electron Magnetic Moment & Meter Range Shortcuts",
+      "expr": "$$m = \\frac{evr}{2} = \\frac{e}{2m_e}L, \\qquad \\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2$$\n$$n\\text{-times range: } S = \\frac{G}{n - 1} \\;(\\text{Ammeter}), \\quad R = (n - 1)G \\;(\\text{Voltmeter})$$",
+      "units": "Gyromagnetic ratio $\\frac{e}{2m_e} = 8.8 \\times 10^{10}\\text{ C kg}^{-1}$; $\\vec{m}$ is anti-parallel to $\\vec{L}$",
+      "boards": [
+        "CBSE",
         "ISC",
         "WBCHSE"
       ]
@@ -1134,6 +1174,42 @@
       ],
       "ans": 1,
       "exp": "By Ampere's law, $I_{\\text{enc}} = 0$ both inside the central cavity and outside the toroid, so $B = 0$ in both regions."
+    },
+    {
+      "id": "drl-15",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The magnetic dipole moment of a revolving electron in the first Bohr orbit of hydrogen (Bohr magneton $\\mu_B = \\frac{eh}{4\\pi m_e}$) is approximately:",
+      "options": [
+        "$9.27 \\times 10^{-24}\\text{ A m}^2$",
+        "$1.6 \\times 10^{-19}\\text{ A m}^2$",
+        "$6.63 \\times 10^{-34}\\text{ A m}^2$",
+        "$8.8 \\times 10^{10}\\text{ A m}^2$"
+      ],
+      "ans": 0,
+      "exp": "$\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2$ (directed opposite to orbital angular momentum $\\vec{L}$)."
+    },
+    {
+      "id": "drl-16",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A proton, a deuteron, and an $\\alpha$-particle are accelerated through the **same potential difference $V$** and enter a uniform magnetic field perpendicularly. The ratio of their circular orbit radii $r_p : r_d : r_\\alpha$ is:",
+      "options": [
+        "$1 : 2 : 4$",
+        "$1 : \\sqrt{2} : \\sqrt{2}$",
+        "$1 : 1 : 1$",
+        "$1 : \\sqrt{2} : 2$"
+      ],
+      "ans": 1,
+      "exp": "$r = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\propto \\sqrt{\\frac{m}{q}} \\implies \\sqrt{1/1} : \\sqrt{2/1} : \\sqrt{4/2} = 1 : \\sqrt{2} : \\sqrt{2}$."
     }
   ],
   "questions": [
@@ -1607,6 +1683,90 @@
       "q": "(a) With a neat schematic diagram, explain the working principle of a **Cyclotron**. Derive expressions for (i) cyclotron frequency $f_c$ and (ii) maximum kinetic energy $K_{\\max}$ of emerging ions. State two limitations. (3.5M)\n(b) Calculate the cyclotron frequency and maximum kinetic energy (in MeV) of protons accelerated in a cyclotron with $B = 1.5\\text{ T}$ and Dee radius $R = 0.50\\text{ m}$. (1.5M)",
       "ans": "[1.5M] **(a) Principle & Cyclotron Resonance Frequency ($f_c$):**\nA cyclotron uses a high-frequency alternating electric field across the narrow gap between two hollow semicircular Dees ($D_1, D_2$) to accelerate positive ions repeatedly, while a perpendicular uniform magnetic field $B$ bends them in semicircular paths inside the field-free Dees.\nInside each Dee, $\\frac{mv^2}{r} = qvB \\implies r = \\frac{mv}{qB}$. Time spent in one semicircle is $t = \\frac{\\pi r}{v} = \\frac{\\pi m}{qB}$ (independent of speed $v$!). Full period $T = 2t = \\frac{2\\pi m}{qB}$, giving resonance frequency:\n$$\\boxed{f_c = \\frac{1}{T} = \\frac{qB}{2\\pi m}}$$\n[1M] **Maximum Kinetic Energy ($K_{\\max}$):**\nIons exit when orbit radius equals Dee radius $R$: $v_{\\max} = \\frac{qBR}{m}$. Therefore:\n$$K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = \\frac{1}{2}m\\left(\\frac{qBR}{m}\\right)^2 = \\boxed{\\frac{q^2 B^2 R^2}{2m}}$$\n[1M] **Two Limitations:** (1) Cannot accelerate uncharged particles (neutrons); (2) Cannot accelerate electrons due to relativistic mass increase breaking resonance.\n[1.5M] **(b) Numerical ($B = 1.5\\text{ T},\\; R = 0.50\\text{ m},\\; m = 1.67 \\times 10^{-27}\\text{ kg},\\; q = 1.6 \\times 10^{-19}\\text{ C}$):**\n- **Frequency:** $f_c = \\frac{(1.6 \\times 10^{-19})(1.5)}{2 \\times 3.1416 \\times (1.67 \\times 10^{-27})} = \\frac{2.4 \\times 10^{-19}}{1.049 \\times 10^{-26}} \\approx \\boxed{22.9\\text{ MHz}}$.\n- **Max Kinetic Energy:**\n$$K_{\\max} = \\frac{(1.6 \\times 10^{-19})^2 (1.5)^2 (0.50)^2}{2(1.67 \\times 10^{-27})} = \\frac{1.44 \\times 10^{-38}}{3.34 \\times 10^{-27}} = 4.31 \\times 10^{-12}\\text{ J} = \\frac{4.31 \\times 10^{-12}}{1.6 \\times 10^{-13}} \\approx \\boxed{26.9\\text{ MeV}}$$",
       "tip": "Complete 5M ISC & WBCHSE Cyclotron answer—remember $1\\text{ MeV} = 1.6 \\times 10^{-13}\\text{ J}$!"
+    },
+    {
+      "id": "bq-35",
+      "topic": "Comparison of Biot-Savart Law & Coulomb's Law (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "State two **similarities** and two **differences** between Biot-Savart law for magnetic field and Coulomb's law for electrostatic field.",
+      "ans": "[1M] **Two Similarities (0.5M each):** (1) Both obey the **inverse-square law** ($\\propto 1/r^2$) and are long-range; (2) Both obey the **principle of superposition**.\n[1M] **Two Differences (0.5M each):** (1) Electrostatic field is produced by a **scalar source ($q$)** and is angle-independent, whereas magnetic field is produced by a **vector source ($I\\,d\\vec{l}$)** and depends on $\\sin\\theta$; (2) $\\vec{E}$ acts **along** $\\vec{r}$, whereas $d\\vec{B}$ acts **perpendicular** to the plane of $d\\vec{l}$ and $\\vec{r}$.",
+      "tip": "Classic 2M board comparison—present similarities and differences under clear headings!"
+    },
+    {
+      "id": "bq-36",
+      "topic": "Proton, Deuteron & Alpha-Particle Accelerated Through Same Potential V (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "A proton ($m, e$), a deuteron ($2m, e$), and an $\\alpha$-particle ($4m, 2e$) are accelerated from rest through the **same potential difference $V$** and then enter a uniform magnetic field $\\vec{B}$ perpendicularly. Find the ratio of their circular orbit radii $r_p : r_d : r_\\alpha$.",
+      "ans": "[1M] **Formula in Terms of Accelerating Potential $V$:** Kinetic energy gained is $K = qV$. Substituting into $r = \\frac{\\sqrt{2mK}}{qB}$: $$r = \\frac{\\sqrt{2mqV}}{qB} = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\implies r \\propto \\sqrt{\\frac{m}{q}}$$\n[1M] **Ratio Calculation:** $$r_p : r_d : r_\\alpha = \\sqrt{\\frac{m}{e}} : \\sqrt{\\frac{2m}{e}} : \\sqrt{\\frac{4m}{2e}} = \\boxed{1 : \\sqrt{2} : \\sqrt{2}}$$",
+      "tip": "Top-3 CBSE/ISC/WBCHSE exam twist—notice deuteron and $\\alpha$-particle trace the EXACT same radius!"
+    },
+    {
+      "id": "bq-37",
+      "topic": "Horizontal Wire Balanced Against Gravity in Magnetic Field (NCERT Solved Ex 4.1)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A straight horizontal wire of mass $200\\text{ g}$ and length $1.5\\text{ m}$ carries a steady current of $2.0\\text{ A}$. It is suspended in mid-air by a uniform horizontal magnetic field $\\vec{B}$ perpendicular to the wire. Calculate the magnitude of $\\vec{B}$ ($g = 9.8\\text{ m s}^{-2}$).",
+      "ans": "[0.5M] **Equilibrium Condition:** Upward magnetic force ($F = ILB\\sin 90^\\circ$) must balance downward weight ($mg$): $ILB = mg$.\n[1.5M] **Calculation ($m = 0.2\\text{ kg},\\; L = 1.5\\text{ m},\\; I = 2.0\\text{ A}$):** $$B = \\frac{mg}{IL} = \\frac{0.2 \\times 9.8}{2.0 \\times 1.5} = \\frac{1.96}{3.0} \\approx \\boxed{0.653\\text{ T}}$$",
+      "tip": "Direct NCERT Solved Example 4.1—always convert grams ($200\\text{ g} = 0.2\\text{ kg}$) to SI units first!"
+    },
+    {
+      "id": "bq-38",
+      "topic": "Magnetic Dipole Moment of Revolving Electron & Bohr Magneton (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-16",
+      "q": "Derive the relation $\\vec{m} = -\\frac{e}{2m_e}\\vec{L}$ for an electron revolving in a circular orbit of radius $r$ with speed $v$. Define **Bohr magneton** and calculate its numerical value ($e = 1.6 \\times 10^{-19}\\text{ C},\\; h = 6.626 \\times 10^{-34}\\text{ J s},\\; m_e = 9.11 \\times 10^{-31}\\text{ kg}$).",
+      "ans": "[1M] **1. Equivalent Current & Orbital Magnetic Moment ($m$):**\nAn electron ($-e$, mass $m_e$) revolving in a circular orbit of radius $r$ with speed $v$ has time period $T = \\frac{2\\pi r}{v}$. Equivalent circulating current is $I = \\frac{e}{T} = \\frac{ev}{2\\pi r}$.\nArea of orbit $A = \\pi r^2$, so orbital magnetic dipole moment magnitude is:\n$$m = IA = \\left(\\frac{ev}{2\\pi r}\\right)(\\pi r^2) = \\frac{evr}{2}$$\n[1M] **2. Vector Relation with Orbital Angular Momentum ($\\vec{L}$):**\nOrbital angular momentum has magnitude $L = m_e v r \\implies vr = \\frac{L}{m_e}$. Substituting gives $m = \\frac{e}{2m_e}L$. Since the electron is negatively charged, conventional current flows opposite to electron motion, making $\\vec{m}$ **anti-parallel** to $\\vec{L}$:\n$$\\boxed{\\vec{m} = -\\frac{e}{2m_e}\\vec{L}}$$\n[1M] **3. Bohr Magneton ($\\mu_B$) Definition & Calculation:**\nBy Bohr's quantisation condition, $L = \\frac{nh}{2\\pi}$. The minimum orbital magnetic moment of an electron in the first Bohr orbit ($n = 1$) is the **Bohr magneton ($\\mu_B$)**:\n$$\\mu_B = \\frac{eh}{4\\pi m_e} = \\frac{(1.6 \\times 10^{-19})(6.626 \\times 10^{-34})}{4 \\times 3.1416 \\times (9.11 \\times 10^{-31})} = \\frac{1.060 \\times 10^{-52}}{1.145 \\times 10^{-29}} \\approx \\boxed{9.27 \\times 10^{-24}\\text{ A m}^2}$$",
+      "tip": "Always explain why the minus sign appears ($\\vec{m}$ opposite to $\\vec{L}$ due to negative electron charge)!"
+    },
+    {
+      "id": "bq-39",
+      "topic": "Galvanometer Conversion Using Figure of Merit & Scale Divisions (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "A moving coil galvanometer of resistance $G = 20\\,\\Omega$ has $30$ divisions on its scale and a figure of merit $K = 2 \\times 10^{-4}\\text{ A/div}$. How will you convert it into (i) an **ammeter of range $0$–$3\\text{ A}$**, and (ii) a **voltmeter of range $0$–$6\\text{ V}$**?",
+      "ans": "[0.5M] **Given & Full-Scale Deflection Current ($I_g$):**\nGalvanometer resistance $G = 20\\,\\Omega$; total scale divisions $N_{\\text{div}} = 30$; figure of merit $K = 2 \\times 10^{-4}\\text{ A/div}$.\nFull-scale deflection current:\n$$I_g = N_{\\text{div}} \\times K = 30 \\times (2 \\times 10^{-4}) = 6 \\times 10^{-3}\\text{ A} = 6\\text{ mA}$$\n[1.25M] **(i) Conversion into Ammeter of Range $I = 3\\text{ A}$:**\nConnect a low resistance shunt $S$ in **parallel** with the galvanometer:\n$$S = \\frac{I_g G}{I - I_g} = \\frac{(6 \\times 10^{-3})(20)}{3 - 0.006} = \\frac{0.12}{2.994} \\approx \\boxed{0.040\\,\\Omega} \\quad (\\text{in parallel with } G)$$\n[1.25M] **(ii) Conversion into Voltmeter of Range $V = 6\\text{ V}$:**\nConnect a high resistance $R$ in **series** with the galvanometer:\n$$R = \\frac{V}{I_g} - G = \\frac{6}{6 \\times 10^{-3}} - 20 = 1000 - 20 = \\boxed{980\\,\\Omega} \\quad (\\text{in series with } G)$$",
+      "tip": "Don't plug figure of merit $K$ directly as $I_g$—always multiply $K \\times \\text{total divisions}$ first!"
+    },
+    {
+      "id": "bq-40",
+      "topic": "Bent Wire with Semicircular Arc — Collinear vs. U-Shaped Arms (NCERT Ex 4.15 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-3",
+      "q": "A wire carrying a steady current $I = 12\\text{ A}$ is bent into a semicircular arc of radius $R = 2.0\\text{ cm}$. Calculate the magnetic field at the centre $O$ of the semicircle when its two long straight arms are: (i) **collinear with the centre $O$** (along the diameter), and (ii) **perpendicular to the diameter** (forming a U-shaped hairpin wire in the same plane).",
+      "ans": "[0.5M] **Given (in SI Units):**\nCurrent $I = 12\\text{ A}$; radius of semicircle $R = 2.0\\text{ cm} = 0.02\\text{ m}$; $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$.\n[1M] **(i) Straight Arms Collinear with Centre $O$:**\nFor both straight arms, $d\\vec{l}$ is parallel ($0^\\circ$) or anti-parallel ($180^\\circ$) to $\\vec{r}$, so $d\\vec{l} \\times \\vec{r} = 0 \\implies B_{\\text{straight}} = 0$.\nOnly the semicircular arc ($\\alpha = \\pi$) contributes:\n$$B_{\\text{arc}} = \\frac{\\mu_0 I}{4R} = \\frac{(4\\pi \\times 10^{-7})(12)}{4 \\times 0.02} = 6\\pi \\times 10^{-5} \\approx \\boxed{1.88 \\times 10^{-4}\\text{ T}}$$\n[1.5M] **(ii) Two Semi-Infinite Straight Arms Perpendicular to Diameter (U-Shaped Hairpin):**\nEach semi-infinite straight arm lies at perpendicular distance $R$ from $O$ with angles $\\phi_1 = 90^\\circ$ and $\\phi_2 = 0^\\circ$:\n$$B_{\\text{arm}} = \\frac{\\mu_0 I}{4\\pi R}(\\sin 90^\\circ + \\sin 0^\\circ) = \\frac{\\mu_0 I}{4\\pi R} = \\frac{(10^{-7})(12)}{0.02} = 6.0 \\times 10^{-5}\\text{ T}$$\nBy the right-hand thumb rule, the semicircular arc and both straight arms produce magnetic fields in the **same direction** (perpendicular to the plane at $O$). Therefore:\n$$B_{\\text{total}} = B_{\\text{arc}} + 2 B_{\\text{arm}} = 1.885 \\times 10^{-4} + 2(0.60 \\times 10^{-4}) = \\boxed{3.09 \\times 10^{-4}\\text{ T}}$$",
+      "tip": "Master-level Biot-Savart superposition problem covering both NCERT Ex 4.15 and the U-shaped wire variant!"
     }
   ]
 }
