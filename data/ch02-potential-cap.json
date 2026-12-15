@@ -1,0 +1,1365 @@
+{
+  "id": "ch02-potential-cap",
+  "number": 2,
+  "title": "Electrostatic Potential & Capacitance",
+  "unit": "Unit I: Electrostatics",
+  "weightage": {
+    "CBSE": 8,
+    "ISC": 8,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Electrostatic Potential & Potential Difference",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Electrostatic potential ($V$)** at a point is the work done by an external agent in bringing a unit positive test charge slowly (without acceleration) from infinity to that point: $$V = \\frac{W_{\\infty \\to P}}{q_0}$$ **Potential difference:** $V_B - V_A = \\frac{W_{AB}}{q_0}$. It is a **scalar** with SI unit **volt ($1\\text{ V} = 1\\text{ J C}^{-1}$)**.",
+      "note": "Because the electrostatic force is **conservative**, work done depends ONLY on initial and final positions, never on the path taken."
+    },
+    {
+      "id": "law-2",
+      "title": "Relation Between Electric Field & Potential",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Electric field equals the **negative potential gradient**: $$E = -\\frac{dV}{dr} \\quad \\text{or} \\quad \\vec{E} = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)$$ Two key conclusions: (1) $\\vec{E}$ always points in the direction of **steepest decrease** of potential; (2) Magnitude of $E$ equals the change in $V$ per unit displacement normal to the equipotential surface.",
+      "note": "SI unit $\\text{V m}^{-1}$ comes directly from $E = -dV/dr$."
+    },
+    {
+      "id": "law-3",
+      "title": "Equipotential Surfaces & Key Properties",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "An **equipotential surface** is a surface over which electrostatic potential is **constant at every point** ($V_A = V_B$).\n**4 Board Properties:** (1) **Zero work** is done in moving a charge along it ($W = q\\Delta V = 0$); (2) Electric field $\\vec{E}$ is always **perpendicular** to it; (3) **Two equipotential surfaces NEVER intersect** (else two values of $V$ at one point); (4) Closer spacing indicates a **stronger electric field** ($dr \\propto 1/E$ for fixed $dV$).",
+      "note": "Top-3 most repeated 2M/3M theory question across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "law-4",
+      "title": "Electrostatic Potential Energy (Charges & Dipole)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Two point charges ($q_1, q_2$ at distance $r$):** $U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}$ (include algebraic signs of $q_1, q_2$!).\n2. **Electric dipole in uniform $\\vec{E}$:** $$U = -\\vec{p} \\cdot \\vec{E} = -pE\\cos\\theta$$ Work done in rotating dipole from $\\theta_1$ to $\\theta_2$: $W = pE(\\cos\\theta_1 - \\cos\\theta_2)$.",
+      "note": "Minimum energy $U = -pE$ at $\\theta = 0^\\circ$ (stable); $U = 0$ at $\\theta = 90^\\circ$; maximum $U = +pE$ at $\\theta = 180^\\circ$ (unstable)."
+    },
+    {
+      "id": "law-5",
+      "title": "Electrostatics of Conductors (5 Core Properties)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "In electrostatic equilibrium: (1) **Inside a conductor, $\\vec{E} = 0$**; (2) At the surface, **$\\vec{E}$ is normal** to the surface ($E = \\sigma/\\varepsilon_0$); (3) **Excess charge resides strictly on the outer surface**; (4) **Potential $V$ is constant** throughout the volume and equals its surface value; (5) **Electrostatic shielding:** Inside a hollow cavity with no charge, $E = 0$ regardless of external fields.",
+      "note": "Every point of a conductor is an equipotential volume!"
+    },
+    {
+      "id": "law-6",
+      "title": "Dielectrics, Polarisation & Dielectric Strength",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Dielectrics** are insulators whose bound charges shift slightly in an external field $\\vec{E}_0$, creating an opposing internal field $\\vec{E}_p$ so net field reduces to $E = E_0 / K$.\n- **Polarisation ($\\vec{P}$):** Dipole moment induced per unit volume ($\\vec{P} = \\chi_e \\varepsilon_0 \\vec{E}$, where $K = 1 + \\chi_e$).\n- **Dielectric Strength:** Maximum electric field a dielectric can withstand without electrical breakdown (air: $\\approx 3 \\times 10^6\\text{ V m}^{-1}$).",
+      "note": "Polar molecules ($\\text{H}_2\\text{O}, \\text{HCl}$) have permanent dipole moments; non-polar molecules ($\\text{O}_2, \\text{CO}_2$) acquire induced dipoles."
+    },
+    {
+      "id": "law-7",
+      "title": "Capacitance of a Conductor & Parallel Plate Capacitor",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Capacitance ($C$)** is the charge required per unit rise in potential: $C = \\frac{Q}{V}$ (SI unit: **farad**, $1\\text{ F} = 1\\text{ C V}^{-1}$). It depends **only on geometry and medium**, NOT on $Q$ or $V$.\nFor a **parallel plate capacitor** (area $A$, separation $d$, dielectric $K$): $$C = \\frac{K\\varepsilon_0 A}{d}$$",
+      "note": "Inserting a dielectric of constant $K$ increases capacitance $K$ times ($C = K C_0$)."
+    },
+    {
+      "id": "law-8",
+      "title": "Series & Parallel Combination of Capacitors",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Series:** Same charge $Q$ on each capacitor; potential divides ($V = V_1 + V_2 + \\dots$): $$\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots + \\frac{1}{C_n}$$\n2. **Parallel:** Same potential difference $V$ across each capacitor; charge divides ($Q = Q_1 + Q_2 + \\dots$): $$C_p = C_1 + C_2 + \\dots + C_n$$",
+      "note": "Exact opposite of resistor formulas—never swap them in numericals!"
+    },
+    {
+      "id": "law-9",
+      "title": "Energy Stored & Energy Density in a Capacitor",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Electrostatic potential energy stored in a charged capacitor: $$U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$$ **Energy density** (energy per unit volume of the electric field between plates): $$u = \\frac{U}{Ad} = \\frac{1}{2}\\varepsilon_0 E^2$$",
+      "note": "In a parallel-plate capacitor, energy resides in the **electric field** between the plates."
+    },
+    {
+      "id": "law-10",
+      "title": "Common Potential & Energy Loss on Sharing Charges",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "When two charged capacitors ($C_1, V_1$) and ($C_2, V_2$) are connected in parallel, charge redistributes until both reach a **common potential**: $$V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}$$ Total charge is conserved, but there is always a **loss of electrostatic energy** (dissipated as heat/spark): $$\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$$",
+      "note": "ISC & WBCHSE high-yield concept—$\\Delta U = 0$ only if $V_1 = V_2$."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Electrostatic Potential due to a Point Charge",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Force on Unit Positive Test Charge",
+          "math": "Place source charge $+q$ at origin $O$. At distance $x$ from $O$, force on unit positive test charge ($q_0 = +1\\text{ C}$) is $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^2}$ radially outward."
+        },
+        {
+          "mark": "1M",
+          "label": "Work Done in Small Displacement $dx$",
+          "math": "External force $F_{\\text{ext}} = -F$ moves $+1\\text{ C}$ inward by $dx$: $$dW = \\vec{F}_{\\text{ext}} \\cdot d\\vec{x} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^2}\\,dx$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate from $\\infty$ to $r$",
+          "math": "$$V = \\int_{\\infty}^{r} -\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^2}\\,dx = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{x}\\right]_{\\infty}^{r} \\implies \\boxed{V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}}$$ ($V \\propto 1/r$, whereas $E \\propto 1/r^2$.)"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Electrostatic Potential due to an Electric Dipole (General, Axial & Equatorial)",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Superposition of Scalar Potentials",
+          "math": "Dipole ($-q$ at $A$, $+q$ at $B$, length $2a$). At point $P(r, \\theta)$ at distances $r_1$ from $+q$ and $r_2$ from $-q$: $$V = V_{+q} + V_{-q} = \\frac{q}{4\\pi\\varepsilon_0}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Far-Field Geometry ($r \\gg a$)",
+          "math": "Dropping perpendiculars from $A, B$ onto $OP$: $r_1 \\approx r - a\\cos\\theta$ and $r_2 \\approx r + a\\cos\\theta$. Thus: $$r_2 - r_1 \\approx 2a\\cos\\theta, \\qquad r_1 r_2 \\approx r^2$$"
+        },
+        {
+          "mark": "1M",
+          "label": "General Formula & Special Cases",
+          "math": "$$V = \\frac{q}{4\\pi\\varepsilon_0}\\frac{2a\\cos\\theta}{r^2} = \\boxed{\\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}\\cdot\\hat{r}}{r^2}}$$"
+        },
+        {
+          "mark": "- **Axial ($\\theta = 0^\\circ, 180^\\circ$):** $V_{\\text{axial}} = \\pm\\frac{p}{4\\pi\\varepsilon_0 r^2}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- **Equatorial ($\\theta = 90^\\circ$):** $V_{\\text{eq}} = 0$ (even though $E_{\\text{eq}} \\ne 0$!).",
+          "label": "Step",
+          "math": ""
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Potential Energy of a System of Two & Three Point Charges",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><rect width='400' height='180' fill='#ffffff'/><polygon points='200,32 105,142 295,142' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8' stroke-dasharray='4,3'/><circle cx='200' cy='32' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='105' cy='142' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='295' cy='142' r='8' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='194' y='19' font-size='12' font-weight='bold' fill='#dc2626'>q₁</text><text x='84' y='152' font-size='12' font-weight='bold' fill='#dc2626'>q₂</text><text x='308' y='152' font-size='12' font-weight='bold' fill='#1d4ed8'>q₃</text><text x='132' y='84' font-size='11' font-weight='bold' fill='#0f172a'>r₁₂</text><text x='254' y='84' font-size='11' font-weight='bold' fill='#0f172a'>r₁₃</text><text x='194' y='158' font-size='11' font-weight='bold' fill='#0f172a'>r₂₃</text><text x='86' y='175' font-size='11' font-weight='bold' fill='#334155'>U = k(q₁q₂/r₁₂ + q₂q₃/r₂₃ + q₁q₃/r₁₃)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Assembling $q_1$ and $q_2$ (Zero External Field)",
+          "math": "Work to bring $q_1$ from $\\infty$ to $\\vec{r}_1$ is $W_1 = 0$. Work to bring $q_2$ to $\\vec{r}_2$ against $q_1$ is $W_2 = q_2 V_1 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Adding Third Charge $q_3$",
+          "math": "Work against both $q_1$ and $q_2$: $W_3 = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1 q_3}{r_{13}} + \\frac{q_2 q_3}{r_{23}}\\right)$. Total potential energy: $$\\boxed{U = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1 q_2}{r_{12}} + \\frac{q_2 q_3}{r_{23}} + \\frac{q_1 q_3}{r_{13}}\\right)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "In an External Field ($V(\\vec{r})$)",
+          "math": "For two charges in an external potential $V(\\vec{r})$: $$\\boxed{U = q_1 V(\\vec{r}_1) + q_2 V(\\vec{r}_2) + \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Potential Energy of an Electric Dipole in a Uniform Electric Field",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-du1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-du2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><line x1='30' y1='42' x2='370' y2='42' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-du1)'/><line x1='30' y1='92' x2='370' y2='92' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-du1)'/><line x1='30' y1='142' x2='370' y2='142' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-du1)'/><line x1='150' y1='132' x2='255' y2='52' stroke='#0f172a' stroke-width='2.6'/><path d='M 188,132 A 38,38 0 0,0 180,109' fill='none' stroke='#dc2626' stroke-width='1.5'/><line x1='150' y1='132' x2='240' y2='132' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><circle cx='150' cy='132' r='7' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='255' cy='52' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><path d='M 250,76 A 48,48 0 0,1 262,102' fill='none' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-du2)'/><text x='338' y='34' font-size='12' font-weight='bold' fill='#475569'>E</text><text x='128' y='140' font-size='11' font-weight='bold' fill='#1d4ed8'>-q</text><text x='266' y='52' font-size='11' font-weight='bold' fill='#dc2626'>+q</text><text x='190' y='124' font-size='12' font-weight='bold' fill='#dc2626'>θ</text><text x='268' y='96' font-size='11' font-weight='bold' fill='#dc2626'>τ = pE sin θ</text><text x='110' y='170' font-size='11' font-weight='bold' fill='#0f172a'>U(θ) = -pE cos θ = -p · E</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "External Torque & Elementary Work",
+          "math": "In uniform field $\\vec{E}$, restoring torque is $\\tau = pE\\sin\\theta$. Work done by external agent in rotating dipole slowly by $d\\theta$ is: $$dW = \\tau\\,d\\theta = pE\\sin\\theta\\,d\\theta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate from $\\theta_1$ to $\\theta_2$",
+          "math": "$$W = \\int_{\\theta_1}^{\\theta_2} pE\\sin\\theta\\,d\\theta = pE\\left[-\\cos\\theta\\right]_{\\theta_1}^{\\theta_2} = \\boxed{pE(\\cos\\theta_1 - \\cos\\theta_2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Zero-Energy Reference ($\\theta_1 = 90^\\circ, \\theta_2 = \\theta$)",
+          "math": "Choosing $U = 0$ at $\\theta_1 = 90^\\circ$ ($\\cos 90^\\circ = 0$): $$\\boxed{U(\\theta) = -pE\\cos\\theta = -\\vec{p} \\cdot \\vec{E}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Capacitance of a Parallel Plate Capacitor (Vacuum)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Electric Field Between Plates",
+          "math": "Two parallel plates of area $A$, separation $d \\ll \\sqrt{A}$, carrying $+Q$ and $-Q$ ($\\sigma = Q/A$). Fields cancel outside and add between plates: $$E = \\frac{\\sigma}{2\\varepsilon_0} + \\frac{\\sigma}{2\\varepsilon_0} = \\frac{\\sigma}{\\varepsilon_0} = \\frac{Q}{\\varepsilon_0 A}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Potential Difference & Capacitance",
+          "math": "For uniform field $E$, $V = Ed = \\frac{Qd}{\\varepsilon_0 A}$. Therefore: $$C_0 = \\frac{Q}{V} = \\boxed{\\frac{\\varepsilon_0 A}{d}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Capacitance of a Parallel Plate Capacitor with Partially Filled Dielectric Slab",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Fields in Air & Inside Dielectric Slab",
+          "math": "Insert dielectric slab of thickness $t < d$ and constant $K$. Field in air gap $(d - t)$ is $E_0 = \\frac{\\sigma}{\\varepsilon_0} = \\frac{Q}{\\varepsilon_0 A}$; inside dielectric slab (thickness $t$), polarised charges reduce field to $E = \\frac{E_0}{K}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Total Potential Difference $V$",
+          "math": "$$V = E_0(d - t) + E t = E_0\\left(d - t + \\frac{t}{K}\\right) = \\frac{Q}{\\varepsilon_0 A}\\left(d - t + \\frac{t}{K}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Final Capacitance & Full-Slab Limit ($t = d$)",
+          "math": "$$\\boxed{C = \\frac{Q}{V} = \\frac{\\varepsilon_0 A}{d - t + \\frac{t}{K}}}$$ When completely filled ($t = d$): $$\\boxed{C = \\frac{K\\varepsilon_0 A}{d} = K C_0}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Capacitance of a Parallel Plate Capacitor with a Conducting Slab",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Zero Field Inside Conducting Slab",
+          "math": "Insert a metal (conducting) slab of thickness $t < d$ ($K = \\infty$). Inside the conductor, $E_{\\text{in}} = 0$. In the remaining air gap $(d - t)$, $E_0 = \\frac{Q}{\\varepsilon_0 A}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Potential Difference & Capacitance",
+          "math": "$$V = E_0(d - t) + 0 = \\frac{Q(d - t)}{\\varepsilon_0 A} \\implies \\boxed{C = \\frac{\\varepsilon_0 A}{d - t}}$$ (Independent of where the slab is placed between the plates!)"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Equivalent Capacitance in Series & Parallel Combinations",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "Series Combination (Same Charge $Q$)",
+          "math": "Potential divides across capacitors: $V = V_1 + V_2 + V_3 = \\frac{Q}{C_1} + \\frac{Q}{C_2} + \\frac{Q}{C_3}$. Comparing with $V = \\frac{Q}{C_s}$: $$\\boxed{\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3}}$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Parallel Combination (Same Potential $V$)",
+          "math": "Charge divides across branches: $Q = Q_1 + Q_2 + Q_3 = C_1 V + C_2 V + C_3 V$. Comparing with $Q = C_p V$: $$\\boxed{C_p = C_1 + C_2 + C_3}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Energy Stored & Energy Density in a Parallel Plate Capacitor",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Elementary Work to Transfer $dq$",
+          "math": "At intermediate charge $q$, plate potential is $v = \\frac{q}{C}$. Work done to transfer additional charge $dq$ is $dW = v\\,dq = \\frac{q}{C}\\,dq$."
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate from $0$ to $Q$",
+          "math": "$$U = W = \\int_0^Q \\frac{q}{C}\\,dq = \\frac{1}{C}\\left[\\frac{q^2}{2}\\right]_0^Q = \\boxed{\\frac{Q^2}{2C} = \\frac{1}{2}CV^2 = \\frac{1}{2}QV}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Electrostatic Energy Density ($u$)",
+          "math": "Substituting $C = \\frac{\\varepsilon_0 A}{d}$ and $V = Ed$: $$u = \\frac{U}{Ad} = \\frac{\\frac{1}{2}(\\varepsilon_0 A/d)(Ed)^2}{Ad} = \\boxed{\\frac{1}{2}\\varepsilon_0 E^2}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "Common Potential & Energy Loss on Sharing Charges Between Two Capacitors",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Common Potential ($V$) by Charge Conservation",
+          "math": "Before joining: $Q_{\\text{total}} = C_1 V_1 + C_2 V_2$. After joining in parallel: $Q_{\\text{total}} = (C_1 + C_2)V$. Hence: $$\\boxed{V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Initial & Final Total Energies",
+          "math": "$U_i = \\frac{1}{2}C_1 V_1^2 + \\frac{1}{2}C_2 V_2^2$ and $U_f = \\frac{1}{2}(C_1 + C_2)V^2 = \\frac{(C_1 V_1 + C_2 V_2)^2}{2(C_1 + C_2)}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Energy Loss ($\\Delta U = U_i - U_f$)",
+          "math": "Simplifying $\\Delta U = U_i - U_f$: $$\\boxed{\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 > 0}$$ (Lost as heat/electromagnetic radiation during redistribution.)"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Capacitance of an Isolated Spherical Conductor",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Surface Potential of Sphere",
+          "math": "A conducting sphere of radius $R$ carrying charge $Q$ has uniform surface potential: $$V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Capacitance Formula",
+          "math": "$$C = \\frac{Q}{V} = \\boxed{4\\pi\\varepsilon_0 R}$$ (For Earth, $R = 6400\\text{ km} \\implies C \\approx 711\\,\\mu\\text{F}$, proving $1\\text{ F}$ is an enormous unit!)"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Capacitance of a Spherical Capacitor (Concentric Shells)",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Field Between Shells ($a < r < b$)",
+          "math": "Inner shell (radius $a$, $+Q$) and outer earthed shell (radius $b$, $-Q$). By Gauss's law in gap $a < r < b$: $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Potential Difference $V = V_a - V_b$",
+          "math": "$$V = -\\int_b^a E\\,dr = \\frac{Q}{4\\pi\\varepsilon_0}\\int_a^b \\frac{dr}{r^2} = \\frac{Q}{4\\pi\\varepsilon_0}\\left(\\frac{1}{a} - \\frac{1}{b}\\right) = \\frac{Q(b - a)}{4\\pi\\varepsilon_0 ab}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Capacitance",
+          "math": "$$\\boxed{C = \\frac{Q}{V} = 4\\pi\\varepsilon_0\\left(\\frac{ab}{b - a}\\right)}$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Electrostatic Potential due to an Electric Dipole at General Point P(r, θ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Label -q at A, +q at B, centre O, angle θ between p and OP, distances r₁ = BP and r₂ = AP, and far-field approximations r₁ ≈ r - a cos θ, r₂ ≈ r + a cos θ.",
+      "svg": "<svg viewBox='0 0 420 215' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='215' fill='#ffffff'/><line x1='85' y1='175' x2='245' y2='175' stroke='#0f172a' stroke-width='2.6'/><line x1='165' y1='175' x2='330' y2='40' stroke='#0f172a' stroke-width='1.8' stroke-dasharray='4,3'/><line x1='85' y1='175' x2='330' y2='40' stroke='#1e3a8a' stroke-width='1.9'/><line x1='245' y1='175' x2='330' y2='40' stroke='#dc2626' stroke-width='1.9'/><path d='M 200,175 A 35,35 0 0,0 192,153' fill='none' stroke='#15803d' stroke-width='1.5'/><circle cx='85' cy='175' r='7.5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='245' cy='175' r='7.5' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='165' cy='175' r='3' fill='#0f172a'/><circle cx='330' cy='40' r='3.5' fill='#0f172a'/><text x='62' y='180' font-size='12' font-weight='bold' fill='#1d4ed8'>-q</text><text x='258' y='180' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='80' y='197' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='161' y='197' font-size='11' font-weight='bold' fill='#0f172a'>O</text><text x='241' y='197' font-size='11' font-weight='bold' fill='#0f172a'>B</text><text x='122' y='190' font-size='11' fill='#475569'>a</text><text x='202' y='190' font-size='11' fill='#475569'>a</text><text x='338' y='44' font-size='12' font-weight='bold' fill='#0f172a'>P (r, θ)</text><text x='184' y='100' font-size='12' font-weight='bold' fill='#1e3a8a'>r₂</text><text x='236' y='108' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='295' y='118' font-size='12' font-weight='bold' fill='#dc2626'>r₁</text><text x='202' y='168' font-size='12' font-weight='bold' fill='#15803d'>θ</text><text x='22' y='32' font-size='11' font-weight='bold' fill='#0f172a'>V = (1/4πε₀) (p cos θ / r²)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Equipotential Surfaces: (a) Point Charge, (b) Uniform Field, (c) Electric Dipole",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Concentric dashed circles getting farther apart outward (since E decreases); (b) Equally spaced vertical planes perpendicular to uniform E; (c) Surfaces crowded between +q and -q.",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-eqs' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><circle cx='68' cy='86' r='16' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='68' cy='86' r='34' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='68' cy='86' r='56' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='68' cy='86' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='64' y='90' font-size='11' font-weight='bold' fill='#dc2626'>+</text><text x='22' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(a) Point Charge</text><line x1='155' y1='42' x2='265' y2='42' stroke='#dc2626' stroke-width='1.5' marker-end='url(#arr-eqs)'/><line x1='155' y1='86' x2='265' y2='86' stroke='#dc2626' stroke-width='1.5' marker-end='url(#arr-eqs)'/><line x1='155' y1='130' x2='265' y2='130' stroke='#dc2626' stroke-width='1.5' marker-end='url(#arr-eqs)'/><line x1='178' y1='26' x2='178' y2='146' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='4,3'/><line x1='210' y1='26' x2='210' y2='146' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='4,3'/><line x1='242' y1='26' x2='242' y2='146' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='4,3'/><text x='160' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(b) Uniform Field E</text><circle cx='330' cy='86' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='390' cy='86' r='7' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='326' y='90' font-size='11' font-weight='bold' fill='#dc2626'>+</text><text x='387' y='90' font-size='12' font-weight='bold' fill='#1d4ed8'>-</text><ellipse cx='324' cy='86' rx='18' ry='22' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><ellipse cx='316' cy='86' rx='32' ry='38' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><ellipse cx='396' cy='86' rx='18' ry='22' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><ellipse cx='404' cy='86' rx='32' ry='38' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='360' y1='26' x2='360' y2='146' stroke='#15803d' stroke-width='1.6' stroke-dasharray='3,3'/><text x='308' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(c) Dipole (V=0 mid)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "V vs. r & E vs. r Graphs: (a) Point Charge, (b) Charged Conducting Shell",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) E (1/r²) drops steeper than V (1/r) and crosses at r = 1; (b) Inside conducting shell (r ≤ R), V stays CONSTANT at kQ/R while E = 0.",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-vr' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='195' fill='#ffffff'/><line x1='35' y1='155' x2='195' y2='155' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><line x1='35' y1='155' x2='35' y2='22' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><path d='M 50,32 C 66,78 100,115 185,134' fill='none' stroke='#2563eb' stroke-width='2.3'/><path d='M 46,28 C 56,95 85,134 185,149' fill='none' stroke='#dc2626' stroke-width='2.3' stroke-dasharray='5,3'/><text x='118' y='105' font-size='11' font-weight='bold' fill='#2563eb'>V ∝ 1/r</text><text x='118' y='144' font-size='11' font-weight='bold' fill='#dc2626'>E ∝ 1/r²</text><text x='48' y='180' font-size='11' font-weight='bold' fill='#0f172a'>(a) Point Charge</text><line x1='240' y1='155' x2='410' y2='155' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><line x1='240' y1='155' x2='240' y2='22' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><line x1='240' y1='64' x2='305' y2='64' stroke='#2563eb' stroke-width='2.6'/><line x1='305' y1='155' x2='305' y2='64' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='4,3'/><path d='M 305,64 C 330,104 358,128 402,138' fill='none' stroke='#2563eb' stroke-width='2.5'/><text x='246' y='56' font-size='10' font-weight='bold' fill='#2563eb'>V = kQ/R (Const)</text><text x='297' y='170' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='336' y='102' font-size='11' font-weight='bold' fill='#2563eb'>V ∝ 1/r</text><text x='255' y='184' font-size='11' font-weight='bold' fill='#0f172a'>(b) Charged Shell (V vs r)</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Parallel Plate Capacitor (Uniform Electric Field E = σ/ε₀)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Parallel plates of area A separated by d; uniform parallel field arrows from +Q (+σ) to -Q (-σ); outside regions E = 0.",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pp' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><rect x='115' y='32' width='12' height='118' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='293' y='32' width='12' height='118' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><line x1='132' y1='52' x2='285' y2='52' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='132' y1='78' x2='285' y2='78' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='132' y1='104' x2='285' y2='104' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='132' y1='130' x2='285' y2='130' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='127' y1='164' x2='293' y2='164' stroke='#0f172a' stroke-width='1.4'/><text x='102' y='24' font-size='12' font-weight='bold' fill='#dc2626'>+Q (+σ)</text><text x='282' y='24' font-size='12' font-weight='bold' fill='#1d4ed8'>-Q (-σ)</text><text x='194' y='45' font-size='12' font-weight='bold' fill='#1e3a8a'>E = σ/ε₀</text><text x='204' y='178' font-size='12' font-weight='bold' fill='#0f172a'>d</text><text x='36' y='96' font-size='11' font-weight='bold' fill='#64748b'>E = 0</text><text x='330' y='96' font-size='11' font-weight='bold' fill='#64748b'>E = 0</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Dielectric Slab Inside a Parallel Plate Capacitor (Partially Filled)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Label plate separation d, slab thickness t, dielectric constant K, induced bound charges (-σp on left, +σp on right), and reduced field E = E₀/K inside slab.",
+      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-dl' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-dl2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><rect x='88' y='30' width='12' height='122' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='320' y='30' width='12' height='122' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='162' y='36' width='96' height='110' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><line x1='106' y1='64' x2='156' y2='64' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-dl)'/><line x1='264' y1='64' x2='314' y2='64' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-dl)'/><line x1='180' y1='84' x2='240' y2='84' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-dl)'/><line x1='240' y1='108' x2='180' y2='108' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-dl2)'/><text x='76' y='22' font-size='11' font-weight='bold' fill='#dc2626'>+σ</text><text x='314' y='22' font-size='11' font-weight='bold' fill='#1d4ed8'>-σ</text><text x='167' y='54' font-size='12' font-weight='bold' fill='#1d4ed8'>-</text><text x='167' y='138' font-size='12' font-weight='bold' fill='#1d4ed8'>-</text><text x='246' y='54' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='246' y='138' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='122' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>E₀</text><text x='278' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>E₀</text><text x='186' y='77' font-size='10' font-weight='bold' fill='#1e3a8a'>E = E₀/K</text><text x='202' y='124' font-size='10' font-weight='bold' fill='#dc2626'>Ep</text><text x='188' y='162' font-size='11' font-weight='bold' fill='#b45309'>Slab (t, K)</text><text x='198' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Total gap = d</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Series & Parallel Combination of Capacitors",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Series shows same +Q/-Q on every capacitor with V = V₁ + V₂; Parallel shows common potential V across every branch with Q = Q₁ + Q₂.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><line x1='24' y1='86' x2='68' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='68' y1='64' x2='68' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='80' y1='64' x2='80' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='80' y1='86' x2='132' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='132' y1='64' x2='132' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='144' y1='64' x2='144' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='144' y1='86' x2='188' y2='86' stroke='#0f172a' stroke-width='2'/><text x='66' y='54' font-size='11' font-weight='bold' fill='#1e3a8a'>C₁</text><text x='130' y='54' font-size='11' font-weight='bold' fill='#1e3a8a'>C₂</text><text x='56' y='128' font-size='10' font-weight='bold' fill='#dc2626'>Same Q; V = V₁+V₂</text><text x='52' y='166' font-size='11' font-weight='bold' fill='#0f172a'>(a) Series: 1/Cs = 1/C₁ + 1/C₂</text><line x1='240' y1='86' x2='276' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='276' y1='52' x2='276' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='276' y1='52' x2='318' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='318' y1='36' x2='318' y2='68' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='36' x2='328' y2='68' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='52' x2='370' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='276' y1='120' x2='318' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='318' y1='104' x2='318' y2='136' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='104' x2='328' y2='136' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='120' x2='370' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='370' y1='52' x2='370' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='370' y1='86' x2='406' y2='86' stroke='#0f172a' stroke-width='2'/><text x='316' y='28' font-size='11' font-weight='bold' fill='#15803d'>C₁</text><text x='316' y='96' font-size='11' font-weight='bold' fill='#15803d'>C₂</text><text x='250' y='166' font-size='11' font-weight='bold' fill='#0f172a'>(b) Parallel: Cp = C₁ + C₂</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Charge Sharing Between Two Capacitors (Common Potential V)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Two charged capacitors (C₁, V₁) and (C₂, V₂) joined in parallel via switch S; total charge C₁V₁ + C₂V₂ stays conserved.",
+      "svg": "<svg viewBox='0 0 400 175' xmlns='http://www.w3.org/2000/svg'><rect width='400' height='175' fill='#ffffff'/><line x1='85' y1='42' x2='315' y2='42' stroke='#0f172a' stroke-width='2'/><line x1='85' y1='132' x2='315' y2='132' stroke='#0f172a' stroke-width='2'/><line x1='85' y1='42' x2='85' y2='80' stroke='#0f172a' stroke-width='2'/><line x1='65' y1='80' x2='105' y2='80' stroke='#dc2626' stroke-width='2.8'/><line x1='65' y1='92' x2='105' y2='92' stroke='#1d4ed8' stroke-width='2.8'/><line x1='85' y1='92' x2='85' y2='132' stroke='#0f172a' stroke-width='2'/><line x1='315' y1='42' x2='315' y2='80' stroke='#0f172a' stroke-width='2'/><line x1='295' y1='80' x2='335' y2='80' stroke='#dc2626' stroke-width='2.8'/><line x1='295' y1='92' x2='335' y2='92' stroke='#1d4ed8' stroke-width='2.8'/><line x1='315' y1='92' x2='315' y2='132' stroke='#0f172a' stroke-width='2'/><circle cx='185' cy='42' r='3.5' fill='#15803d'/><circle cx='215' cy='42' r='3.5' fill='#15803d'/><text x='188' y='30' font-size='11' font-weight='bold' fill='#15803d'>Switch S</text><text x='115' y='90' font-size='12' font-weight='bold' fill='#0f172a'>C₁, V₁</text><text x='240' y='90' font-size='12' font-weight='bold' fill='#0f172a'>C₂, V₂</text><text x='98' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>Common V = (C₁V₁ + C₂V₂) / (C₁ + C₂)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "Spherical Capacitor (Concentric Conducting Shells of Radii a and b)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Inner shell radius a (+Q), outer earthed shell radius b (-Q on inner wall); radial field E strictly in gap a < r < b.",
+      "svg": "<svg viewBox='0 0 400 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-sc' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='190' fill='#ffffff'/><circle cx='175' cy='95' r='68' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='175' cy='95' r='34' fill='#fee2e2' stroke='#dc2626' stroke-width='2.4'/><line x1='175' y1='95' x2='202' y2='75' stroke='#dc2626' stroke-width='1.6'/><line x1='175' y1='95' x2='175' y2='163' stroke='#1e3a8a' stroke-width='1.6'/><line x1='209' y1='95' x2='239' y2='95' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-sc)'/><line x1='243' y1='95' x2='290' y2='95' stroke='#0f172a' stroke-width='1.8'/><line x1='290' y1='95' x2='290' y2='115' stroke='#0f172a' stroke-width='1.8'/><line x1='278' y1='115' x2='302' y2='115' stroke='#0f172a' stroke-width='2'/><line x1='282' y1='121' x2='298' y2='121' stroke='#0f172a' stroke-width='1.6'/><line x1='286' y1='127' x2='294' y2='127' stroke='#0f172a' stroke-width='1.4'/><text x='166' y='99' font-size='11' font-weight='bold' fill='#dc2626'>+Q</text><text x='190' y='80' font-size='11' font-weight='bold' fill='#dc2626'>a</text><text x='180' y='142' font-size='11' font-weight='bold' fill='#1e3a8a'>b</text><text x='298' y='90' font-size='11' font-weight='bold' fill='#0f172a'>Earthed</text><text x='255' y='158' font-size='11' font-weight='bold' fill='#1e3a8a'>C = 4πε₀ ab/(b - a)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Potential due to a Point Charge & System of Charges",
+      "expr": "$$V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}$$\n$$V_{\\text{net}} = \\frac{1}{4\\pi\\varepsilon_0}\\sum \\frac{q_i}{r_i}$$",
+      "units": "Scalar; ALWAYS include algebraic signs of charges",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Potential due to a Short Electric Dipole",
+      "expr": "$$V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2}$$\n$$V_{\\text{axial}} = \\pm\\frac{p}{4\\pi\\varepsilon_0 r^2}, \\quad V_{\\text{eq}} = 0$$",
+      "units": "SI unit: volt ($\\text{V} = \\text{J C}^{-1}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Electric Field & Potential Gradient",
+      "expr": "$$E = -\\frac{dV}{dr}$$\n$$\\Delta V = -\\int_A^B \\vec{E} \\cdot d\\vec{r}$$",
+      "units": "$1\\text{ V m}^{-1} = 1\\text{ N C}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Potential Energy of Two Point Charges",
+      "expr": "$$U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}$$\n$$U_{\\text{ext}} = q_1 V(\\vec{r}_1) + q_2 V(\\vec{r}_2) + \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}}$$",
+      "units": "SI unit: joule ($\\text{J}$) or $\\text{eV}$ ($1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Dipole Potential Energy & Work Done in Rotation",
+      "expr": "$$U = -\\vec{p}\\cdot\\vec{E} = -pE\\cos\\theta$$\n$$W_{\\theta_1 \\to \\theta_2} = pE(\\cos\\theta_1 - \\cos\\theta_2)$$",
+      "units": "Work from stable ($0^\\circ$) to unstable ($180^\\circ$): $W = 2pE$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Parallel Plate Capacitor (Vacuum & Dielectric)",
+      "expr": "$$C_0 = \\frac{\\varepsilon_0 A}{d}, \\quad C_{\\text{full}} = \\frac{K\\varepsilon_0 A}{d}$$\n$$C_{\\text{slab}} = \\frac{\\varepsilon_0 A}{d - t + t/K}, \\quad C_{\\text{metal}} = \\frac{\\varepsilon_0 A}{d - t}$$",
+      "units": "SI unit: farad ($\\text{F}$); $1\\,\\mu\\text{F} = 10^{-6}\\text{ F}$, $1\\text{ pF} = 10^{-12}\\text{ F}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Series & Parallel Combinations",
+      "expr": "$$\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots$$\n$$C_p = C_1 + C_2 + \\dots$$",
+      "units": "For 2 in series: $C_s = \\frac{C_1 C_2}{C_1 + C_2}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Energy Stored & Energy Density",
+      "expr": "$$U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$$\n$$u = \\frac{1}{2}\\varepsilon_0 E^2$$",
+      "units": "$u$ in $\\text{J m}^{-3}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Isolated Sphere & Coalescing Drops Shortcut",
+      "expr": "$$C = 4\\pi\\varepsilon_0 R$$\n$$n \\text{ drops} \\to 1 \\text{ drop: } C_{\\text{big}} = n^{1/3}C, \\; V_{\\text{big}} = n^{2/3}V$$",
+      "units": "For 27 identical drops: $C_{\\text{big}} = 3C$, $V_{\\text{big}} = 9V$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Dielectric Insertion: Battery Connected vs. Disconnected",
+      "expr": "$$\\text{Connected ($V$ const): } Q' = KQ, \\; E' = E, \\; U' = KU$$\n$$\\text{Disconnected ($Q$ const): } V' = V/K, \\; E' = E/K, \\; U' = U/K$$",
+      "units": "Most tested 2M/3M board comparison!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Common Potential & Energy Loss on Sharing Charges",
+      "expr": "$$V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}$$\n$$\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$$",
+      "units": "ISC & WBCHSE high-yield formula",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Spherical Capacitor",
+      "expr": "$$C = 4\\pi\\varepsilon_0\\frac{ab}{b - a}$$",
+      "units": "ISC & WBCHSE syllabus ($a$ = inner radius, $b$ = outer radius)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Battery Connected vs. Disconnected Dielectric Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying energy $U$ always increases (or always decreases) when a dielectric slab is inserted into a capacitor.",
+      "fix": "**Battery CONNECTED ($V$ const):** $U = \\frac{1}{2}CV^2 \\implies U' = K U$ (**increases** $K$ times). **Battery DISCONNECTED ($Q$ const):** $U = \\frac{Q^2}{2C} \\implies U' = U/K$ (**decreases** by factor $K$)!"
+    },
+    {
+      "id": "trp-2",
+      "title": "Zero Electric Field vs. Zero Potential Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Assuming $E = 0$ always implies $V = 0$, or $V = 0$ always implies $E = 0$.",
+      "fix": "**Both are FALSE!** Inside a charged hollow shell, **$E = 0$ but $V = kQ/R \\ne 0$**. On the equatorial line of a dipole, **$V = 0$ but $E \\ne 0$**!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Series vs. Parallel Formula Swap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Adding capacitors in series directly ($C_1 + C_2$) like resistors.",
+      "fix": "Capacitors are the **exact opposite** of resistors: **Parallel adds** ($C_1 + C_2$), **Series adds reciprocals** ($1/C_1 + 1/C_2$)!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Ignoring Algebraic Signs in V and U",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $|q_1 q_2|$ in potential energy $U$ or ignoring the minus sign on $-q$ when finding net potential $V$.",
+      "fix": "Unlike force $F$ (vector), $V$ and $U$ are **scalars**—you MUST plug in the exact $+$ or $-$ signs of every charge!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Work Done Moving Charge on an Equipotential Surface",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Computing $W = Fd$ along a curved path on a charged conducting sphere.",
+      "fix": "Every point on a conductor is at the same potential ($\\Delta V = 0$), so work done $W = q\\Delta V = 0$ is **strictly ZERO** regardless of path!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Dipole Rotation Reference Angle (0° vs. 90°)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $U = 0$ at $\\theta = 0^\\circ$ or $W = pE$ for rotating from $0^\\circ$ to $180^\\circ$.",
+      "fix": "$U = -pE\\cos\\theta$ is zero at $\\theta = 90^\\circ$. Rotating from stable ($0^\\circ$) to unstable ($180^\\circ$) takes **$W = pE(\\cos 0^\\circ - \\cos 180^\\circ) = 2pE$**!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Coalescing Drops Scaling Power Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Multiplying potential $V$ by $n$ when $n$ identical charged drops merge into one big drop.",
+      "fix": "Volume gives $R = n^{1/3}r$, so capacitance scales as **$n^{1/3}C$** and potential scales as $V_{\\text{big}} = \\frac{nq}{4\\pi\\varepsilon_0 (n^{1/3}r)} = \\mathbf{n^{2/3}V}$ (for 27 drops, $V$ becomes $9V$, not $27V$)!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Energy Conservation During Charge Sharing",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming total electrostatic energy stays conserved when a charged capacitor is connected to an uncharged one.",
+      "fix": "Total **charge** is conserved, but **electrostatic energy is ALWAYS lost** ($\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 > 0$) as heat/spark!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The electrostatic potential at any point on the equatorial plane of an electric dipole is:",
+      "options": [
+        "Maximum",
+        "Zero",
+        "Proportional to $1/r$",
+        "Proportional to $1/r^2$"
+      ],
+      "ans": 1,
+      "exp": "On the equatorial plane, $\\theta = 90^\\circ$, so $V = \\frac{kp\\cos 90^\\circ}{r^2} = 0$ (though $E \\ne 0$)."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A hollow conducting sphere of radius $R$ is charged to potential $V_0$ on its surface. The potential at distance $R/2$ from its centre is:",
+      "options": [
+        "$0$",
+        "$V_0 / 2$",
+        "$V_0$",
+        "$2V_0$"
+      ],
+      "ans": 2,
+      "exp": "Inside a hollow conductor, $E = 0$, so potential is constant everywhere inside and equals $V_0$."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A parallel plate capacitor is charged and then **disconnected** from the battery. If a dielectric slab ($K = 3$) is inserted to fill the gap, the stored energy becomes:",
+      "options": [
+        "3 times",
+        "1/3 times",
+        "9 times",
+        "Unchanged"
+      ],
+      "ans": 1,
+      "exp": "Battery disconnected $\\implies Q$ is constant. $U' = \\frac{Q^2}{2KC} = \\frac{U}{3}$."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If the battery remains **connected** while a dielectric slab ($K = 3$) is inserted into a parallel plate capacitor, the stored energy becomes:",
+      "options": [
+        "3 times",
+        "1/3 times",
+        "9 times",
+        "Unchanged"
+      ],
+      "ans": 0,
+      "exp": "Battery connected $\\implies V$ is constant. $U' = \\frac{1}{2}(KC)V^2 = 3U$."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Three identical capacitors of $6\\,\\mu\\text{F}$ each are connected in **series**. Their equivalent capacitance is:",
+      "options": [
+        "$18\\,\\mu\\text{F}$",
+        "$6\\,\\mu\\text{F}$",
+        "$3\\,\\mu\\text{F}$",
+        "$2\\,\\mu\\text{F}$"
+      ],
+      "ans": 3,
+      "exp": "For $n$ identical capacitors in series: $C_s = C/n = 6/3 = 2\\,\\mu\\text{F}$."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "8 identical spherical drops, each at potential $5\\text{ V}$, coalesce to form a single big drop. The potential of the big drop is:",
+      "options": [
+        "$10\\text{ V}$",
+        "$20\\text{ V}$",
+        "$40\\text{ V}$",
+        "$5\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "$V_{\\text{big}} = n^{2/3} V = (8)^{2/3} \\times 5 = 4 \\times 5 = 20\\text{ V}$."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Work done in rotating an electric dipole ($p$) in a uniform electric field ($E$) from stable equilibrium ($0^\\circ$) to unstable equilibrium ($180^\\circ$) is:",
+      "options": [
+        "$0$",
+        "$pE$",
+        "$2pE$",
+        "$-2pE$"
+      ],
+      "ans": 2,
+      "exp": "$W = pE(\\cos 0^\\circ - \\cos 180^\\circ) = pE(1 - (-1)) = 2pE$."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The SI unit of electrostatic energy density ($u = \\frac{1}{2}\\varepsilon_0 E^2$) is:",
+      "options": [
+        "$\\text{J m}^{-1}$",
+        "$\\text{J m}^{-2}$",
+        "$\\text{J m}^{-3}$",
+        "$\\text{N m}^{-1}$"
+      ],
+      "ans": 2,
+      "exp": "Energy density is energy per unit volume: $\\text{J m}^{-3}$."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If the potential in a region is $V(x) = 4x^2\\text{ V}$, the electric field at $x = 1\\text{ m}$ is:",
+      "options": [
+        "$+8\\text{ V m}^{-1}$",
+        "$-8\\text{ V m}^{-1}$",
+        "$+4\\text{ V m}^{-1}$",
+        "$-4\\text{ V m}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "$E_x = -\\frac{dV}{dx} = -8x$. At $x = 1\\text{ m}$, $E_x = -8\\text{ V m}^{-1}$."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> No work is done in moving a test charge between any two points on an equipotential surface. <b>Reason (R):</b> Electric field lines are always perpendicular to an equipotential surface.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Since $\\vec{E} \\perp d\\vec{l}$ along an equipotential surface, $dW = -q_0 \\vec{E}\\cdot d\\vec{l} = 0$."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> At a point where electric field is zero, the electrostatic potential must also be zero. <b>Reason (R):</b> Electric field equals the negative spatial gradient of potential ($E = -dV/dr$).",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 3,
+      "exp": "Assertion is FALSE ($E = 0$ only means $V$ is **constant**, not necessarily zero—e.g., inside a charged shell), while Reason is TRUE."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A $10\\,\\mu\\text{F}$ capacitor charged to $100\\text{ V}$ is connected in parallel to an identical uncharged $10\\,\\mu\\text{F}$ capacitor. The percentage of initial energy lost is:",
+      "options": [
+        "$0\\%$",
+        "$25\\%$",
+        "$50\\%$",
+        "$75\\%$"
+      ],
+      "ans": 2,
+      "exp": "Common potential halves to $50\\text{ V}$, so final energy is half the initial energy—exactly $50\\%$ is lost as heat!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Work Done on Equipotential Surface (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "What is the work done in moving a $2\\,\\mu\\text{C}$ point charge from corner $A$ to corner $B$ of a square lying on an equipotential surface of $10\\text{ V}$?",
+      "ans": "[0.5M] **Formula:** $W_{AB} = q(V_B - V_A)$.\n[0.5M] **Result:** Since both points lie on the same equipotential surface ($V_A = V_B = 10\\text{ V}$), $W_{AB} = \\boxed{0}$.",
+      "tip": "Independent of charge magnitude and path length!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Why Electric Field is Always Normal to Equipotential Surface (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Why must the electric field $\\vec{E}$ always be perpendicular to an equipotential surface at every point?",
+      "ans": "[0.5M] **Proof by Contradiction:** If $\\vec{E}$ had a non-zero tangential component $E_t$ along the surface, moving a test charge $q_0$ by $dl$ along the surface would require non-zero work $dW = -q_0 E_t\\,dl \\ne 0$.\n[0.5M] **Conclusion:** This contradicts $dW = q_0\\,dV = 0$ on an equipotential surface; hence $E_t = 0$ and **$\\vec{E}$ is strictly normal**.",
+      "tip": "Top-3 most repeated 1M/2M conceptual proof."
+    },
+    {
+      "id": "bq-3",
+      "topic": "Potential Inside a Hollow Charged Conducting Sphere (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A hollow metallic sphere of radius $10\\text{ cm}$ is charged so that the potential on its surface is $50\\text{ V}$. What is the potential at the centre of the sphere?",
+      "ans": "[0.5M] **Answer:** **$50\\text{ V}$**.\n[0.5M] **Reason:** Inside a hollow conductor, $E = -\\frac{dV}{dr} = 0$, so potential $V$ remains **constant** everywhere inside and equals the surface potential.",
+      "tip": "Never say $V = 0$ inside just because $E = 0$!"
+    },
+    {
+      "id": "bq-4",
+      "topic": "Work Done Rotating Dipole from Stable to Unstable Equilibrium (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "How much work is done in rotating an electric dipole of moment $p$ in a uniform electric field $E$ from its position of stable equilibrium to unstable equilibrium?",
+      "ans": "[0.5M] **Angles:** Stable equilibrium $\\theta_1 = 0^\\circ$; unstable equilibrium $\\theta_2 = 180^\\circ$.\n[0.5M] **Work Done:** $W = pE(\\cos 0^\\circ - \\cos 180^\\circ) = pE(1 - (-1)) = \\boxed{2pE}$.",
+      "tip": "A classic 1M trap—many students write $pE$ instead of $2pE$!"
+    },
+    {
+      "id": "bq-5",
+      "topic": "27 Identical Charged Drops Coalescing (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "27 identical spherical mercury drops, each charged to a potential of $10\\text{ V}$, coalesce to form a single large drop. Find the potential of the large drop.",
+      "ans": "[0.5M] **Scaling Formula:** $V_{\\text{big}} = n^{2/3} V$.\n[0.5M] **Calculation ($n = 27$):** $V_{\\text{big}} = (27)^{2/3} \\times 10 = 9 \\times 10 = \\boxed{90\\text{ V}}$.",
+      "tip": "Memorize $C_{\\text{big}} = n^{1/3}C$ and $V_{\\text{big}} = n^{2/3}V$!"
+    },
+    {
+      "id": "bq-6",
+      "topic": "Zero Potential Point Between Two Charges (NCERT Ex 2.1 PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two charges $5 \\times 10^{-8}\\text{ C}$ and $-3 \\times 10^{-8}\\text{ C}$ are located $16\\text{ cm}$ apart. At what point(s) on the line joining them is the electric potential zero?",
+      "ans": "[1M] **Point 1 (Between charges, $x$ from $+5 \\times 10^{-8}\\text{ C}$):** $$\\frac{k(5 \\times 10^{-8})}{x} + \\frac{k(-3 \\times 10^{-8})}{16 - x} = 0 \\implies \\frac{5}{x} = \\frac{3}{16 - x} \\implies 8x = 80 \\implies \\boxed{x = 10\\text{ cm}}$$\n[1M] **Point 2 (Outside, $y$ from $+5 \\times 10^{-8}\\text{ C}$ on $-3$ side):** $$\\frac{5}{y} = \\frac{3}{y - 16} \\implies 2y = 80 \\implies \\boxed{y = 40\\text{ cm}}$$",
+      "tip": "Direct NCERT Exercise 2.1—always find BOTH zero-potential points for full 2M!"
+    },
+    {
+      "id": "bq-7",
+      "topic": "Equipotential Surfaces for Point Charge & Uniform Field (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "Sketch equipotential surfaces for (i) an isolated positive point charge, and (ii) a uniform electric field along the $+x$-axis. Why do equipotential surfaces for a point charge get farther apart as $r$ increases?",
+      "ans": "[1M] **Sketches:** (i) Concentric spheres centred on $+q$; (ii) Equally spaced parallel planes parallel to the $yz$-plane.\n[1M] **Increasing Spacing:** Since $E = -\\frac{dV}{dr} \\implies dr = \\frac{|dV|}{E}$. For fixed potential step $|dV|$, $dr \\propto \\frac{1}{E}$. As $r$ increases, $E \\propto 1/r^2$ decreases, so spacing $dr$ **increases**.",
+      "tip": "Always write $dr \\propto 1/E$ to justify the spacing!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Battery Connected vs. Disconnected Dielectric Comparison (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A parallel plate capacitor is charged by a battery. After disconnecting the battery, a dielectric slab of constant $K$ is inserted to fill the space completely. How do (i) capacitance, (ii) charge, (iii) potential difference, and (iv) stored energy change?",
+      "ans": "[0.5M] **(i) Capacitance:** Increases $K$ times ($C' = K C_0$).\n[0.5M] **(ii) Charge:** Remains **constant** ($Q' = Q_0$, battery disconnected).\n[0.5M] **(iii) Potential Difference:** Decreases by factor $K$ ($V' = Q_0/C' = V_0/K$).\n[0.5M] **(iv) Stored Energy:** $U' = \\frac{Q_0^2}{2K C_0} = \\frac{U_0}{K}$ (**decreases** by factor $K$).",
+      "tip": "Top-3 most repeated CBSE/ISC/WBCHSE 2M question—check carefully whether the battery is connected or disconnected!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Potential Energy of Three Charges on Equilateral Triangle (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Three charges $+q, +2q,$ and $-3q$ are placed at the vertices of an equilateral triangle of side $a$. Calculate the electrostatic potential energy of the system.",
+      "ans": "[0.5M] **Formula:** $U = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1 q_2}{a} + \\frac{q_2 q_3}{a} + \\frac{q_1 q_3}{a}\\right)$.\n[1.5M] **Substitution (with signs):** $$U = \\frac{1}{4\\pi\\varepsilon_0 a}\\left[(q)(2q) + (2q)(-3q) + (q)(-3q)\\right] = \\frac{q^2}{4\\pi\\varepsilon_0 a}(2 - 6 - 3) = \\boxed{-\\frac{7q^2}{4\\pi\\varepsilon_0 a}}$$",
+      "tip": "Negative total energy means the system is bound (work is needed to separate the charges)."
+    },
+    {
+      "id": "bq-10",
+      "topic": "Parallel Plate Capacitor with Dielectric Numerical (NCERT Ex 2.5)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A parallel plate capacitor with air between the plates has a capacitance of $8\\text{ pF}$. What will be its capacitance if the distance between the plates is reduced by half and the space is filled with a dielectric of constant $K = 6$?",
+      "ans": "[0.5M] **Initial Capacitance:** $C_0 = \\frac{\\varepsilon_0 A}{d} = 8\\text{ pF}$.\n[1.5M] **New Capacitance ($d' = d/2, K = 6$):** $$C' = \\frac{K\\varepsilon_0 A}{d/2} = 2K\\left(\\frac{\\varepsilon_0 A}{d}\\right) = 2(6)(8\\text{ pF}) = \\boxed{96\\text{ pF}}$$",
+      "tip": "Direct NCERT Exercise 2.5—halving $d$ doubles $C$, and $K = 6$ multiplies it by $6$ (total $12\\times$)."
+    },
+    {
+      "id": "bq-11",
+      "topic": "Energy Loss When Connecting Charged & Uncharged Capacitor (NCERT Ex 2.11)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "A $600\\text{ pF}$ capacitor is charged by a $200\\text{ V}$ supply. It is then disconnected and connected to another uncharged $600\\text{ pF}$ capacitor. How much electrostatic energy is lost in the process?",
+      "ans": "[1M] **Initial Energy:** $U_i = \\frac{1}{2}C V^2 = \\frac{1}{2}(600 \\times 10^{-12})(200)^2 = 1.2 \\times 10^{-5}\\text{ J}$.\n[1M] **Energy Loss Formula ($C_1 = C_2 = C, V_2 = 0$):** $$\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 = \\frac{1}{4}C V_1^2 = \\frac{U_i}{2} = \\boxed{6 \\times 10^{-6}\\text{ J}}$$",
+      "tip": "Direct NCERT Exercise 2.11—connecting two identical capacitors (one uncharged) ALWAYS loses exactly **half** the initial energy!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "Regular Hexagon Centre Potential (NCERT Ex 2.2 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A regular hexagon of side $10\\text{ cm}$ has a charge of $5\\,\\mu\\text{C}$ at each of its six vertices. Calculate the electrostatic potential at the centre of the hexagon.",
+      "ans": "[1M] **Geometry:** A regular hexagon divides into 6 equilateral triangles, so the distance of every vertex from the centre $O$ equals the side length: $r = 10\\text{ cm} = 0.1\\text{ m}$.\n[1M] **Superposition of 6 Equal Potentials:** $$V = 6 \\times \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}$$\n[1M] **Calculation:** $$V = 6 \\times \\frac{9 \\times 10^9 \\times 5 \\times 10^{-6}}{0.1} = \\boxed{2.7 \\times 10^6\\text{ V}}$$",
+      "tip": "Direct NCERT Exercise 2.2—also note that electric field $E$ at the centre is ZERO by symmetry!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Four-Capacitor Bridge/Network (NCERT Ex 2.9 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "Three capacitors $C_1 = 10\\,\\mu\\text{F}, C_2 = 10\\,\\mu\\text{F}, C_3 = 10\\,\\mu\\text{F}$ are connected in series, and this series branch is connected in parallel with a fourth capacitor $C_4 = 10\\,\\mu\\text{F}$ across a $500\\text{ V}$ supply. Find (i) equivalent capacitance, and (ii) charge on each capacitor.",
+      "ans": "[1M] **(i) Equivalent Capacitance:** Series branch $C_{123} = \\frac{10}{3}\\,\\mu\\text{F}$. In parallel with $C_4$: $$C_{\\text{eq}} = \\frac{10}{3} + 10 = \\frac{40}{3}\\,\\mu\\text{F} \\approx \\boxed{13.33\\,\\mu\\text{F}}$$\n[1M] **(ii) Charge on $C_4$ (directly across $500\\text{ V}$):** $$Q_4 = C_4 V = (10 \\times 10^{-6})(500) = \\boxed{5 \\times 10^{-3}\\text{ C}}$$\n[1M] **Charge on $C_1, C_2, C_3$ (same series charge):** $$Q_{123} = C_{123} V = \\left(\\frac{10}{3} \\times 10^{-6}\\right)(500) = \\boxed{1.67 \\times 10^{-3}\\text{ C}}$$",
+      "tip": "Direct NCERT Exercise 2.9—draw the simplified circuit step-by-step!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Partially Filled Dielectric Slab Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "A parallel plate capacitor has plate area $200\\text{ cm}^2$ and separation $1.5\\text{ mm}$. A dielectric slab of thickness $0.5\\text{ mm}$ and dielectric constant $K = 5$ is inserted between the plates. Calculate the new capacitance.",
+      "ans": "[1M] **Given (SI units):** $A = 200 \\times 10^{-4} = 2 \\times 10^{-2}\\text{ m}^2$, $d = 1.5 \\times 10^{-3}\\text{ m}$, $t = 0.5 \\times 10^{-3}\\text{ m}$, $K = 5$.\n[1M] **Formula:** $C = \\frac{\\varepsilon_0 A}{d - t + t/K}$. Denominator: $$d - t + \\frac{t}{K} = (1.5 - 0.5 + 0.1)\\text{ mm} = 1.1 \\times 10^{-3}\\text{ m}$$\n[1M] **Calculation:** $$C = \\frac{8.854 \\times 10^{-12} \\times 2 \\times 10^{-2}}{1.1 \\times 10^{-3}} \\approx \\boxed{1.61 \\times 10^{-10}\\text{ F} = 161\\text{ pF}}$$",
+      "tip": "Always convert $\\text{cm}^2$ ($10^{-4}\\text{ m}^2$) and $\\text{mm}$ ($10^{-3}\\text{ m}$) cleanly first!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Two Dielectrics Side-by-Side (Parallel) vs. Stacked (Series) (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A parallel plate capacitor ($A, d$) is filled with two dielectrics $K_1$ and $K_2$: (i) each occupying half the area ($A/2$) for full separation $d$, and (ii) each occupying half the thickness ($d/2$) for full area $A$. Find the equivalent capacitance in both cases.",
+      "ans": "[1.5M] **(i) Side-by-Side (Parallel Combination):** Two capacitors of area $A/2$ and gap $d$ share the same $V$: $$C_1 = \\frac{K_1 \\varepsilon_0 (A/2)}{d}, \\; C_2 = \\frac{K_2 \\varepsilon_0 (A/2)}{d} \\implies \\boxed{C_{\\text{eq}} = \\frac{\\varepsilon_0 A}{2d}(K_1 + K_2)}$$\n[1.5M] **(ii) Stacked (Series Combination):** Two capacitors of area $A$ and gap $d/2$ carry the same $Q$: $$C_1 = \\frac{2K_1 \\varepsilon_0 A}{d}, \\; C_2 = \\frac{2K_2 \\varepsilon_0 A}{d} \\implies \\boxed{C_{\\text{eq}} = \\frac{\\varepsilon_0 A}{d}\\left(\\frac{2K_1 K_2}{K_1 + K_2}\\right)}$$",
+      "tip": "Extremely high-yield 3M board & JEE/NEET pattern—check whether the split cuts **area** (parallel) or **distance** (series)!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Electric Field from Potential Function V(x, y, z) (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "The electrostatic potential in a region is given by $V(x, y) = 6x - 8xy^2 - 8y + 6yz$ (in volts, $x, y, z$ in metres). Find the electric field vector $\\vec{E}$ and its magnitude at the point $(1, 1, 1)$.",
+      "ans": "[1M] **Partial Derivatives ($\\vec{E} = -\\nabla V$):**\n- $E_x = -\\frac{\\partial V}{\\partial x} = -(6 - 8y^2)$\n- $E_y = -\\frac{\\partial V}{\\partial y} = -(-16xy - 8 + 6z)$\n- $E_z = -\\frac{\\partial V}{\\partial z} = -6y$\n[1M] **Evaluate at $(1, 1, 1)$:** $E_x = -(6 - 8) = +2$, $E_y = -(-16 - 8 + 6) = +18$, $E_z = -6$. Thus $\\vec{E} = \\boxed{(2\\hat{i} + 18\\hat{j} - 6\\hat{k})\\text{ V m}^{-1}}$.\n[1M] **Magnitude:** $|\\vec{E}| = \\sqrt{2^2 + 18^2 + (-6)^2} = \\sqrt{4 + 324 + 36} = \\sqrt{364} \\approx \\boxed{19.1\\text{ V m}^{-1}}$.",
+      "tip": "Never forget the **minus sign** in $E_x = -\\partial V / \\partial x$!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "Common Potential & Energy Loss Numerical (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "A $4\\,\\mu\\text{F}$ capacitor charged to $100\\text{ V}$ is disconnected and connected in parallel to a $2\\,\\mu\\text{F}$ capacitor charged to $40\\text{ V}$ (positive to positive). Find (i) common potential, and (ii) loss of electrostatic energy.",
+      "ans": "[1.5M] **(i) Common Potential:** $$V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2} = \\frac{4(100) + 2(40)}{4 + 2} = \\frac{480}{6} = \\boxed{80\\text{ V}}$$\n[1.5M] **(ii) Energy Loss:** $$\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 = \\frac{1}{2}\\left(\\frac{8 \\times 10^{-6}}{6}\\right)(60)^2 = \\boxed{2.4 \\times 10^{-3}\\text{ J}}$$",
+      "tip": "Watch the reverse-polarity twist: if positive is connected to negative, use $V = \\frac{|C_1 V_1 - C_2 V_2|}{C_1 + C_2}$ and $(V_1 + V_2)^2$!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "Spherical Capacitor Numerical (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "A spherical capacitor consists of two concentric conducting spheres of radii $12\\text{ cm}$ and $13\\text{ cm}$. The outer sphere is earthed and the inner sphere is given a charge of $2.5\\,\\mu\\text{C}$. Calculate (i) capacitance, and (ii) potential of the inner sphere.",
+      "ans": "[1.5M] **(i) Capacitance ($a = 0.12\\text{ m}, b = 0.13\\text{ m}$):** $$C = 4\\pi\\varepsilon_0\\frac{ab}{b - a} = \\frac{0.12 \\times 0.13}{(9 \\times 10^9)(0.01)} = \\boxed{1.73 \\times 10^{-10}\\text{ F} = 173\\text{ pF}}$$\n[1.5M] **(ii) Potential of Inner Sphere:** $$V = \\frac{Q}{C} = \\frac{2.5 \\times 10^{-6}}{1.73 \\times 10^{-10}} \\approx \\boxed{1.44 \\times 10^4\\text{ V}}$$",
+      "tip": "Using $4\\pi\\varepsilon_0 = \\frac{1}{9 \\times 10^9}$ makes the arithmetic effortless!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Case Study 1: Parallel Plate Capacitor & Dielectric Slab Lab",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "<b>Passage:</b> A student charges a $10\\,\\mu\\text{F}$ parallel plate air capacitor using a $100\\text{ V}$ DC battery. She then keeps the **battery connected** and slides a glass dielectric slab ($K = 4$) completely filling the gap.\n(i) Find the initial charge $Q_0$ and initial energy $U_0$ stored before inserting the slab. (1M)\n(ii) What is the new capacitance $C'$ after inserting the glass slab? (1M)\n(iii) Calculate the new charge $Q'$ and new energy $U'$ while the battery stays connected. (1M)\n(iv) Where does the extra electrostatic energy come from? (1M)",
+      "ans": "[1M] **(i)** $Q_0 = C_0 V = 10 \\times 10^{-6} \\times 100 = \\boxed{10^{-3}\\text{ C}}$; $U_0 = \\frac{1}{2}C_0 V^2 = \\boxed{0.05\\text{ J}}$.\n[1M] **(ii)** $C' = K C_0 = 4 \\times 10 = \\boxed{40\\,\\mu\\text{F}}$.\n[1M] **(iii)** Since $V = 100\\text{ V}$ stays constant: $Q' = 40 \\times 10^{-6} \\times 100 = \\boxed{4 \\times 10^{-3}\\text{ C}}$; $U' = K U_0 = \\boxed{0.20\\text{ J}}$.\n[1M] **(iv)** The extra energy is supplied by the **battery** (which pumps additional charge $\\Delta Q = 3\\text{ mC}$ onto the plates).",
+      "tip": "Directly contrasts with the battery-disconnected case—one of the highest-probability 4M CBSE case studies!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Case Study 2: Equipotential Surfaces & Electric Field Mapping",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "<b>Passage:</b> Equipotential surfaces are a visual map of electrostatic potential in space. In a region with a uniform electric field along the $+x$-axis, three parallel equipotential planes $A, B, C$ are located at $x = 0, 2\\text{ cm}, 4\\text{ cm}$ with potentials $60\\text{ V}, 40\\text{ V}, 20\\text{ V}$ respectively.\n(i) Find the magnitude and direction of the electric field $\\vec{E}$ in this region. (1M)\n(ii) Calculate the work done in moving a proton ($+e$) from plane $C$ to plane $A$. (1M)\n(iii) Can two equipotential surfaces ever intersect? Justify briefly. (1M)\n(iv) What is the shape of equipotential surfaces around an infinitely long straight charged wire? (1M)",
+      "ans": "[1M] **(i)** $E = -\\frac{\\Delta V}{\\Delta x} = -\\frac{40 - 60}{0.02} = \\boxed{1000\\text{ V m}^{-1}}$ along **$+x$-axis** (direction of decreasing $V$).\n[1M] **(ii)** $W_{C \\to A} = q(V_A - V_C) = (1.6 \\times 10^{-19})(60 - 20) = \\boxed{6.4 \\times 10^{-18}\\text{ J}}$ ($40\\text{ eV}$).\n[1M] **(iii)** **No**—intersection would mean two different potentials at the same point, which is impossible.\n[1M] **(iv)** **Coaxial cylinders** centred on the charged wire.",
+      "tip": "Covers every equipotential surface competency question cleanly!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Case Study 3: Cardiac Defibrillator & Capacitor Energy",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "<b>Passage:</b> A hospital cardiac defibrillator uses a $40\\,\\mu\\text{F}$ capacitor charged to $3000\\text{ V}$ to deliver a controlled pulse of electrical energy across a patient's chest in $2\\text{ ms}$.\n(i) Calculate the total electrostatic energy stored in the fully charged capacitor. (1M)\n(ii) Find the total charge stored on its positive plate. (1M)\n(iii) Estimate the average power delivered during the $2\\text{ ms}$ discharge. (1M)\n(iv) If two such $40\\,\\mu\\text{F}$ capacitors are connected in series, what is their equivalent capacitance? (1M)",
+      "ans": "[1M] **(i)** $U = \\frac{1}{2}CV^2 = \\frac{1}{2}(40 \\times 10^{-6})(3000)^2 = \\boxed{180\\text{ J}}$.\n[1M] **(ii)** $Q = CV = (40 \\times 10^{-6})(3000) = \\boxed{0.12\\text{ C}}$.\n[1M] **(iii)** $P_{\\text{avg}} = \\frac{U}{t} = \\frac{180}{2 \\times 10^{-3}} = \\boxed{90\\text{ kW}}$.\n[1M] **(iv)** $C_s = \\frac{40}{2} = \\boxed{20\\,\\mu\\text{F}}$.",
+      "tip": "Real-world medical physics case study loved by CBSE & ISC examiners."
+    },
+    {
+      "id": "bq-22",
+      "topic": "Electric Dipole Potential Derivation + Special Cases + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(a) Derive the expression $V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2}$ for the electrostatic potential at a point $(r, \\theta)$ due to a short electric dipole. Deduce its values on the axial and equatorial lines. (3.5M)\n(b) Calculate the potential at a point $50\\text{ cm}$ away from a dipole of moment $2 \\times 10^{-8}\\text{ C m}$ making an angle of $60^\\circ$ with the dipole axis. (1.5M)",
+      "ans": "[2.5M] **Part (a) Derivation:** $V = \\frac{q}{4\\pi\\varepsilon_0}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$ with $r_1 \\approx r - a\\cos\\theta$, $r_2 \\approx r + a\\cos\\theta \\implies r_2 - r_1 = 2a\\cos\\theta, r_1 r_2 \\approx r^2 \\implies \\boxed{V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2}}$.\n[1M] **Special Cases:** Axial ($\\theta = 0^\\circ, 180^\\circ$): $V = \\pm\\frac{kp}{r^2}$. Equatorial ($\\theta = 90^\\circ$): $V = 0$.\n[1.5M] **Part (b) Numerical ($r = 0.5\\text{ m}, \\theta = 60^\\circ$):** $$V = \\frac{(9 \\times 10^9)(2 \\times 10^{-8})\\cos 60^\\circ}{(0.5)^2} = \\frac{180 \\times 0.5}{0.25} = \\boxed{360\\text{ V}}$$",
+      "tip": "Flagship 5M Electrostatics derivation across all three boards!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Parallel Plate Capacitor with Dielectric Slab + Energy Change (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Derive the expression for the capacitance of a parallel plate capacitor with a dielectric slab of thickness $t < d$ and dielectric constant $K$ inserted between the plates. (3M)\n(b) A $12\\text{ pF}$ capacitor is connected to a $50\\text{ V}$ battery. Find the energy stored. If the battery is disconnected and a slab ($K = 5$) fills the gap, find the new energy stored. (2M)",
+      "ans": "[3M] **Part (a) Derivation:** Field in air gap $(d - t)$ is $E_0 = Q/(\\varepsilon_0 A)$; inside slab ($t$) is $E = E_0/K$. Total $V = E_0(d - t + t/K) \\implies \\boxed{C = \\frac{\\varepsilon_0 A}{d - t + t/K}}$.\n[1M] **Part (b) Initial Energy:** $U_0 = \\frac{1}{2}(12 \\times 10^{-12})(50)^2 = \\boxed{1.5 \\times 10^{-8}\\text{ J}}$.\n[1M] **New Energy (Battery Disconnected, $Q$ const):** $U' = \\frac{U_0}{K} = \\frac{1.5 \\times 10^{-8}}{5} = \\boxed{3.0 \\times 10^{-9}\\text{ J}}$.",
+      "tip": "Most repeated 5M Capacitance question in CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Dipole Potential Energy + Work Done in Rotation Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-4",
+      "q": "(a) Derive the expression for the potential energy $U = -\\vec{p}\\cdot\\vec{E}$ of an electric dipole in a uniform electric field, and identify its stable and unstable equilibrium orientations. (3M)\n(b) An electric dipole ($p = 2 \\times 10^{-9}\\text{ C m}$) is in a uniform field $E = 5 \\times 10^4\\text{ N C}^{-1}$. Find the work done in rotating it from $\\theta_1 = 0^\\circ$ to $\\theta_2 = 60^\\circ$, and from $0^\\circ$ to $180^\\circ$. (2M)",
+      "ans": "[3M] **Part (a) Derivation:** $W = \\int_{\\theta_1}^{\\theta_2} pE\\sin\\theta\\,d\\theta = pE(\\cos\\theta_1 - \\cos\\theta_2)$. With $U(90^\\circ) = 0$: $\\boxed{U = -pE\\cos\\theta = -\\vec{p}\\cdot\\vec{E}}$. Stable at $0^\\circ$ ($U = -pE$); unstable at $180^\\circ$ ($U = +pE$).\n[1M] **Part (b) $0^\\circ \\to 60^\\circ$ ($pE = 10^{-4}\\text{ J}$):** $W_1 = pE(1 - \\cos 60^\\circ) = 10^{-4}(0.5) = \\boxed{5 \\times 10^{-5}\\text{ J}}$.\n[1M] **$0^\\circ \\to 180^\\circ$:** $W_2 = 2pE = \\boxed{2 \\times 10^{-4}\\text{ J}}$.",
+      "tip": "Always specify $\\theta_1 = 90^\\circ$ as the zero-potential-energy reference!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Energy Stored & Energy Density Derivation + Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Derive the expressions $U = \\frac{1}{2}CV^2$ for energy stored in a capacitor and $u = \\frac{1}{2}\\varepsilon_0 E^2$ for electrostatic energy density between its plates. (3.5M)\n(b) A parallel plate capacitor ($A = 100\\text{ cm}^2, d = 2\\text{ mm}$) is charged to $200\\text{ V}$. Calculate the electric field $E$ and energy density $u$ between the plates. (1.5M)",
+      "ans": "[2M] **Part (a) Energy Stored:** $U = \\int_0^Q \\frac{q}{C}\\,dq = \\boxed{\\frac{Q^2}{2C} = \\frac{1}{2}CV^2}$.\n[1.5M] **Energy Density:** Substituting $C = \\frac{\\varepsilon_0 A}{d}$ and $V = Ed$: $u = \\frac{U}{Ad} = \\boxed{\\frac{1}{2}\\varepsilon_0 E^2}$.\n[1.5M] **Part (b) Numerical:** $E = \\frac{V}{d} = \\frac{200}{2 \\times 10^{-3}} = \\boxed{10^5\\text{ V m}^{-1}}$; $u = \\frac{1}{2}(8.854 \\times 10^{-12})(10^5)^2 = \\boxed{4.43 \\times 10^{-2}\\text{ J m}^{-3}}$.",
+      "tip": "Core 5M derivation for ISC 2027 & WBCHSE!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Common Potential & Energy Loss Derivation + Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "(a) Two capacitors $C_1$ and $C_2$ charged to potentials $V_1$ and $V_2$ are connected in parallel. Derive the expressions for their **common potential $V$** and the **loss of electrostatic energy $\\Delta U$**. (3.5M)\n(b) If $C_1 = 2\\,\\mu\\text{F}$ ($100\\text{ V}$) and $C_2 = 3\\,\\mu\\text{F}$ ($50\\text{ V}$), find $V$ and $\\Delta U$. (1.5M)",
+      "ans": "[1.5M] **Part (a) Common Potential:** Charge conservation gives $(C_1 + C_2)V = C_1 V_1 + C_2 V_2 \\implies \\boxed{V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}}$.\n[2M] **Energy Loss:** $\\Delta U = U_i - U_f = \\boxed{\\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2}$.\n[1.5M] **Part (b) Numerical:** $V = \\frac{2(100) + 3(50)}{5} = \\boxed{70\\text{ V}}$; $\\Delta U = \\frac{1}{2}\\left(\\frac{6 \\times 10^{-6}}{5}\\right)(50)^2 = \\boxed{1.5 \\times 10^{-3}\\text{ J}}$.",
+      "tip": "Must-know 5M derivation for ISC & WBCHSE!"
+    }
+  ]
+}
