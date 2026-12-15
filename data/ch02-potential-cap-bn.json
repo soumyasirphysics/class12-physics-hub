@@ -1,0 +1,859 @@
+{
+  "id": "ch02-potential-cap",
+  "number": 2,
+  "title": "স্থিরতড়িৎ বিভব ও ধারকত্ব",
+  "unit": "অধ্যায় ২: স্থিরতড়িৎবিজ্ঞান",
+  "weightage": {
+    "CBSE": 8,
+    "ISC": 8,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "তড়িৎ বিভব ও বিভব প্রভেদ",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "অসীম দূরত্ব থেকে একটি একক ধনাত্মক আধানকে ত্বরণহীনভাবে তড়িৎক্ষেত্রের কোনো বিন্দুতে আনতে বাহ্যিক বলকে যে কার্য করতে হয়, তাকে ওই বিন্দুর **তড়িৎ বিভব ($V$)** বলে: $$V = \\frac{W_{\\infty \\to P}}{q_0}$$ **বিভব প্রভেদ:** $V_B - V_A = \\frac{W_{AB}}{q_0}$। এটি একটি **স্কেলার রাশি**, SI একক **ভোল্ট ($1\\text{ V} = 1\\text{ J C}^{-1}$)**।",
+      "note": "স্থিরতড়িৎ বল সংরক্ষী হওয়ায় কৃতকার্য কেবল প্রারম্ভিক ও অন্তিম অবস্থানের ওপর নির্ভর করে, পথের ওপর নয়।"
+    },
+    {
+      "id": "law-2",
+      "title": "তড়িৎক্ষেত্র প্রাবল্য ও বিভবের সম্পর্ক",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "তড়িৎক্ষেত্র প্রাবল্য ঋণাত্মক **বিভব নতিমাত্রার** সমান: $$E = -\\frac{dV}{dr} \\quad \\text{অথবা} \\quad \\vec{E} = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)$$ দুটি সিদ্ধান্ত: (১) $\\vec{E}$ সর্বদা বিভব **সর্বাধিক হ্রাসের** অভিমুখে ক্রিয়া করে; (২) $E$-এর মান সমবিভব তলের লম্ব দিকে একক দূরত্বে বিভব পরিবর্তনের সমান।",
+      "note": "$E = -dV/dr$ থেকেই তড়িৎক্ষেত্রের একক $\\text{V m}^{-1}$ পাওয়া যায়।"
+    },
+    {
+      "id": "law-3",
+      "title": "সমবিভব তল ও এর মূল ধর্মাবলি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "তড়িৎক্ষেত্রের মধ্যে যে তলের প্রতিটি বিন্দুতে তড়িৎ বিভব **সমান** ($V_A = V_B$), তাকে **সমবিভব তল** বলে।\n**৪টি ধর্ম:** (১) সমবিভব তলের ওপর দিয়ে আধান সরাতে **কৃতকার্য শূন্য** ($W = q\\Delta V = 0$); (২) তড়িৎক্ষেত্র $\\vec{E}$ সর্বদা তলের ওপর **লম্ব** হয়; (৩) **দুটি সমবিভব তল কখনো পরস্পরকে ছেদ করে না**; (৪) শক্তিশালী তড়িৎক্ষেত্রে তলগুলি **কাছাকাছি** থাকে ($dr \\propto 1/E$)।",
+      "note": "উচ্চমাধ্যমিক ও বোর্ড পরীক্ষার ২ ও ৩ নম্বরের অত্যন্ত গুরুত্বপূর্ণ প্রশ্ন।"
+    },
+    {
+      "id": "law-4",
+      "title": "স্থিরতড়িৎ স্থিতিশক্তি (বিন্দু আধান ও দ্বিমেরু)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **দুটি বিন্দু আধান ($q_1, q_2$, দূরত্ব $r$):** $U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}$ (আধানের চিহ্নসহ বসাতে হবে)।\n২. **সুষম ক্ষেত্র $\\vec{E}$-এ তড়িৎ দ্বিমেরু:** $$U = -\\vec{p} \\cdot \\vec{E} = -pE\\cos\\theta$$ দ্বিমেরুকে $\\theta_1$ থেকে $\\theta_2$ কোণে ঘোরাতে কৃতকার্য: $W = pE(\\cos\\theta_1 - \\cos\\theta_2)$।",
+      "note": "$\\theta = 0^\\circ$-এ $U = -pE$ (স্থায়ী সাম্য); $\\theta = 90^\\circ$-এ $U = 0$; $\\theta = 180^\\circ$-এ $U = +pE$ (অস্থায়ী সাম্য)।"
+    },
+    {
+      "id": "law-5",
+      "title": "পরিবাহীর স্থিরতড়িৎ ধর্মাবলি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "স্থিরতড়িৎ সাম্যাবস্থায়: (১) **পরিবাহীর অভ্যন্তরে $\\vec{E} = 0$**; (২) পৃষ্ঠতলে **$\\vec{E}$ সর্বদা লম্ব** ($E = \\sigma/\\varepsilon_0$); (৩) **অতিরিক্ত আধান কেবল বহিঃপৃষ্ঠে থাকে**; (৪) পরিবাহীর সমগ্র আয়তনে **বিভব $V$ ধ্রুবক**; (৫) **স্থিরতড়িৎ পর্দা:** আধানবিহীন ফাঁপা গহ্বরের ভেতরে $E = 0$।",
+      "note": "আহিত পরিবাহীর সমগ্র আয়তনই একটি সমবিভব অঞ্চল।"
+    },
+    {
+      "id": "law-6",
+      "title": "পরাবৈদ্যুতিক পদার্থ, মেরুবর্তিতা ও পরাবৈদ্যুতিক শক্তি",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**পরাবৈদ্যুতিক পদার্থ** হল এমন অন্তরক যাকে বাহ্যিক ক্ষেত্র $\\vec{E}_0$-এ রাখলে বদ্ধ আধানের সামান্য সরণে বিপরীতমুখী ক্ষেত্র $\\vec{E}_p$ তৈরি হয় এবং লব্ধি ক্ষেত্র কমে $E = E_0/K$ হয়।\n- **মেরুবর্তিতা ($\\vec{P}$):** একক আয়তনে আবিষ্ট দ্বিমেরু ভ্রামক ($\\vec{P} = \\chi_e \\varepsilon_0 \\vec{E}$, যেখানে $K = 1 + \\chi_e$)।\n- **পরাবৈদ্যুতিক শক্তি:** অন্তরক ধর্ম নষ্ট না হয়ে যে সর্বোচ্চ তড়িৎক্ষেত্র কোনো মাধ্যম সহ্য করতে পারে (বায়ু: $\\approx 3 \\times 10^6\\text{ V m}^{-1}$)।",
+      "note": "মেরুযুক্ত অণু ($\\text{H}_2\\text{O}, \\text{HCl}$)-র স্থায়ী দ্বিমেরু ভ্রামক থাকে; অমেরু অণু ($\\text{O}_2, \\text{CO}_2$)-তে তা আবিষ্ট হয়।"
+    },
+    {
+      "id": "law-7",
+      "title": "ধারকত্ব ও সমান্তরাল পাত ধারক",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "কোনো পরিবাহীর বিভব একক পরিমাণ বৃদ্ধি করতে প্রয়োজনীয় আধানকে তার **ধারকত্ব ($C$)** বলে: $C = \\frac{Q}{V}$ (SI একক: **ফ্যারাড**, $1\\text{ F} = 1\\text{ C V}^{-1}$)। এটি কেবল **জ্যামিতিক আকার ও মাধ্যমের** ওপর নির্ভরশীল, $Q$ বা $V$-এর ওপর নয়।\n**সমান্তরাল পাত ধারক** (ক্ষেত্রফল $A$, ব্যবধান $d$, মাধ্যম $K$): $$C = \\frac{K\\varepsilon_0 A}{d}$$",
+      "note": "$K$ পরাবৈদ্যুতিক ধ্রুবকের মাধ্যম প্রবেশ করালে ধারকত্ব $K$ গুণ বাড়ে ($C = K C_0$)।"
+    },
+    {
+      "id": "law-8",
+      "title": "ধারকের শ্রেণি ও সমান্তরাল সমবায়",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **শ্রেণি সমবায়:** প্রতিটি ধারকে আধান $Q$ সমান, বিভব ভাগ হয় ($V = V_1 + V_2 + \\dots$): $$\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots + \\frac{1}{C_n}$$\n২. **সমান্তরাল সমবায়:** প্রতিটি ধারকে বিভব $V$ সমান, আধান ভাগ হয় ($Q = Q_1 + Q_2 + \\dots$): $$C_p = C_1 + C_2 + \\dots + C_n$$",
+      "note": "রোধের সমবায়ের ঠিক বিপরীত সূত্র—অঙ্কে কখনো গুলিয়ে ফেলবে না!"
+    },
+    {
+      "id": "law-9",
+      "title": "ধারকে সঞ্চিত শক্তি ও শক্তি ঘনত্ব",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "আহিত ধারকে সঞ্চিত স্থিরতড়িৎ স্থিতিশক্তি: $$U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$$ **শক্তি ঘনত্ব** (দুই পাতের মধ্যবর্তী একক আয়তনে সঞ্চিত শক্তি): $$u = \\frac{U}{Ad} = \\frac{1}{2}\\varepsilon_0 E^2$$",
+      "note": "সমান্তরাল পাত ধারকে এই শক্তি দুই পাতের মধ্যবর্তী **তড়িৎক্ষেত্রে** সঞ্চিত থাকে।"
+    },
+    {
+      "id": "law-10",
+      "title": "আধান বণ্টনে সাধারণ বিভব ও শক্তির অপচয়",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "দুটি আহিত ধারককে ($C_1, V_1$) ও ($C_2, V_2$) সমান্তরালে যুক্ত করলে উভয়ই একটি **সাধারণ বিভবে** পৌঁছায়: $$V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}$$ মোট আধান সংরক্ষিত থাকে, কিন্তু সর্বদা কিছু **স্থিরতড়িৎ শক্তির অপচয়** ঘটে (তাপ/স্ফুলিঙ্গ রূপে): $$\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$$",
+      "note": "WBCHSE ও ISC পরীক্ষার অত্যন্ত গুরুত্বপূর্ণ ধারণা—কেবল $V_1 = V_2$ হলেই $\\Delta U = 0$।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "বিন্দু আধানের জন্য তড়িৎ বিভবের রাশিমালা",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "একক ধনাত্মক আধানে বল",
+          "math": "মূলবিন্দু $O$-তে $+q$ আধান থেকে $x$ দূরত্বে একক ধনাত্মক আধানে ($+1\\text{ C}$) বহির্মুখী বল $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^2}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র সরণ $dx$-এ কৃতকার্য",
+          "math": "বলের বিপরীতে $dx$ সরণে কৃতকার্য: $$dW = -F\\,dx = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^2}\\,dx$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$\\infty$ থেকে $r$ পর্যন্ত সমাকলন",
+          "math": "$$V = \\int_{\\infty}^{r} -\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{x^2}\\,dx = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{x}\\right]_{\\infty}^{r} \\implies \\boxed{V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "তড়িৎ দ্বিমেরুর জন্য যে-কোনো বিন্দুতে তড়িৎ বিভব",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বিভবের উপরিপাত",
+          "math": "$2a$ দৈর্ঘ্যের দ্বিমেরুর ($-q, +q$) জন্য $P(r, \\theta)$ বিন্দুতে (দূরত্ব $r_1, r_2$): $$V = V_{+q} + V_{-q} = \\frac{q}{4\\pi\\varepsilon_0}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র দ্বিমেরুর জ্যামিতি ($r \\gg a$)",
+          "math": "$r_1 \\approx r - a\\cos\\theta$ এবং $r_2 \\approx r + a\\cos\\theta$। ফলে $r_2 - r_1 \\approx 2a\\cos\\theta$ এবং $r_1 r_2 \\approx r^2$।"
+        },
+        {
+          "mark": "1M",
+          "label": "সাধারণ সূত্র ও বিশেষ ক্ষেত্র",
+          "math": "$$V = \\boxed{\\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}\\cdot\\hat{r}}{r^2}}$$\n- **অক্ষীয় ($\\theta = 0^\\circ, 180^\\circ$):** $V = \\pm\\frac{p}{4\\pi\\varepsilon_0 r^2}$।\n- **নিরক্ষীয় ($\\theta = 90^\\circ$):** $V = 0$।"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "দুটি ও তিনটি বিন্দু আধানের সংস্থার স্থিতিশক্তি",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><rect width='400' height='180' fill='#ffffff'/><polygon points='200,32 105,142 295,142' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8' stroke-dasharray='4,3'/><circle cx='200' cy='32' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='105' cy='142' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='295' cy='142' r='8' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='194' y='19' font-size='12' font-weight='bold' fill='#dc2626'>q₁</text><text x='84' y='152' font-size='12' font-weight='bold' fill='#dc2626'>q₂</text><text x='308' y='152' font-size='12' font-weight='bold' fill='#1d4ed8'>q₃</text><text x='132' y='84' font-size='11' font-weight='bold' fill='#0f172a'>r₁₂</text><text x='254' y='84' font-size='11' font-weight='bold' fill='#0f172a'>r₁₃</text><text x='194' y='158' font-size='11' font-weight='bold' fill='#0f172a'>r₂₃</text><text x='86' y='175' font-size='11' font-weight='bold' fill='#334155'>U = k(q₁q₂/r₁₂ + q₂q₃/r₂₃ + q₁q₃/r₁₃)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$q_1$ ও $q_2$ স্থাপনে কার্য",
+          "math": "বাহ্যিক ক্ষেত্র না থাকলে $q_1$ আনতে কার্য $W_1 = 0$। $q_1$-এর উপস্থিতিতে $q_2$ আনতে কার্য $W_2 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "তৃতীয় আধান $q_3$ আনতে কার্য",
+          "math": "$$\\boxed{U = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1 q_2}{r_{12}} + \\frac{q_2 q_3}{r_{23}} + \\frac{q_1 q_3}{r_{13}}\\right)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বাহ্যিক বিভব $V(\\vec{r})$-এ দুটি আধান",
+          "math": "$$\\boxed{U = q_1 V(\\vec{r}_1) + q_2 V(\\vec{r}_2) + \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "সুষম তড়িৎক্ষেত্রে তড়িৎ দ্বিমেরুর স্থিতিশক্তি",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-du1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-du2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><line x1='30' y1='42' x2='370' y2='42' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-du1)'/><line x1='30' y1='92' x2='370' y2='92' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-du1)'/><line x1='30' y1='142' x2='370' y2='142' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-du1)'/><line x1='150' y1='132' x2='255' y2='52' stroke='#0f172a' stroke-width='2.6'/><path d='M 188,132 A 38,38 0 0,0 180,109' fill='none' stroke='#dc2626' stroke-width='1.5'/><line x1='150' y1='132' x2='240' y2='132' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><circle cx='150' cy='132' r='7' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='255' cy='52' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><path d='M 250,76 A 48,48 0 0,1 262,102' fill='none' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-du2)'/><text x='338' y='34' font-size='12' font-weight='bold' fill='#475569'>E</text><text x='128' y='140' font-size='11' font-weight='bold' fill='#1d4ed8'>-q</text><text x='266' y='52' font-size='11' font-weight='bold' fill='#dc2626'>+q</text><text x='190' y='124' font-size='12' font-weight='bold' fill='#dc2626'>θ</text><text x='268' y='96' font-size='11' font-weight='bold' fill='#dc2626'>τ = pE sin θ</text><text x='110' y='170' font-size='11' font-weight='bold' fill='#0f172a'>U(θ) = -pE cos θ = -p · E</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র ঘূর্ণনে কার্য",
+          "math": "সুষম ক্ষেত্র $\\vec{E}$-এ টর্ক $\\tau = pE\\sin\\theta$। $d\\theta$ কোণে ঘোরাতে কার্য: $dW = pE\\sin\\theta\\,d\\theta$।"
+        },
+        {
+          "mark": "1M",
+          "label": "$\\theta_1$ থেকে $\\theta_2$ পর্যন্ত সমাকলন",
+          "math": "$$W = \\int_{\\theta_1}^{\\theta_2} pE\\sin\\theta\\,d\\theta = \\boxed{pE(\\cos\\theta_1 - \\cos\\theta_2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "শূন্য স্থিতিশক্তির অবস্থান ($\\theta_1 = 90^\\circ$)",
+          "math": "$\\theta_1 = 90^\\circ$ তে $U = 0$ ধরে $\\theta_2 = \\theta$ বসালে: $$\\boxed{U(\\theta) = -pE\\cos\\theta = -\\vec{p}\\cdot\\vec{E}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "সমান্তরাল পাত ধারকের ধারকত্ব (শূন্যস্থান)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "দুই পাতের মাঝে তড়িৎক্ষেত্র",
+          "math": "$A$ ক্ষেত্রফল ও $d$ ব্যবধানের পাত দুটিতে $+Q, -Q$ আধান থাকলে মাঝে সুষম ক্ষেত্র: $$E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{Q}{\\varepsilon_0 A}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বিভব প্রভেদ ও ধারকত্ব",
+          "math": "$V = Ed = \\frac{Qd}{\\varepsilon_0 A}$। অতএব: $$C_0 = \\frac{Q}{V} = \\boxed{\\frac{\\varepsilon_0 A}{d}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "আংশিকভাবে পরাবৈদ্যুতিক ফলকপূর্ণ সমান্তরাল পাত ধারক",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বায়ু ও ফলকের ভেতরে তড়িৎক্ষেত্র",
+          "math": "$t < d$ বেধ ও $K$ ধ্রুবকের ফলক প্রবেশ করালে বায়ু অংশে $(d-t)$ ক্ষেত্র $E_0 = \\frac{Q}{\\varepsilon_0 A}$ এবং ফলকের ভেতরে $E = \\frac{E_0}{K}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "মোট বিভব প্রভেদ $V$",
+          "math": "$$V = E_0(d - t) + Et = \\frac{Q}{\\varepsilon_0 A}\\left(d - t + \\frac{t}{K}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "চূড়ান্ত ধারকত্ব ও সম্পূর্ণ পূর্ণ হলে ($t = d$)",
+          "math": "$$\\boxed{C = \\frac{\\varepsilon_0 A}{d - t + \\frac{t}{K}}}, \\qquad (t = d \\implies \\boxed{C = \\frac{K\\varepsilon_0 A}{d} = K C_0})$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "পরিবাহী ধাতব ফলকযুক্ত সমান্তরাল পাত ধারক",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ধাতব ফলকের ভেতরে শূন্য ক্ষেত্র",
+          "math": "$t$ বেধের পরিবাহী ফলকের ($K = \\infty$) ভেতরে $E_{\\text{in}} = 0$। অবশিষ্ট $(d-t)$ বায়ু অংশে $E_0 = \\frac{Q}{\\varepsilon_0 A}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিভব প্রভেদ ও ধারকত্ব",
+          "math": "$$V = E_0(d - t) = \\frac{Q(d - t)}{\\varepsilon_0 A} \\implies \\boxed{C = \\frac{\\varepsilon_0 A}{d - t}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "ধারকের শ্রেণি ও সমান্তরাল সমবায়ের তুল্য ধারকত্ব",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "শ্রেণি সমবায় (সমান আধান $Q$)",
+          "math": "$V = V_1 + V_2 + V_3 = Q\\left(\\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3}\\right) \\implies \\boxed{\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3}}$।"
+        },
+        {
+          "mark": "1.5M",
+          "label": "সমান্তরাল সমবায় (সমান বিভব $V$)",
+          "math": "$Q = Q_1 + Q_2 + Q_3 = (C_1 + C_2 + C_3)V \\implies \\boxed{C_p = C_1 + C_2 + C_3}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "ধারকে সঞ্চিত শক্তি ও তড়িৎক্ষেত্রের শক্তি ঘনত্ব",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$dq$ আধান স্থানান্তরে ক্ষুদ্র কার্য",
+          "math": "কোনো মুহূর্তে $q$ আধানের জন্য বিভব $v = q/C$। আরও $dq$ আধান দিতে কার্য: $dW = \\frac{q}{C}\\,dq$।"
+        },
+        {
+          "mark": "1M",
+          "label": "$0$ থেকে $Q$ পর্যন্ত সমাকলন",
+          "math": "$$U = \\int_0^Q \\frac{q}{C}\\,dq = \\boxed{\\frac{Q^2}{2C} = \\frac{1}{2}CV^2 = \\frac{1}{2}QV}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "শক্তি ঘনত্ব ($u$)",
+          "math": "$C = \\frac{\\varepsilon_0 A}{d}$ ও $V = Ed$ বসিয়ে: $$u = \\frac{U}{Ad} = \\boxed{\\frac{1}{2}\\varepsilon_0 E^2}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "দুটি ধারকের আধান বণ্টনে সাধারণ বিভব ও শক্তির অপচয়",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "আধান সংরক্ষণ থেকে সাধারণ বিভব ($V$)",
+          "math": "মোট আধান $C_1 V_1 + C_2 V_2 = (C_1 + C_2)V \\implies \\boxed{V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "প্রাথমিক ও অন্তিম মোট শক্তি",
+          "math": "$U_i = \\frac{1}{2}C_1 V_1^2 + \\frac{1}{2}C_2 V_2^2$ এবং $U_f = \\frac{1}{2}(C_1 + C_2)V^2$।"
+        },
+        {
+          "mark": "1M",
+          "label": "শক্তির অপচয় ($\\Delta U = U_i - U_f$)",
+          "math": "$$\\boxed{\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 > 0}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "বিচ্ছিন্ন গোলকাকার পরিবাহীর ধারকত্ব",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "পৃষ্ঠের বিভব",
+          "math": "$R$ ব্যাসার্ধ ও $Q$ আধানযুক্ত পরিবাহী গোলকের পৃষ্ঠে বিভব $V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "ধারকত্ব",
+          "math": "$$C = \\frac{Q}{V} = \\boxed{4\\pi\\varepsilon_0 R}$$ (পৃথিবীর জন্য $C \\approx 711\\,\\mu\\text{F}$।)"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "গোলকাকার ধারকের ধারকত্ব (সমকেন্দ্রিক খোলক)",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "খোলকদ্বয়ের মাঝে ক্ষেত্র ($a < r < b$)",
+          "math": "অন্তর্গোলক ($a, +Q$) ও ভূসংলগ্ন বহির্গোলকের ($b, -Q$) মাঝে $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিভব প্রভেদ $V$",
+          "math": "$$V = \\frac{Q}{4\\pi\\varepsilon_0}\\int_a^b \\frac{dr}{r^2} = \\frac{Q(b - a)}{4\\pi\\varepsilon_0 ab}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ধারকত্ব",
+          "math": "$$\\boxed{C = 4\\pi\\varepsilon_0\\left(\\frac{ab}{b - a}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "সমবিভব তল থেকে E = -dV/dr সম্পর্কের প্রমাণ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ev1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ev2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><polygon points='75,140 165,105 335,105 245,140' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><polygon points='75,78 165,43 335,43 245,78' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='205' y1='122' x2='205' y2='62' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ev2)'/><line x1='260' y1='62' x2='260' y2='122' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ev1)'/><circle cx='205' cy='122' r='3.5' fill='#0f172a'/><circle cx='205' cy='62' r='3.5' fill='#0f172a'/><text x='338' y='48' font-size='11' font-weight='bold' fill='#1e3a8a'>Surface B (V + dV)</text><text x='338' y='110' font-size='11' font-weight='bold' fill='#1e3a8a'>Surface A (V)</text><text x='186' y='127' font-size='11' font-weight='bold' fill='#0f172a'>P</text><text x='186' y='65' font-size='11' font-weight='bold' fill='#0f172a'>Q</text><text x='212' y='96' font-size='11' font-weight='bold' fill='#15803d'>dr (⊥)</text><text x='268' y='96' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='115' y='172' font-size='11' font-weight='bold' fill='#0f172a'>E = -dV / dr (Points toward decreasing V)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "দুটি সমবিভব তলের মাঝে কার্য",
+          "math": "$dr$ ব্যবধানে থাকা দুটি সমবিভব তল $A$ ($V$) ও $B$ ($V + dV$)-এর মাঝে একক ধনাত্মক আধানকে $\\vec{E}$-এর বিপরীতে সরাতে কার্য: $dW = -E\\,dr$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিভব প্রভেদের সাথে সমতা",
+          "math": "$dW = V_B - V_A = dV$ বসিয়ে: $$-E\\,dr = dV \\implies \\boxed{E = -\\frac{dV}{dr}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "সমান্তরাল পাত ধারকের পাত দুটির মধ্যে আকর্ষণ বল",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "কেবল একটি পাতের তড়িৎক্ষেত্র",
+          "math": "ধনাত্মক পাতের ($+\\sigma$) জন্য ঋণাত্মক পাতের অবস্থানে তড়িৎক্ষেত্র $E_1 = \\frac{\\sigma}{2\\varepsilon_0} = \\frac{Q}{2\\varepsilon_0 A}$ (কোনো পাত নিজের ওপর বল প্রয়োগ করে না)।"
+        },
+        {
+          "mark": "1M",
+          "label": "দ্বিতীয় পাতের ওপর আকর্ষণ বল",
+          "math": "$$F = Q E_1 = \\boxed{\\frac{Q^2}{2\\varepsilon_0 A} = \\frac{1}{2}Q E_{\\text{net}} = \\frac{1}{2}\\varepsilon_0 A E_{\\text{net}}^2}$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "শক্তি পদ্ধতিতে যাচাই",
+          "math": "স্থির $Q$-তে $U = \\frac{Q^2 d}{2\\varepsilon_0 A} \\implies F = \\frac{dU}{dd} = \\frac{Q^2}{2\\varepsilon_0 A}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-15",
+      "title": "চোঙাকৃতি ধারকের ধারকত্ব (সমাক্ষীয় চোঙ)",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><rect width='400' height='185' fill='#ffffff'/><ellipse cx='165' cy='92' rx='62' ry='62' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><ellipse cx='165' cy='92' rx='26' ry='26' fill='#fee2e2' stroke='#dc2626' stroke-width='2.4'/><circle cx='165' cy='92' r='44' fill='none' stroke='#15803d' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='165' y1='92' x2='186' y2='76' stroke='#dc2626' stroke-width='1.6'/><line x1='165' y1='92' x2='165' y2='154' stroke='#1e3a8a' stroke-width='1.6'/><text x='155' y='96' font-size='11' font-weight='bold' fill='#dc2626'>+λ</text><text x='176' y='80' font-size='11' font-weight='bold' fill='#dc2626'>a</text><text x='170' y='136' font-size='11' font-weight='bold' fill='#1e3a8a'>b</text><text x='246' y='72' font-size='11' font-weight='bold' fill='#0f172a'>Cross-Section (Length L)</text><text x='246' y='96' font-size='11' font-weight='bold' fill='#15803d'>E = λ / (2πε₀r)</text><text x='246' y='122' font-size='11' font-weight='bold' fill='#1e3a8a'>C = 2πε₀L / ln(b/a)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "মধ্যবর্তী অঞ্চলে ক্ষেত্র ($a < r < b$)",
+          "math": "$L$ দৈর্ঘ্যের সমাক্ষীয় চোঙদ্বয়ের ($a, b$; $\\lambda = Q/L$) মাঝে গাউসের উপপাদ্য থেকে $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিভব প্রভেদ $V$",
+          "math": "$$V = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\int_a^b \\frac{dr}{r} = \\frac{Q}{2\\pi\\varepsilon_0 L}\\ln\\left(\\frac{b}{a}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ধারকত্ব",
+          "math": "$$\\boxed{C = \\frac{Q}{V} = \\frac{2\\pi\\varepsilon_0 L}{\\ln(b/a)}}$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "তড়িৎ দ্বিমেরুর জন্য সাধারণ বিন্দু P(r, θ)-তে বিভব",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: -q ও +q আধান, মধ্যবিন্দু O, কোণ θ এবং r₁ ≈ r - a cos θ, r₂ ≈ r + a cos θ।",
+      "svg": "<svg viewBox='0 0 420 215' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='215' fill='#ffffff'/><line x1='85' y1='175' x2='245' y2='175' stroke='#0f172a' stroke-width='2.6'/><line x1='165' y1='175' x2='330' y2='40' stroke='#0f172a' stroke-width='1.8' stroke-dasharray='4,3'/><line x1='85' y1='175' x2='330' y2='40' stroke='#1e3a8a' stroke-width='1.9'/><line x1='245' y1='175' x2='330' y2='40' stroke='#dc2626' stroke-width='1.9'/><path d='M 200,175 A 35,35 0 0,0 192,153' fill='none' stroke='#15803d' stroke-width='1.5'/><circle cx='85' cy='175' r='7.5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='245' cy='175' r='7.5' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='165' cy='175' r='3' fill='#0f172a'/><circle cx='330' cy='40' r='3.5' fill='#0f172a'/><text x='62' y='180' font-size='12' font-weight='bold' fill='#1d4ed8'>-q</text><text x='258' y='180' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='80' y='197' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='161' y='197' font-size='11' font-weight='bold' fill='#0f172a'>O</text><text x='241' y='197' font-size='11' font-weight='bold' fill='#0f172a'>B</text><text x='122' y='190' font-size='11' fill='#475569'>a</text><text x='202' y='190' font-size='11' fill='#475569'>a</text><text x='338' y='44' font-size='12' font-weight='bold' fill='#0f172a'>P (r, θ)</text><text x='184' y='100' font-size='12' font-weight='bold' fill='#1e3a8a'>r₂</text><text x='236' y='108' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='295' y='118' font-size='12' font-weight='bold' fill='#dc2626'>r₁</text><text x='202' y='168' font-size='12' font-weight='bold' fill='#15803d'>θ</text><text x='22' y='32' font-size='11' font-weight='bold' fill='#0f172a'>V = (1/4πε₀) (p cos θ / r²)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "সমবিভব তল: (a) বিন্দু আধান, (b) সুষম ক্ষেত্র, (c) তড়িৎ দ্বিমেরু",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: বিন্দু আধানের বাইরে বৃত্তগুলির ব্যবধান ক্রমশ বাড়ে; সুষম ক্ষেত্রে সমান্তরাল সমতল; দ্বিমেরুর মাঝে V = 0 তল।",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-eqs' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><circle cx='68' cy='86' r='16' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='68' cy='86' r='34' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='68' cy='86' r='56' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='68' cy='86' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='64' y='90' font-size='11' font-weight='bold' fill='#dc2626'>+</text><text x='22' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(a) Point Charge</text><line x1='155' y1='42' x2='265' y2='42' stroke='#dc2626' stroke-width='1.5' marker-end='url(#arr-eqs)'/><line x1='155' y1='86' x2='265' y2='86' stroke='#dc2626' stroke-width='1.5' marker-end='url(#arr-eqs)'/><line x1='155' y1='130' x2='265' y2='130' stroke='#dc2626' stroke-width='1.5' marker-end='url(#arr-eqs)'/><line x1='178' y1='26' x2='178' y2='146' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='4,3'/><line x1='210' y1='26' x2='210' y2='146' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='4,3'/><line x1='242' y1='26' x2='242' y2='146' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='4,3'/><text x='160' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(b) Uniform Field E</text><circle cx='330' cy='86' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='390' cy='86' r='7' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='326' y='90' font-size='11' font-weight='bold' fill='#dc2626'>+</text><text x='387' y='90' font-size='12' font-weight='bold' fill='#1d4ed8'>-</text><ellipse cx='324' cy='86' rx='18' ry='22' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><ellipse cx='316' cy='86' rx='32' ry='38' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><ellipse cx='396' cy='86' rx='18' ry='22' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><ellipse cx='404' cy='86' rx='32' ry='38' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='360' y1='26' x2='360' y2='146' stroke='#15803d' stroke-width='1.6' stroke-dasharray='3,3'/><text x='308' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(c) Dipole (V=0 mid)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "V বনাম r এবং E বনাম r লেখচিত্র: বিন্দু আধান ও গোলকাকার খোলক",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: গোলকের ভেতরে (r ≤ R) বিভব V = kQ/R ধ্রুবক থাকে, বাইরে 1/r হারে কমে।",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-vr' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='195' fill='#ffffff'/><line x1='35' y1='155' x2='195' y2='155' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><line x1='35' y1='155' x2='35' y2='22' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><path d='M 50,32 C 66,78 100,115 185,134' fill='none' stroke='#2563eb' stroke-width='2.3'/><path d='M 46,28 C 56,95 85,134 185,149' fill='none' stroke='#dc2626' stroke-width='2.3' stroke-dasharray='5,3'/><text x='118' y='105' font-size='11' font-weight='bold' fill='#2563eb'>V ∝ 1/r</text><text x='118' y='144' font-size='11' font-weight='bold' fill='#dc2626'>E ∝ 1/r²</text><text x='48' y='180' font-size='11' font-weight='bold' fill='#0f172a'>(a) Point Charge</text><line x1='240' y1='155' x2='410' y2='155' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><line x1='240' y1='155' x2='240' y2='22' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-vr)'/><line x1='240' y1='64' x2='305' y2='64' stroke='#2563eb' stroke-width='2.6'/><line x1='305' y1='155' x2='305' y2='64' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='4,3'/><path d='M 305,64 C 330,104 358,128 402,138' fill='none' stroke='#2563eb' stroke-width='2.5'/><text x='246' y='56' font-size='10' font-weight='bold' fill='#2563eb'>V = kQ/R (Const)</text><text x='297' y='170' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='336' y='102' font-size='11' font-weight='bold' fill='#2563eb'>V ∝ 1/r</text><text x='255' y='184' font-size='11' font-weight='bold' fill='#0f172a'>(b) Charged Shell (V vs r)</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "সমান্তরাল পাত ধারক (সুষম তড়িৎক্ষেত্র E = σ/ε₀)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: +Q থেকে -Q অভিমুখে সমান্তরাল বলরেখা এবং পাতদ্বয়ের বাইরে E = 0।",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pp' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><rect x='115' y='32' width='12' height='118' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='293' y='32' width='12' height='118' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><line x1='132' y1='52' x2='285' y2='52' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='132' y1='78' x2='285' y2='78' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='132' y1='104' x2='285' y2='104' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='132' y1='130' x2='285' y2='130' stroke='#1e3a8a' stroke-width='1.9' marker-end='url(#arr-pp)'/><line x1='127' y1='164' x2='293' y2='164' stroke='#0f172a' stroke-width='1.4'/><text x='102' y='24' font-size='12' font-weight='bold' fill='#dc2626'>+Q (+σ)</text><text x='282' y='24' font-size='12' font-weight='bold' fill='#1d4ed8'>-Q (-σ)</text><text x='194' y='45' font-size='12' font-weight='bold' fill='#1e3a8a'>E = σ/ε₀</text><text x='204' y='178' font-size='12' font-weight='bold' fill='#0f172a'>d</text><text x='36' y='96' font-size='11' font-weight='bold' fill='#64748b'>E = 0</text><text x='330' y='96' font-size='11' font-weight='bold' fill='#64748b'>E = 0</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "সমান্তরাল পাত ধারকের মধ্যে আংশিক পরাবৈদ্যুতিক ফলক",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: ব্যবধান d, ফলকের বেধ t, আবিষ্ট বদ্ধ আধান (- ও +) এবং ফলকের ভেতরে E = E₀/K।",
+      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-dl' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-dl2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><rect x='88' y='30' width='12' height='122' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='320' y='30' width='12' height='122' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='162' y='36' width='96' height='110' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><line x1='106' y1='64' x2='156' y2='64' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-dl)'/><line x1='264' y1='64' x2='314' y2='64' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-dl)'/><line x1='180' y1='84' x2='240' y2='84' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-dl)'/><line x1='240' y1='108' x2='180' y2='108' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-dl2)'/><text x='76' y='22' font-size='11' font-weight='bold' fill='#dc2626'>+σ</text><text x='314' y='22' font-size='11' font-weight='bold' fill='#1d4ed8'>-σ</text><text x='167' y='54' font-size='12' font-weight='bold' fill='#1d4ed8'>-</text><text x='167' y='138' font-size='12' font-weight='bold' fill='#1d4ed8'>-</text><text x='246' y='54' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='246' y='138' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='122' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>E₀</text><text x='278' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>E₀</text><text x='186' y='77' font-size='10' font-weight='bold' fill='#1e3a8a'>E = E₀/K</text><text x='202' y='124' font-size='10' font-weight='bold' fill='#dc2626'>Ep</text><text x='188' y='162' font-size='11' font-weight='bold' fill='#b45309'>Slab (t, K)</text><text x='198' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Total gap = d</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "ধারকের শ্রেণি ও সমান্তরাল সমবায়",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: শ্রেণিতে সমান আধান Q; সমান্তরালে সমান বিভব V।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><line x1='24' y1='86' x2='68' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='68' y1='64' x2='68' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='80' y1='64' x2='80' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='80' y1='86' x2='132' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='132' y1='64' x2='132' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='144' y1='64' x2='144' y2='108' stroke='#1e3a8a' stroke-width='2.6'/><line x1='144' y1='86' x2='188' y2='86' stroke='#0f172a' stroke-width='2'/><text x='66' y='54' font-size='11' font-weight='bold' fill='#1e3a8a'>C₁</text><text x='130' y='54' font-size='11' font-weight='bold' fill='#1e3a8a'>C₂</text><text x='56' y='128' font-size='10' font-weight='bold' fill='#dc2626'>Same Q; V = V₁+V₂</text><text x='52' y='166' font-size='11' font-weight='bold' fill='#0f172a'>(a) Series: 1/Cs = 1/C₁ + 1/C₂</text><line x1='240' y1='86' x2='276' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='276' y1='52' x2='276' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='276' y1='52' x2='318' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='318' y1='36' x2='318' y2='68' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='36' x2='328' y2='68' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='52' x2='370' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='276' y1='120' x2='318' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='318' y1='104' x2='318' y2='136' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='104' x2='328' y2='136' stroke='#15803d' stroke-width='2.6'/><line x1='328' y1='120' x2='370' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='370' y1='52' x2='370' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='370' y1='86' x2='406' y2='86' stroke='#0f172a' stroke-width='2'/><text x='316' y='28' font-size='11' font-weight='bold' fill='#15803d'>C₁</text><text x='316' y='96' font-size='11' font-weight='bold' fill='#15803d'>C₂</text><text x='250' y='166' font-size='11' font-weight='bold' fill='#0f172a'>(b) Parallel: Cp = C₁ + C₂</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "দুটি ধারকের মধ্যে আধান বণ্টন (সাধারণ বিভব V)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (C₁, V₁) ও (C₂, V₂) সুইচ S দ্বারা সমান্তরালে যুক্ত; মোট আধান সংরক্ষিত।",
+      "svg": "<svg viewBox='0 0 400 175' xmlns='http://www.w3.org/2000/svg'><rect width='400' height='175' fill='#ffffff'/><line x1='85' y1='42' x2='315' y2='42' stroke='#0f172a' stroke-width='2'/><line x1='85' y1='132' x2='315' y2='132' stroke='#0f172a' stroke-width='2'/><line x1='85' y1='42' x2='85' y2='80' stroke='#0f172a' stroke-width='2'/><line x1='65' y1='80' x2='105' y2='80' stroke='#dc2626' stroke-width='2.8'/><line x1='65' y1='92' x2='105' y2='92' stroke='#1d4ed8' stroke-width='2.8'/><line x1='85' y1='92' x2='85' y2='132' stroke='#0f172a' stroke-width='2'/><line x1='315' y1='42' x2='315' y2='80' stroke='#0f172a' stroke-width='2'/><line x1='295' y1='80' x2='335' y2='80' stroke='#dc2626' stroke-width='2.8'/><line x1='295' y1='92' x2='335' y2='92' stroke='#1d4ed8' stroke-width='2.8'/><line x1='315' y1='92' x2='315' y2='132' stroke='#0f172a' stroke-width='2'/><circle cx='185' cy='42' r='3.5' fill='#15803d'/><circle cx='215' cy='42' r='3.5' fill='#15803d'/><text x='188' y='30' font-size='11' font-weight='bold' fill='#15803d'>Switch S</text><text x='115' y='90' font-size='12' font-weight='bold' fill='#0f172a'>C₁, V₁</text><text x='240' y='90' font-size='12' font-weight='bold' fill='#0f172a'>C₂, V₂</text><text x='98' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>Common V = (C₁V₁ + C₂V₂) / (C₁ + C₂)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "গোলকাকার ধারক (সমকেন্দ্রিক পরিবাহী খোলক a ও b)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: অন্তর্গোলক a (+Q), বহির্গোলক b ভূসংলগ্ন এবং মধ্যবর্তী অঞ্চলে ব্যাসার্ধ বরাবর ক্ষেত্র E।",
+      "svg": "<svg viewBox='0 0 400 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-sc' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='190' fill='#ffffff'/><circle cx='175' cy='95' r='68' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='175' cy='95' r='34' fill='#fee2e2' stroke='#dc2626' stroke-width='2.4'/><line x1='175' y1='95' x2='202' y2='75' stroke='#dc2626' stroke-width='1.6'/><line x1='175' y1='95' x2='175' y2='163' stroke='#1e3a8a' stroke-width='1.6'/><line x1='209' y1='95' x2='239' y2='95' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-sc)'/><line x1='243' y1='95' x2='290' y2='95' stroke='#0f172a' stroke-width='1.8'/><line x1='290' y1='95' x2='290' y2='115' stroke='#0f172a' stroke-width='1.8'/><line x1='278' y1='115' x2='302' y2='115' stroke='#0f172a' stroke-width='2'/><line x1='282' y1='121' x2='298' y2='121' stroke='#0f172a' stroke-width='1.6'/><line x1='286' y1='127' x2='294' y2='127' stroke='#0f172a' stroke-width='1.4'/><text x='166' y='99' font-size='11' font-weight='bold' fill='#dc2626'>+Q</text><text x='190' y='80' font-size='11' font-weight='bold' fill='#dc2626'>a</text><text x='180' y='142' font-size='11' font-weight='bold' fill='#1e3a8a'>b</text><text x='298' y='90' font-size='11' font-weight='bold' fill='#0f172a'>Earthed</text><text x='255' y='158' font-size='11' font-weight='bold' fill='#1e3a8a'>C = 4πε₀ ab/(b - a)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "বিন্দু আধান ও আধান সংস্থার তড়িৎ বিভব",
+      "expr": "$$V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}$$\n$$V_{\\text{মোট}} = \\frac{1}{4\\pi\\varepsilon_0}\\sum \\frac{q_i}{r_i}$$",
+      "units": "স্কেলার রাশি; সর্বদা আধানের চিহ্নসহ বসাবে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "ক্ষুদ্র তড়িৎ দ্বিমেরুর বিভব",
+      "expr": "$$V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2}$$\n$$V_{\\text{axial}} = \\pm\\frac{p}{4\\pi\\varepsilon_0 r^2}, \\quad V_{\\text{eq}} = 0$$",
+      "units": "SI একক: ভোল্ট ($\\text{V}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "তড়িৎক্ষেত্র ও বিভব নতিমাত্রা",
+      "expr": "$$E = -\\frac{dV}{dr}$$\n$$\\Delta V = -\\int_A^B \\vec{E} \\cdot d\\vec{r}$$",
+      "units": "$1\\text{ V m}^{-1} = 1\\text{ N C}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "দুটি বিন্দু আধানের স্থিতিশক্তি",
+      "expr": "$$U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}$$\n$$U_{\\text{বাহ্যিক}} = q_1 V(\\vec{r}_1) + q_2 V(\\vec{r}_2) + \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}}$$",
+      "units": "একক: জুল ($\\text{J}$) বা $\\text{eV}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "দ্বিমেরুর স্থিতিশক্তি ও ঘূর্ণনে কৃতকার্য",
+      "expr": "$$U = -\\vec{p}\\cdot\\vec{E} = -pE\\cos\\theta$$\n$$W_{\\theta_1 \\to \\theta_2} = pE(\\cos\\theta_1 - \\cos\\theta_2)$$",
+      "units": "$0^\\circ$ থেকে $180^\\circ$ ঘোরাতে $W = 2pE$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "সমান্তরাল পাত ধারক (বায়ু ও পরাবৈদ্যুতিক)",
+      "expr": "$$C_0 = \\frac{\\varepsilon_0 A}{d}, \\quad C_{\\text{পূর্ণ}} = \\frac{K\\varepsilon_0 A}{d}$$\n$$C_{\\text{ফলক}} = \\frac{\\varepsilon_0 A}{d - t + t/K}, \\quad C_{\\text{ধাতু}} = \\frac{\\varepsilon_0 A}{d - t}$$",
+      "units": "SI একক: ফ্যারাড ($\\text{F}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "শ্রেণি ও সমান্তরাল সমবায়",
+      "expr": "$$\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots$$\n$$C_p = C_1 + C_2 + \\dots$$",
+      "units": "দুটির শ্রেণিতে $C_s = \\frac{C_1 C_2}{C_1 + C_2}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "সঞ্চিত শক্তি ও শক্তি ঘনত্ব",
+      "expr": "$$U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$$\n$$u = \\frac{1}{2}\\varepsilon_0 E^2$$",
+      "units": "$u$-এর একক $\\text{J m}^{-3}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "বিচ্ছিন্ন গোলক ও ক্ষুদ্র বিন্দুর সংযোজন",
+      "expr": "$$C = 4\\pi\\varepsilon_0 R$$\n$$n \\text{ টি বিন্দু} \\to 1 \\text{ টি বড় বিন্দু: } C_{\\text{বড়}} = n^{1/3}C, \\; V_{\\text{বড়}} = n^{2/3}V$$",
+      "units": "২৭টি বিন্দু মিললে $V$ হয় $9V$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "পরাবৈদ্যুতিক প্রবেশ: ব্যাটারি যুক্ত বনাম বিচ্ছিন্ন",
+      "expr": "$$\\text{যুক্ত ($V$ ধ্রুবক): } Q' = KQ, \\; E' = E, \\; U' = KU$$\n$$\\text{বিচ্ছিন্ন ($Q$ ধ্রুবক): } V' = V/K, \\; E' = E/K, \\; U' = U/K$$",
+      "units": "বোর্ডের সবচেয়ে গুরুত্বপূর্ণ তুলনা!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "সাধারণ বিভব ও শক্তির অপচয়",
+      "expr": "$$V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}$$\n$$\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$$",
+      "units": "WBCHSE ও ISC গুরুত্বপূর্ণ সূত্র",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "গোলকাকার ধারক",
+      "expr": "$$C = 4\\pi\\varepsilon_0\\frac{ab}{b - a}$$",
+      "units": "$a$ = অন্তর্ব্যাসার্ধ, $b$ = বহির্ব্যাসার্ধ",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "ব্যাটারি যুক্ত বনাম বিচ্ছিন্ন অবস্থায় পরাবৈদ্যুতিক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "পরাবৈদ্যুতিক ঢোকালে শক্তি $U$ সর্বদা বাড়ে (বা সর্বদা কমে) লেখা।",
+      "fix": "**ব্যাটারি যুক্ত ($V$ ধ্রুবক):** $U' = KU$ ($K$ গুণ **বাড়ে**)। **ব্যাটারি বিচ্ছিন্ন ($Q$ ধ্রুবক):** $U' = U/K$ ($K$ গুণ **কমে**)।"
+    },
+    {
+      "id": "trp-2",
+      "title": "শূন্য তড়িৎক্ষেত্র বনাম শূন্য বিভব বিভ্রান্তি",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$E = 0$ হলেই $V = 0$ হবে বা $V = 0$ হলেই $E = 0$ হবে ভাবা।",
+      "fix": "**উভয়ই ভুল!** ফাঁপা গোলকের ভেতরে **$E = 0$ কিন্তু $V = kQ/R \\ne 0$**। দ্বিমেরুর নিরক্ষীয় রেখায় **$V = 0$ কিন্তু $E \\ne 0$**!"
+    },
+    {
+      "id": "trp-3",
+      "title": "শ্রেণি ও সমান্তরাল সূত্র গুলিয়ে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "রোধের মতো শ্রেণি সমবায়ে ধারকত্ব সরাসরি যোগ করা ($C_1 + C_2$)।",
+      "fix": "ধারকত্ব রোধের **ঠিক উল্টো**: **সমান্তরালে সরাসরি যোগ** ($C_1 + C_2$), **শ্রেণিতে অনোন্যকের যোগফল** ($1/C_1 + 1/C_2$)!"
+    },
+    {
+      "id": "trp-4",
+      "title": "বিভব ও স্থিতিশক্তিতে আধানের চিহ্ন না দেওয়া",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$V$ বা $U$ নির্ণয়ে ঋণাত্মক আধানের মাইনাস চিহ্ন বাদ দেওয়া।",
+      "fix": "$V$ ও $U$ **স্কেলার রাশি**—তাই সর্বদা প্রতিটি আধানের সঠিক $+$ বা $-$ চিহ্ন বসাতে হবে!"
+    },
+    {
+      "id": "trp-5",
+      "title": "সমবিভব তলে আধান সরাতে কৃতকার্য",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "আহিত গোলকের পৃষ্ঠে বক্রপথে আধান সরাতে $W = Fd$ হিসাব করা।",
+      "fix": "পরিবাহীর পৃষ্ঠে সর্বত্র বিভব সমান ($\\Delta V = 0$), তাই যে-কোনো পথেই কৃতকার্য **$W = q\\Delta V = 0$**!"
+    },
+    {
+      "id": "trp-6",
+      "title": "দ্বিমেরু ঘূর্ণনের কার্য ($pE$ বনাম $2pE$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "স্থায়ী ($0^\\circ$) থেকে অস্থায়ী ($180^\\circ$) সাম্যে ঘোরাতে কার্য $pE$ লেখা।",
+      "fix": "$W = pE(\\cos 0^\\circ - \\cos 180^\\circ) = pE(1 - (-1)) = \\mathbf{2pE}$!"
+    },
+    {
+      "id": "trp-7",
+      "title": "ক্ষুদ্র জলবিন্দু মিলে বড় বিন্দু গঠনের বিভব",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$n$ টি বিন্দু মিললে বিভব $nV$ হবে ভাবা।",
+      "fix": "আয়তন থেকে $R = n^{1/3}r$, তাই ধারকত্ব হয় $n^{1/3}C$ এবং বিভব হয় **$n^{2/3}V$** (২৭টি বিন্দুর জন্য $9V$, $27V$ নয়)!"
+    },
+    {
+      "id": "trp-8",
+      "title": "আধান বণ্টনে শক্তির সংরক্ষণ",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "দুটি ধারক যুক্ত করলে মোট স্থিরতড়িৎ শক্তি সংরক্ষিত থাকে বলা।",
+      "fix": "মোট **আধান** সংরক্ষিত থাকে, কিন্তু **স্থিরতড়িৎ শক্তির সর্বদা অপচয় ঘটে** ($\\Delta U > 0$) তাপ ও স্ফুলিঙ্গ রূপে!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
