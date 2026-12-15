@@ -1050,145 +1050,169 @@
   "questions": [
     {
       "id": "bq-1",
+      "topic": "Wavelength & Focal Length",
       "marks": "1M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
+      "diagram": "",
       "q": "How does the focal length of a convex lens change if monochromatic red light is replaced by violet light?",
-      "ans": "Focal length **decreases** ($f_v < f_r$). By Cauchy relation, $\\mu_v > \\mu_r$, and from Lens Maker formula $\\frac{1}{f} \\propto (\\mu - 1)$, higher $\\mu$ produces smaller $f$.",
-      "tip": "Always mention $\\mu_v > \\mu_r$ and $\\frac{1}{f} \\propto (\\mu - 1)$ for full 1M credit."
+      "ans": "[0.5M] **Refractive Index Relation:** By Cauchy dispersion relation ($\\mu = A + B/\\lambda^2$), since $\\lambda_v < \\lambda_r$, glass has a higher refractive index for violet light ($\\mu_v > \\mu_r$).\n[0.5M] **Effect on Focal Length:** From Lens Maker formula $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$, we have $f \\propto \\frac{1}{\\mu - 1}$. Therefore, the focal length **decreases** ($f_v < f_r$).",
+      "tip": "Writing just \"decreases\" earns only 0.5M; citing $\\mu_v > \\mu_r$ and $f \\propto 1/(\\mu-1)$ secures the full 1M."
     },
     {
       "id": "bq-2",
+      "topic": "Fish-Eye Critical Circle",
       "marks": "1M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
+      "diagram": "",
       "q": "Why does the sky-side view for a fish inside calm water appear confined within a bright circular patch?",
-      "ans": "Light rays entering water from air ($i$ from $0^\\circ$ to $90^\\circ$) refract within a cone of semi-vertical angle equal to the **critical angle** $i_c \\approx 48.75^\\circ$. Outside this cone, upward rays suffer TIR.",
-      "tip": "Bonus formula if numerical: $r = \\frac{h}{\\sqrt{\\mu^2 - 1}}$."
+      "ans": "[0.5M] **Refraction Cone:** Light rays from the entire outside horizon ($i$ from $0^\\circ$ to $90^\\circ$) refract into water within a cone of semi-vertical angle equal to the **critical angle** ($i_c = \\sin^{-1}(1/\\mu_w) \\approx 48.75^\\circ$).\n[0.5M] **Surrounding Dark/Mirror Region:** Beyond this circular window of radius $r = h \\tan i_c = \\frac{h}{\\sqrt{\\mu^2 - 1}}$, upward rays from underwater suffer **Total Internal Reflection**, so the outer surface acts like a mirror.",
+      "tip": "Mentioning the critical angle cone ($i_c \\approx 48.75^\\circ$) is the key examiner checkpoint."
     },
     {
       "id": "bq-3",
+      "topic": "Telescope Lens Selection",
       "marks": "1M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "An astronomical telescope uses lenses of powers $+0.5\\text{ D}$ and $+20\\text{ D}$. Which lens should be chosen as the objective and what is the magnifying power in normal adjustment?",
-      "ans": "Objective must have **large focal length** ($+0.5\\text{ D} \\implies f_o = 200\\text{ cm}$) and eyepiece small focal length ($+20\\text{ D} \\implies f_e = 5\\text{ cm}$). Magnifying power $|M| = \\frac{f_o}{f_e} = \\frac{200}{5} = 40$.",
-      "tip": "Common trap: never pick the higher-power lens as the telescope objective!"
+      "diagram": "",
+      "q": "An astronomical telescope uses two convex lenses of powers $+0.5\\text{ D}$ and $+20\\text{ D}$. Which lens should be chosen as the objective and what is the magnifying power in normal adjustment?",
+      "ans": "[0.5M] **Choice of Objective:** Focal lengths are $f_1 = \\frac{100}{0.5} = 200\\text{ cm}$ and $f_2 = \\frac{100}{20} = 5\\text{ cm}$. For high magnifying power ($|M| = f_o/f_e$), the **$+0.5\\text{ D}$ lens ($f_o = 200\\text{ cm}$)** must be chosen as the **objective** and $+20\\text{ D}$ ($f_e = 5\\text{ cm}$) as the eyepiece.\n[0.5M] **Magnifying Power:** $$|M| = \\frac{f_o}{f_e} = \\frac{200}{5} = 40$$",
+      "tip": "Never pick the higher-power lens as the telescope objective—higher power means shorter focal length!"
     },
     {
       "id": "bq-4",
+      "topic": "Convex Lens Immersed in Water",
       "marks": "2M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "A convex lens of glass ($\\mu = 1.5$) has focal length $20\\text{ cm}$ in air. Calculate its focal length when completely immersed in water ($\\mu_w = 1.33$).",
-      "ans": "**Step 1 (1M):** $\\frac{f_w}{f_a} = \\frac{\\mu_g - 1}{(\\mu_g / \\mu_w) - 1} = \\frac{1.5 - 1}{(1.5 / 1.33) - 1} = \\frac{0.5}{0.128} \\approx 3.91$.\n**Step 2 (1M):** $f_w = 3.91 \\times 20 \\approx +78.2\\text{ cm}$ (still converging, focal length nearly quadruples).",
-      "tip": "Using $\\mu_w = 4/3$ gives the exact textbook answer $f_w = 4 f_a = 80\\text{ cm}$."
+      "diagram": "",
+      "q": "A convex lens of glass ($\\mu_g = 1.5$) has focal length $20\\text{ cm}$ in air. Calculate its focal length and nature when completely immersed in water ($\\mu_w = 1.33$).",
+      "ans": "[0.5M] **Lens Maker Formula in Air:** $$\\frac{1}{f_a} = (\\mu_g - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$$\n[0.5M] **Lens Maker Formula in Water:** $$\\frac{1}{f_w} = \\left(\\frac{\\mu_g}{\\mu_w} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$$\n[0.5M] **Ratio & Substitution:** $$\\frac{f_w}{f_a} = \\frac{\\mu_g - 1}{(\\mu_g/\\mu_w) - 1} = \\frac{1.5 - 1}{(1.5/1.33) - 1} = \\frac{0.5}{0.1278} \\approx 3.91$$\n[0.5M] **Final Value & Nature:** $f_w = 3.91 \\times 20 = +78.2\\text{ cm}$. Since $f_w > 0$, it remains a **converging lens** with nearly $4\\times$ larger focal length.",
+      "tip": "If a question gives $\\mu_w = 4/3$, the exact ratio simplifies cleanly to $f_w = 4f_a = +80\\text{ cm}$."
     },
     {
       "id": "bq-5",
+      "topic": "TIR Conditions & Optical Fibres",
       "marks": "2M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "State two essential conditions for Total Internal Reflection (TIR). Why are optical fibres preferred over copper cables for long-distance communication?",
-      "ans": "**Conditions (1M):** (i) Ray must travel from optically denser to rarer medium; (ii) Angle of incidence $i > i_c$.\n**Advantage (1M):** Negligible signal attenuation over kilometres, high bandwidth, and immunity to electromagnetic interference.",
-      "tip": "Both conditions carry 0.5M each in CBSE/ISC marking schemes."
+      "diagram": "",
+      "q": "State two essential conditions for Total Internal Reflection (TIR). State two reasons why optical fibres are preferred over copper cables for long-distance communication.",
+      "ans": "[0.5M] **Condition 1:** Light must travel from an optically **denser medium to a rarer medium** ($\\mu_{\\text{core}} > \\mu_{\\text{clad}}$).\n[0.5M] **Condition 2:** Angle of incidence in the denser medium must strictly exceed the critical angle ($i > i_c$, where $\\sin i_c = \\mu_2/\\mu_1$).\n[1M] **Two Advantages over Copper Cables (0.5M each):** (i) **Negligible signal attenuation** over kilometres due to ~100% TIR; (ii) **High bandwidth** and complete immunity to external electromagnetic interference.",
+      "tip": "Always write both TIR conditions in bullet points so the examiner spots both 0.5M checkpoints instantly."
     },
     {
       "id": "bq-6",
+      "topic": "Dispersive Power of a Prism",
       "marks": "2M",
       "boards": [
         "ISC",
         "WBCHSE"
       ],
-      "q": "Define dispersive power of a prism material. Does it depend on the refracting angle of the prism?",
-      "ans": "**Definition (1M):** Ratio of angular dispersion ($\\delta_v - \\delta_r$) to mean yellow deviation ($\\delta_y$): $$\\omega = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$$\n**Dependence (1M):** **No**, for thin prisms $\\omega$ depends strictly on the nature of the material and is independent of prism angle $A$.",
-      "tip": "High-frequency 2M ISC & WBCHSE Semester IV question."
+      "diagram": "",
+      "q": "Define dispersive power of a prism material. Does it depend on the refracting angle of the prism? Justify.",
+      "ans": "[1M] **Definition & Formula:** Dispersive power $\\omega$ is the ratio of angular dispersion ($\\delta_v - \\delta_r$) between violet and red rays to the mean yellow deviation ($\\delta_y$): $$\\omega = \\frac{\\delta_v - \\delta_r}{\\delta_y} = \\frac{(\\mu_v - \\mu_r)A}{(\\mu_y - 1)A} = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$$\n[1M] **Dependence on Prism Angle:** **No.** Because the refracting angle $A$ cancels out in the ratio, $\\omega$ is independent of $A$ (for thin prisms) and depends strictly on the **nature of the prism material**.",
+      "tip": "Showing the cancellation of $A$ in the formula guarantees full 2M in ISC & WBCHSE."
     },
     {
       "id": "bq-7",
+      "topic": "TIR Path Tracing in 45-90-45 Prism",
       "marks": "3M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "Trace the path of a monochromatic ray entering normally on face $AB$ of a right-angled isosceles prism ($\\angle B = 90^\\circ, \\angle A = \\angle C = 45^\\circ$) if the glass refractive index is (i) $1.35$, (ii) $1.50$.",
-      "ans": "**Step 1 (1M):** Ray strikes face $AB$ normally ($i = 0^\\circ$) and enters undeviated, hitting hypotenuse $AC$ at $i = 45^\\circ$.\n**Step 2 (1M):** Critical angle condition for TIR at $45^\\circ$: $\\mu_{\\min} = \\frac{1}{\\sin 45^\\circ} = \\sqrt{2} \\approx 1.414$.\n**Step 3 (1M):** For $\\mu = 1.35 < 1.414$, ray **refracts out** into air bending away from normal. For $\\mu = 1.50 > 1.414$, ray undergoes **TIR at $45^\\circ$** and exits normally through base $BC$ ($90^\\circ$ total deviation).",
-      "tip": "Classic 3M CBSE/ISC numerical—always compare given $\\mu$ with $\\sqrt{2} = 1.414$."
+      "diagram": "REF:dia-7",
+      "q": "Trace the path of a monochromatic ray entering normally on face $AB$ of a right-angled isosceles glass prism ($\\angle B = 90^\\circ, \\angle A = \\angle C = 45^\\circ$) if its refractive index is (i) $1.35$, (ii) $1.50$.",
+      "ans": "[0.5M] **Entry at Face $AB$:** The ray strikes face $AB$ normally ($i = 0^\\circ$), enters undeviated, and hits hypotenuse $AC$ at an angle of incidence $i = 45^\\circ$ (from geometry of $\\triangle$).\n[1M] **Critical Index Threshold:** For TIR at hypotenuse $AC$, we need $i > i_c \\implies \\sin 45^\\circ > \\frac{1}{\\mu} \\implies \\mu > \\sqrt{2} \\approx 1.414$.\n[0.5M] **Case (i) $\\mu = 1.35$:** Since $1.35 < 1.414$ ($i < i_c$), TIR does **not** occur. The ray **refracts out into air** bending away from the normal ($\\sin r = 1.35 \\sin 45^\\circ \\approx 0.955 \\implies r \\approx 72.7^\\circ$).\n[1M] **Case (ii) $\\mu = 1.50$:** Since $1.50 > 1.414$ ($i > i_c$), the ray undergoes **Total Internal Reflection** at $45^\\circ$, travels perpendicular to base $BC$, and exits undeviated ($90^\\circ$ total deviation).",
+      "tip": "Always compute the threshold $\\mu_{\\min} = \\sqrt{2} = 1.414$ first—it makes both cases effortless."
     },
     {
       "id": "bq-8",
+      "topic": "Convex Spherical Surface Numerical",
       "marks": "3M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
+      "diagram": "REF:dia-3",
       "q": "A point object is placed $15\\text{ cm}$ in front of a convex spherical glass surface ($\\mu = 1.5$) of radius of curvature $R = +30\\text{ cm}$. Find the position and nature of the image formed.",
-      "ans": "**Step 1 (1M):** Given $\\mu_1 = 1$, $\\mu_2 = 1.5$, $u = -15\\text{ cm}$, $R = +30\\text{ cm}$.\n**Step 2 (1M):** Using $\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$: $$\\frac{1.5}{v} - \\frac{1}{-15} = \\frac{1.5 - 1}{+30} \\implies \\frac{1.5}{v} = \\frac{1}{60} - \\frac{1}{15} = -\\frac{3}{60} = -\\frac{1}{20}$$\n**Step 3 (1M):** $v = -30\\text{ cm}$. The negative sign shows a **virtual image** formed $30\\text{ cm}$ on the same side as the object.",
-      "tip": "Never forget to state the nature (real vs. virtual) for the last 0.5M."
+      "ans": "[0.5M] **Given Data (New Cartesian Sign Convention):** $\\mu_1 = 1$ (air), $\\mu_2 = 1.5$ (glass), $u = -15\\text{ cm}$, $R = +30\\text{ cm}$.\n[0.5M] **Refraction Formula (Rarer to Denser):** $$\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$$\n[1M] **Substitution & Calculation:** $$\\frac{1.5}{v} - \\frac{1}{-15} = \\frac{1.5 - 1}{+30} \\implies \\frac{1.5}{v} + \\frac{1}{15} = \\frac{1}{60}$$ $$\\frac{1.5}{v} = \\frac{1 - 4}{60} = -\\frac{3}{60} = -\\frac{1}{20} \\implies v = -30\\text{ cm}$$\n[1M] **Position & Nature:** The image is formed **$30\\text{ cm}$ in front of the spherical surface** (same side as object). The negative sign confirms it is a **virtual image**.",
+      "tip": "Never stop at $v = -30\\text{ cm}$—stating \"virtual image on object side\" is required for the last 0.5M."
     },
     {
       "id": "bq-9",
+      "topic": "Achromatic Prism Combination",
       "marks": "3M",
       "boards": [
         "ISC",
         "WBCHSE"
       ],
-      "q": "Calculate the angle of a flint glass prism ($\\mu_v = 1.66, \\mu_r = 1.64$) that must be combined with a $6^\\circ$ crown glass prism ($\\mu_v = 1.52, \\mu_r = 1.50$) to obtain **deviation without dispersion**.",
-      "ans": "**Step 1 (1M):** Condition for zero net dispersion: $(\\mu_v - \\mu_r)A + (\\mu_v' - \\mu_r')A' = 0$.\n**Step 2 (1M):** $(1.52 - 1.50)(6^\\circ) + (1.66 - 1.64)A' = 0 \\implies (0.02)(6^\\circ) + (0.02)A' = 0$.\n**Step 3 (1M):** $A' = -6^\\circ$ (negative sign indicates the flint prism is placed inverted relative to the crown prism).",
-      "tip": "Always explain what the negative sign means physically (inverted placement)."
+      "diagram": "",
+      "q": "Calculate the refracting angle of a flint glass prism ($\\mu_v = 1.66, \\mu_r = 1.64$) to be combined with a $6^\\circ$ crown glass prism ($\\mu_v = 1.52, \\mu_r = 1.50$) to obtain **deviation without dispersion**.",
+      "ans": "[0.5M] **Given:** Crown prism $A = 6^\\circ, \\mu_v = 1.52, \\mu_r = 1.50$; Flint prism $\\mu_v' = 1.66, \\mu_r' = 1.64$.\n[1M] **Condition for Zero Net Dispersion (Achromatism):** $$\\theta_{\\text{net}} = (\\mu_v - \\mu_r)A + (\\mu_v' - \\mu_r')A' = 0$$\n[1M] **Substitution & Solving:** $$(1.52 - 1.50)(6^\\circ) + (1.66 - 1.64)A' = 0 \\implies 0.02(6^\\circ) + 0.02 A' = 0 \\implies A' = -6^\\circ$$\n[0.5M] **Physical Meaning:** Required flint prism angle is **$6^\\circ$**; the **negative sign** shows its refracting edge must be placed **inverted (opposite)** to the crown prism.",
+      "tip": "Examiners award 0.5M specifically for explaining the physical meaning of the negative sign."
     },
     {
       "id": "bq-10",
+      "topic": "Lens Maker's Formula + Numerical",
       "marks": "5M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "(a) Derive **Lens Maker's Formula** for a thin double convex lens. (3M)\n(b) A double convex lens of glass ($\\mu = 1.55$) has both faces of the same radius of curvature. Find $R$ if the required focal length is $20\\text{ cm}$. (2M)",
-      "ans": "**Part (a) (3M):** Draw the labelled two-surface refraction diagram, write $\\frac{\\mu_2}{v_1} - \\frac{\\mu_1}{u} = \\frac{\\mu_2-\\mu_1}{R_1}$ and $\\frac{\\mu_1}{v} - \\frac{\\mu_2}{v_1} = \\frac{\\mu_1-\\mu_2}{R_2}$, add both, and set $u = \\infty \\implies v = f$ to obtain $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$.\n**Part (b) (2M):** For equiconvex lens, $R_1 = +R$, $R_2 = -R$, $f = +20\\text{ cm}$: $$\\frac{1}{20} = (1.55 - 1)\\left(\\frac{1}{R} + \\frac{1}{R}\\right) = 0.55 \\times \\frac{2}{R} \\implies R = 20 \\times 1.1 = 22\\text{ cm}$$",
-      "tip": "Top-3 most repeated 5M question across CBSE, ISC, and WBCHSE."
+      "diagram": "REF:der-4",
+      "q": "(a) Derive **Lens Maker Formula** for a thin double convex lens. (3M)\n(b) A double convex lens of glass ($\\mu = 1.55$) has both faces of equal radius of curvature. Find $R$ if the required focal length is $20\\text{ cm}$. (2M)",
+      "ans": "[1M] **Part (a) Setup & Surface 1:** Consider a thin convex lens ($\\mu_2$) in medium ($\\mu_1$) with radii $R_1, R_2$ and paraxial rays. Refraction at Surface 1 forms intermediate image $I_1$ at $v_1$: $$\\frac{\\mu_2}{v_1} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R_1} \\quad \\text{--- (1)}$$\n[1M] **Surface 2:** $I_1$ acts as virtual object for Surface 2 forming final image $I$ at $v$: $$\\frac{\\mu_1}{v} - \\frac{\\mu_2}{v_1} = \\frac{\\mu_1 - \\mu_2}{R_2} \\quad \\text{--- (2)}$$\n[1M] **Combine & Focus Condition:** Adding (1) & (2), dividing by $\\mu_1$ ($\\mu = \\mu_2/\\mu_1$), and setting $u = \\infty \\implies v = f$: $$\\boxed{\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)}$$\n[1M] **Part (b) Sign Convention:** For an equiconvex lens, $R_1 = +R$, $R_2 = -R$, $f = +20\\text{ cm}$, $\\mu = 1.55$.\n[1M] **Calculation:** $$\\frac{1}{20} = (1.55 - 1)\\left(\\frac{1}{R} - \\frac{1}{-R}\\right) = 0.55 \\times \\frac{2}{R} = \\frac{1.1}{R} \\implies R = 20 \\times 1.1 = 22\\text{ cm}$$",
+      "tip": "Always box the final derived formula and show $R_2 = -R$ explicitly before substituting."
     },
     {
       "id": "bq-11",
+      "topic": "Astronomical Telescope + Cassegrain",
       "marks": "5M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "(a) Draw a labelled ray diagram of an **Astronomical Refracting Telescope** in normal adjustment and derive its magnifying power. (3M)\n(b) State **two reasons** why a Cassegrain reflecting telescope is preferred over a refracting telescope. (2M)",
-      "ans": "**Part (a) (3M):** Draw large-aperture objective and small eyepiece with common focus $F_o = F_e$ and final parallel rays to $\\infty$. Using $M = \\frac{\\beta}{\\alpha} \\approx \\frac{\\tan\\beta}{\\tan\\alpha} = \\frac{A'B'/(-f_e)}{A'B'/f_o} = -\\frac{f_o}{f_e}$ and tube length $L = f_o + f_e$.\n**Part (b) (2M):** (1) **Zero chromatic aberration** because reflection is independent of wavelength; (2) **Zero spherical aberration** with a parabolic mirror and easier mechanical support for large apertures.",
-      "tip": "Check CBSE 2026-27 SQP Q32 pattern: diagram + derivation + 2M reasoning."
+      "diagram": "REF:dia-5",
+      "q": "(a) Draw a labelled ray diagram of an **Astronomical Refracting Telescope** in normal adjustment and derive its magnifying power. (3M)\n(b) State **two reasons** why a reflecting telescope is preferred over a refracting telescope. (2M)",
+      "ans": "[1M] **Part (a) Ray Diagram:** Draw large-aperture objective ($f_o$) and small eyepiece ($f_e$) separated by $L = f_o + f_e$ so $F_o$ and $F_e$ coincide; parallel rays from infinity form inverted $A'B'$ at $F_o$ and emerge strictly parallel.\n[1M] **Angular Magnification Setup:** $$M = \\frac{\\beta}{\\alpha} \\approx \\frac{\\tan\\beta}{\\tan\\alpha}$$ From right triangles $\\triangle A'B'O_1$ and $\\triangle A'B'O_2$: $\\tan\\alpha = \\frac{A'B'}{f_o}$ and $\\tan\\beta = \\frac{A'B'}{-f_e}$.\n[1M] **Final Formula & Tube Length:** $$\\boxed{M_\\infty = -\\frac{f_o}{f_e}}, \\qquad \\boxed{L = f_o + f_e}$$ (Negative sign indicates an inverted final image.)\n[2M] **Part (b) Two Advantages of Reflecting Telescope (1M each):** (1) **Zero chromatic aberration**, because reflection is independent of wavelength; (2) **Zero spherical aberration** when using a parabolic primary mirror, plus lower weight and easy mechanical support from behind for large apertures.",
+      "tip": "Direct match to the CBSE 2026-27 SQP 5M Q32 pattern—draw ray arrowheads cleanly on all emergent rays."
     },
     {
       "id": "bq-12",
+      "topic": "Compound Microscope + Focal Length",
       "marks": "5M",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "q": "(a) Draw a labelled ray diagram of a **Compound Microscope** forming the final image at near point $D$ and obtain its magnifying power. (3M)\n(b) Why must both objective and eyepiece of a compound microscope have **short focal lengths**? (2M)",
-      "ans": "**Part (a) (3M):** Draw small objective forming real inverted $A'B'$ inside $F_e$ of eyepiece; dashed extensions form virtual inverted $A''B''$ at $D = 25\\text{ cm}$. Derive $M = m_o \\times m_e = \\frac{v_o}{u_o}\\left(1 + \\frac{D}{f_e}\\right) \\approx \\frac{L}{f_o}\\left(1 + \\frac{D}{f_e}\\right)$.\n**Part (b) (2M):** Since $M \\propto \\frac{1}{f_o f_e}$, keeping both $f_o$ and $f_e$ very small maximizes angular magnification while keeping tube length $L$ compact.",
-      "tip": "Direct companion OR-choice to the Telescope question in 5M board exams."
+      "diagram": "REF:dia-4",
+      "q": "(a) Draw a labelled ray diagram of a **Compound Microscope** forming the final image at near point $D$ and derive its magnifying power. (3M)\n(b) Why must both objective and eyepiece of a compound microscope have **short focal lengths**? (2M)",
+      "ans": "[1M] **Part (a) Ray Diagram:** Small objective ($f_o$) forms real, inverted, magnified image $A'B'$ just inside focus $F_e$ of eyepiece ($f_e$). Eyepiece forms virtual, inverted, magnified final image $A''B''$ at $D = 25\\text{ cm}$.\n[1M] **Angular Magnification Breakdown:** $$M = \\frac{\\beta}{\\alpha} \\approx \\frac{\\tan\\beta}{\\tan\\alpha} = \\frac{A'B'/u_e}{AB/D} = \\left(\\frac{A'B'}{AB}\\right)\\left(\\frac{D}{u_e}\\right) = m_o \\times m_e$$\n[1M] **Substitute $m_o$ and $m_e$:** Objective magnification $m_o = \\frac{v_o}{-u_o} \\approx \\frac{L}{f_o}$. Applying lens formula to eyepiece with $v_e = -D$ gives $m_e = 1 + \\frac{D}{f_e}$. Hence: $$\\boxed{M_D = \\frac{v_o}{u_o}\\left(1 + \\frac{D}{f_e}\\right) \\approx \\frac{L}{f_o}\\left(1 + \\frac{D}{f_e}\\right)}$$\n[2M] **Part (b) Why Short $f_o$ and $f_e$:** Since $M \\propto \\frac{1}{f_o f_e}$, keeping **both $f_o$ and $f_e$ very small** maximizes magnifying power while keeping the microscope tube length $L$ compact and practical.",
+      "tip": "Always label $A'B'$ strictly BETWEEN the optical centre and $F_e$ of the eyepiece—placing it outside $F_e$ is a common 1M deduction."
     }
   ]
 }
