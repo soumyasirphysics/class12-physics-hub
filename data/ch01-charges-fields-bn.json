@@ -1,0 +1,1556 @@
+{
+  "id": "ch01-charges-fields",
+  "number": 1,
+  "title": "বৈদ্যুতিক চার্জ এবং ক্ষেত্র",
+  "unit": "ইউনিট ১: স্থিরবিদ্যুৎ",
+  "weightage": {
+    "CBSE": 8,
+    "ISC": 8,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "বৈদ্যুতিক চার্জের মৌলিক বৈশিষ্ট্য",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. <b>সংযোজনশীলতা:</b> মোট চার্জ হলো বীজগাণিতিক যোগফল: $Q = q_1 + q_2 + \\dots + q_n$ ।\n ২. <b>সংরক্ষণ:</b> একটি বিচ্ছিন্ন সিস্টেমের মোট বৈদ্যুতিক চার্জ সর্বদা স্থির থাকে।\n ৩. <b>কোয়ান্টায়ন:</b> প্রতিটি মুক্ত চার্জ $e = 1.6 \\times 10^{-19}\\text{ C}$ এর একটি পূর্ণসংখ্যার গুণিতক : $$q = \\pm ne \\quad (n = 1, 2, 3, \\dots)$$",
+      "note": "আপেক্ষিক ভরের বিপরীতে, আধান <b>অপরিবর্তনশীল</b> (গতিবেগের উপর নির্ভরশীল নয়)।"
+    },
+    {
+      "id": "law-2",
+      "title": "কুলম্বের আইন এবং পরাবেদ্যুতিক ধ্রুবক (কে)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "শূন্যস্থানে $r$ দূরত্বে অবস্থিত দুটি স্থির বিন্দু আধান $q_1, q_2$ এর মধ্যে তাদের সংযোগকারী রেখা বরাবর স্থিরবৈদ্যুতিক বল কাজ করে: $$F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$$ কোনো মাধ্যমে $K = \\varepsilon_r = \\frac{\\varepsilon}{\\varepsilon_0}$ , বল কমে $F_m = \\frac{F_{\\text{vac}}}{K}$ পরাবেদ্যুতিক ধ্রুবক",
+      "note": "$\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$ ; $\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$ ."
+    },
+    {
+      "id": "law-3",
+      "title": "বলের উপরিপাতন নীতি",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "কোনো আধান ব্যবস্থার কারণে যেকোনো আধানের উপর মোট স্থিরবৈদ্যুতিক বল হলো প্রতিটি আধান দ্বারা স্বাধীনভাবে প্রযুক্ত স্বতন্ত্র বলগুলোর <b>ভেক্টর যোগফল</b> : $$\\vec{F}_1 = \\vec{F}_{12} + \\vec{F}_{13} + \\dots + \\vec{F}_{1n}$$ যেকোনো দুটি আধানের মধ্যকার বল অন্য আধান দ্বারা প্রভাবিত হয় <b>না</b> ।",
+      "note": "ত্রিভুজ/বর্গাকার বোর্ডের গাণিতিক সমস্যার জন্য বলগুলোকে $x$ এবং $y$ উপাংশে বিভক্ত করুন।"
+    },
+    {
+      "id": "law-4",
+      "title": "তড়িৎক্ষেত্র এবং ফিল্ড লাইনের বৈশিষ্ট্য",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "<b>তড়িৎক্ষেত্র :</b> অতি ক্ষুদ্র ধনাত্মক আধানের উপর প্রযুক্ত বল: $\\vec{E} = \\lim_{q_0 \\to 0} \\frac{\\vec{F}}{q_0}$ ( $\\text{NC}^{-1}$ অথবা $\\text{V m}^{-1}$ )।\n <b>বৈশিষ্ট্য:</b> (1) $+q$ বিন্দু থেকে শুরু হয়ে $-q$ বিন্দুতে শেষ হয় (কখনোই বদ্ধ লুপ তৈরি করে না); (2) স্পর্শক $\\vec{E}$ এর দিক নির্দেশ করে; (3) <b>দুটি ক্ষেত্ররেখা কখনোই ছেদ করে না</b> ; (4) সর্বদা পরিবাহীর পৃষ্ঠের উপর <b>লম্ব হয়</b> ; (5) ক্ষেত্ররেখার ভিড় ক্ষেত্রের প্রাবল্য নির্দেশ করে।",
+      "note": "স্থিরবৈদ্যুতিক ক্ষেত্র রেখাগুলো কখনোই বদ্ধ লুপ গঠন করে না, কারণ স্থিরবৈদ্যুতিক ক্ষেত্র <b>সংরক্ষণশীল</b> ।"
+    },
+    {
+      "id": "law-5",
+      "title": "তড়িৎ দ্বিমেরু এবং দ্বিমেরু ভ্রামক",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "দুটি সমান ও বিপরীত আধান ( $+q, -q$ ) $2a$ ক্ষুদ্র দূরত্বে অবস্থিত। এদের <b>দ্বিমেরু ভ্রামক</b> হলো <b>$-q$ থেকে $+q$</b> অভিমুখী একটি ভেক্টর : $$\\vec{p} = q(2\\vec{a})$$ এসআই একক: <b>কুলম্ব-মিটার ( $\\text{C m}$ )</b> ।",
+      "note": "আদর্শ (বিন্দু) ডাইপোল: $2a \\to 0, q \\to \\infty$ যেখানে সসীম $p = 2qa$ ।"
+    },
+    {
+      "id": "law-6",
+      "title": "সমরূপ বনাম অসমরূপ ক্ষেত্রে ডাইপোল সাম্যাবস্থা",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "একটি <b>অভিন্ন</b> ক্ষেত্রে $\\vec{E}$ : $\\vec{F}_{\\text{net}} = 0$ এবং $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$\n - <b>স্থিতিশীল সাম্যাবস্থা:</b> $\\theta = 0^\\circ$ ( $\\vec{p} \\parallel \\vec{E}$ , $U = -pE$ min).\n - <b>অস্থিতিশীল সাম্যাবস্থা:</b> $\\theta = 180^\\circ$ ( $\\vec{p}$ $\\vec{E}$ এর বিপরীত সমান্তরাল, $U = +pE$ সর্বোচ্চ)।\n একটি <b>অসম</b> ক্ষেত্রে, একটি ডাইপোল একটি লব্ধি বল এবং একটি টর্ক <b>উভয়ই</b> অনুভব করে।",
+      "note": "১এম/২এম ধারণামূলক প্রশ্নে সর্বদা অভিন্ন এবং ভিন্ন ক্ষেত্রের মধ্যে পার্থক্য করুন।"
+    },
+    {
+      "id": "law-7",
+      "title": "তড়িৎ ফ্লাক্স",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "<b>তড়িৎ ফ্লাক্স</b> ( $\\Phi_E$ ) সাধারণভাবে একটি পৃষ্ঠকে অতিক্রমকারী মোট তড়িৎক্ষেত্র রেখাগুলি পরিমাপ করে: $$\\Phi_E = \\int \\vec{E} \\cdot d\\vec{S} = EA\\cos\\theta \\quad (\\text{uniform } \\vec{E})$$ যেখানে $\\theta$ এবং $\\vec{E}$ অভিলম্ব $\\hat{n}$ । স্কেলার; SI ইউনিট: $\\text{N m}^2\\text{ C}^{-1}$ (বা $\\text{V m}$ )।",
+      "note": "যদি *সমতলটি* $ $\\vec{E}$ এর সাথে $30^\\circ$ কোণ তৈরি করে, তাহলে অভিলম্ব $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$ তৈরি করে।"
+    },
+    {
+      "id": "law-8",
+      "title": "স্থির তড়িৎ-এ গাউসের সূত্র",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "শূন্যস্থানে যেকোনো <b>বদ্ধ পৃষ্ঠের</b> (গাউসীয় পৃষ্ঠ) মধ্য দিয়ে মোট তড়িৎ ফ্লাক্স $\\frac{1}{\\varepsilon_0}$ × <b>মোট আবদ্ধ আধান</b> ( $q_{\\text{enc}}$ ) এর সমান: $$\\Phi_E = \\oint \\vec{E} \\cdot d\\vec{S} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$$",
+      "note": "ফ্লাক্স শুধুমাত্র $q_{\\text{enc}}$ এর উপর নির্ভর করে (যা আকৃতি/আকার থেকে স্বাধীন), অপরপক্ষে $\\vec{E}$ পৃষ্ঠের উপর সমস্ত আধানের উপর নির্ভর করে।"
+    },
+    {
+      "id": "law-9",
+      "title": "ক্রমাগত চার্জ বিতরণ (λ, σ, ρ)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. <b>রৈখিক আধান ঘনত্ব =</b> $\\lambda = \\frac{dq}{dl}$ ( $\\text{C m}^{-1}$ )।\n 2. <b>তলমাত্রিক আধান ঘনত্ব :</b> $\\sigma = \\frac{dq}{dS}$ ( $\\text{C m}^{-2}$ )।\n 3. <b>আয়তনমাত্রিক আধান ঘনত্ব :</b> $\\rho = \\frac{dq}{dV}$ ( $\\text{C m}^{-3}$ )।",
+      "note": "গাউসের সূত্রের সকল প্রয়োগে সরাসরি ব্যবহৃত হয়।"
+    },
+    {
+      "id": "law-10",
+      "title": "আবেশ দ্বারা চার্জিং",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "<b>স্থিরবৈদ্যুতিক আবেশ</b> একটি অন্তরক পরিবাহীকে স্পর্শ ছাড়াই চার্জিত করে: এর কাছে একটি চার্জিত দণ্ড আনুন, অপর প্রান্তটি ভূ-সংযুক্ত করুন যাতে মুক্ত ইলেকট্রন ভূ-এর দিকে/থেকে প্রবাহিত হয়, <b>প্রথমে</b> ভূ-সংযোগটি বিচ্ছিন্ন করুন, তারপর দণ্ডটি সরিয়ে নিন—এতে একটি <b>বিপরীত চার্জ</b> থেকে যায়।",
+      "note": "আইএসসি ও ডব্লিউবিসিএইচএসই সিলেবাস (যুক্তিসঙ্গত সিবিএসই থেকে সংক্ষিপ্ত)। রড সরানোর আগে সর্বদা আর্থিং বিচ্ছিন্ন করুন।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "ভেক্টর আকারে কুলম্বের সূত্র এবং নিউটনের তৃতীয় সূত্র",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "অবস্থান ও সরণ ভেক্টর",
+          "math": "চার্জ $q_1, q_2$ মূলবিন্দু $O$ থেকে $\\vec{r}_1, \\vec{r}_2$ অবস্থানে অবস্থিত। $q_1$ থেকে $q_2$ পর্যন্ত ভেক্টরটি হলো $\\vec{r}_{21} = \\vec{r}_2 - \\vec{r}_1$ যার একক ভেক্টর $\\hat{r}_{21} = \\frac{\\vec{r}_{21}}{ | \\vec{r}_{21} | }$ , এবং $\\vec{r}_{12} = -\\vec{r}_{21}$ ।"
+        },
+        {
+          "mark": "1M",
+          "label": "বল ভেক্টর $\\vec{F}_{21}$ এবং $\\vec{F}_{12}$",
+          "math": "$$\\boxed{\\vec{F}_{21} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{21}^2}\\hat{r}_{21} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{ | \\vec{r}_2 - \\vec{r}_1 | ^3}(\\vec{r}_2 - \\vec{r}_1)}$$ একইভাবে $\\vec{F}_{12} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}^2}\\hat{r}_{12}$ ."
+        },
+        {
+          "mark": "1M",
+          "label": "নিউটনের তৃতীয় সূত্র",
+          "math": "যেহেতু $\\hat{r}_{12} = -\\hat{r}_{21}$ এবং $r_{12} = r_{21}$ : $$\\boxed{\\vec{F}_{12} = -\\vec{F}_{21}}$$ স্থিরবৈদ্যুতিক বল একটি কেন্দ্রীয় বল যা নিউটনের তৃতীয় সূত্র মেনে চলে।"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "তড়িৎক্ষেত্র একটি তড়িৎ দ্বিমেরু অক্ষীয় রেখায়",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "অক্ষীয় বিন্দু $P$ তে স্বতন্ত্র ক্ষেত্রসমূহ",
+          "math": "দ্বিমেরু ( $ $A$ বিন্দুতে $-q$ , $ $B$ বিন্দুতে $+q$ , দৈর্ঘ্য $2a$ , $\\vec{p} = 2qa\\hat{p}$ )। কেন্দ্র $O$ থেকে $r$ দূরত্বে অক্ষীয় বিন্দু $P$ -তে: $$\\vec{E}_{+q} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{(r - a)^2}\\hat{p}, \\qquad \\vec{E}_{-q} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{(r + a)^2}\\hat{p}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "অক্ষ বরাবর ভেক্টর যোগ",
+          "math": "$$\\vec{E}_{\\text{axial}} = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{(r - a)^2} - \\frac{1}{(r + a)^2}\\right]\\hat{p} = \\frac{q}{4\\pi\\varepsilon_0}\\frac{4ar}{(r^2 - a^2)^2}\\hat{p}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$p = 2qa$ প্রতিস্থাপন করুন এবং সংক্ষিপ্ত-ডাইপোল সীমা ( $r \\gg a$ )",
+          "math": "$$\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2pr}{(r^2 - a^2)^2}\\hat{p} \\xrightarrow{r \\gg a} \\boxed{\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2\\vec{p}}{r^3}}$$ ( $\\vec{p}$ এর <b>সমান্তরালে</b> অভিমুখী।)"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "তড়িৎক্ষেত্র একটি নিরক্ষীয় রেখায় তড়িৎ দ্বিমেরু",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "নিরক্ষীয় বিন্দু $P$ তে সমান ক্ষেত্রের মাত্রা",
+          "math": "লম্ব দ্বিখণ্ডকের উপর $r$ দূরত্বে, $AP = BP = \\sqrt{r^2 + a^2}$ : $$E_{+q} = E_{-q} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2 + a^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "উপাদান রেজোলিউশন",
+          "math": "উল্লম্ব উপাংশগুলো ( $E\\sin\\theta$ ) বাতিল হয়ে যায়। অনুভূমিক উপাংশগুলো <b>$\\vec{p}$ এর বিপরীত সমান্তরালে</b> যোগ হয়: $$E_{\\text{eq}} = 2E_{+q}\\cos\\theta = \\frac{2q}{4\\pi\\varepsilon_0(r^2 + a^2)}\\cos\\theta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$\\cos\\theta = \\frac{a}{\\sqrt{r^2 + a^2}}$ প্রতিস্থাপন করুন এবং শর্ট-ডাইপোল সীমা",
+          "math": "$$\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{(r^2 + a^2)^{3/2}} \\xrightarrow{r \\gg a} \\boxed{\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3}}$$ সমান বৃহৎ $r$ -এর জন্য : $ | \\vec{E}_{\\text{axial}} | = 2 | \\vec{E}_{\\text{eq}} | $ ."
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "একটি তড়িৎক্ষেত্র তড়িৎ দ্বিমেরু টর্ক",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "দম্পতি গঠনকারী শক্তি",
+          "math": "সুষম εE-এর সাথে θ কোণে অবস্থিত দ্বিমেরু $AB$ ( $2a$ , আধান $\\pm q$ ) $\\theta$ $\\vec{E}$ $\\vec{F}_+ = +q\\vec{E}$ E}$ এবং $\\vec{F}_- = -q\\vec{E}$ বল অনুভব করে। লব্ধি বল $\\vec{F}_{\\text{net}} = 0$ , কিন্তু ভিন্ন ভিন্ন ক্রিয়ারেখার কারণে একটি যুগল গঠিত হয়।"
+        },
+        {
+          "mark": "1M",
+          "label": "টর্ক মাত্রা",
+          "math": "ডান থেকে $\\triangle ABC$ , লম্ব বাহু $BC = 2a\\sin\\theta$ : $$\\tau = qE(2a\\sin\\theta) = (2qa)E\\sin\\theta = pE\\sin\\theta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ভেক্টর রূপ ও ভারসাম্য",
+          "math": "$$\\boxed{\\vec{\\tau} = \\vec{p} \\times \\vec{E}}$$ টর্ক $\\tau_{\\max} = pE$ এ $\\theta = 90^\\circ$ ; $\\tau = 0$ এ $\\theta = 0^\\circ$ (স্থিতিশীল) এবং $180^\\circ$ (অস্থির)।"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "গাউসের সূত্র থেকে কুলম্বের সূত্রের অবরোহ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "গোলাকার গাউসিয়ান পৃষ্ঠ",
+          "math": "$r$ ব্যাসার্ধের একটি গোলকের কেন্দ্রে $+q$ বিন্দু আধান আবদ্ধ করা হলো। প্রতিসাম্য অনুসারে, $\\vec{E} \\parallel d\\vec{S}$ ( $\\theta = 0^\\circ$ ) এবং $E$ এর পৃষ্ঠতলের সর্বত্র সুষম।"
+        },
+        {
+          "mark": "1M",
+          "label": "$q_0$ এর উপর গাউসের সূত্র ও বল প্রয়োগ করুন",
+          "math": "$$\\oint \\vec{E} \\cdot d\\vec{S} = E(4\\pi r^2) = \\frac{q}{\\varepsilon_0} \\implies E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2} \\implies \\boxed{F = q_0 E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q q_0}{r^2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "অসীম দীর্ঘ সরল চার্জিত তারের তড়িৎক্ষেত্র (গাউসের সূত্র)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সমাক্ষীয় বেলনাকার গাউসিয়ান পৃষ্ঠ",
+          "math": "$+\\lambda$ রৈখিক ঘনত্ব বিশিষ্ট একটি অসীম তার। $l$ দৈর্ঘ্যের তারটিকে $r$ ব্যাসার্ধের একটি সমাক্ষীয় সিলিন্ডারের মধ্যে আবদ্ধ করুন ( $q_{\\text{enc}} = \\lambda l$ )। প্রতিসাম্য অনুসারে, $\\vec{E}$ ব্যাসার্ধ বরাবর বহির্মুখী।"
+        },
+        {
+          "mark": "1M",
+          "label": "৩টি পৃষ্ঠতল জুড়ে মোট ফ্লাক্স",
+          "math": "উপরের ও নিচের ক্যাপগুলোর ক্ষেত্রে $\\vec{E} \\perp d\\vec{S}$ ( $\\cos 90^\\circ = 0$ ); বক্রপৃষ্ঠের ক্ষেত্রে $\\vec{E} \\parallel d\\vec{S}$ ( $\\cos 0^\\circ = 1$ ): $$\\Phi_E = 0 + 0 + E(2\\pi rl)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "গাউসের সূত্র প্রয়োগ করুন",
+          "math": "$$E(2\\pi rl) = \\frac{\\lambda l}{\\varepsilon_0} \\implies \\boxed{\\vec{E} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}\\hat{n}} \\quad \\left(E \\propto \\frac{1}{r}\\right)$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "সুষমভাবে চার্জিত একটি অসীম সমতল শীটের তড়িৎক্ষেত্র (গাউসের সূত্র)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "নলাকার পিলবক্সের পৃষ্ঠতল",
+          "math": "$+\\sigma$ ঘনত্ববিশিষ্ট একটি অসীম পাতলা চাদর। $A$ ক্ষেত্রফল বিশিষ্ট একটি অনুভূমিক গাউসীয় সিলিন্ডার অঙ্কন করুন যা প্রতিসমভাবে ভেদ করে ( $q_{\\text{enc}} = \\sigma A$ )।"
+        },
+        {
+          "mark": "1M",
+          "label": "পিলবক্স জুড়ে মোট ফ্লাক্স",
+          "math": "বক্র দেয়ালটির ফ্লাক্স $0$ )। উভয় সমতল প্রান্ত ঢাকনার ক্ষেত্রে $\\vec{E} \\parallel d\\vec{S}$ $\\vec{E} \\perp d\\vec{S}$ $ : $$\\Phi_E = EA + EA + 0 = 2EA$$"
+        },
+        {
+          "mark": "1M",
+          "label": "গাউসের সূত্র প্রয়োগ করুন",
+          "math": "$$2EA = \\frac{\\sigma A}{\\varepsilon_0} \\implies \\boxed{\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}\\hat{n}}$$ (শীট থেকে দূরত্ব $r$ এর উপর নির্ভরশীল নয়!)"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "দুটি সমান্তরাল অসীম চার্জযুক্ত শীটের তড়িৎক্ষেত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-2sh1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-2sh2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><rect x='136' y='28' width='8' height='132' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='276' y='28' width='8' height='132' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><text x='128' y='20' font-size='12' font-weight='bold' fill='#dc2626'>+σ (A)</text><text x='268' y='20' font-size='12' font-weight='bold' fill='#1e3a8a'>-σ (B)</text><line x1='85' y1='78' x2='42' y2='78' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-2sh1)'/><line x1='52' y1='104' x2='95' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-2sh2)'/><line x1='176' y1='78' x2='244' y2='78' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-2sh1)'/><line x1='176' y1='104' x2='244' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-2sh2)'/><line x1='325' y1='78' x2='375' y2='78' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-2sh1)'/><line x1='375' y1='104' x2='325' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-2sh2)'/><text x='36' y='180' font-size='11' font-weight='bold' fill='#0f172a'>Region I: E = 0</text><text x='158' y='180' font-size='11' font-weight='bold' fill='#15803d'>Region II: E = σ/ε₀</text><text x='304' y='180' font-size='11' font-weight='bold' fill='#0f172a'>Region III: E = 0</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "স্বতন্ত্র ক্ষেত্র",
+          "math": "যেসব শিটের ঘনত্ব $\\sigma_1, \\sigma_2$ , তাদের প্রতিটি সুষম $E_1 = \\frac{\\sigma_1}{2\\varepsilon_0}$ এবং $E_2 = \\frac{\\sigma_2}{2\\varepsilon_0}$ উৎপন্ন করে।"
+        },
+        {
+          "mark": "1M",
+          "label": "অঞ্চল I, II, III-এর সাধারণ ক্ষেত্রসমূহ",
+          "math": "$E_{\\text{I}} = -\\frac{\\sigma_1 + \\sigma_2}{2\\varepsilon_0}$ , $E_{\\text{II}} = \\frac{\\sigma_1 - \\sigma_2}{2\\varepsilon_0}$ , $E_{\\text{III}} = +\\frac{\\sigma_1 + \\sigma_2}{2\\varepsilon_0}$ ."
+        },
+        {
+          "mark": "1M",
+          "label": "বিশেষ ক্ষেত্র ( $\\sigma_1 = +\\sigma, \\sigma_2 = -\\sigma$ )",
+          "math": "$$E_{\\text{I}} = 0, \\qquad \\boxed{E_{\\text{II}} = \\frac{\\sigma}{\\varepsilon_0}}, \\qquad E_{\\text{III}} = 0$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "সুষমভাবে চার্জিত একটি পাতলা গোলকীয় খোলকের তড়িৎক্ষেত্র (গাউসের সূত্র)",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বাইরে ( $r > R$ )",
+          "math": "$r > R$ ব্যাসার্ধের একটি সমকেন্দ্রিক গাউসীয় গোলক $Q = 4\\pi R^2\\sigma$ আবদ্ধ করে: $$E(4\\pi r^2) = \\frac{Q}{\\varepsilon_0} \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "পৃষ্ঠতলে ( $r = R$ )",
+          "math": "$$\\boxed{E_{\\text{surface}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2} = \\frac{\\sigma}{\\varepsilon_0}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ভিতরে ( $r < R$ )",
+          "math": "$r < R$ ব্যাসার্ধের একটি সমকেন্দ্রিক গাউসীয় গোলক শূন্য আধান ( $q_{\\text{enc}} = 0$ ) আবদ্ধ করে: $$E(4\\pi r^2) = 0 \\implies \\boxed{E_{\\text{in}} = 0}$$ ( তড়িৎ পর্দা .)"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "একটি অভিন্ন চার্জযুক্ত বৃত্তাকার বলয়ের অক্ষের উপর তড়িৎক্ষেত্র",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-rng' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-rng2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><ellipse cx='105' cy='102' rx='22' ry='64' fill='#eff6ff' stroke='#0f172a' stroke-width='2.4'/><line x1='40' y1='102' x2='395' y2='102' stroke='#334155' stroke-width='1.5'/><line x1='105' y1='102' x2='105' y2='38' stroke='#64748b' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='105' y1='38' x2='275' y2='102' stroke='#1e3a8a' stroke-width='1.8'/><line x1='105' y1='166' x2='275' y2='102' stroke='#1e3a8a' stroke-width='1.8'/><line x1='275' y1='102' x2='348' y2='129' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-rng)'/><line x1='275' y1='102' x2='348' y2='75' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-rng)'/><line x1='275' y1='102' x2='382' y2='102' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-rng2)'/><path d='M 240,102 A 35,35 0 0,1 242.5,89.8' fill='none' stroke='#dc2626' stroke-width='1.4'/><circle cx='105' cy='38' r='3.5' fill='#dc2626'/><circle cx='275' cy='102' r='3.2' fill='#0f172a'/><text x='98' y='28' font-size='11' font-weight='bold' fill='#dc2626'>dq</text><text x='110' y='74' font-size='12' font-weight='bold' fill='#0f172a'>R</text><text x='184' y='116' font-size='12' font-weight='bold' fill='#0f172a'>x</text><text x='232' y='96' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='352' y='73' font-size='11' font-weight='bold' fill='#1e3a8a'>dE</text><text x='338' y='118' font-size='11' font-weight='bold' fill='#dc2626'>Enet</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "উপাদান ক্ষেত্র",
+          "math": "$R$ ব্যাসার্ধের একটি বলয়, আধান $Q$ । $r = \\sqrt{R^2 + x^2}$ বিন্দুতে $dq$ উপাদানটির জন্য $dE = \\frac{1}{4\\pi\\varepsilon_0}\\frac{dq}{R^2 + x^2}$ ।"
+        },
+        {
+          "mark": "1M",
+          "label": "প্রতিসাম্য ও একীকরণ",
+          "math": "বিপরীত উপাদানগুলো $dE\\sin\\theta$ বাতিল হয়ে যায়; অক্ষীয় $dE\\cos\\theta$ এর সাথে $\\cos\\theta = \\frac{x}{\\sqrt{R^2 + x^2}}$ যোগ হয়: $$E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{x}{(R^2 + x^2)^{3/2}}\\int dq$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ফলাফল",
+          "math": "$$\\boxed{E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^2 + x^2)^{3/2}}}$$ ( $E = 0$ এ $x = 0$ ; $ $x = \\pm R/\\sqrt{2}$ এ $E_{\\max}$ $ ।)"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "একটি সুষমভাবে চার্জিত কঠিন অপরিবাহী গোলকের তড়িৎক্ষেত্র",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বাইরে ( $r > R$ ) এবং পৃষ্ঠতল ( $r = R$ )",
+          "math": "মোট চার্জ $Q = \\frac{4}{3}\\pi R^3\\rho$ । $r > R$ এর জন্য : $\\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$"
+        },
+        {
+          "mark": "1M",
+          "label": "ভিতরে আবদ্ধ চার্জ ( $r < R$ )",
+          "math": "$r < R$ ব্যাসার্ধের সমকেন্দ্রিক গাউসীয় গোলকের অভ্যন্তরে: $q_{\\text{enc}} = \\rho\\left(\\frac{4}{3}\\pi r^3\\right) = Q\\frac{r^3}{R^3}$"
+        },
+        {
+          "mark": "1M",
+          "label": "ভিতরে গাউসের সূত্র প্রয়োগ করুন",
+          "math": "$$E(4\\pi r^2) = \\frac{Q r^3}{\\varepsilon_0 R^3} \\implies \\boxed{E_{\\text{in}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} = \\frac{\\rho r}{3\\varepsilon_0}} \\quad (E \\propto r)$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "কুলম্বের সূত্র থেকে গাউসের সূত্রের প্রমাণ (গোলকীয় পৃষ্ঠ)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-cg1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-cg2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='195' fill='#ffffff'/><circle cx='185' cy='98' r='64' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8' stroke-dasharray='5,3'/><circle cx='185' cy='98' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><line x1='185' y1='98' x2='249' y2='98' stroke='#0f172a' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='249' y1='94' x2='322' y2='94' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-cg1)'/><line x1='249' y1='103' x2='296' y2='103' stroke='#15803d' stroke-width='2' marker-end='url(#arr-cg2)'/><rect x='244' y='88' width='10' height='20' fill='rgba(22,163,74,0.22)' stroke='#15803d' stroke-width='1.3'/><text x='176' y='118' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='214' y='92' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='326' y='98' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='300' y='114' font-size='11' font-weight='bold' fill='#15803d'>dS (θ = 0°)</text><text x='72' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Spherical Gaussian Surface (Area = 4πr²)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সেটআপ এবং কুলম্ব ক্ষেত্র",
+          "math": "$r$ ব্যাসার্ধের একটি কাল্পনিক গোলকের কেন্দ্র $O$ তে একটি বিন্দু আধান $+q$ স্থাপন করুন। গোলকটির যেকোনো ক্ষুদ্র পৃষ্ঠতল $d\\vec{S}$ এ, কুলম্বের সূত্রানুসারে তড়িৎক্ষেত্র ব্যাসার্ধ বরাবর হয়: $$\\vec{E} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\hat{r}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$d\\vec{S}$ উপাদানের মধ্য দিয়ে ফ্লাক্স",
+          "math": "যেহেতু বহির্মুখী অভিলম্ব $\\hat{n} = \\hat{r}$ (গোলকের সর্বত্র $\\theta = 0^\\circ$ ): $$d\\Phi_E = \\vec{E}\\cdot d\\vec{S} = E\\,dS\\cos 0^\\circ = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\,dS$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বদ্ধ গোলকের উপর ইন্টিগ্রেট করুন",
+          "math": "যেহেতু $r$ গোলকের উপর ধ্রুবক এবং $\\oint dS = 4\\pi r^2$ : $$\\Phi_E = \\oint d\\Phi_E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}(4\\pi r^2) \\implies \\boxed{\\Phi_E = \\frac{q}{\\varepsilon_0}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "একটি সুষম আধানে প্রবেশকারী আধানের পরাবৃত্তাকার তড়িৎক্ষেত্র",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-tr1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-tr2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='80' y1='32' x2='330' y2='32' stroke='#dc2626' stroke-width='3'/><line x1='80' y1='164' x2='330' y2='164' stroke='#1d4ed8' stroke-width='3'/><line x1='120' y1='38' x2='120' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='180' y1='38' x2='180' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='240' y1='38' x2='240' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='300' y1='38' x2='300' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='35' y1='102' x2='365' y2='102' stroke='#64748b' stroke-width='1.2' stroke-dasharray='4,3'/><path d='M 35,102 L 80,102 Q 205,102 330,148' fill='none' stroke='#dc2626' stroke-width='2.5' marker-end='url(#arr-tr2)'/><text x='172' y='24' font-size='11' font-weight='bold' fill='#dc2626'>+ + + + + (Upper Plate)</text><text x='172' y='182' font-size='11' font-weight='bold' fill='#1d4ed8'>- - - - - (Lower Plate)</text><text x='24' y='94' font-size='11' font-weight='bold' fill='#dc2626'>+q, v₀</text><text x='338' y='152' font-size='11' font-weight='bold' fill='#dc2626'>Parabola</text><text x='336' y='96' font-size='11' font-weight='bold' fill='#475569'>E (down)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "অনুভূমিক গতি (ধ্রুব বেগ)",
+          "math": "আধান $+q$ (ভর $m$ ) একটি সুষম উল্লম্ব ক্ষেত্র $\\vec{E}$ এর সাথে লম্বভাবে $v_0$ আনুভূমিক গতিতে প্রবেশ করে। কোনো আনুভূমিক বল কাজ করে না ( $a_x = 0$ ), তাই $t$ সময় পরে: $$x = v_0 t \\implies t = \\frac{x}{v_0}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "উল্লম্ব গতি (ধ্রুব ত্বরণ)",
+          "math": "উল্লম্ব স্থিরবৈদ্যুতিক বল $F_y = qE$ ত্বরণ $a_y = \\frac{qE}{m}$ সৃষ্টি করে। $u_y = 0$ হলে: $$y = \\frac{1}{2}a_y t^2 = \\frac{1}{2}\\left(\\frac{qE}{m}\\right)t^2$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$t$ অপসারণ করুন (প্যারাবোলার সমীকরণ)",
+          "math": "$t = x/v_0$ প্রতিস্থাপন করে পাই: $$\\boxed{y = \\left(\\frac{qE}{2mv_0^2}\\right)x^2}$$ যেহেতু $y \\propto x^2$ , ক্ষেত্রের অভ্যন্তরের গতিপথটি একটি <b>পরাবৃত্ত</b> ।"
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "ঝুলন্ত দুটি অভিন্ন চার্জযুক্ত পিথ বলের ভারসাম্য",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-pb2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='205' fill='#ffffff'/><line x1='140' y1='22' x2='260' y2='22' stroke='#0f172a' stroke-width='3'/><line x1='200' y1='22' x2='200' y2='165' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='200' y1='22' x2='135' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='200' y1='22' x2='265' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='135' y1='145' x2='265' y2='145' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='3,3'/><line x1='265' y1='145' x2='335' y2='145' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-pb1)'/><line x1='265' y1='145' x2='265' y2='196' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-pb2)'/><path d='M 200,66 A 44,44 0 0,0 220.6,61' fill='none' stroke='#dc2626' stroke-width='1.5'/><circle cx='135' cy='145' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='265' cy='145' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='206' y='62' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='152' y='84' font-size='11' font-weight='bold' fill='#0f172a'>L</text><text x='236' y='84' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='127' y='149' font-size='10' font-weight='bold' fill='#dc2626'>+q</text><text x='257' y='149' font-size='10' font-weight='bold' fill='#dc2626'>+q</text><text x='194' y='162' font-size='11' font-weight='bold' fill='#0f172a'>r = 2L sin θ</text><text x='338' y='149' font-size='12' font-weight='bold' fill='#dc2626'>Fe</text><text x='272' y='194' font-size='12' font-weight='bold' fill='#15803d'>mg</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "একটি বলে বলের উপর বলের ভারসাম্য",
+          "math": "দুটি অভিন্ন বল (ভর $m$ , আধান $q$ ) $L$ দৈর্ঘ্যের সুতা থেকে ঝুলছে, $r = 2L\\sin\\theta$ দূরত্বে উল্লম্বের সাথে $\\theta$ কোণ তৈরি করে। টান $T$ কে বিভাজন করে পাই: $$T\\sin\\theta = F_e \\quad \\text{--- (1)}, \\qquad T\\cos\\theta = mg \\quad \\text{--- (2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "(1) কে (2) দ্বারা ভাগ করুন",
+          "math": "$$\\boxed{\\tan\\theta = \\frac{F_e}{mg} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q^2}{mg r^2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র-কোণ আসন্নীকরণ ( $\\tan\\theta \\approx \\sin\\theta = r/2L$ )",
+          "math": "$$\\frac{r}{2L} = \\frac{q^2}{4\\pi\\varepsilon_0 mg r^2} \\implies \\boxed{r = \\left(\\frac{q^2 L}{2\\pi\\varepsilon_0 mg}\\right)^{1/3}}$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "তড়িৎক্ষেত্র রেখা: (a) বিচ্ছিন্ন +q, (b) দ্বিমেরু, (c) দুটি সমান +q চার্জ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই করুন: +q-এর জন্য বহির্মুখী তীরচিহ্ন; ডাইপোলে +q থেকে -q পর্যন্ত মসৃণ ও অছেদকারী বক্ররেখা; দুটি সমান +q আধানের মাঝে নিরপেক্ষ বিন্দু N (E = 0)।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-fl' viewBox='0 0 10 10' refX='7' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><circle cx='58' cy='82' r='11' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='53' y='87' font-size='13' font-weight='bold' fill='#dc2626'>+</text><line x1='58' y1='68' x2='58' y2='36' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='58' y1='96' x2='58' y2='128' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='44' y1='82' x2='14' y2='82' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='72' y1='82' x2='102' y2='82' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='48' y1='72' x2='26' y2='50' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='68' y1='72' x2='90' y2='50' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='48' y1='92' x2='26' y2='114' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='68' y1='92' x2='90' y2='114' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><text x='18' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(a) Isolated +q</text><circle cx='165' cy='82' r='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='245' cy='82' r='10' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='161' y='87' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='242' y='86' font-size='13' font-weight='bold' fill='#1d4ed8'>-</text><line x1='176' y1='82' x2='232' y2='82' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 171,73 Q 205,34 239,73' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 171,91 Q 205,130 239,91' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 166,71 C 174,18 236,18 244,71' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 166,93 C 174,146 236,146 244,93' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><text x='158' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(b) Electric Dipole</text><circle cx='325' cy='82' r='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='395' cy='82' r='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='321' y='87' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='391' y='87' font-size='12' font-weight='bold' fill='#dc2626'>+</text><path d='M 333,75 Q 355,66 355,34' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 333,89 Q 355,98 355,130' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 387,75 Q 365,66 365,34' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 387,89 Q 365,98 365,130' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><circle cx='360' cy='82' r='2.8' fill='#16a34a'/><text x='356' y='74' font-size='10' font-weight='bold' fill='#16a34a'>N</text><text x='314' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(c) +q, +q (Null N)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "ভেক্টর আকারে কুলম্বের সূত্র (অবস্থান ও বল ভেক্টর)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: মূলবিন্দু O; অবস্থান ভেক্টর r₁, r₂; সরণ r₂₁ = r₂ - r₁; q₁ এবং q₂ কে সংযোগকারী রেখা বরাবর সমান বিপরীতমুখী বল F₁₂ এবং F₂₁।",
+      "svg": "<svg viewBox='0 0 420 210' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-cv1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker><marker id='arr-cv2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-cv3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='210' fill='#ffffff'/><line x1='55' y1='178' x2='370' y2='178' stroke='#64748b' stroke-width='1.5' marker-end='url(#arr-cv1)'/><line x1='55' y1='178' x2='55' y2='22' stroke='#64748b' stroke-width='1.5' marker-end='url(#arr-cv1)'/><line x1='55' y1='178' x2='158' y2='106' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-cv2)'/><line x1='55' y1='178' x2='288' y2='66' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-cv2)'/><line x1='164' y1='102' x2='285' y2='66' stroke='#15803d' stroke-width='2.1' marker-end='url(#arr-cv1)'/><line x1='154' y1='105' x2='104' y2='120' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-cv3)'/><line x1='297' y1='62' x2='350' y2='46' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-cv3)'/><circle cx='162' cy='103' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='292' cy='64' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='38' y='190' font-size='12' font-weight='bold' fill='#0f172a'>O</text><text x='98' y='136' font-size='12' font-weight='bold' fill='#1e3a8a'>r₁</text><text x='184' y='132' font-size='12' font-weight='bold' fill='#1e3a8a'>r₂</text><text x='212' y='76' font-size='11' font-weight='bold' fill='#15803d'>r₂₁ = r₂ - r₁</text><text x='158' y='92' font-size='12' font-weight='bold' fill='#0f172a'>q₁</text><text x='286' y='52' font-size='12' font-weight='bold' fill='#0f172a'>q₂</text><text x='86' y='112' font-size='12' font-weight='bold' fill='#dc2626'>F₁₂</text><text x='352' y='48' font-size='12' font-weight='bold' fill='#dc2626'>F₂₁</text><text x='220' y='166' font-size='11' font-weight='bold' fill='#dc2626'>F₁₂ = -F₂₁ (Collinear)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "তড়িৎক্ষেত্র একটি তড়িৎ দ্বিমেরু অক্ষীয় রেখায়",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: A বিন্দুতে -q, B বিন্দুতে +q, মধ্যবিন্দু O, p বিন্দু -q থেকে +q এর দিকে নির্দেশ করছে, দূরত্ব r = OP, এবং P বিন্দুতে ভেক্টর E(+q) অবশ্যই E(-q) অপেক্ষা দীর্ঘতর।",
+      "svg": "<svg viewBox='0 0 420 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ax1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ax2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ax3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='180' fill='#ffffff'/><line x1='25' y1='88' x2='402' y2='88' stroke='#334155' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='65' y1='88' x2='185' y2='88' stroke='#0f172a' stroke-width='2.6'/><circle cx='65' cy='88' r='8' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='185' cy='88' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='125' cy='88' r='3' fill='#0f172a'/><circle cx='305' cy='88' r='3.5' fill='#0f172a'/><line x1='98' y1='64' x2='152' y2='64' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ax3)'/><line x1='305' y1='88' x2='392' y2='88' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ax1)'/><line x1='305' y1='88' x2='252' y2='88' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ax2)'/><line x1='125' y1='144' x2='305' y2='144' stroke='#0f172a' stroke-width='1.3'/><text x='56' y='74' font-size='12' font-weight='bold' fill='#1d4ed8'>-q</text><text x='178' y='74' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='60' y='112' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='120' y='112' font-size='11' font-weight='bold' fill='#0f172a'>O</text><text x='180' y='112' font-size='11' font-weight='bold' fill='#0f172a'>B</text><text x='120' y='56' font-size='12' font-weight='bold' fill='#15803d'>p</text><text x='301' y='74' font-size='12' font-weight='bold' fill='#0f172a'>P</text><text x='352' y='74' font-size='11' font-weight='bold' fill='#dc2626'>E(+q)</text><text x='246' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>E(-q)</text><text x='212' y='138' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='242' y='168' font-size='11' font-weight='bold' fill='#dc2626'>Enet parallel to p</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "তড়িৎক্ষেত্র একটি নিরক্ষীয় রেখায় তড়িৎ দ্বিমেরু",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: সমদ্বিবাহু ত্রিভুজ APB; θ কোণটি A, B, এবং P বিন্দুতে অঙ্কিত হয়; উল্লম্ব E sin θ বাতিল হয়ে যায় এবং অনুভূমিক Enet কোণটি P বিন্দুর বিপরীত সমান্তরালে থাকে।",
+      "svg": "<svg viewBox='0 0 420 225' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-eq1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-eq2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-eq3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='225' fill='#ffffff'/><line x1='120' y1='186' x2='300' y2='186' stroke='#0f172a' stroke-width='2.5'/><line x1='210' y1='186' x2='210' y2='30' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='120' y1='186' x2='210' y2='82' stroke='#1e3a8a' stroke-width='1.8'/><line x1='300' y1='186' x2='210' y2='82' stroke='#1e3a8a' stroke-width='1.8'/><line x1='210' y1='82' x2='168' y2='33' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-eq1)'/><line x1='210' y1='82' x2='168' y2='131' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-eq1)'/><line x1='210' y1='82' x2='112' y2='82' stroke='#dc2626' stroke-width='2.7' marker-end='url(#arr-eq2)'/><line x1='182' y1='204' x2='238' y2='204' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-eq3)'/><path d='M 146,186 A 26,26 0 0,0 137,166' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 274,186 A 26,26 0 0,1 283,166' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 178,82 A 32,32 0 0,1 189,58' fill='none' stroke='#dc2626' stroke-width='1.4'/><circle cx='120' cy='186' r='7.5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='300' cy='186' r='7.5' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='210' cy='82' r='3.2' fill='#0f172a'/><text x='96' y='191' font-size='12' font-weight='bold' fill='#1d4ed8'>-q</text><text x='312' y='191' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='216' y='145' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='206' y='219' font-size='12' font-weight='bold' fill='#15803d'>p</text><text x='218' y='86' font-size='12' font-weight='bold' fill='#0f172a'>P</text><text x='146' y='175' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='266' y='175' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='134' y='28' font-size='11' font-weight='bold' fill='#1e3a8a'>E(+q)</text><text x='128' y='142' font-size='11' font-weight='bold' fill='#1e3a8a'>E(-q)</text><text x='46' y='86' font-size='11' font-weight='bold' fill='#dc2626'>Enet (∥ -p)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "একটি তড়িৎক্ষেত্র তড়িৎ দ্বিমেরু টর্ক",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: সুষম সমান্তরাল ক্ষেত্ররেখা E; θ কোণে আনত ডাইপোল; সমান বিপরীতমুখী বল +qE এবং -qE; C বিন্দুতে একটি সমকোণী বাক্স যার বাহু BC = 2a sin θ।",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-tq1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-tq2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-tq3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1d4ed8'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><line x1='30' y1='42' x2='390' y2='42' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-tq1)'/><line x1='30' y1='96' x2='390' y2='96' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-tq1)'/><line x1='30' y1='150' x2='390' y2='150' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-tq1)'/><line x1='145' y1='150' x2='265' y2='58' stroke='#0f172a' stroke-width='2.8'/><line x1='145' y1='150' x2='265' y2='150' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='265' y1='58' x2='265' y2='150' stroke='#15803d' stroke-width='1.8' stroke-dasharray='4,3'/><polyline points='255,150 255,140 265,140' fill='none' stroke='#0f172a' stroke-width='1.3'/><path d='M 183,150 A 38,38 0 0,0 175,127' fill='none' stroke='#dc2626' stroke-width='1.5'/><line x1='265' y1='58' x2='348' y2='58' stroke='#dc2626' stroke-width='2.5' marker-end='url(#arr-tq2)'/><line x1='145' y1='150' x2='62' y2='150' stroke='#1d4ed8' stroke-width='2.5' marker-end='url(#arr-tq3)'/><circle cx='145' cy='150' r='7.5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='265' cy='58' r='7.5' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='366' y='34' font-size='12' font-weight='bold' fill='#475569'>Uniform E</text><text x='140' y='172' font-size='11' font-weight='bold' fill='#1d4ed8'>A (-q)</text><text x='246' y='46' font-size='11' font-weight='bold' fill='#dc2626'>B (+q)</text><text x='269' y='166' font-size='11' font-weight='bold' fill='#0f172a'>C</text><text x='186' y='142' font-size='12' font-weight='bold' fill='#dc2626'>θ</text><text x='190' y='98' font-size='12' font-weight='bold' fill='#0f172a'>2a</text><text x='272' y='110' font-size='11' font-weight='bold' fill='#15803d'>2a sin θ</text><text x='304' y='74' font-size='12' font-weight='bold' fill='#dc2626'>+qE</text><text x='62' y='138' font-size='12' font-weight='bold' fill='#1d4ed8'>-qE</text><text x='145' y='194' font-size='11' font-weight='bold' fill='#0f172a'>τ = pE sin θ (Vector: τ = p × E)</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "গাউসের সূত্র: অসীম সরল আহিত তার (বেলনাকার পৃষ্ঠ)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: r ব্যাসার্ধ ও l দৈর্ঘ্যের সমাক্ষীয় সিলিন্ডার; উপরের/নিচের ঢাকনায় dS এবং E-এর মধ্যে ৯০° বাক্স (শূন্য ফ্লাক্স); বক্রপৃষ্ঠে dS ∥ E।",
+      "svg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-gw1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-gw2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='220' fill='#ffffff'/><ellipse cx='190' cy='58' rx='66' ry='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><path d='M 124,58 L 124,166 A 66,14 0 0,0 256,166 L 256,58' fill='rgba(239,246,255,0.55)' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='190' cy='166' rx='66' ry='14' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='190' y1='14' x2='190' y2='208' stroke='#dc2626' stroke-width='3'/><text x='194' y='34' font-size='12' font-weight='bold' fill='#dc2626'>+λ</text><line x1='228' y1='52' x2='228' y2='20' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gw2)'/><line x1='228' y1='52' x2='264' y2='52' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-gw1)'/><polyline points='228,43 237,43 237,52' fill='none' stroke='#0f172a' stroke-width='1.2'/><line x1='228' y1='172' x2='228' y2='204' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gw2)'/><line x1='228' y1='172' x2='264' y2='172' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-gw1)'/><polyline points='228,181 237,181 237,172' fill='none' stroke='#0f172a' stroke-width='1.2'/><line x1='256' y1='112' x2='324' y2='112' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gw1)'/><line x1='256' y1='122' x2='298' y2='122' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gw2)'/><line x1='124' y1='112' x2='68' y2='112' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gw1)'/><line x1='190' y1='112' x2='256' y2='112' stroke='#0f172a' stroke-width='1.3' stroke-dasharray='3,3'/><text x='234' y='24' font-size='11' font-weight='bold' fill='#15803d'>dS₁ (θ=90°)</text><text x='234' y='204' font-size='11' font-weight='bold' fill='#15803d'>dS₂ (θ=90°)</text><text x='328' y='115' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='302' y='132' font-size='11' font-weight='bold' fill='#15803d'>dS₃ (θ=0°)</text><text x='218' y='107' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='106' y='128' font-size='12' font-weight='bold' fill='#0f172a'>l</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "গাউসের সূত্র: অসীম সমতল পত্র (গাউসীয় পিলবক্স)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: ক্যাপ ক্ষেত্রফল A-এর একটি অনুভূমিক পিলবক্স শিটকে প্রতিসমভাবে ভেদ করছে; উভয় প্রান্তের ক্যাপে E ∥ dS (ফ্লাক্স = 2EA); বক্র দেওয়ালে E ⊥ dS।",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-gs1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-gs2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><polygon points='175,26 245,48 245,180 175,158' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><ellipse cx='100' cy='104' rx='12' ry='30' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='320' cy='104' rx='12' ry='30' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='100' y1='74' x2='320' y2='74' stroke='#1e3a8a' stroke-width='1.8'/><line x1='100' y1='134' x2='320' y2='134' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='210' cy='104' rx='10' ry='30' fill='rgba(254,243,199,0.75)' stroke='#dc2626' stroke-width='1.6' stroke-dasharray='3,2'/><line x1='100' y1='100' x2='32' y2='100' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gs1)'/><line x1='100' y1='110' x2='55' y2='110' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gs2)'/><line x1='320' y1='100' x2='388' y2='100' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gs1)'/><line x1='320' y1='110' x2='365' y2='110' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gs2)'/><line x1='278' y1='74' x2='278' y2='42' stroke='#15803d' stroke-width='1.9' marker-end='url(#arr-gs2)'/><line x1='278' y1='74' x2='310' y2='74' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-gs1)'/><polyline points='278,66 286,66 286,74' fill='none' stroke='#0f172a' stroke-width='1.2'/><text x='188' y='20' font-size='12' font-weight='bold' fill='#b45309'>Sheet (+σ)</text><text x='24' y='94' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='382' y='94' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='284' y='46' font-size='10' font-weight='bold' fill='#15803d'>dS (⊥ E)</text><text x='145' y='196' font-size='11' font-weight='bold' fill='#0f172a'>Total Flux = 2EA = σA/ε₀ → E = σ/2ε₀</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "পাতলা গোলাকার খোলক গাউসিয়ান পৃষ্ঠতল এবং E বনাম r গ্রাফ",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: r < R এবং r > R এর জন্য সমকেন্দ্রিক গাউসীয় গোলক; লেখচিত্রে দেখা যায় ভিতরে (r < R) E = 0, r = R এ একটি তীক্ষ্ণ চূড়া এবং বাইরে 1/r² হারে ক্ষয় হয়।",
+      "svg": "<svg viewBox='0 0 430 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-sh1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker><marker id='arr-sh2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='205' fill='#ffffff'/><circle cx='98' cy='100' r='70' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='5,3'/><circle cx='98' cy='100' r='44' fill='#fee2e2' stroke='#dc2626' stroke-width='2.4'/><circle cx='98' cy='100' r='24' fill='#ffffff' stroke='#15803d' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='98' y1='100' x2='130' y2='70' stroke='#dc2626' stroke-width='1.5'/><line x1='168' y1='100' x2='196' y2='100' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-sh2)'/><text x='114' y='78' font-size='11' font-weight='bold' fill='#dc2626'>R</text><text x='184' y='92' font-size='11' font-weight='bold' fill='#dc2626'>E</text><text x='42' y='188' font-size='11' font-weight='bold' fill='#0f172a'>Shell (+Q on surface)</text><line x1='235' y1='162' x2='412' y2='162' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sh1)'/><line x1='235' y1='162' x2='235' y2='24' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sh1)'/><line x1='235' y1='162' x2='295' y2='162' stroke='#2563eb' stroke-width='3.2'/><line x1='295' y1='162' x2='295' y2='52' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><path d='M 295,52 C 315,108 345,140 402,152' fill='none' stroke='#2563eb' stroke-width='2.6'/><circle cx='295' cy='52' r='3.5' fill='#dc2626'/><circle cx='295' cy='162' r='3.2' fill='#ffffff' stroke='#2563eb' stroke-width='2'/><text x='242' y='34' font-size='12' font-weight='bold' fill='#0f172a'>E</text><text x='398' y='178' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='287' y='178' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='246' y='152' font-size='10' font-weight='bold' fill='#2563eb'>E = 0</text><text x='324' y='96' font-size='11' font-weight='bold' fill='#2563eb'>E ∝ 1/r²</text><text x='302' y='54' font-size='10' font-weight='bold' fill='#dc2626'>σ/ε₀</text></svg>"
+    },
+    {
+      "id": "dia-9",
+      "title": "নিরেট অপরিবাহী গোলক (সুষম ব্যাসার্ধ) এবং E বনাম r লেখচিত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "যাচাই: 0 ≤ r ≤ R এর জন্য গোলকের ভিতরে মূলবিন্দুগামী সরলরেখা (E ∝ r); r = R এ অবিচ্ছিন্ন শীর্ষবিন্দু; r > R এর জন্য বাইরে 1/r² হারে ক্ষয়।",
+      "svg": "<svg viewBox='0 0 430 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-sp1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='205' fill='#ffffff'/><circle cx='98' cy='100' r='58' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='98' cy='100' r='34' fill='rgba(255,255,255,0.5)' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='98' y1='100' x2='124' y2='78' stroke='#dc2626' stroke-width='1.6'/><line x1='98' y1='100' x2='152' y2='122' stroke='#1e3a8a' stroke-width='1.6'/><text x='110' y='84' font-size='11' font-weight='bold' fill='#dc2626'>r</text><text x='132' y='128' font-size='11' font-weight='bold' fill='#1e3a8a'>R</text><text x='32' y='188' font-size='11' font-weight='bold' fill='#0f172a'>Solid Sphere (Uniform ρ)</text><line x1='235' y1='162' x2='412' y2='162' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sp1)'/><line x1='235' y1='162' x2='235' y2='24' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sp1)'/><line x1='235' y1='162' x2='295' y2='52' stroke='#2563eb' stroke-width='2.6'/><line x1='295' y1='162' x2='295' y2='52' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='4,3'/><path d='M 295,52 C 315,108 345,140 402,152' fill='none' stroke='#2563eb' stroke-width='2.6'/><circle cx='295' cy='52' r='3.5' fill='#dc2626'/><text x='242' y='34' font-size='12' font-weight='bold' fill='#0f172a'>E</text><text x='398' y='178' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='287' y='178' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='242' y='100' font-size='10' font-weight='bold' fill='#2563eb'>E ∝ r</text><text x='324' y='96' font-size='11' font-weight='bold' fill='#2563eb'>E ∝ 1/r²</text><text x='302' y='54' font-size='10' font-weight='bold' fill='#dc2626'>ρR/3ε₀</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "চার্জের কোয়ান্টায়ন",
+      "expr": "$$q = \\pm ne$$\n$$e = 1.6 \\times 10^{-19}\\text{ C}$$",
+      "units": "$1\\text{ C} = 6.25 \\times 10^{18}$ ইলেকট্রন",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "কুলম্বের সূত্র (শূন্যস্থান ও ডাইইলেকট্রিক)",
+      "expr": "$$F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$$\n$$F_{\\text{med}} = \\frac{F_{\\text{vac}}}{K}, \\quad K = \\frac{\\varepsilon}{\\varepsilon_0}$$",
+      "units": "$k = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$ ; $\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "একটি পয়েন্ট চার্জের তড়িৎক্ষেত্র",
+      "expr": "$$\\vec{E} = \\frac{\\vec{F}}{q_0} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\hat{r}$$",
+      "units": "এসআই একক: $\\text{NC}^{-1}$ অথবা $\\text{V m}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "দ্বিমেরু ভ্রামক এবং সংক্ষিপ্ত ডাইপোল ক্ষেত্র",
+      "expr": "$$\\vec{p} = q(2\\vec{a}) \\quad (-q \\to +q)$$\n$$\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2\\vec{p}}{r^3}$$\n$$\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3}$$",
+      "units": "$r \\gg a$ এর জন্য : $|\\vec{E}_{\\text{axial}}| = 2|\\vec{E}_{\\text{eq}}|$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "ইউনিফর্ম ফিল্ডে টর্ক উপর",
+      "expr": "$$\\vec{\\tau} = \\vec{p} \\times \\vec{E}$$\n$$\\tau = pE\\sin\\theta$$",
+      "units": "SI ইউনিট: $\\text{N m}$ ; $\\tau_{\\max} = pE$ এ $90^\\circ$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "তড়িৎ ফ্লাক্স এবং গাউসের আইন",
+      "expr": "$$\\Phi_E = \\oint \\vec{E} \\cdot d\\vec{S} = EA\\cos\\theta$$\n$$\\Phi_E = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$$",
+      "units": "SI ইউনিট: $\\text{N m}^2\\text{ C}^{-1}$ ; $\\theta$ হল অভিলম্ব $\\hat{n}$ সহ কোণ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "ঘনক প্রতিসাম্য ফ্লাক্স শর্টকাট",
+      "expr": "$$\\text{Centre: } \\Phi_{\\text{1 face}} = \\frac{q}{6\\varepsilon_0}$$\n$$\\text{Face centre: } \\Phi_{\\text{cube}} = \\frac{q}{2\\varepsilon_0}$$\n$$\\text{Corner: } \\Phi_{\\text{cube}} = \\frac{q}{8\\varepsilon_0}$$",
+      "units": "প্রান্তের মধ্যবিন্দু: $\\Phi_{\\text{cube}} = \\frac{q}{4\\varepsilon_0}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "অসীম সরল চার্জিত তার",
+      "expr": "$$E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2k\\lambda}{r}$$",
+      "units": "$\\lambda = q/l$ ( $\\text{C m}^{-1}$ ); $E \\propto 1/r$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "অসীম সমতল শীট এবং সমান্তরাল শীট",
+      "expr": "$$E_{\\text{single sheet}} = \\frac{\\sigma}{2\\varepsilon_0}$$\n$$E_{\\text{between } (+\\sigma,-\\sigma)} = \\frac{\\sigma}{\\varepsilon_0}$$",
+      "units": "শীট থেকে $r$ দূরত্বের উপর নির্ভরশীল নয়",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "পাতলা গোলাকার খোলক (ব্যাসার্ধ R)",
+      "expr": "$$E_{\\text{in}} = 0 \\; (r < R), \\quad E_s = \\frac{\\sigma}{\\varepsilon_0}$$\n$$E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2} \\; (r > R)$$",
+      "units": "ফাঁপা চার্জিত খোলকের ভিতরে শূন্য ক্ষেত্র",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "সুষমভাবে চার্জিত বৃত্তাকার রিং",
+      "expr": "$$E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^2 + x^2)^{3/2}}$$",
+      "units": "ISC ও WBCHSE; $ $x = \\pm R/\\sqrt{2}$ $E_{\\max}$ $।",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "সুষমভাবে চার্জিত কঠিন অপরিবাহী গোলক",
+      "expr": "$$E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} \\; (r < R)$$\n$$E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2} \\; (r > R)$$",
+      "units": "ISC & WBCHSE; $E \\propto r$ ভিতরে",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "প্লেন বনাম অভিলম্ব সাথে ফ্লাক্স অ্যাঙ্গেল θ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$ $\\Phi = EA\\cos\\theta$ $\\theta = 30^\\circ$ ব্যবহার করা হয় যখন *সমতলটি* $\\vec{E}$ এর সাথে $30^\\circ$ কোণ তৈরি করে।",
+      "fix": "$\\theta$ সর্বদা <b>অভিলম্ব $\\hat{n}$</b> এর সাথে থাকা কোণ! $30^\\circ \\implies \\theta = 90^\\circ - 30^\\circ = 60^\\circ$ ।"
+    },
+    {
+      "id": "trp-2",
+      "title": "গাউসিয়ান পৃষ্ঠের আকার এবং আকৃতির ফাঁদ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "একটি গাউসীয় গোলকের ব্যাসার্ধ দ্বিগুণ করলে মোট ফ্লাক্স পরিবর্তিত হয়।",
+      "fix": "ফ্লাক্স $\\Phi = q_{\\text{enc}}/\\varepsilon_0$ বদ্ধ পৃষ্ঠের ব্যাসার্ধ, আকার বা আকৃতির উপর <b>কঠোরভাবে স্বাধীন</b> !"
+    },
+    {
+      "id": "trp-3",
+      "title": "গাউসের সূত্রে অভ্যন্তরীণ বনাম বাহ্যিক চার্জ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "বাহ্যিক চার্জ গাউসীয় পৃষ্ঠে $\\vec{E}$ কে প্রভাবিত করে না বলে দাবি করা হয়।",
+      "fix": "বাইরের চার্জের কারণে <b>মোট ফ্লাক্স শূন্য</b> হয়, কিন্তু পৃষ্ঠের বিন্দুগুলিতে $\\vec{E}$ <b>সমস্ত</b> চার্জের (ভেতরের + বাইরের) উপর নির্ভর করে।"
+    },
+    {
+      "id": "trp-4",
+      "title": "সমরূপ বনাম অসমরূপ ক্ষেত্রে ডাইপোল নেট বল",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "\"যেকোনো তড়িৎক্ষেত্র একটি ডাইপোলের উপর মোট বল সর্বদা শূন্য\" লেখা।",
+      "fix": "শূন্য মোট বল <b>শুধুমাত্র একটি সুষম ক্ষেত্রে</b> প্রযোজ্য। একটি <b>অসম ক্ষেত্রে</b> , একটি ডাইপোল মোট বল এবং টর্ক উভয়ই অনুভব করে!"
+    },
+    {
+      "id": "trp-5",
+      "title": "অক্ষীয় বনাম নিরক্ষীয় ক্ষেত্রের দিক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ধরে নেওয়া যাক, অক্ষীয় এবং নিরক্ষীয় উভয় ক্ষেত্রই $\\vec{p}$ বরাবর নির্দেশ করে।",
+      "fix": "অক্ষীয় ক্ষেত্র $\\vec{p}$ ( $0^\\circ$ ) এর <b>সমান্তরাল</b> , অপরদিকে নিরক্ষীয় ক্ষেত্র $\\vec{p}$ ( $180^\\circ$ ) এর <b>বিপরীত সমান্তরাল</b> !"
+    },
+    {
+      "id": "trp-6",
+      "title": "পাতলা পাত বনাম চার্জিত ধাতব পাত",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "পরিবাহী ধাতব পাতের জন্য $E = \\sigma / (2\\varepsilon_0)$ ব্যবহার করুন।",
+      "fix": "<b>একক পাতলা অপরিবাহী পাত:</b> $\\frac{\\sigma}{2\\varepsilon_0}$ । <b>পরিবাহী পাত</b> (উভয় পৃষ্ঠে আধান, ভিতরে $E=0$ ): $\\frac{\\sigma}{\\varepsilon_0}$ !"
+    },
+    {
+      "id": "trp-7",
+      "title": "সদৃশ বনাম অসদৃশ চার্জের মধ্যে শূন্য বিন্দু",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "দুটি বিপরীত চিহ্নের চার্জের ( $+q_1, -q_2$ ) মধ্যে $E = 0$ খুঁজছি।",
+      "fix": "<b>সমধর্মী চার্জের ক্ষেত্রে,</b> নাল বিন্দু তাদের <b>মাঝখানে</b> ছোট চার্জটির কাছে অবস্থিত। <b>বিপরীতধর্মী চার্জের ক্ষেত্রে,</b> নাল বিন্দু <b>বাইরে</b> ছোট চার্জটির কাছে অবস্থিত!"
+    },
+    {
+      "id": "trp-8",
+      "title": "ঘনক ফ্লাক্স ট্র্যাপের কোণায় চার্জ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "যখন $q$ একটি ঘনকের কোণায় থাকে, তখন $q/\\varepsilon_0$ $6$ দ্বারা ভাগ করা।",
+      "fix": "একটি কোণাকে ঘিরে ৮টি ঘনক রয়েছে, তাই ১টি ঘনকের মধ্য দিয়ে ফ্লাক্স হলো <b>$q/(8\\varepsilon_0)$</b> , এবং ৩টি দূরবর্তী তলের প্রতিটির মধ্য দিয়ে ফ্লাক্স হলো <b>$q/(24\\varepsilon_0)$</b> !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "কোয়ান্টাইজেশন ও ইলেকট্রন স্থানান্তর (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "উল দিয়ে ঘষা একটি পলিথিনের টুকরো $3.2 \\times 10^{-7}\\text{ C}$ ঋণাত্মক চার্জ অর্জন করে। স্থানান্তরিত ইলেকট্রনের সংখ্যা এবং স্থানান্তরের দিক নির্ণয় করুন।",
+      "ans": "[0.5M] <b>ইলেকট্রন সংখ্যা:</b> $n = \\frac{q}{e} = \\frac{3.2 \\times 10^{-7}}{1.6 \\times 10^{-19}} = 2 \\times 10^{12}$ ইলেকট্রন।\n [0.5M] <b>করণীয়:</b> ইলেকট্রন <b>উল থেকে পলিথিনে</b> স্থানান্তরিত হয় (পলিথিনের ভর সামান্য বৃদ্ধি পায়)।",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.১১—দ্বিতীয় ০.৫এম এর ক্ষেত্রে স্থানান্তরের দিক সর্বদা উল্লেখ করুন!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "কেন দুটি ক্ষেত্রের রেখা কখনও ছেদ করে না (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "কেন দুটি তড়িৎক্ষেত্র রেখা কখনও একে অপরকে ছেদ করে না? কেন তারা কখনও বদ্ধ লুপ তৈরি করে না?",
+      "ans": "[0.5M] <b>কখনও ছেদ করবে না:</b> স্পর্শক $\\vec{E}$ এর একমাত্র দিক নির্দেশ করে; ছেদ করলে <b>একটি বিন্দুতে $\\vec{E}$ এর দুটি দিক</b> থাকবে, যা অসম্ভব।\n [0.5M] <b>কোনো বদ্ধ লুপ নেই:</b> স্থিরবৈদ্যুতিক ক্ষেত্র <b>সংরক্ষণশীল</b> (রেখাগুলি $+q$ বিন্দুতে শুরু হয় এবং $-q$ বিন্দুতে শেষ হয়)।",
+      "tip": "সর্বোচ্চ ফ্রিকোয়েন্সির ১এম/২এম ধারণাগত পিওয়াইকিউগুলোর মধ্যে একটি।"
+    },
+    {
+      "id": "bq-3",
+      "topic": "p এবং E এর মধ্যবর্তী কোণ (অক্ষীয় ও নিরক্ষীয়)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "(i) অক্ষীয় রেখা এবং (ii) নিরক্ষীয় রেখার দূরবর্তী বিন্দুতে দ্বিমেরু ভ্রামক $\\vec{p}$ এবং তড়িৎক্ষেত্র $\\vec{E}$ এর মধ্যে কোণটি কী?",
+      "ans": "[0.5M] <b>(i) অক্ষীয় রেখা:</b> <b>$0^\\circ$</b> ( $\\vec{E}_{\\text{axial}} \\parallel \\vec{p}$ ).\n [0.5M] <b>(ii) নিরক্ষরেখা:</b> <b>$180^\\circ$</b> ( $\\vec{E}_{\\text{eq}}$ যা $\\vec{p}$ এর বিপরীত সমান্তরাল )।",
+      "tip": "মনে রাখবেন: অক্ষের উপর $-q$ এবং $+q$ এর মধ্যে, $\\vec{E}$ $\\vec{p}$ এর বিপরীত দিকে নির্দেশ করে ( $180^\\circ$ )।"
+    },
+    {
+      "id": "bq-4",
+      "topic": "গাউসিয়ান গোলকের ব্যাসার্ধ দ্বিগুণ (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "একটি বিন্দু চার্জ $+10\\,\\mu\\text{C}$ $10\\text{ cm}$ ব্যাসার্ধের একটি গাউসীয় গোলকের ভিতরে আবদ্ধ আছে। যদি ব্যাসার্ধ দ্বিগুণ করে $20\\text{ cm}$ করা হয়, তাহলে তড়িৎ ফ্লাক্স কী পরিবর্তন হবে?",
+      "ans": "[0.5M] <b>উত্তর:</b> নেট তড়িৎ ফ্লাক্স <b>অপরিবর্তিত থাকে</b> ।\n [0.5M] <b>কারণ:</b> গাউসের সূত্রানুসারে, $\\Phi_E = q_{\\text{enc}}/\\varepsilon_0$ গাউসীয় পৃষ্ঠের ব্যাসার্ধ বা আকারের উপর নির্ভরশীল নয়।",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.১৯ এর ধারণা।"
+    },
+    {
+      "id": "bq-5",
+      "topic": "বদ্ধ ঘনকে ডাইপোলের মোট ফ্লাক্স (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$4 \\times 10^{-9}\\text{ C m}$ $5\\text{ cm}$ এর একটি ফাঁপা ঘনক্ষেত্রের ভিতরে একটি তড়িৎ দ্বিমেরু । কিউব থেকে বেরিয়ে আসা নেট তড়িৎ ফ্লাক্স খুঁজুন।",
+      "ans": "[0.5M] <b>আবদ্ধ চার্জ:</b> $q_{\\text{enc}} = +q + (-q) = 0$ ।\n [0.5M] <b>মোট প্রবাহ:</b> $\\Phi_E = \\frac{q_{\\text{enc}}}{\\varepsilon_0} = \\boxed{0}$ .",
+      "tip": "যেকোনো বদ্ধ পৃষ্ঠের অভ্যন্তরে একাধিক ডাইপোল থাকলেও মোট ফ্লাক্স কঠোরভাবে শূন্য হয়।"
+    },
+    {
+      "id": "bq-6",
+      "topic": "৬০° কোণে আনত বর্গক্ষেত্রের মধ্য দিয়ে ফ্লাক্স (এনসিইআরটি অনুশীলনী ১.১৫)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "একটি সুষম তড়িৎক্ষেত্র হলো $\\vec{E} = 3 \\times 10^3\\,\\hat{i}\\text{ NC}^{-1}$ । $10\\text{ cm}$ বাহুবিশিষ্ট একটি বর্গক্ষেত্রের মধ্য দিয়ে ফ্লাক্স নির্ণয় করুন, যা (i) $yz$ -সমতলের সমান্তরাল এবং (ii) যার অভিলম্ব $x$ -অক্ষের সাথে $60^\\circ$ কোণ তৈরি করে।",
+      "ans": "[1M] <b>(i) $yz$ -সমতলের ( $\\theta = 0^\\circ$ ) সমান্তরাল :</b> $A = (0.1)^2 = 10^{-2}\\text{ m}^2$ । $\\Phi_1 = EA\\cos 0^\\circ = (3 \\times 10^3)(10^{-2}) = \\boxed{30\\text{ N m}^2\\text{ C}^{-1}}$\n [1M] <b>(ii) $60^\\circ$ বিন্দুতে অভিলম্ব :</b> $\\Phi_2 = EA\\cos 60^\\circ = 30 \\times \\frac{1}{2} = \\boxed{15\\text{ N m}^2\\text{ C}^{-1}}$ .",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.১৫।"
+    },
+    {
+      "id": "bq-7",
+      "topic": "বর্গ-ঘন প্রতিসাম্যের ঊর্ধ্বে আধান (এনসিইআরটি অনুশীলনী ১.১৮)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "একটি $5\\text{ cm}$ বর্গক্ষেত্রের কেন্দ্রের ঠিক উপরে $+10\\,\\mu\\text{C}$ বিন্দু চার্জ অবস্থিত $10\\text{ cm}$ বর্গক্ষেত্রটির মধ্য দিয়ে যাওয়া তড়িৎ ফ্লাক্স নির্ণয় করুন।",
+      "ans": "[1M] <b>ঘনকের প্রতিসাম্যতা:</b> বর্গক্ষেত্রটিকে $10\\text{ cm}$ বাহুবিশিষ্ট <b>একটি ঘনকের একটি তল</b> হিসেবে কল্পনা করুন; $5\\text{ cm}$ অবস্থানে থাকা আধানটি ( $= a/2$ ) ঘনকটির ঠিক কেন্দ্রে অবস্থিত।\n [1M] <b>১টি তলের মধ্য দিয়ে ফ্লাক্স:</b> $$\\Phi = \\frac{q}{6\\varepsilon_0} = \\frac{10 \\times 10^{-6}}{6 \\times 8.854 \\times 10^{-12}} \\approx \\boxed{1.88 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$$",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.১৮—২এম বোর্ডের একটি ক্লাসিক ও জনপ্রিয় প্রশ্ন!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "টর্ক ডাইপোল নিউমেরিক্যালের উপর (এনসিইআরটি এক্স 1.10)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$4 \\times 10^{-9}\\text{ C m}$ -এর একটি তড়িৎ দ্বিমেরু $5 \\times 10^4\\text{ NC}^{-1}$ এর ইউনিফর্ম তড়িৎক্ষেত্র সাথে $30^\\circ$ এ সারিবদ্ধ করা হয়েছে। এটির উপর অভিনয়ের টর্ক হিসাব করুন।",
+      "ans": "[0.5M] <b>সূত্র:</b> $\\tau = pE\\sin\\theta$ ।\n [1.5M] <b>গণনা:</b> $$\\tau = (4 \\times 10^{-9})(5 \\times 10^4)\\sin 30^\\circ = (2 \\times 10^{-4})\\left(\\frac{1}{2}\\right) = \\boxed{10^{-4}\\text{ N m}}$$",
+      "tip": "সর্বদা এসআই একক $\\text{N m}$ লিখুন।"
+    },
+    {
+      "id": "bq-9",
+      "topic": "সমকেন্দ্রিক গোলক S₁ ও S₂ ফ্লাক্স অনুপাত (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "দুটি কেন্দ্রীভূত গোলাকার শেল $S_1$ এবং $S_2$ যথাক্রমে $Q$ এবং $2Q$ চার্জ করে ( $S_2$ $S_1$ কে ঘিরে)। (i) $S_1$ এবং $S_2$ এর মাধ্যমে তড়িৎ ফ্লাক্স অনুপাত নির্ণয় কর। (ii) পরাবেদ্যুতিক ধ্রুবক $K = 5$ $S_1$ পূরণ করলে $S_1$ এর মধ্য দিয়ে প্রবাহ কীভাবে পরিবর্তিত হয়?",
+      "ans": "[1M] <b>(i) ফ্লাক্স অনুপাত:</b> $S_1$ $Q$ কে আবদ্ধ করে ( $\\Phi_1 = Q/\\varepsilon_0$ ); $S_2$ $Q + 2Q = 3Q$ কে আবদ্ধ করে ( $\\Phi_2 = 3Q/\\varepsilon_0$ )। অনুপাত $\\Phi_1 : \\Phi_2 = \\boxed{1 : 3}$ ।\n [1M] <b>(ii) $S_1$ ভিতরে $K = 5$ মাধ্যমের ক্ষেত্রে:</b> পারমিটিভিটি $\\varepsilon = K\\varepsilon_0$ হয়, ফলে $S_1$ এর মধ্য দিয়ে ফ্লাক্স <b>5 গুণ কমে যায়</b> : $\\Phi_1&#39; = \\frac{Q}{5\\varepsilon_0}$ ।",
+      "tip": "CBSE 2M গাউসের সূত্রের গত বছরের প্রথম ত্রৈমাসিকে (PYQ) সবচেয়ে বেশিবার পুনরাবৃত্ত হওয়া শীর্ষ ৫টি প্রশ্ন!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "স্থিতিশীল বনাম অস্থিতিশীল ডাইপোল সাম্যাবস্থা (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "একটি অভিন্ন তড়িৎক্ষেত্র $\\vec{E}$ একটি তড়িৎ দ্বিমেরু এর স্থিতিশীল এবং অস্থির ভারসাম্য অভিযোজনের মধ্যে পার্থক্য করুন।",
+      "ans": "[1M] <b>স্থিতিশীল ( $\\theta = 0^\\circ$ , $\\vec{p} \\parallel \\vec{E}$ ):</b> $\\tau = 0$ , $U = -pE$ (মিনিট)। ছোট স্থানচ্যুতি একটি <b>পুনরুদ্ধার টর্ক</b> $0^\\circ$ এ ফেরত দেয়।\n [1M] <b>অস্থিতিশীল ( $\\theta = 180^\\circ$ , $\\vec{p}$ $\\vec{E}$ এর বিপরীত সমান্তরাল ):</b> $\\tau = 0$ , $U = +pE$ (সর্বোচ্চ)। সামান্য সরণ এটিকে $0^\\circ$ এর দিকে <b>ঘুরিয়ে</b> দেয়।",
+      "tip": "ক্ষুদ্র কৌণিক সরণের ক্ষেত্রে টর্ক বনাম পুনরুদ্ধারের বিষয়টি সর্বদা উল্লেখ করুন।"
+    },
+    {
+      "id": "bq-11",
+      "topic": "দুটি বিন্দু চার্জের মধ্যবর্তী শূন্য বিন্দু (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "দুটি বিন্দু চার্জ $+4\\,\\mu\\text{C}$ এবং $+9\\,\\mu\\text{C}$ বাতাসে $20\\text{ cm}$ দূরত্বে রাখা আছে। তাদের সংযোগকারী রেখার উপর সেই অবস্থানটি নির্ণয় করুন যেখানে মোট তড়িৎক্ষেত্র শূন্য।",
+      "ans": "[1M] <b>অবস্থান বিন্যাস:</b> উভয় চার্জই ধনাত্মক (সমধর্মী চার্জ), তাই শূন্য বিন্দু $P$ <b>তাদের মাঝে</b> $+4\\,\\mu\\text{C}$ থেকে $x$ দূরত্বে এবং $+9\\,\\mu\\text{C}$ থেকে $(20 - x)$ $ দূরত্বে অবস্থিত।\n [1M] <b>ক্ষেত্রের মান সমান করুন:</b> $$\\frac{k(4 \\times 10^{-6})}{x^2} = \\frac{k(9 \\times 10^{-6})}{(20 - x)^2} \\implies \\frac{2}{x} = \\frac{3}{20 - x}$$\n [1M] <b>$x$ এর মান নির্ণয় করো:</b> $3x = 40 - 2x \\implies 5x = 40 \\implies \\boxed{x = 8\\text{ cm}}$ $+4\\,\\mu\\text{C}$ চার্জ থেকে।",
+      "tip": "দ্বিঘাত সমীকরণকে বিস্তৃত না করে সরাসরি উভয় পক্ষের বর্গমূল নিন!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "অসীম রৈখিক চার্জের গাণিতিক সমস্যা (এনসিইআরটি অনুশীলনী ১.২৩ পিওয়াইকিউ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "একটি অসীম লাইন চার্জ $ $2\\text{ cm}$ $9 \\times 10^4\\text{ NC}^{-1}$ এর তড়িৎক্ষেত্র উৎপন্ন করে। গণনা করুন রৈখিক আধান ঘনত্ব $\\lambda$ ।",
+      "ans": "[1M] <b>সূত্র:</b> $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2k\\lambda}{r}$ , যেখানে $k = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$ ।\n [1M] <b>পুনর্বিন্যাস ও প্রতিস্থাপন ( $r = 2 \\times 10^{-2}\\text{ m}$ ):</b> $$\\lambda = \\frac{E r}{2k} = \\frac{(9 \\times 10^4)(2 \\times 10^{-2})}{2 \\times 9 \\times 10^9}$$\n [1M] <b>ফলাফল:</b> $\\lambda = 10^{-7}\\text{ C m}^{-1} = \\boxed{0.1\\,\\mu\\text{C m}^{-1}}$ .",
+      "tip": "$E = 2k\\lambda/r$ ব্যবহার করলে $2\\pi\\varepsilon_0$ দিয়ে গুণ করার প্রয়োজন হয় না এবং গাণিতিক কাজ তাৎক্ষণিক হয়ে যায়!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "একটি ঘনকের মধ্য দিয়ে অসম ক্ষেত্র ফ্লাক্স (এনসিইআরটি অনুশীলনী ১.১১ সমাধানকৃত বিগত বছরের প্রশ্ন)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "একটি তড়িৎক্ষেত্র $\\vec{E} = \\alpha x^{1/2}\\,\\hat{i}$ দ্বারা প্রদত্ত, যেখানে $\\alpha = 800\\text{ NC}^{-1}\\text{ m}^{-1/2}$ । $a = 0.1\\text{ m}$ বাহুবিশিষ্ট একটি ঘনকের বাম তল $x = a$ এবং ডান তল $x = 2a$ তে অবস্থিত। (i) ঘনকটির মধ্য দিয়ে মোট ফ্লাক্স, এবং (ii) এর অভ্যন্তরে আবদ্ধ আধান নির্ণয় করুন।",
+      "ans": "[1M] <b>বাম ও ডান তলের ফ্লাক্স (অন্য ৪টি তলের জন্য $\\vec{E} \\perp d\\vec{S} \\implies \\Phi = 0$ ):</b>\n - বাম তল ( $x = a, \\hat{n} = -\\hat{i}$ ): $\\Phi_L = -\\alpha a^{1/2} a^2 = -\\alpha a^{5/2}$ .\n - ডান তল ( $x = 2a, \\hat{n} = +\\hat{i}$ ): $\\Phi_R = +\\alpha (2a)^{1/2} a^2 = \\sqrt{2}\\,\\alpha a^{5/2}$ .\n [1M] <b>(i) নীট ফ্লাক্স:</b> $$\\Phi_{\\text{net}} = \\alpha a^{5/2}(\\sqrt{2} - 1) = 800(0.1)^{2.5}(0.414) \\approx \\boxed{1.05\\text{ N m}^2\\text{ C}^{-1}}$$\n [1M] <b>(ii) আবদ্ধ চার্জ:</b> $$q_{\\text{enc}} = \\varepsilon_0 \\Phi_{\\text{net}} = 8.854 \\times 10^{-12} \\times 1.05 \\approx \\boxed{9.27 \\times 10^{-12}\\text{ C}}$$",
+      "tip": "ক্লাসিক এনসিইআরটি সমাধানকৃত উদাহরণ ১.১১—সর্বোচ্চ সম্ভাবনাময় ৩০ লক্ষ সিবিএসই বিগত বছরের প্রশ্নগুলোর মধ্যে অন্যতম!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "দুটি সমান্তরাল পাত — অঞ্চল I, II, III (এনসিইআরটি অনুশীলনী ১.২৪ বিগত বছরের প্রশ্ন)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-8",
+      "q": "দুটি বড়, পাতলা ধাতব পাত সমান্তরাল এবং একে অপরের কাছাকাছি রয়েছে। পাত দুটির ভেতরের পৃষ্ঠে বিপরীত চিহ্নের আধান ঘনত্ব রয়েছে, যার মান $17.0 \\times 10^{-22}\\text{ C m}^{-2}$ । $\\vec{E}$ নির্ণয় করুন (i) পাত ১-এর বাইরের অঞ্চলে, (ii) পাত ২-এর বাইরের অঞ্চলে, এবং (iii) পাত দুটির মাঝখানে।",
+      "ans": "[1M] <b>(i) প্লেট 1 এর বাইরের অঞ্চল:</b> $+\\sigma$ এবং $-\\sigma$ এর কারণে ক্ষেত্রগুলি সমান ( $\\sigma/2\\varepsilon_0$ ) এবং বিপরীত, তাই $E_{\\text{I}} = \\boxed{0}$ ।\n [1M] <b>(ii) প্লেট 2 এর বাইরের অঞ্চল:</b> আবার সমান এবং বিপরীত, তাই $E_{\\text{III}} = \\boxed{0}$ ।\n [1M] <b>(iii) প্লেটগুলির মধ্যে:</b> উভয় ক্ষেত্র $+\\sigma$ থেকে $-\\sigma$ দিকে নির্দেশ করে এবং যোগফল হয়: $$E_{\\text{II}} = \\frac{\\sigma}{\\varepsilon_0} = \\frac{17.0 \\times 10^{-22}}{8.854 \\times 10^{-12}} \\approx \\boxed{1.92 \\times 10^{-10}\\text{ NC}^{-1}}$$",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.২৪।"
+    },
+    {
+      "id": "bq-15",
+      "topic": "সমবাহু ত্রিভুজ উপরিপাতন সংখ্যাসূচক (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$l$ বাহুবিশিষ্ট একটি সমবাহু ত্রিভুজের $A, B, C$ শীর্ষবিন্দুতে তিনটি বিন্দু আধান $+q, +q,$ এবং $-q$ স্থাপন করা হয়েছে। $C$ বিন্দুতে অবস্থিত আধানটির উপর মোট স্থিরবৈদ্যুতিক বলের মান নির্ণয় করুন।",
+      "ans": "[1M] <b>স্বতন্ত্র বলের মান:</b> $C$ $A$ বিন্দুতে $+q$ এবং $B$ বিন্দুতে $+q$ বলের কারণে $C$ বিন্দুতে $ $-q$ $ এর উপর প্রযুক্ত বল উভয়ই আকর্ষণধর্মী এবং এদের মান সমান: $F_1 = F_2 = F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q^2}{l^2}$\n [1M] <b>ভেক্টরের মধ্যবর্তী কোণ:</b> একটি সমবাহু ত্রিভুজে, $ $CA$ $\\vec{F}_1$ এবং $ $CB$ বরাবর $\\vec{F}_2$ এর মধ্যবর্তী কোণ হলো $\\theta = 60^\\circ$ ।\n [1M] <b>লব্ধি বল:</b> $$F_{\\text{net}} = \\sqrt{F^2 + F^2 + 2F^2\\cos 60^\\circ} = \\sqrt{3F^2} = \\boxed{\\frac{\\sqrt{3}}{4\\pi\\varepsilon_0}\\frac{q^2}{l^2}}$$ ( $\\angle C$ -এর কোণ সমদ্বিখণ্ডক বরাবর নির্দেশিত।)",
+      "tip": "মনে রাখবেন: $60^\\circ$ বিন্দুতে দুটি সমান ভেক্টর $\\sqrt{3}F$ দেয়; $120^\\circ$ বিন্দুতে তারা $F$ দেয়!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "চার্জড রিং সর্বোচ্চ ফিল্ড পজিশন (ISC/WBCHSE)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-10",
+      "q": "$R$ ব্যাসার্ধ এবং $Q$ আধান বিশিষ্ট একটি সুষমভাবে আহিত বৃত্তাকার বলয়ের অক্ষের উপর তড়িৎক্ষেত্র রাশিমালা লেখ। প্রমাণ কর যে, $x = \\pm\\frac{R}{\\sqrt{2}}$ বিন্দুতে ক্ষেত্রটি সর্বোচ্চ।",
+      "ans": "[1M] <b>অক্ষীয় ক্ষেত্রের রাশিমালা:</b> $E(x) = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^2 + x^2)^{3/2}}$ .\n [1M] <b>অবকলন করো এবং $\\frac{dE}{dx} = 0$ ধরে নাও:</b> $$\\frac{d}{dx}\\left[x(R^2 + x^2)^{-3/2}\\right] = (R^2 + x^2)^{-3/2} - 3x^2(R^2 + x^2)^{-5/2} = 0$$\n [1M] <b>$x$ এর মান নির্ণয় করো:</b> $R^2 + x^2 - 3x^2 = 0 \\implies 2x^2 = R^2 \\implies \\boxed{x = \\pm\\frac{R}{\\sqrt{2}}}$",
+      "tip": "ক্লাসিক ISC ও WBCHSE ক্যালকুলাস-ভিত্তিক 3M প্রমাণ।"
+    },
+    {
+      "id": "bq-17",
+      "topic": "কেস স্টাডি 1: তড়িৎ পর্দা এবং গোলাকার শেল",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "<b>অনুচ্ছেদ:</b> প্রচণ্ড বজ্রঝড়ের সময় গাছের নিচে দাঁড়ানোর চেয়ে একটি ধাতব গাড়ির ভেতরে থাকা বেশি নিরাপদ, কারণ ধাতব কাঠামোটি একটি স্থিরবৈদ্যুতিক ঢাল হিসেবে কাজ করে। $R = 10\\text{ cm}$ ব্যাসার্ধের একটি পাতলা, ফাঁপা, পরিবাহী গোলকীয় খোলক বিবেচনা করুন, $Q = +1.6 \\times 10^{-7}\\text{ C}$ সুষম আধান বহন করছে।\n (i) খোলকটির কেন্দ্র থেকে $5\\text{ cm}$ দূরে তড়িৎক্ষেত্র মান কত? (1M)\n (ii) পৃষ্ঠতলের ঠিক বাইরে তড়িৎক্ষেত্র নির্ণয় করুন ( $r = 10\\text{ cm}$ )। (1M)\n (iii) কেন্দ্র থেকে $20\\text{ cm}$ দূরত্বে তড়িৎক্ষেত্র নির্ণয় করো। (1M)\n (iv) বজ্রপাতের সময় ধাতব গাড়ির ভিতরে থাকা কেন বেশি নিরাপদ? (১ নম্বর)",
+      "ans": "[1M] <b>(i) ভিতরে ( $r = 5\\text{ cm} < R$ ):</b> $q_{\\text{enc}} = 0 \\implies \\boxed{E = 0}$ ।\n [1M] <b>(ii) পৃষ্ঠতলে ( $r = 0.1\\text{ m}$ ):</b> $E_s = \\frac{kQ}{R^2} = \\frac{9 \\times 10^9 \\times 1.6 \\times 10^{-7}}{(0.1)^2} = \\boxed{1.44 \\times 10^5\\text{ NC}^{-1}}$ .\n [1M] <b>(iii) বাইরে ( $r = 0.2\\text{ m} = 2R$ ):</b> যেহেতু $E \\propto 1/r^2$ , $E = E_s/4 = \\boxed{3.6 \\times 10^4\\text{ NC}^{-1}}$ ।\n [1M] <b>(iv) বিদ্যুতের নিরাপত্তা:</b> চার্জ ধাতুর গাড়ির বাইরের পৃষ্ঠে কঠোরভাবে অবস্থান করে, <b>তড়িৎক্ষেত্র কঠোরভাবে শূন্যের ভিতরে</b> রেখে ( <b>তড়িৎ পর্দা</b> )।",
+      "tip": "এনসিইআরটি এক্স 1.20 সাংখ্যিক ক্লাসিক তড়িৎ পর্দা অ্যাপ্লিকেশনের সাথে একত্রিত করে।"
+    },
+    {
+      "id": "bq-18",
+      "topic": "কেস স্টাডি 2: ইউনিফর্ম এবং নন-ইউনিফর্ম ফিল্ডে তড়িৎ দ্বিমেরু",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "<b>অনুচ্ছেদ:</b> $\\text{H}_2\\text{O}$ এবং $\\text{HCl}$ এর মতো পোলার অণুগুলো স্থায়ী বৈদ্যুতিক ডাইপোল হিসেবে আচরণ করে। $2\\text{ mm}$ দূরত্বে অবস্থিত $\\pm 2\\,\\mu\\text{C}$ আধানের একটি ডাইপোল বিবেচনা করুন, যা একটি সুষম তড়িৎক্ষেত্র $E = 10^5\\text{ NC}^{-1}$ -এ স্থাপন করা হয়েছে।\n (i) এর তড়িৎ দ্বিমেরু মুহূর্ত $\\vec{p}$ এর মাত্রা এবং দিক নির্ণয় করুন। (1M)\n (ii) ক্ষেত্রটি এই ডাইপোলের উপর সর্বোচ্চ যে পরিমাণ টর্ক প্রয়োগ করতে পারে তা নির্ণয় করুন। (১ নম্বর)\n (iii) এই সুষম ক্ষেত্রে ডাইপোলের উপর মোট স্থানান্তরণ বল কত? (১ নম্বর)\n (iv) যদি ডাইপোলটিকে $\\vec{p}$ বরাবর ক্রমবর্ধমান একটি অসম তড়িৎক্ষেত্র সরানো হয় তাহলে কী ঘটবে? (1M)",
+      "ans": "[1M] <b>(i) দ্বিমেরু ভ্রামক :</b> $p = q(2a) = (2 \\times 10^{-6})(2 \\times 10^{-3}) = \\boxed{4 \\times 10^{-9}\\text{ C m}}$ , <b>$-q$ থেকে $+q$ পর্যন্ত</b> নির্দেশিত।\n [1M] <b>(ii) সর্বোচ্চ টর্ক ( $\\theta = 90^\\circ$ ):</b> $\\tau_{\\max} = pE = (4 \\times 10^{-9})(10^5) = \\boxed{4 \\times 10^{-4}\\text{ N m}}$\n [1M] <b>(iii) সুষম ক্ষেত্রে মোট বল:</b> $+q\\vec{E} + (-q\\vec{E}) = \\boxed{0}$ ।\n [1M] <b>(iv) $\\vec{p}$ বরাবর ক্রমবর্ধমান অসম ক্ষেত্র :</b> $+q$ এর উপর বল $-q$ এর উপর বলকে অতিক্রম করে, তাই ডাইপোলটি <b>ক্রমবর্ধমান ক্ষেত্রের দিকে একটি লব্ধি বল</b> অনুভব করে (এবং টর্ক থাকলে অতিক্রমও করে)।",
+      "tip": "একটি ৪এম কেস স্টাডির মাধ্যমে ডাইপোলের প্রতিটি ১এম দক্ষতার দিক তুলে ধরা হয়েছে।"
+    },
+    {
+      "id": "bq-19",
+      "topic": "অক্ষীয় ও নিরক্ষীয় ডাইপোল ক্ষেত্রের উদ্ভব + অনুপাত (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "(a) একটি সংক্ষিপ্ত তড়িৎ দ্বিমেরু <b>রেখার</b> একটি বিন্দুতে তড়িৎক্ষেত্র জন্য অভিব্যক্তিটি বের করুন। (3M)\n (b) নিরক্ষীয় ক্ষেত্রের রাশিমালা লেখো এবং সমান বৃহৎ দূরত্ব $r$ $|\\vec{E}_{\\text{axial}}| / |\\vec{E}_{\\text{eq}}|$ অনুপাতটি নির্ণয় করো। এছাড়াও $p = 5 \\times 10^{-9}\\ $r = 10\\text{ cm}$ এ $E_{\\text{axial}}$ $p = 5 \\times 10^{-9}\\text{ C m}$ গণনা করো। (2M)",
+      "ans": "[1M] <b>অংশ (ক) বিন্যাস:</b> অক্ষীয় বিন্দু $P$ ( $ $O$ থেকে $r$ দূরত্বে ), $E_{+q} = \\frac{kq}{(ra)^2}$ $\\hat{p}$ {p}$ বরাবর $-\\hat{p}$ $E_{-q} = \\frac{kq}{(r+a)^2}$ $ ।\n [1M] <b>বীজগণিত:</b> $E_{\\text{axial}} = kq\\left[\\frac{1}{(ra)^2} - \\frac{1}{(r+a)^2}\\right] = \\frac{kq(4ar)}{(r^2 - a^2)^2} = \\frac{2kpr}{(r^2 - a^2)^2}$ .\n [1M] <b>সংক্ষিপ্ত ডাইপোল ( $r \\gg a$ ):</b> $\\boxed{\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2\\vec{p}}{r^3}}$ .\n [1M] <b>অংশ (খ) অনুপাত:</b> $\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3} \\implies \\frac{|\\vec{E}_{\\text{axial}}|}{|\\vec{E}_{\\text{eq}}|} = \\boxed{2 : 1}$ .\n [1M] <b>সংখ্যাসূচক ( $r = 0.1\\text{ m}$ ):</b> $E_{\\text{axial}} = \\frac{2(9 \\times 10^9)(5 \\times 10^{-9})}{(0.1)^3} = \\frac{90}{10^{-3}} = \\boxed{9 \\times 10^4\\text{ NC}^{-1}}$ .",
+      "tip": "৫এম ইলেকট্রোস্ট্যাটিক্স বোর্ড পরীক্ষায় সবচেয়ে বেশিবার জিজ্ঞাসিত শীর্ষ ৩টি প্রশ্ন!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "গাউসের সূত্র + অসীম সরল তার + সংখ্যাসূচক (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(a) ইলেক্ট্রোস্ট্যাটিক্সে স্টেট <b>গাউসের আইন</b> । এটি ব্যবহার করে, রৈখিক আধান ঘনত্ব $\\lambda$ এর অসীম দীর্ঘ অভিন্নভাবে চার্জযুক্ত সোজা তারের কারণে তড়িৎক্ষেত্র অর্জন করুন। (3M)\n (খ) তার থেকে দূরত্ব $r$ এর সাথে $E$ এর পরিবর্তনের লেখচিত্র অঙ্কন করো, এবং সেই দূরত্ব নির্ণয় করো যেখানে $E = 3.6 \\times 10^4\\text{ NC}^{-1}$ $\\lambda = 2 \\times 10^{-7}\\text{ C m}^{-1}$ । (2M)",
+      "ans": "[1M] <b>অংশ (ক) গাউসের সূত্র ও সিলিন্ডার:</b> $\\oint \\vec{E}\\cdot d\\vec{S} = q_{\\text{enc}}/\\varepsilon_0$ । $r$ ব্যাসার্ধ এবং $l$ $ দৈর্ঘ্যের একটি সমাক্ষীয় গাউসীয় সিলিন্ডার অঙ্কন করো ( $q_{\\text{enc}} = \\lambda l$ )।\n [1M] <b>ফ্লাক্স বিভাজন:</b> সমতল ক্যাপের ক্ষেত্রে $0$ ( $\\theta = 90^\\circ$ ); বক্রপৃষ্ঠের ক্ষেত্রে $E(2\\pi rl)$ হয়।\n [1M] <b>চূড়ান্ত সূত্র:</b> $E(2\\pi rl) = \\frac{\\lambda l}{\\varepsilon_0} \\implies \\boxed{E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}}$ .\n [1M] <b>অংশ (খ) গ্রাফ:</b> হাইপারবোলিক ক্ষয় রেখা ( $E \\propto 1/r$ ) যা অ্যাসিপ্টোটিকভাবে উভয় অক্ষের দিকে অগ্রসর হচ্ছে।\n [1M] <b>সাংখ্যিক:</b> $r = \\frac{2k\\lambda}{E} = \\frac{2(9 \\times 10^9)(2 \\times 10^{-7})}{3.6 \\times 10^4} = \\frac{3600}{36000} = \\boxed{0.1\\text{ m} = 10\\text{ cm}}$ .",
+      "tip": "সিলিন্ডারের ক্যাপগুলিতে সর্বদা $ $\\vec{E}$ এর উপর লম্বভাবে $d\\vec{S}_1, d\\vec{S}_2$ চিহ্নিত করুন!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "গাউসের সূত্র + পাতলা গোলকীয় খোলক + E বনাম r লেখচিত্র (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "(ক) তড়িৎক্ষেত্র সূত্র ব্যবহার করে, $R$ ব্যাসার্ধের একটি সুষমভাবে আহিত পাতলা গোলকীয় খোলকের কারণে (i) বাইরে ( $r > R$ ), (ii) পৃষ্ঠে ( $r = R$ ), এবং (iii) ভিতরে ( $r < R$ ) বিন্দুগুলিতে তাপ নিরোধক নির্ণয় করো। (৩.৫ নম্বর)\n (খ) $r = 0$ থেকে $r > R$ পর্যন্ত $E$ বনাম $r$ এর লেখচিত্র অঙ্কন করো এবং খোলকের ভিতরে একটি আধান রাখলে কী ঘটে তা ব্যাখ্যা করো। (১.৫ নম্বর)",
+      "ans": "[1.5M] <b>অংশ (ক) বাইরে ( $r > R$ ):</b> সমকেন্দ্রিক গাউসীয় গোলক $Q$ কে আবদ্ধ করে : $E(4\\pi r^2) = Q/\\varepsilon_0 \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$\n [1M] <b>পৃষ্ঠতলে ( $r = R$ ):</b> $\\boxed{E_s = \\frac{Q}{4\\pi\\varepsilon_0 R^2} = \\frac{\\sigma}{\\varepsilon_0}}$ .\n [1M] <b>ভিতরে ( $r < R$ ):</b> $q_{\\text{enc}} = 0 \\implies \\boxed{E_{\\text{in}} = 0}$ .\n [1.5M] <b>অংশ (খ) গ্রাফ ও অভ্যন্তরীণ চার্জ:</b> $0 \\le r < R$ জন্য $E = 0$ আঁকুন, $r = R$ এ $\\sigma/\\varepsilon_0$ তে উল্লম্ব লাফ দিন, এবং বাইরে $1/r^2$ হারে ক্ষয় হতে দিন। ভিতরে রাখা একটি পরীক্ষামূলক চার্জ <b>শূন্য স্থিরবৈদ্যুতিক বল</b> অনুভব করে ( $F = q_0 E = 0$ )।",
+      "tip": "CBSE/ISC/WBCHSE-এর ৫এম গাউসের সূত্রের ব্লুপ্রিন্টের সাথে সরাসরি মিল!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "গাউসের সূত্র + নিরেট অপরিবাহী গোলক + লেখচিত্র (৫ম আইএসসি/ডব্লিউবিসিএইচএসই)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "q": "(a) গাউসের সূত্র ব্যবহার করে, $R$ ব্যাসার্ধের একটি অভিন্ন চার্জযুক্ত কঠিন নন-ডাক্টিং গোলকের কারণে তড়িৎক্ষেত্র বের করুন এবং বিন্দুতে (i) বাইরে ( $r > R$ ) এবং (ii) ভিতরে ( $r < R$ ) বিন্দুতে আয়তনমাত্রিক আধান ঘনত্ব $\\rho$ । (3.5M)\n (খ) $E$ বনাম $r$ এর লেখচিত্র অঙ্কন করো এবং $r = R/2$ ও $r = 2R$ বিন্দুতে ক্ষেত্রসমূহের অনুপাত নির্ণয় করো। (১.৫ নম্বর)",
+      "ans": "[1.5M] <b>অংশ (ক) বাইরে ( $r > R$ ):</b> $q_{\\text{enc}} = Q = \\frac{4}{3}\\pi R^3\\rho \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$ .\n [2M] <b>ভিতরে ( $r < R$ ):</b> $q_{\\text{enc}} = Q\\frac{r^3}{R^3}$ । গাউসের সূত্র প্রয়োগ করে: $E(4\\pi r^2) = \\frac{Qr^3}{\\varepsilon_0 R^3} \\implies \\boxed{E_{\\text{in}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} = \\frac{\\rho r}{3\\varepsilon_0}}$\n [1.5M] <b>অংশ (খ) লেখচিত্র ও অনুপাত:</b> ভিতরে সরলরেখা $E \\propto r$ , বাইরে $1/r^2$ । $r = R/2$ বিন্দুতে : $E_1 = \\frac{kQ}{2R^2}$ । $r = 2R$ বিন্দুতে : $E_2 = \\frac{kQ}{4R^2}$ । অনুপাত $E_1 : E_2 = \\boxed{2 : 1}$ ।",
+      "tip": "ফ্ল্যাগশিপ 5M ISC এবং WBCHSE নিরেট গোলক সমস্যা!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "কেন টেস্ট চার্জ অত্যন্ত নগণ্য হতে হবে (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$\\vec{E} = \\lim_{q_0 \\to 0} \\frac{\\vec{F}}{q_0}$ এই সংজ্ঞায় পরীক্ষামূলক চার্জ $q_0$ -কে কেন নগণ্য ( $q_0 \\to 0$ ) ধরা হয়?",
+      "ans": "[0.5M] <b>কোনো ক্ষেত্র বিকৃতি নেই:</b> একটি বৃহৎ পরীক্ষামূলক চার্জ $q_0$ উৎস চার্জগুলির উপর একটি উল্লেখযোগ্য স্থিরবৈদ্যুতিক বল প্রয়োগ করবে, <b>যা তাদের মূল অবস্থানকে বিঘ্নিত করবে</b> ।\n [0.5M] <b>নির্ভুলতা:</b> $q_0 \\to 0$ রাখলে উৎস চার্জ বন্টন এবং পরিমাপাধীন তড়িৎক্ষেত্র <b>কঠোরভাবে অপরিবর্তিত</b> থাকে।",
+      "tip": "মূলশব্দ: \"মূল উৎস চার্জ বন্টনে কোনো ব্যাঘাত ঘটায় না\"।"
+    },
+    {
+      "id": "bq-24",
+      "topic": "স্থিরবৈদ্যুতিক বনাম মহাকর্ষীয় বলের অনুপাত (এনসিইআরটি অনুশীলনী ১.৩)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "মাত্রাহীন অনুপাত $\\frac{ke^2}{G m_e m_p}$ যাচাই করুন এবং এর ভৌত তাৎপর্য বিবৃত করুন।",
+      "ans": "[0.5M] <b>ভৌত অর্থ:</b> এটি যেকোনো $r$ দূরত্বে একটি ইলেকট্রন এবং একটি প্রোটনের মধ্যে <b>স্থিরবৈদ্যুতিক বল এবং মহাকর্ষীয় বলের</b> অনুপাতকে বোঝায়।\n [0.5M] <b>মান:</b> $\\frac{F_e}{F_g} = \\frac{(9 \\times 10^9)(1.6 \\times 10^{-19})^2}{(6.67 \\times 10^{-11})(9.1 \\times 10^{-31})(1.67 \\times 10^{-27})} \\approx \\boxed{2.27 \\times 10^{39}}$ (যা প্রমাণ করে যে স্থিরবৈদ্যুতিক বল মহাকর্ষের চেয়ে অনেক বেশি শক্তিশালী)।",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.৩— $10^{39}$ এর মান মুখস্থ করুন!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "দুটি অভিন্ন গোলকের মধ্যে চার্জ ভাগাভাগি (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$+6\\,\\mu\\text{C}$ এবং $-2\\,\\mu\\text{C}$ আধানযুক্ত দুটি অভিন্ন ধাতব গোলককে সংস্পর্শে এনে পরে আলাদা করা হলো। প্রতিটি গোলকের চূড়ান্ত আধান নির্ণয় করুন।",
+      "ans": "[0.5M] <b>আধান সংরক্ষণ ও প্রতিসাম্য:</b> অভিন্ন গোলকগুলো মোট আধান সমানভাবে ভাগ করে নেয়: $q_{\\text{each}} = \\frac{q_1 + q_2}{2}$ ।\n [0.5M] <b>গণনা:</b> প্রতিটি গোলকের উপর $q_{\\text{each}} = \\frac{+6 + (-2)}{2} = \\boxed{+2\\,\\mu\\text{C}}$ ।",
+      "tip": "সর্বদা বীজগাণিতিক চিহ্ন ব্যবহার করুন ( $+6 - 2 = +4$ , $6 + 2 = 8$ নয় )!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "তৃতীয় অনাহিত গোলক প্রথমে A এবং তারপর B-কে স্পর্শ করলে (NCERT Ex 1.13 PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "দুটি অভিন্ন তামার গোলক $A$ এবং $B$ সমান $q$ আধান বহন করে এবং $F$ বল দ্বারা পরস্পরকে বিকর্ষণ করে। একটি তৃতীয় অভিন্ন <b>আধানহীন</b> গোলক $C$ প্রথমে $A$ কে, তারপর $B$ কে স্পর্শ করানো হয় এবং সবশেষে সরিয়ে নেওয়া হয়। $A$ এবং $B$ এর মধ্যে নতুন বল নির্ণয় করুন।",
+      "ans": "[0.5M] <b>$C$ যখন $A$ স্পর্শ করে:</b> চার্জ সমানভাবে বিভক্ত হয়: $q_A&#39; = \\frac{q + 0}{2} = \\frac{q}{2}$ , $q_C = \\frac{q}{2}$ ।\n [0.75M] <b>$C$ যখন $B$ কে স্পর্শ করে:</b> চার্জ সমানভাবে বিভক্ত হয়: $q_B&#39; = \\frac{q + q/2}{2} = \\frac{3q}{4}$ ।\n [0.75M] <b>নতুন বল $F&#39;$ :</b> $$F&#39; = \\frac{k(q/2)(3q/4)}{r^2} = \\frac{3}{8}\\left(\\frac{kq^2}{r^2}\\right) = \\boxed{\\frac{3}{8}F}$$",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.১৩—সিবিএসই এবং আইএসসি-র বিগত বছরের প্রশ্নগুলোর মধ্যে সবচেয়ে বেশি পুনরাবৃত্ত হওয়া ২এম/৩এম প্রশ্নগুলোর একটি!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "সমক্ষেত্রে ইলেকট্রন বনাম প্রোটনের বিচ্যুতি (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-13",
+      "q": "একটি ইলেকট্রন এবং একটি প্রোটন <b>একই অনুভূমিক বেগ $v_0$</b> নিয়ে একটি সুষম অনুপ্রস্থ তড়িৎক্ষেত্র $\\vec{E}$ তলে প্রবেশ করে। (i) তারা কোন কোন দিকে বিচ্যুত হয়? (ii) কোন কণাটির উল্লম্ব বিচ্যুতি বেশি হয় এবং কেন?",
+      "ans": "[1M] <b>(i) বিচ্যুতির দিক:</b> প্রোটন ( $+e$ ) <b>$\\vec{E}$ -এর দিকে</b> বিচ্যুত হয়; ইলেকট্রন ( $-e$ ) <b>$\\vec{E}$ -এর বিপরীত দিকে</b> বিচ্যুত হয়।\n [1M] <b>(ii) বৃহত্তর বিচ্যুতি:</b> উল্লম্ব বিচ্যুতি হল $y = \\frac{qE}{2mv_0^2}x^2 \\propto \\frac{1}{m}$ (একই $|q|, E, v_0, x$ )। যেহেতু <b>$m_e \\ll m_p$</b> ( $m_p \\approx 1836\\,m_e$ ), <b>ইলেকট্রনটি</b> অনেক বেশি বিচ্যুত হয়।",
+      "tip": "গতিশক্তি রূপটি লক্ষ্য করুন: যদি উভয়ই <b>একই গতিশক্তি $K$</b> নিয়ে প্রবেশ করে, তাহলে $y = \\frac{qE x^2}{4K}$ উভয়ের জন্যই <b>অভিন্ন</b> হবে!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "উল্লম্বভাবে স্থগিত চার্জযুক্ত তেলের ফোঁটা ( তড়িৎক্ষেত্র )",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$m = 3.2 \\times 10^{-15}\\text{ kg}$ ভরের একটি তেলের ফোঁটা, যাতে ১০টি অতিরিক্ত ইলেকট্রন রয়েছে, একটি উল্লম্ব তড়িৎক্ষেত্র ( $g = 10\\text{ ms}^{-2}$ ) স্থির রাখা হয়েছে। $\\vec{E}$ এর মান ও দিক নির্ণয় করুন।",
+      "ans": "[0.5M] <b>সাম্যাবস্থার শর্ত:</b> ঊর্ধ্বমুখী স্থিরবৈদ্যুতিক বল নিম্নমুখী ওজনকে ভারসাম্য করে: $qE = mg$ ।\n [1M] <b>মান ( $q = ne = 10 \\times 1.6 \\times 10^{-19} = 1.6 \\times 10^{-18}\\text{ C}$ ):</b> $$E = \\frac{mg}{q} = \\frac{(3.2 \\times 10^{-15})(10)}{1.6 \\times 10^{-18}} = \\boxed{2 \\times 10^4\\text{ NC}^{-1}}$$\n [0.5M] <b>দিকনির্দেশনা:</b> যেহেতু ফোঁটাটি <b>ঋণাত্মকভাবে চার্জিত</b> , এটিকে উপরের দিকে ঠেলতে হলে, $\\vec{E}$ <b>উল্লম্বভাবে নিচের দিকে</b> নির্দেশ করতে হবে।",
+      "tip": "ঋণাত্মক আধানের ক্ষেত্রে $\\vec{E}$ এর দিক সর্বদা পুনরায় যাচাই করে নিন—বল $\\vec{E}$ এর বিপরীত দিকে কাজ করে!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "E = ±200 i তে সিলিন্ডারের মধ্য দিয়ে ফ্লাক্স (NCERT সমাধানকৃত অনুশীলনী ১.১২ বিগত বছরের প্রশ্ন)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "একটি সুষম তড়িৎক্ষেত্র দিয়ে ফ্লাক্স $ $x > 0$ এর জন্য $\\vec{E} = +200\\,\\hat{i}\\text{ NC}^{-1}$ এবং $ $x < 0$ এর জন্য $\\vec{E} = -200\\,\\hat{i}\\text{ NC}^{-1}$ । $20\\text{ cm}$ দৈর্ঘ্য এবং $5\\text{ cm}$ ব্যাসার্ধের একটি সমবৃত্তীয় চোঙের কেন্দ্র মূলবিন্দুতে অবস্থিত এবং এর অক্ষ $x$ অক্ষ বরাবর ( $x = -10\\text{ cm}$ থেকে $+10\\text{ cm}$ )। নির্ণয় করুন (i) প্রতিটি সমতল পৃষ্ঠের মধ্য দিয়ে ফ্লাক্স, (ii) বক্র পার্শ্বের মধ্য দিয়ে ফ্লাক্স, এবং (iii) মোট আবদ্ধ আধান।",
+      "ans": "[1M] <b>(i) সমতল পৃষ্ঠ ( $A = \\pi r^2 = 3.14 \\times (0.05)^2 = 7.85 \\times 10^{-3}\\text{ m}^2$ ):</b>\n - ডান তল ( $\\vec{E} = +200\\hat{i}, \\hat{n} = +\\hat{i}$ ): $\\Phi_R = (+200)(7.85 \\times 10^{-3}) = +1.57\\text{ N m}^2\\text{ C}^{-1}$ .\n - বাম তল ( $\\vec{E} = -200\\hat{i}, \\hat{n} = -\\hat{i}$ ): $\\Phi_L = (-200)(-7.85 \\times 10^{-3}) = +1.57\\text{ N m}^2\\text{ C}^{-1}$ .\n [1M] <b>(ii) বক্র পার্শ্ব এবং মোট ফ্লাক্স:</b> বক্র পার্শ্বে, $\\vec{E} \\perp d\\vec{S} \\implies \\Phi_{\\text{curved}} = 0$ । মোট ফ্লাক্স: $$\\Phi_{\\text{net}} = 1.57 + 1.57 + 0 = \\boxed{3.14\\text{ N m}^2\\text{ C}^{-1}}$$\n [1M] <b>(iii) মোট আবদ্ধ চার্জ:</b> $$q_{\\text{enc}} = \\varepsilon_0 \\Phi_{\\text{net}} = 8.854 \\times 10^{-12} \\times 3.14 \\approx \\boxed{2.78 \\times 10^{-11}\\text{ C}}$$",
+      "tip": "সরাসরি এনসিইআরটি সমাধানকৃত উদাহরণ ১.১২—উভয় সমতল পৃষ্ঠই ধনাত্মক বহির্মুখী ফ্লাক্স প্রদান করে!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "একটি বর্গক্ষেত্রের কোণায় চারটি চার্জ (এনসিইআরটি অনুশীলনী ১.৬ পিওয়াইকিউ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "$q_A = 2\\,\\mu\\text{C}$ কোণায় $ $q_B = -5\\,\\mu\\text{C}$ , $q_C = 2\\,\\mu\\text{C}$ , $q_D = -5\\,\\mu\\text{C}$ $A, B, C, D$ $10\\text{ cm}$ চারটি বিন্দু আধান স্থাপন করা হয়েছে। বর্গক্ষেত্রটির কেন্দ্র $O$ তে $1\\,\\mu\\text{C}$ একটি আধান স্থাপন করলে তার উপর মোট বল কত হবে?",
+      "ans": "[1M] <b>কর্ণের প্রতিসাম্য:</b> কেন্দ্র $O$ চারটি কোণা থেকেই সমদূরত্বে ( $r = \\frac{a}{\\sqrt{2}}$ ) অবস্থিত।\n [1M] <b>কর্ণ $AC$ ( $q_A = q_C = +2\\,\\mu\\text{C}$ ):</b> বিকর্ষণ বল $\\vec{F}_{OA}$ এবং $\\vec{F}_{OC}$ মানে সমান এবং দিকে সম্পূর্ণ বিপরীত, সুতরাং $\\vec{F}_{OA} + \\vec{F}_{OC} = 0$ ।\n [1M] <b>কর্ণ $BD$ ( $q_B = q_D = -5\\,\\mu\\text{C}$ ):</b> আকর্ষণ বল $\\vec{F}_{OB}$ এবং $\\vec{F}_{OD}$ সমান ও বিপরীতমুখী, সুতরাং $\\vec{F}_{OB} + \\vec{F}_{OD} = 0$ । অতএব লব্ধি বল $\\vec{F}_{\\text{net}} = \\boxed{0}$ ।",
+      "tip": "সরাসরি এনসিইআরটি অনুশীলনী ১.৬—এর সেই রূপটিও অনুশীলন করুন যেখানে $q_A = q_B = +2\\,\\mu\\text{C}$ এবং $q_C = q_D = -2\\,\\mu\\text{C}$ (এটি বাতিল না করে যোগ করতে বাধ্য করে!)।"
+    },
+    {
+      "id": "bq-31",
+      "topic": "তিনটি চার্জের সমরেখ সিস্টেমের ভারসাম্য (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "দুটি মুক্ত বিন্দু আধান $+4e$ এবং $+e$ পরস্পরের মধ্যে $a$ দূরত্বে স্থিরভাবে রাখা আছে। তাদের সংযোগকারী রেখার উপর তৃতীয় একটি আধান $q$ কোথায় স্থাপন করলে তা সাম্যাবস্থায় থাকবে? <b>সম্পূর্ণ ব্যবস্থাটি</b> সাম্যাবস্থায় থাকার জন্য $q$ $q$ -এর মান ও চিহ্ন কী হওয়া উচিত?",
+      "ans": "[1M] <b>$q$ এর অবস্থান ( $+e$ থেকে $x$ দূরত্ব):</b> $q$ এর উপর মোট বল শূন্য হওয়ার জন্য: $$\\frac{k(4e)q}{(a - x)^2} = \\frac{k(e)q}{x^2} \\implies \\frac{2}{a - x} = \\frac{1}{x} \\implies \\boxed{x = \\frac{a}{3}} \\text{ from } +e$$\n [1M] <b>সমগ্র-সিস্টেমের ভারসাম্যের জন্য চিহ্ন ও মাত্রা:</b> $+e$ এরও ভারসাম্যে থাকার জন্য, $q$ অবশ্যই <b>ঋণাত্মক</b> হতে হবে (যাতে $+e$ আকর্ষণ করা যায় এবং $+4e$ এর বিকর্ষণকে ভারসাম্য করা যায়): $$\\frac{k(4e)(e)}{a^2} = \\frac{k(e)|q|}{(a/3)^2} \\implies \\frac{4e}{a^2} = \\frac{9|q|}{a^2}$$\n [1M] <b>চূড়ান্ত চার্জ $q$ :</b> $$\\boxed{q = -\\frac{4}{9}e}$$ (সাম্যাবস্থা অস্থিতিশীল।)",
+      "tip": "ক্লাসিক 3M ISC, WBCHSE ও CBSE HOTS নিউমেরিক্যাল!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "গহ্বরের ভিতরে +q আধানযুক্ত ফাঁপা পরিবাহী খোলক (সিবিএসই/আইএসসি পিওয়াইকিউ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "একটি ফাঁপা, অনাহিত পরিবাহী গোলকীয় খোলকের অভ্যন্তরীণ ব্যাসার্ধ $R_1$ এবং বাহ্যিক ব্যাসার্ধ $R_2$ । এর কেন্দ্রে একটি বিন্দু আধান $+q$ স্থাপন করা হয়েছে। নির্ণয় করুন (i) অভ্যন্তরীণ ও বাহ্যিক পৃষ্ঠে আবিষ্ট আধান, (ii) পৃষ্ঠ আধান ঘনত্ব $\\sigma_{\\text{in}}$ ও $\\sigma_{\\text{out}}$ , এবং (iii) $r > R_2$ বিন্দুতে তড়িৎক্ষেত্র ।",
+      "ans": "[1M] <b>(i) আবিষ্ট আধান:</b> ধাতব দেয়ালের ( $R_1 < r < R_2$ ) ভিতরে একটি গাউসীয় গোলক আঁকো। যেহেতু পরিবাহীর ভিতরে $E = 0$ , $q_{\\text{enc}} = 0 \\implies q + q_{\\text{in}} = 0 \\implies \\boxed{q_{\\text{in}} = -q}$ । নিরপেক্ষ খোলকের উপর আধান সংরক্ষণ নীতি অনুসারে, $\\boxed{q_{\\text{out}} = +q}$ ।\n [1M] <b>(ii) পৃষ্ঠ চার্জ ঘনত্ব:</b> $$\\sigma_{\\text{in}} = \\frac{-q}{4\\pi R_1^2}, \\qquad \\sigma_{\\text{out}} = \\frac{+q}{4\\pi R_2^2}$$\n [1M] <b>(iii) তড়িৎক্ষেত্র বাইরে ( $r > R_2$ ):</b> মোট আবদ্ধ চার্জ হল $+q - q + q = +q$ , সুতরাং $$\\boxed{E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}}$$",
+      "tip": "শীর্ষ-স্তরের CBSE 2025/2026 ধারণাগত বিগত বছরের প্রশ্ন—পরিবাহী প্রাচীরের ভিতরে $E = 0$ ব্যবহার করে সর্বদা $q_{\\text{in}} = -q$ এর সপক্ষে যুক্তি দিন!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "কেস স্টাডি ৩: গাউসের সূত্র ও ঘনক ফ্লাক্স প্রতিসাম্য",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "গাউসের সূত্র যেকোনো বদ্ধ পৃষ্ঠের মধ্য দিয়ে মোট তড়িৎ ফ্লাক্স এবং এর অভ্যন্তরে আবদ্ধ মোট আধানের মধ্যে সম্পর্ক স্থাপন করে। $a = $a = 10\\text{ cm}$ <b>বাহুবিশিষ্ট</b> একটি ঘনকের সাপেক্ষে $q = +8.854\\,\\mu\\text{C}$ একটি বিন্দু আধান বিভিন্ন প্রতিসম অবস্থানে স্থাপন করা হয়েছে।\n (i) কিউবের মধ্য দিয়ে মোট তড়িৎ ফ্লাক্স নির্ণয় করুন যখন $q$ এর <b>কেন্দ্রে</b> স্থাপন করা হয়। (1M)\n (ii) (i) ক্ষেত্রে ঘনকটির <b>একটি তলের</b> মধ্য দিয়ে ফ্লাক্স কত? (১ নম্বর)\n (iii) যদি $q$ <b>একটি তলের কেন্দ্রে</b> সরানো হয়, তবে ঘনকটির মধ্য দিয়ে মোট ফ্লাক্স কত হবে? (১ নম্বর)\n (iv) যদি $q$ ঘনকের যেকোনো একটি <b>কোণে</b> সরানো হয়, তবে ঘনকটির মধ্য দিয়ে এবং ঐ কোণকে স্পর্শকারী ৩টি তলের প্রত্যেকটির মধ্য দিয়ে ফ্লাক্স নির্ণয় করুন। (১ নম্বর)",
+      "ans": "[1M] <b>(i) কেন্দ্রে চার্জ:</b> $\\Phi_{\\text{cube}} = \\frac{q}{\\varepsilon_0} = \\frac{8.854 \\times 10^{-6}}{8.854 \\times 10^{-12}} = \\boxed{10^6\\text{ N m}^2\\text{ C}^{-1}}$ .\n [1M] <b>(ii) একটি তলের মধ্য দিয়ে:</b> 6-তল প্রতিসাম্যতা অনুসারে, $\\Phi_{\\text{face}} = \\frac{10^6}{6} \\approx \\boxed{1.67 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$\n [1M] <b>(iii) তলের কেন্দ্রে (২টি ঘনকের মধ্যে ভাগ করা):</b> $\\Phi_{\\text{cube}} = \\frac{q}{2\\varepsilon_0} = \\boxed{5 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$ .\n [1M] <b>(iv) কোণায় (৮টি ঘনকের মধ্যে ভাগ করা):</b> মোট ঘনক ফ্লাক্স $= \\frac{q}{8\\varepsilon_0} = \\boxed{1.25 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$ ; স্পর্শকারী ৩টি তলের মধ্য দিয়ে ফ্লাক্স <b>শূন্য</b> (ক্ষেত্র রেখাগুলো ঐ তলগুলোর সমান্তরালে স্পর্শ করে)।",
+      "tip": "একটি মাত্র ৪এম কেস স্টাডিতে ঘন-প্রতিসাম্য সম্পর্কিত গাউসের সূত্রের সম্ভাব্য সকল প্রশ্ন আলোচনা করা হয়েছে!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "নিরক্ষীয় ডাইপোল ফিল্ড + ডাইপোল টর্ক কম্বো (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) তড়িৎক্ষেত্র জন্য একটি তড়িৎ দ্বিমেরু <b>রেখার</b> একটি বিন্দুতে অভিব্যক্তিটি বের করুন এবং $\\vec{p}$ এর সাথে তার দিক নির্দেশ করুন। (3M)\n (b) একটি ইউনিফর্ম তড়িৎক্ষেত্র একটি ডাইপোলের জন্য $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$ নির্ণয় করুন, এবং কোণটি বের করুন যেখানে টর্ক তার সর্বোচ্চ মানের অর্ধেক। (2M)",
+      "ans": "[1M] <b>অংশ (ক) বিন্যাস:</b> বিষুবীয় বিন্দু $P$ -তে ( $O$ থেকে $r$ দূরত্বে), $AP = BP = \\sqrt{r^2 + a^2}$ এবং $E_{+q} = E_{-q} = \\frac{kq}{r^2 + a^2}$\n [1M] <b>উপাংশ বিশ্লেষণ:</b> উল্লম্ব $E\\sin\\theta$ বাতিল হয়ে যায়; অনুভূমিক উপাংশগুলো $\\vec{p}$ এর বিপরীত সমান্তরালে যোগ হয়: $E_{\\text{eq}} = 2E_{+q}\\cos\\theta$ যেখানে $\\cos\\theta = \\frac{a}{\\sqrt{r^2 + a^2}}$\n [1M] <b>শর্ট-ডাইপোল ফলাফল ( $r \\gg a$ ):</b> $\\boxed{\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3}}$ ( $\\vec{p}$ এর সাথে কঠোরভাবে <b>বিপরীত সমান্তরাল</b> )।\n [1M] <b>অংশ (b) টর্ক প্রুফ:</b> $+q\\vec{E}$ এবং $-q\\vec{E}$ কে জোর করে লম্ব বাহু $2a\\sin\\theta$ দিয়ে একটি দম্পতি গঠন করে : $\\tau = qE(2a\\sin\\theta) = pE\\sin\\theta \\implies \\boxed{\\vec{\\tau} = \\vec{p} \\times \\vec{E}}$\n [1M] <b>$\\tau = \\tau_{\\max}/2$ এর জন্য কোণ :</b> $pE\\sin\\theta = \\frac{pE}{2} \\implies \\sin\\theta = \\frac{1}{2} \\implies \\boxed{\\theta = 30^\\circ \\text{ (or } 150^\\circ\\text{)}}$ .",
+      "tip": "অ্যাক্সিয়াল ডাইপোল প্রতিপাদনের সরাসরি সহযোগী ৫এম প্রশ্ন!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "নিম্নলিখিত চার্জগুলির মধ্যে কোনটি প্রকৃতিতে মুক্তভাবে থাকতে পারে না?",
+      "options": [
+        "$1.6 \\times 10^{-19}\\text{ C}$",
+        "$3.2 \\times 10^{-19}\\text{ C}$",
+        "$2.4 \\times 10^{-19}\\text{ C}$",
+        "$4.8 \\times 10^{-19}\\text{ C}$"
+      ],
+      "ans": 2,
+      "exp": "কোয়ান্টাইজেশন অনুসারে ( $q = ne$ ), $2.4 \\times 10^{-19} / 1.6 \\times 10^{-19} = 1.5$ (পূর্ণসংখ্যা নয়)।"
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "দুটি বিন্দু চার্জ $+q$ এবং $+4q$ এর মধ্যে $r$ দূরত্ব রয়েছে। $+q$ থেকে শূন্য বিন্দু ( $E = 0$ ) এর দূরত্ব হলো:",
+      "options": [
+        "$r/2$",
+        "$r/3$",
+        "$2r/3$",
+        "$r/4$"
+      ],
+      "ans": 1,
+      "exp": "$\\frac{kq}{x^2} = \\frac{k(4q)}{(rx)^2} \\implies \\frac{1}{x} = \\frac{2}{rx} \\implies 3x = r \\implies x = r/3$ ."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "একটি ছোট ডাইপোলের অক্ষীয় রেখায় $r$ দূরত্বে তড়িৎক্ষেত্র হলো $E$ । নিরক্ষীয় রেখায় একই $r$ দূরত্বে এর মান হলো:",
+      "options": [
+        "$2E$",
+        "$E$",
+        "$E/2$",
+        "$E/4$"
+      ],
+      "ans": 2,
+      "exp": "$|\\vec{E}_{\\text{axial}}| = 2|\\vec{E}_{\\text{eq}}| \\implies E_{\\text{eq}} = E/2$ ."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "একটি তড়িৎ দ্বিমেরু একটি <b>নন ইউনিফর্ম</b> তড়িৎক্ষেত্র স্থাপন করা হয়। এটি অভিজ্ঞতা:",
+      "options": [
+        "শুধুমাত্র একটি টর্ক , শূন্য নেট বল",
+        "শুধুমাত্র একটি নেট ফোর্স, শূন্য টর্ক",
+        "একটি নেট ফোর্স এবং একটি টর্ক উভয়ই (সাধারণভাবে)",
+        "বলও না বা টর্ক"
+      ],
+      "ans": 2,
+      "exp": "$+q$ এবং $-q$ বিন্দুতে ক্ষেত্রের অসম প্রাবল্য, টর্ক পাশাপাশি একটি নিট স্থানান্তরণ বল সৃষ্টি করে।"
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "$a$ বাহুবিশিষ্ট একটি ঘনকের এক <b>কোণে</b> একটি বিন্দু চার্জ $q$ স্থাপন করা হয়েছে। এই ঘনকটির সাথে সংযুক্ত মোট তড়িৎ ফ্লাক্স হলো:",
+      "options": [
+        "$q / \\varepsilon_0$",
+        "$q / (2\\varepsilon_0)$",
+        "$q / (6\\varepsilon_0)$",
+        "$q / (8\\varepsilon_0)$"
+      ],
+      "ans": 3,
+      "exp": "কোণার চার্জটিকে প্রতিসমভাবে আবদ্ধ করার জন্য ৮টি অভিন্ন ঘনকের প্রয়োজন, সুতরাং ১টি ঘনকের মধ্য দিয়ে ফ্লাক্স হলো $q/(8\\varepsilon_0)$ ।"
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "$0.2\\text{ m}$ বাহুবিশিষ্ট একটি বর্গক্ষেত্র $E = 500\\text{ NC}^{-1}$ একটি সুষম ক্ষেত্রে এমনভাবে অবস্থিত যে, বর্গক্ষেত্রটির <b>সমতল</b> $\\vec{E}$ এর সাথে $30^\\circ$ কোণ তৈরি করে। তড়িৎ ফ্লাক্স হলো:",
+      "options": [
+        "$10\\text{ N m}^2\\text{ C}^{-1}$",
+        "$17.3\\text{ N m}^2\\text{ C}^{-1}$",
+        "$20\\text{ N m}^2\\text{ C}^{-1}$",
+        "$5\\text{ N m}^2\\text{ C}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "অভিলম্ব সাথে কোণ হল $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$ । $\\Phi = (500)(0.04)\\cos 60^\\circ = 20 \\times 0.5 = 10\\text{ N m}^2\\text{ C}^{-1}$"
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "তলমাত্রিক আধান ঘনত্ব $\\sigma$ এর একটি একক অসীম পাতলা নন-পরিবাহী শীটের কাছে তড়িৎক্ষেত্র হল:",
+      "options": [
+        "$\\sigma / \\varepsilon_0$",
+        "$\\sigma / (2\\varepsilon_0)$",
+        "$2\\sigma / \\varepsilon_0$",
+        "$\\sigma / (4\\pi\\varepsilon_0)$"
+      ],
+      "ans": 1,
+      "exp": "গাউসের সূত্রানুসারে, $2EA = \\sigma A/\\varepsilon_0 \\implies E = \\sigma/(2\\varepsilon_0)$ ।"
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "$R$ ব্যাসার্ধের একটি সুষমভাবে আহিত ফাঁপা গোলকীয় পরিবাহী খোলকের অভ্যন্তরে তড়িৎক্ষেত্র হলো:",
+      "options": [
+        "$r$ এর সমানুপাতিক",
+        "$1/r^2$ এর সমানুপাতিক",
+        "ধ্রুবক $\\sigma/\\varepsilon_0$",
+        "সর্বত্র শূন্য"
+      ],
+      "ans": 3,
+      "exp": "ভিতরে কোনো চার্জ আবদ্ধ নেই ( $q_{\\text{enc}} = 0$ ), তাই ভিতরের সর্বত্র $E_{\\text{in}} = 0$ ।"
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "তড়িৎক্ষেত্র একটি অসীম লম্বা সোজা তারের কারণে যার রৈখিক আধান ঘনত্ব $r$ $\\lambda$ রয়েছে:",
+      "options": [
+        "$r$",
+        "$1/r$",
+        "$1/r^2$",
+        "$1/r^3$"
+      ],
+      "ans": 1,
+      "exp": "$E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} \\propto \\frac{1}{r}$"
+    },
+    {
+      "id": "drl-10",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>দাবী (A):</b> দুটি তড়িৎক্ষেত্র রেখা একে অপরকে ছেদ করতে পারে না। <b>কারণ (R):</b> তড়িৎক্ষেত্র রেখার যেকোনো বিন্দুতে স্পর্শক সেই বিন্দুতে তড়িৎক্ষেত্র অনন্য দিক নির্দেশ করে।",
+      "options": [
+        "A এবং R উভয়ই সত্য, এবং R হলো A-এর সঠিক ব্যাখ্যা।",
+        "A এবং R উভয়ই সত্য, কিন্তু R, A-এর সঠিক ব্যাখ্যা নয়।",
+        "A সত্য, R মিথ্যা",
+        "A মিথ্যা, R সত্য"
+      ],
+      "ans": 0,
+      "exp": "ছেদ করতে হলে একটি বিন্দুতে দুটি ভিন্ন স্পর্শক ( $\\vec{E}$ এর দুটি দিক) প্রয়োজন হবে, যা অসম্ভব।"
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>দাবি (A):</b> একটি বিন্দু আধান $+q$ আবদ্ধকারী একটি গাউসীয় গোলকের ব্যাসার্ধ দ্বিগুণ করলে এর মধ্য দিয়ে তড়িৎ ফ্লাক্স দ্বিগুণ হয়। <b>কারণ (R):</b> একটি বদ্ধ পৃষ্ঠের মধ্য দিয়ে মোট তড়িৎ ফ্লাক্স শুধুমাত্র এর অভ্যন্তরে আবদ্ধ মোট আধানের উপর নির্ভর করে।",
+      "options": [
+        "A এবং R উভয়ই সত্য, এবং R হলো A-এর সঠিক ব্যাখ্যা।",
+        "A এবং R উভয়ই সত্য, কিন্তু R, A-এর সঠিক ব্যাখ্যা নয়।",
+        "A সত্য, R মিথ্যা",
+        "A মিথ্যা, R সত্য"
+      ],
+      "ans": 3,
+      "exp": "অ্যাসারশনটি মিথ্যা (ব্যাসার্ধ দ্বিগুণ হলেও ফ্লাক্স অপরিবর্তিত থাকে), অথচ কারণটি সত্য।"
+    },
+    {
+      "id": "drl-12",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "$R$ ব্যাসার্ধের একটি সুষমভাবে আহিত <b>নিরেট অপরিবাহী গোলকের</b> অভ্যন্তরে, কেন্দ্র থেকে $r$ দূরত্বের সাথে তড়িৎক্ষেত্র $E$ নিম্নরূপে পরিবর্তিত হয়:",
+      "options": [
+        "সর্বত্র শূন্য",
+        "$E \\propto r$",
+        "$E \\propto 1/r$",
+        "$E \\propto 1/r^2$"
+      ],
+      "ans": 1,
+      "exp": "$E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0} \\propto r$ (কেন্দ্রে $0$ থেকে $r = R$ এ সর্বোচ্চ মানে পৌঁছানোর জন্য রৈখিকভাবে বৃদ্ধি পায়)।"
+    }
+  ]
+}
