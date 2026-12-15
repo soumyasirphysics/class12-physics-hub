@@ -441,6 +441,92 @@
           "math": "$$E(4\\pi r^2) = \\frac{Q r^3}{\\varepsilon_0 R^3} \\implies \\boxed{E_{\\text{in}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} = \\frac{\\rho r}{3\\varepsilon_0}} \\quad (E \\propto r)$$"
         }
       ]
+    },
+    {
+      "id": "der-12",
+      "title": "Proof of Gauss's Law from Coulomb's Law (Spherical Surface)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-cg1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-cg2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='195' fill='#ffffff'/><circle cx='185' cy='98' r='64' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8' stroke-dasharray='5,3'/><circle cx='185' cy='98' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><line x1='185' y1='98' x2='249' y2='98' stroke='#0f172a' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='249' y1='94' x2='322' y2='94' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-cg1)'/><line x1='249' y1='103' x2='296' y2='103' stroke='#15803d' stroke-width='2' marker-end='url(#arr-cg2)'/><rect x='244' y='88' width='10' height='20' fill='rgba(22,163,74,0.22)' stroke='#15803d' stroke-width='1.3'/><text x='176' y='118' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='214' y='92' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='326' y='98' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='300' y='114' font-size='11' font-weight='bold' fill='#15803d'>dS (θ = 0°)</text><text x='72' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Spherical Gaussian Surface (Area = 4πr²)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Setup & Coulomb Field",
+          "math": "Place point charge $+q$ at centre $O$ of an imaginary sphere of radius $r$. At any small surface element $d\\vec{S}$ on the sphere, electric field by Coulomb's law is radial: $$\\vec{E} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\hat{r}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Flux Through Element $d\\vec{S}$",
+          "math": "Since outward normal $\\hat{n} = \\hat{r}$ ($\\theta = 0^\\circ$ everywhere on the sphere): $$d\\Phi_E = \\vec{E}\\cdot d\\vec{S} = E\\,dS\\cos 0^\\circ = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\,dS$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate Over Closed Sphere",
+          "math": "Since $r$ is constant over the sphere and $\\oint dS = 4\\pi r^2$: $$\\Phi_E = \\oint d\\Phi_E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}(4\\pi r^2) \\implies \\boxed{\\Phi_E = \\frac{q}{\\varepsilon_0}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "Parabolic Trajectory of a Charge Entering a Uniform Electric Field",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-tr1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-tr2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='80' y1='32' x2='330' y2='32' stroke='#dc2626' stroke-width='3'/><line x1='80' y1='164' x2='330' y2='164' stroke='#1d4ed8' stroke-width='3'/><line x1='120' y1='38' x2='120' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='180' y1='38' x2='180' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='240' y1='38' x2='240' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='300' y1='38' x2='300' y2='156' stroke='#cbd5e1' stroke-width='1.4' marker-end='url(#arr-tr1)'/><line x1='35' y1='102' x2='365' y2='102' stroke='#64748b' stroke-width='1.2' stroke-dasharray='4,3'/><path d='M 35,102 L 80,102 Q 205,102 330,148' fill='none' stroke='#dc2626' stroke-width='2.5' marker-end='url(#arr-tr2)'/><text x='172' y='24' font-size='11' font-weight='bold' fill='#dc2626'>+ + + + + (Upper Plate)</text><text x='172' y='182' font-size='11' font-weight='bold' fill='#1d4ed8'>- - - - - (Lower Plate)</text><text x='24' y='94' font-size='11' font-weight='bold' fill='#dc2626'>+q, v₀</text><text x='338' y='152' font-size='11' font-weight='bold' fill='#dc2626'>Parabola</text><text x='336' y='96' font-size='11' font-weight='bold' fill='#475569'>E (down)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Horizontal Motion (Constant Velocity)",
+          "math": "Charge $+q$ (mass $m$) enters perpendicular to uniform vertical field $\\vec{E}$ with horizontal speed $v_0$. No horizontal force acts ($a_x = 0$), so after time $t$: $$x = v_0 t \\implies t = \\frac{x}{v_0}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Vertical Motion (Constant Acceleration)",
+          "math": "Vertical electrostatic force $F_y = qE$ produces acceleration $a_y = \\frac{qE}{m}$. With $u_y = 0$: $$y = \\frac{1}{2}a_y t^2 = \\frac{1}{2}\\left(\\frac{qE}{m}\\right)t^2$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Eliminate $t$ (Equation of Parabola)",
+          "math": "Substituting $t = x/v_0$: $$\\boxed{y = \\left(\\frac{qE}{2mv_0^2}\\right)x^2}$$ Since $y \\propto x^2$, the trajectory inside the field is a **parabola**."
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "Equilibrium of Two Suspended Identical Charged Pith Balls",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-pb2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='205' fill='#ffffff'/><line x1='140' y1='22' x2='260' y2='22' stroke='#0f172a' stroke-width='3'/><line x1='200' y1='22' x2='200' y2='165' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='200' y1='22' x2='135' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='200' y1='22' x2='265' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='135' y1='145' x2='265' y2='145' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='3,3'/><line x1='265' y1='145' x2='335' y2='145' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-pb1)'/><line x1='265' y1='145' x2='265' y2='196' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-pb2)'/><path d='M 200,66 A 44,44 0 0,0 220.6,61' fill='none' stroke='#dc2626' stroke-width='1.5'/><circle cx='135' cy='145' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='265' cy='145' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='206' y='62' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='152' y='84' font-size='11' font-weight='bold' fill='#0f172a'>L</text><text x='236' y='84' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='127' y='149' font-size='10' font-weight='bold' fill='#dc2626'>+q</text><text x='257' y='149' font-size='10' font-weight='bold' fill='#dc2626'>+q</text><text x='194' y='162' font-size='11' font-weight='bold' fill='#0f172a'>r = 2L sin θ</text><text x='338' y='149' font-size='12' font-weight='bold' fill='#dc2626'>Fe</text><text x='272' y='194' font-size='12' font-weight='bold' fill='#15803d'>mg</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Force Balance on One Ball",
+          "math": "Two identical balls (mass $m$, charge $q$) hang from threads of length $L$, making angle $\\theta$ with the vertical at separation $r = 2L\\sin\\theta$. Resolving tension $T$: $$T\\sin\\theta = F_e \\quad \\text{--- (1)}, \\qquad T\\cos\\theta = mg \\quad \\text{--- (2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Divide (1) by (2)",
+          "math": "$$\\boxed{\\tan\\theta = \\frac{F_e}{mg} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q^2}{mg r^2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Small-Angle Approximation ($\\tan\\theta \\approx \\sin\\theta = r/2L$)",
+          "math": "$$\\frac{r}{2L} = \\frac{q^2}{4\\pi\\varepsilon_0 mg r^2} \\implies \\boxed{r = \\left(\\frac{q^2 L}{2\\pi\\varepsilon_0 mg}\\right)^{1/3}}$$"
+        }
+      ]
     }
   ],
   "diagrams": [
@@ -1297,6 +1383,174 @@
       "q": "(a) Using Gauss's law, derive the electric field due to a uniformly charged solid non-conducting sphere of radius $R$ and volume charge density $\\rho$ at points (i) outside ($r > R$) and (ii) inside ($r < R$). (3.5M)\n(b) Plot $E$ vs. $r$ and find the ratio of fields at $r = R/2$ and $r = 2R$. (1.5M)",
       "ans": "[1.5M] **Part (a) Outside ($r > R$):** $q_{\\text{enc}} = Q = \\frac{4}{3}\\pi R^3\\rho \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$.\n[2M] **Inside ($r < R$):** $q_{\\text{enc}} = Q\\frac{r^3}{R^3}$. Applying Gauss's law: $E(4\\pi r^2) = \\frac{Qr^3}{\\varepsilon_0 R^3} \\implies \\boxed{E_{\\text{in}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} = \\frac{\\rho r}{3\\varepsilon_0}}$.\n[1.5M] **Part (b) Graph & Ratio:** Straight line $E \\propto r$ inside, $1/r^2$ outside. At $r = R/2$: $E_1 = \\frac{kQ}{2R^2}$. At $r = 2R$: $E_2 = \\frac{kQ}{4R^2}$. Ratio $E_1 : E_2 = \\boxed{2 : 1}$.",
       "tip": "Flagship 5M ISC & WBCHSE solid-sphere problem!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Why Test Charge Must Be Vanishingly Small (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Why is the test charge $q_0$ taken to be vanishingly small ($q_0 \\to 0$) in the definition $\\vec{E} = \\lim_{q_0 \\to 0} \\frac{\\vec{F}}{q_0}$?",
+      "ans": "[0.5M] **No Field Distortion:** A large test charge $q_0$ would exert a significant electrostatic force on the source charges, **disturbing their original positions**.\n[0.5M] **Accuracy:** Keeping $q_0 \\to 0$ ensures the source charge distribution and the electric field being measured remain **strictly unaltered**.",
+      "tip": "Keywords: \"does not disturb the original source charge distribution\"."
+    },
+    {
+      "id": "bq-24",
+      "topic": "Electrostatic vs. Gravitational Force Ratio (NCERT Ex 1.3)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Check the dimensionless ratio $\\frac{k e^2}{G m_e m_p}$ and state its physical significance.",
+      "ans": "[0.5M] **Physical Meaning:** It represents the ratio of **electrostatic force to gravitational force** between an electron and a proton at any distance $r$.\n[0.5M] **Value:** $\\frac{F_e}{F_g} = \\frac{(9 \\times 10^9)(1.6 \\times 10^{-19})^2}{(6.67 \\times 10^{-11})(9.1 \\times 10^{-31})(1.67 \\times 10^{-27})} \\approx \\boxed{2.27 \\times 10^{39}}$ (proving electrostatic force is enormously stronger than gravity).",
+      "tip": "Direct NCERT Exercise 1.3—memorize the order of magnitude $10^{39}$!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Charge Sharing Between Two Identical Spheres (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two identical metallic spheres carrying charges $+6\\,\\mu\\text{C}$ and $-2\\,\\mu\\text{C}$ are brought into contact and then separated. Find the final charge on each sphere.",
+      "ans": "[0.5M] **Charge Conservation & Symmetry:** Identical spheres share total charge equally: $q_{\\text{each}} = \\frac{q_1 + q_2}{2}$.\n[0.5M] **Calculation:** $q_{\\text{each}} = \\frac{+6 + (-2)}{2} = \\boxed{+2\\,\\mu\\text{C}}$ on each sphere.",
+      "tip": "Always use algebraic signs ($+6 - 2 = +4$, NOT $6 + 2 = 8$)!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Third Uncharged Sphere Touching A Then B (NCERT Ex 1.13 PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two identical copper spheres $A$ and $B$ carry equal charges $q$ and repel with force $F$. A third identical **uncharged** sphere $C$ is touched to $A$, then touched to $B$, and finally removed. Find the new force between $A$ and $B$.",
+      "ans": "[0.5M] **After $C$ touches $A$:** Charge splits equally: $q_A' = \\frac{q + 0}{2} = \\frac{q}{2}$, $q_C = \\frac{q}{2}$.\n[0.75M] **After $C$ touches $B$:** Charge splits equally: $q_B' = \\frac{q + q/2}{2} = \\frac{3q}{4}$.\n[0.75M] **New Force $F'$:** $$F' = \\frac{k(q/2)(3q/4)}{r^2} = \\frac{3}{8}\\left(\\frac{kq^2}{r^2}\\right) = \\boxed{\\frac{3}{8}F}$$",
+      "tip": "Direct NCERT Exercise 1.13—one of the most repeated 2M/3M CBSE & ISC PYQs!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Electron vs. Proton Deflection in Uniform Field (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-13",
+      "q": "An electron and a proton enter a uniform transverse electric field $\\vec{E}$ with the **same horizontal velocity $v_0$**. (i) In which directions do they deflect? (ii) Which particle undergoes greater vertical deflection and why?",
+      "ans": "[1M] **(i) Direction of Deflection:** Proton ($+e$) deflects **in the direction of $\\vec{E}$**; electron ($-e$) deflects **opposite to $\\vec{E}$**.\n[1M] **(ii) Greater Deflection:** Vertical deflection is $y = \\frac{qE}{2mv_0^2}x^2 \\propto \\frac{1}{m}$ (same $|q|, E, v_0, x$). Since **$m_e \\ll m_p$** ($m_p \\approx 1836\\,m_e$), the **electron** undergoes much greater deflection.",
+      "tip": "Watch the kinetic energy variant: if both enter with the **same kinetic energy $K$**, then $y = \\frac{qE x^2}{4K}$ is **identical** for both!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "Charged Oil Drop Suspended in Vertical Electric Field (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "An oil drop of mass $m = 3.2 \\times 10^{-15}\\text{ kg}$ carrying 10 excess electrons is held stationary in a vertical electric field ($g = 10\\text{ m s}^{-2}$). Find the magnitude and direction of $\\vec{E}$.",
+      "ans": "[0.5M] **Equilibrium Condition:** Upward electrostatic force balances downward weight: $qE = mg$.\n[1M] **Magnitude ($q = ne = 10 \\times 1.6 \\times 10^{-19} = 1.6 \\times 10^{-18}\\text{ C}$):** $$E = \\frac{mg}{q} = \\frac{(3.2 \\times 10^{-15})(10)}{1.6 \\times 10^{-18}} = \\boxed{2 \\times 10^4\\text{ N C}^{-1}}$$\n[0.5M] **Direction:** Since the drop is **negatively charged**, to push it upward, $\\vec{E}$ must point **vertically downward**.",
+      "tip": "Always double-check the direction of $\\vec{E}$ for a negative charge—force is opposite to $\\vec{E}$!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Flux Through Cylinder in E = ±200 i (NCERT Solved Ex 1.12 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A uniform electric field is $\\vec{E} = +200\\,\\hat{i}\\text{ N C}^{-1}$ for $x > 0$ and $\\vec{E} = -200\\,\\hat{i}\\text{ N C}^{-1}$ for $x < 0$. A right circular cylinder of length $20\\text{ cm}$ and radius $5\\text{ cm}$ has its centre at the origin with its axis along the $x$-axis ($x = -10\\text{ cm}$ to $+10\\text{ cm}$). Find (i) flux through each flat face, (ii) flux through the curved side, and (iii) net enclosed charge.",
+      "ans": "[1M] **(i) Flat Faces ($A = \\pi r^2 = 3.14 \\times (0.05)^2 = 7.85 \\times 10^{-3}\\text{ m}^2$):**\n- Right face ($\\vec{E} = +200\\hat{i}, \\hat{n} = +\\hat{i}$): $\\Phi_R = (+200)(7.85 \\times 10^{-3}) = +1.57\\text{ N m}^2\\text{ C}^{-1}$.\n- Left face ($\\vec{E} = -200\\hat{i}, \\hat{n} = -\\hat{i}$): $\\Phi_L = (-200)(-7.85 \\times 10^{-3}) = +1.57\\text{ N m}^2\\text{ C}^{-1}$.\n[1M] **(ii) Curved Side & Total Flux:** On curved side, $\\vec{E} \\perp d\\vec{S} \\implies \\Phi_{\\text{curved}} = 0$. Net flux: $$\\Phi_{\\text{net}} = 1.57 + 1.57 + 0 = \\boxed{3.14\\text{ N m}^2\\text{ C}^{-1}}$$\n[1M] **(iii) Net Enclosed Charge:** $$q_{\\text{enc}} = \\varepsilon_0 \\Phi_{\\text{net}} = 8.854 \\times 10^{-12} \\times 3.14 \\approx \\boxed{2.78 \\times 10^{-11}\\text{ C}}$$",
+      "tip": "Direct NCERT Solved Example 1.12—BOTH flat faces give POSITIVE outward flux!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "Four Charges at Corners of a Square (NCERT Ex 1.6 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Four point charges $q_A = 2\\,\\mu\\text{C}$, $q_B = -5\\,\\mu\\text{C}$, $q_C = 2\\,\\mu\\text{C}$, and $q_D = -5\\,\\mu\\text{C}$ are placed at corners $A, B, C, D$ of a square of side $10\\text{ cm}$. What is the net force on a charge of $1\\,\\mu\\text{C}$ placed at the centre $O$ of the square?",
+      "ans": "[1M] **Symmetry of Diagonals:** Centre $O$ is equidistant ($r = \\frac{a}{\\sqrt{2}}$) from all four corners.\n[1M] **Diagonal $AC$ ($q_A = q_C = +2\\,\\mu\\text{C}$):** Repulsive forces $\\vec{F}_{OA}$ and $\\vec{F}_{OC}$ are equal in magnitude and strictly opposite in direction, so $\\vec{F}_{OA} + \\vec{F}_{OC} = 0$.\n[1M] **Diagonal $BD$ ($q_B = q_D = -5\\,\\mu\\text{C}$):** Attractive forces $\\vec{F}_{OB}$ and $\\vec{F}_{OD}$ are equal and opposite, so $\\vec{F}_{OB} + \\vec{F}_{OD} = 0$. Hence net force $\\vec{F}_{\\text{net}} = \\boxed{0}$.",
+      "tip": "Direct NCERT Exercise 1.6—also practice the variant where $q_A = q_B = +2\\,\\mu\\text{C}$ and $q_C = q_D = -2\\,\\mu\\text{C}$ (forces add instead of cancelling!)."
+    },
+    {
+      "id": "bq-31",
+      "topic": "Equilibrium of a Three-Charge Collinear System (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two free point charges $+4e$ and $+e$ are fixed at distance $a$ apart. Where should a third charge $q$ be placed on the line joining them so that $q$ is in equilibrium? What should be the magnitude and sign of $q$ so that the **entire system** is in equilibrium?",
+      "ans": "[1M] **Position of $q$ (Distance $x$ from $+e$):** For net force on $q$ to be zero: $$\\frac{k(4e)q}{(a - x)^2} = \\frac{k(e)q}{x^2} \\implies \\frac{2}{a - x} = \\frac{1}{x} \\implies \\boxed{x = \\frac{a}{3}} \\text{ from } +e$$\n[1M] **Sign & Magnitude for Whole-System Equilibrium:** For $+e$ to also be in equilibrium, $q$ must be **negative** (to attract $+e$ and balance repulsion from $+4e$): $$\\frac{k(4e)(e)}{a^2} = \\frac{k(e)|q|}{(a/3)^2} \\implies \\frac{4e}{a^2} = \\frac{9|q|}{a^2}$$\n[1M] **Final Charge $q$:** $$\\boxed{q = -\\frac{4}{9}e}$$ (Equilibrium is unstable.)",
+      "tip": "Classic 3M ISC, WBCHSE & CBSE HOTS numerical!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Hollow Conducting Shell with Charge +q Inside Cavity (CBSE/ISC PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A hollow uncharged conducting spherical shell has inner radius $R_1$ and outer radius $R_2$. A point charge $+q$ is placed at its centre. Find (i) induced charges on the inner and outer surfaces, (ii) surface charge densities $\\sigma_{\\text{in}}$ and $\\sigma_{\\text{out}}$, and (iii) electric field at $r > R_2$.",
+      "ans": "[1M] **(i) Induced Charges:** Draw a Gaussian sphere inside the metal wall ($R_1 < r < R_2$). Since $E = 0$ inside a conductor, $q_{\\text{enc}} = 0 \\implies q + q_{\\text{in}} = 0 \\implies \\boxed{q_{\\text{in}} = -q}$. By charge conservation on the neutral shell, $\\boxed{q_{\\text{out}} = +q}$.\n[1M] **(ii) Surface Charge Densities:** $$\\sigma_{\\text{in}} = \\frac{-q}{4\\pi R_1^2}, \\qquad \\sigma_{\\text{out}} = \\frac{+q}{4\\pi R_2^2}$$\n[1M] **(iii) Electric Field Outside ($r > R_2$):** Total enclosed charge is $+q - q + q = +q$, so $$\\boxed{E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}}$$",
+      "tip": "Top-tier CBSE 2025/2026 conceptual PYQ—always justify $q_{\\text{in}} = -q$ using $E = 0$ inside the conductor wall!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Case Study 3: Gauss's Law & Cube Flux Symmetry",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "<b>Passage:</b> Gauss's law relates the total electric flux through any closed surface to the net charge enclosed inside it. A point charge $q = +8.854\\,\\mu\\text{C}$ is placed at different symmetric positions relative to a cube of side $a = 10\\text{ cm}$.\n(i) Find the total electric flux through the cube when $q$ is placed at its **centre**. (1M)\n(ii) What is the flux through **one face** of the cube in case (i)? (1M)\n(iii) If $q$ is moved to the **centre of one face**, what is the total flux through the cube? (1M)\n(iv) If $q$ is moved to one **corner** of the cube, find the flux through the cube and through each of the 3 faces touching that corner. (1M)",
+      "ans": "[1M] **(i) Charge at Centre:** $\\Phi_{\\text{cube}} = \\frac{q}{\\varepsilon_0} = \\frac{8.854 \\times 10^{-6}}{8.854 \\times 10^{-12}} = \\boxed{10^6\\text{ N m}^2\\text{ C}^{-1}}$.\n[1M] **(ii) Through One Face:** By 6-face symmetry, $\\Phi_{\\text{face}} = \\frac{10^6}{6} \\approx \\boxed{1.67 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$.\n[1M] **(iii) At Face Centre (shared by 2 cubes):** $\\Phi_{\\text{cube}} = \\frac{q}{2\\varepsilon_0} = \\boxed{5 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$.\n[1M] **(iv) At Corner (shared by 8 cubes):** Total cube flux $= \\frac{q}{8\\varepsilon_0} = \\boxed{1.25 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$; flux through the 3 touching faces is **zero** (field lines graze parallel to those faces).",
+      "tip": "Covers every possible cube-symmetry Gauss's law question in one 4M case study!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Equatorial Dipole Field + Dipole Torque Combo (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Derive the expression for the electric field at a point on the **equatorial line** of an electric dipole and show its direction relative to $\\vec{p}$. (3M)\n(b) Derive $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$ for a dipole in a uniform electric field, and find the angle at which torque is half of its maximum value. (2M)",
+      "ans": "[1M] **Part (a) Setup:** At equatorial point $P$ (distance $r$ from $O$), $AP = BP = \\sqrt{r^2 + a^2}$ and $E_{+q} = E_{-q} = \\frac{kq}{r^2 + a^2}$.\n[1M] **Component Resolution:** Vertical $E\\sin\\theta$ cancel; horizontal components add antiparallel to $\\vec{p}$: $E_{\\text{eq}} = 2E_{+q}\\cos\\theta$ with $\\cos\\theta = \\frac{a}{\\sqrt{r^2 + a^2}}$.\n[1M] **Short-Dipole Result ($r \\gg a$):** $\\boxed{\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3}}$ (strictly **antiparallel** to $\\vec{p}$).\n[1M] **Part (b) Torque Proof:** Forces $+q\\vec{E}$ and $-q\\vec{E}$ form a couple with perpendicular arm $2a\\sin\\theta$: $\\tau = qE(2a\\sin\\theta) = pE\\sin\\theta \\implies \\boxed{\\vec{\\tau} = \\vec{p} \\times \\vec{E}}$.\n[1M] **Angle for $\\tau = \\tau_{\\max}/2$:** $pE\\sin\\theta = \\frac{pE}{2} \\implies \\sin\\theta = \\frac{1}{2} \\implies \\boxed{\\theta = 30^\\circ \\text{ (or } 150^\\circ\\text{)}}$.",
+      "tip": "Direct companion 5M question to the Axial Dipole derivation!"
     }
   ]
 }
