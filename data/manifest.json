@@ -1,7 +1,7 @@
 {
   "defaultChapter": "ch09-ray-optics",
   "chapters": [
-    { "id": "ch01-charges-fields", "num": "CH 1", "title": "Electric Charges & Fields", "unit": "Unit I: Electrostatics", "ready": false },
+    { "id": "ch01-charges-fields", "num": "CH 1", "title": "Electric Charges & Fields", "unit": "Unit I: Electrostatics", "ready": ready },
     { "id": "ch02-potential-cap", "num": "CH 2", "title": "Electrostatic Potential & Capacitance", "unit": "Unit I: Electrostatics", "ready": false },
     { "id": "ch03-current-elec", "num": "CH 3", "title": "Current Electricity", "unit": "Unit II: Current Electricity", "ready": false },
     { "id": "ch04-moving-charges", "num": "CH 4", "title": "Moving Charges & Magnetism", "unit": "Unit III: Magnetic Effects of Current", "ready": false },
