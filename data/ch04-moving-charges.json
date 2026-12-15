@@ -1,0 +1,1612 @@
+{
+  "id": "ch04-moving-charges",
+  "number": 4,
+  "title": "Moving Charges & Magnetism",
+  "unit": "Unit III: Magnetic Effects of Current",
+  "weightage": {
+    "CBSE": 8,
+    "ISC": 8,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Oersted's Observation & Lorentz Force",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A moving charge or electric current produces a magnetic field in the surrounding space (Oersted, 1820).\nA point charge $q$ moving with velocity $\\vec{v}$ in a region with both electric field $\\vec{E}$ and magnetic field $\\vec{B}$ experiences the **total Lorentz force**: $$\\vec{F} = q\\vec{E} + q(\\vec{v} \\times \\vec{B})$$ The magnetic force $\\vec{F}_m = q(\\vec{v} \\times \\vec{B})$ has magnitude $qvB\\sin\\theta$ and is always **perpendicular** to both $\\vec{v}$ and $\\vec{B}$.",
+      "note": "Since $\\vec{F}_m \\perp \\vec{v}$, magnetic force does **zero work** and NEVER changes the speed or kinetic energy of a charged particle!"
+    },
+    {
+      "id": "law-2",
+      "title": "Biot-Savart Law (Scalar & Vector Form)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "The magnetic field $d\\vec{B}$ produced by a current element $I\\,d\\vec{l}$ at position vector $\\vec{r}$ relative to the element is: $$d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I(d\\vec{l} \\times \\vec{r})}{r^3} = \\frac{\\mu_0}{4\\pi}\\frac{I(d\\vec{l} \\times \\hat{r})}{r^2}$$ Magnitude: $dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl\\sin\\theta}{r^2}$, where $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$.",
+      "note": "Unlike Coulomb's law (central, angle-independent), Biot-Savart law is **angle-dependent** ($\\sin\\theta$) and perpendicular to the plane of $d\\vec{l}$ and $\\vec{r}$."
+    },
+    {
+      "id": "law-3",
+      "title": "Ampere's Circuital Law",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "The line integral of magnetic field $\\vec{B}$ around any closed path (Amperian loop) in vacuum equals $\\mu_0$ times the net steady current $I_{\\text{enc}}$ threading the area bounded by the loop: $$\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$$",
+      "note": "Applies strictly to **steady currents**; practically useful when symmetry makes $\\vec{B}$ tangential & constant (or normal/zero) along loop segments."
+    },
+    {
+      "id": "law-4",
+      "title": "Magnetic Force on a Current-Carrying Conductor",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A straight conductor of length vector $\\vec{L}$ (directed along current $I$) placed in a uniform magnetic field $\\vec{B}$ experiences a magnetic force: $$\\vec{F} = I(\\vec{L} \\times \\vec{B}), \\qquad F = ILB\\sin\\theta$$ Direction is given by **Fleming's Left-Hand Rule** or right-hand palm rule.",
+      "note": "Maximum force $F_{\\max} = ILB$ at $\\theta = 90^\\circ$; zero force when wire is parallel or anti-parallel to $\\vec{B}$ ($\\theta = 0^\\circ, 180^\\circ$)."
+    },
+    {
+      "id": "law-5",
+      "title": "Force Between Two Parallel Currents & Definition of 1 Ampere",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Two infinitely long parallel conductors separated by distance $d$ carrying currents $I_1$ and $I_2$ exert equal and opposite forces per unit length: $$\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$$ Currents in the **same direction attract**; currents in **opposite directions repel**.\n**Definition of 1 Ampere:** That steady current which, when flowing in each of two infinitely long straight parallel conductors of negligible cross-section placed $1\\text{ m}$ apart in vacuum, produces a force of **$2 \\times 10^{-7}\\text{ N m}^{-1}$** between them.",
+      "note": "Top-3 most repeated 2M/3M board definition across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "law-6",
+      "title": "Torque on a Current Loop & Magnetic Dipole Moment",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A planar current loop of $N$ turns, area $A$, and current $I$ behaves as a magnetic dipole of moment $\\vec{m} = NI\\vec{A}$ (SI unit: **$\\text{A m}^2$** or $\\text{J T}^{-1}$). In a uniform magnetic field $\\vec{B}$, net force is **zero**, while the torque is: $$\\vec{\\tau} = \\vec{m} \\times \\vec{B} \\implies \\tau = NIAB\\sin\\theta$$ where $\\theta$ is the angle between area normal $\\vec{A}$ (or $\\vec{m}$) and $\\vec{B}$.",
+      "note": "Watch the angle wording: if $\\alpha$ is the angle between the **plane of the loop** and $\\vec{B}$, then $\\theta = 90^\\circ - \\alpha$ and $\\tau = NIAB\\cos\\alpha$!"
+    },
+    {
+      "id": "law-7",
+      "title": "Moving Coil Galvanometer (Principle & Radial Magnetic Field)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Principle:** A current-carrying coil suspended in a uniform magnetic field experiences a deflecting torque $\\tau_d = NIAB$ balanced by the restoring torque $\\tau_r = k\\theta$ of the suspension spring, giving $I = \\left(\\frac{k}{NAB}\\right)\\theta \\implies \\theta \\propto I$.\n**Role of Radial Magnetic Field (concave pole pieces + soft iron core):** Keeps the plane of the coil always **parallel to $\\vec{B}$** ($\\theta_{\\text{normal}} = 90^\\circ \\implies \\sin 90^\\circ = 1$), producing a **linear scale** ($\\theta \\propto I$) and maximum torque.",
+      "note": "Soft iron core also concentrates magnetic flux lines, increasing $B$ and sensitivity."
+    },
+    {
+      "id": "law-8",
+      "title": "Current Sensitivity & Voltage Sensitivity of a Galvanometer",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Current Sensitivity ($S_I$):** Deflection per unit current: $$S_I = \\frac{\\theta}{I} = \\frac{NAB}{k} \\quad (\\text{rad A}^{-1} \\text{ or div A}^{-1})$$\n2. **Voltage Sensitivity ($S_V$):** Deflection per unit voltage across coil of resistance $R$: $$S_V = \\frac{\\theta}{V} = \\frac{NAB}{kR} = \\frac{S_I}{R} \\quad (\\text{rad V}^{-1})$$",
+      "note": "Increasing $N$ increases $S_I$, but simultaneously increases wire length and coil resistance $R$ proportionally—so **$S_V$ remains unchanged**!"
+    },
+    {
+      "id": "law-9",
+      "title": "Conversion of Galvanometer into Ammeter & Voltmeter",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Ammeter (measures $0$ to $I$):** Connect a **very low resistance (shunt $S$)** in **parallel** with galvanometer ($G, I_g$): $$S = \\frac{I_g G}{I - I_g}$$ Connected in **series** in a circuit; ideal ammeter has **zero resistance**.\n2. **Voltmeter (measures $0$ to $V$):** Connect a **very high resistance ($R$)** in **series** with galvanometer: $$R = \\frac{V}{I_g} - G$$ Connected in **parallel** across a component; ideal voltmeter has **infinite resistance**.",
+      "note": "An ammeter cannot be used without a shunt because its high resistance alters circuit current and heavy current burns its coil."
+    },
+    {
+      "id": "law-10",
+      "title": "Cyclotron Principle, Resonance Condition & Limitations",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Principle:** A positively charged ion is accelerated repeatedly by a high-frequency alternating electric field across the gap between two semicircular hollow D-shaped electrodes (Dees), while a perpendicular uniform magnetic field bends it along semicircular paths of increasing radius.\n**Resonance Condition:** Oscillator frequency equals cyclotron frequency: $f_{\\text{osc}} = f_c = \\frac{qB}{2\\pi m}$.\n**Limitations:** (1) Cannot accelerate **neutral particles** (neutrons); (2) Cannot accelerate **electrons** (tiny mass causes relativistic mass increase $m = m_0/\\sqrt{1 - v^2/c^2}$ at small energies, breaking resonance).",
+      "note": "ISC & WBCHSE syllabus (deleted in CBSE 2026–27)."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Motion of a Charged Particle in a Uniform Magnetic Field (Circular & Helical Path)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Circular Motion ($\\vec{v} \\perp \\vec{B}$): Radius $r$",
+          "math": "Magnetic force $qvB$ acts perpendicular to $\\vec{v}$ and provides the necessary centripetal force: $$\\frac{mv^2}{r} = qvB \\implies \\boxed{r = \\frac{mv}{qB} = \\frac{p}{qB} = \\frac{\\sqrt{2mK}}{qB}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Time Period ($T$) & Cyclotron Frequency ($f$)",
+          "math": "$$T = \\frac{2\\pi r}{v} = \\frac{2\\pi}{v}\\left(\\frac{mv}{qB}\\right) = \\boxed{\\frac{2\\pi m}{qB}}, \\qquad \\boxed{f = \\frac{1}{T} = \\frac{qB}{2\\pi m}}$$ *(Note: Both $T$ and $f$ are strictly **independent of speed $v$ and radius $r$**!)*"
+        },
+        {
+          "mark": "1M",
+          "label": "Helical Motion ($\\vec{v}$ at angle $\\theta \\ne 0^\\circ, 90^\\circ$ to $\\vec{B}$)",
+          "math": "Resolve $\\vec{v}$ into $v_\\parallel = v\\cos\\theta$ (unaffected by $\\vec{B}$) and $v_\\perp = v\\sin\\theta$ (drives circular motion). Radius $r = \\frac{mv\\sin\\theta}{qB}$ and **Pitch** (axial distance per revolution): $$\\boxed{p = v_\\parallel T = \\frac{2\\pi m v\\cos\\theta}{qB}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Velocity Selector (Crossed Electric & Magnetic Fields)",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 175' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-vs1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch4-vs2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch4-vs3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='400' height='175' fill='#ffffff'/><rect x='95' y='26' width='210' height='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.5'/><rect x='95' y='132' width='210' height='10' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.5'/><line x1='35' y1='84' x2='365' y2='84' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch4-vs2)'/><circle cx='195' cy='84' r='7' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><line x1='195' y1='91' x2='195' y2='124' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch4-vs1)'/><line x1='195' y1='77' x2='195' y2='44' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-ch4-vs3)'/><text x='125' y='62' font-size='13' font-weight='bold' fill='#64748b'>×      ×            ×      ×</text><text x='125' y='114' font-size='13' font-weight='bold' fill='#64748b'>×      ×            ×      ×</text><text x='204' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>Fm = qvB (↑)</text><text x='204' y='122' font-size='11' font-weight='bold' fill='#dc2626'>Fe = qE (↓)</text><text x='42' y='74' font-size='11' font-weight='bold' fill='#15803d'>v = E/B →</text><text x='314' y='52' font-size='11' font-weight='bold' fill='#475569'>B (into page)</text><text x='124' y='164' font-size='11' font-weight='bold' fill='#0f172a'>Undeflected when qE = qvB ⇒ v = E/B</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Mutually Perpendicular $\\vec{E}, \\vec{B}, \\vec{v}$",
+          "math": "Apply uniform $\\vec{E}$ (downward, $-\\hat{j}$), uniform $\\vec{B}$ (into page, $-\\hat{k}$), and shoot charge $+q$ along $+\\hat{i}$ with speed $v$. Electric force $\\vec{F}_e = -qE\\hat{j}$ and magnetic force $\\vec{F}_m = +qvB\\hat{j}$ act in **exact opposite directions**."
+        },
+        {
+          "mark": "1M",
+          "label": "Zero-Deflection Condition",
+          "math": "The particle emerges undeflected iff $\\vec{F}_e + \\vec{F}_m = 0$: $$qE = qvB \\implies \\boxed{v = \\frac{E}{B}}$$ *(Independent of mass $m$ and charge $q$—used in J.J. Thomson's $e/m$ experiment and mass spectrometers.)*"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Magnetic Field at the Centre of a Circular Current Loop & Circular Arc",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 175' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-cl' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='175' fill='#ffffff'/><circle cx='125' cy='88' r='54' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><line x1='125' y1='88' x2='170' y2='58' stroke='#0f172a' stroke-width='1.5' stroke-dasharray='3,3'/><path d='M 178,76 A 54,54 0 0,0 165,48' fill='none' stroke='#dc2626' stroke-width='3' marker-end='url(#arr-ch4-cl)'/><circle cx='125' cy='88' r='4' fill='#15803d'/><circle cx='125' cy='88' r='9' fill='none' stroke='#15803d' stroke-width='1.5'/><text x='110' y='110' font-size='11' font-weight='bold' fill='#15803d'>B (⊙ out)</text><text x='146' y='69' font-size='11' font-weight='bold' fill='#0f172a'>R</text><text x='184' y='62' font-size='11' font-weight='bold' fill='#dc2626'>I dl</text><text x='220' y='60' font-size='11' font-weight='bold' fill='#0f172a'>Full Loop (N turns):</text><text x='220' y='82' font-size='12' font-weight='bold' fill='#1e3a8a'>B = μ₀NI / (2R)</text><text x='220' y='112' font-size='11' font-weight='bold' fill='#0f172a'>Circular Arc (angle α rad):</text><text x='220' y='134' font-size='12' font-weight='bold' fill='#dc2626'>B = (μ₀I / 4πR) · α</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Apply Biot-Savart Law to Element $dl$",
+          "math": "Consider a circular coil of radius $R$ carrying current $I$. For every current element $d\\vec{l}$ along the circumference, $d\\vec{l} \\perp \\vec{R}$ ($\\theta = 90^\\circ, \\sin 90^\\circ = 1$). Every element produces $d\\vec{B}$ in the **same direction** perpendicular to the plane: $$dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl\\sin 90^\\circ}{R^2} = \\frac{\\mu_0 I}{4\\pi R^2}\\,dl$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate Over Full Loop ($2\\pi R$) & Arc ($R\\alpha$)",
+          "math": "$$B = \\int_0^{2\\pi R} \\frac{\\mu_0 I}{4\\pi R^2}\\,dl = \\frac{\\mu_0 I}{4\\pi R^2}(2\\pi R) = \\boxed{\\frac{\\mu_0 I}{2R}}$$ For $N$ turns: $\\boxed{B = \\frac{\\mu_0 N I}{2R}}$. For a circular arc subtending angle $\\alpha$ (in radians) at centre: $\\boxed{B_{\\text{arc}} = \\frac{\\mu_0 I}{4\\pi R}\\alpha}$."
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Magnetic Field on the Axis of a Circular Current Loop (Biot-Savart Law)",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Field $dB$ Due to Element $dl$ at Top of Loop",
+          "math": "Consider a circular loop (radius $R$, current $I$) in the $yz$-plane and axial point $P$ at distance $x$ from centre $O$. Distance $r = \\sqrt{R^2 + x^2}$. Since $d\\vec{l} \\perp \\vec{r}$ ($\\sin 90^\\circ = 1$): $$dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{r^2} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{R^2 + x^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Resolving $d\\vec{B}$ into Axial & Perpendicular Components",
+          "math": "Resolve $d\\vec{B}$ into $dB_x = dB\\sin\\phi$ (along axis) and $dB_\\perp = dB\\cos\\phi$ (perpendicular to axis). By symmetry, $dB_\\perp$ components from diametrically opposite elements **cancel out**, while $dB_x$ components **add up**: $$B = \\oint dB\\sin\\phi$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute $\\sin\\phi = \\frac{R}{\\sqrt{R^2 + x^2}}$ & Integrate ($\\oint dl = 2\\pi R$)",
+          "math": "$$B = \\frac{\\mu_0 I}{4\\pi (R^2 + x^2)}\\frac{R}{\\sqrt{R^2 + x^2}} \\oint dl = \\frac{\\mu_0 I R (2\\pi R)}{4\\pi (R^2 + x^2)^{3/2}} \\implies \\boxed{B = \\frac{\\mu_0 I R^2}{2(R^2 + x^2)^{3/2}}}$$ For $N$ turns: $B = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}$. *(At $x = 0$: $B = \\frac{\\mu_0 N I}{2R}$; for $x \\gg R$: $B \\approx \\frac{\\mu_0}{4\\pi}\\frac{2m}{x^3}$.)*"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Magnetic Field Due to a Finite & Infinite Straight Current Wire (Biot-Savart Law)",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-sw' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='95' y1='165' x2='95' y2='22' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch4-sw)'/><line x1='95' y1='100' x2='240' y2='100' stroke='#0f172a' stroke-width='1.7'/><line x1='95' y1='34' x2='240' y2='100' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='95' y1='154' x2='240' y2='100' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='95' y1='64' x2='240' y2='100' stroke='#15803d' stroke-width='1.8'/><circle cx='240' cy='100' r='3.5' fill='#0f172a'/><text x='75' y='34' font-size='11' font-weight='bold' fill='#dc2626'>I ↑</text><text x='72' y='68' font-size='11' font-weight='bold' fill='#15803d'>dl</text><text x='164' y='115' font-size='12' font-weight='bold' fill='#0f172a'>a</text><text x='162' y='77' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='248' y='104' font-size='12' font-weight='bold' fill='#0f172a'>P (⊗)</text><text x='198' y='88' font-size='11' font-weight='bold' fill='#1e3a8a'>φ₁</text><text x='198' y='114' font-size='11' font-weight='bold' fill='#1e3a8a'>φ₂</text><text x='262' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Finite Wire:</text><text x='262' y='72' font-size='11' font-weight='bold' fill='#1e3a8a'>B = (μ₀I/4πa)(sin φ₁ + sin φ₂)</text><text x='262' y='140' font-size='11' font-weight='bold' fill='#dc2626'>Infinite: B = μ₀I / (2πa)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Express $l, dl, r, \\sin\\theta$ in Terms of Angle $\\phi$",
+          "math": "Point $P$ is at perpendicular distance $a$ from straight wire carrying $I$. For element $dl$ at height $l = a\\tan\\phi$: $$dl = a\\sec^2\\phi\\,d\\phi, \\qquad r = a\\sec\\phi, \\qquad \\sin\\theta = \\cos\\phi$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute into Biot-Savart Law",
+          "math": "$$dB = \\frac{\\mu_0 I}{4\\pi}\\frac{(a\\sec^2\\phi\\,d\\phi)\\cos\\phi}{a^2\\sec^2\\phi} = \\frac{\\mu_0 I}{4\\pi a}\\cos\\phi\\,d\\phi$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate from $-\\phi_2$ to $+\\phi_1$",
+          "math": "$$B = \\frac{\\mu_0 I}{4\\pi a}\\int_{-\\phi_2}^{\\phi_1} \\cos\\phi\\,d\\phi = \\boxed{\\frac{\\mu_0 I}{4\\pi a}(\\sin\\phi_1 + \\sin\\phi_2)}$$ For an infinitely long wire ($\\phi_1 = \\phi_2 = 90^\\circ$): $\\boxed{B = \\frac{\\mu_0 I}{2\\pi a}}$."
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Magnetic Field Due to an Infinitely Long Straight Wire (Ampere's Law)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Choose Circular Amperian Loop of Radius $r$",
+          "math": "By cylindrical symmetry, $\\vec{B}$ is tangential to a concentric circle of radius $r$ centred on the wire ($\\vec{B} \\parallel d\\vec{l}, \\; \\theta = 0^\\circ$) and has uniform magnitude $B$ everywhere on the circle. Net enclosed current $I_{\\text{enc}} = I$."
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Ampere's Circuital Law",
+          "math": "$$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I \\implies B \\oint dl = \\mu_0 I \\implies B(2\\pi r) = \\mu_0 I \\implies \\boxed{B = \\frac{\\mu_0 I}{2\\pi r}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Magnetic Field Inside & Outside a Thick Cylindrical Current-Carrying Wire",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Outside the Wire ($r > R$)",
+          "math": "A concentric circular Amperian loop of radius $r > R$ encloses the entire current $I$: $$B(2\\pi r) = \\mu_0 I \\implies \\boxed{B_{\\text{out}} = \\frac{\\mu_0 I}{2\\pi r}} \\quad \\left(B \\propto \\frac{1}{r}\\right)$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Inside the Wire ($r < R$, Uniform Current Density $J = \\frac{I}{\\pi R^2}$)",
+          "math": "Enclosed current inside loop of radius $r < R$ is $I_{\\text{enc}} = J(\\pi r^2) = I\\frac{r^2}{R^2}$. By Ampere's law: $$B(2\\pi r) = \\mu_0\\left(I\\frac{r^2}{R^2}\\right) \\implies \\boxed{B_{\\text{in}} = \\frac{\\mu_0 I r}{2\\pi R^2}} \\quad (B \\propto r)$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "At the Surface ($r = R$)",
+          "math": "$B$ reaches its maximum value $B_{\\max} = \\frac{\\mu_0 I}{2\\pi R}$ at the surface and decays as $1/r$ outside."
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Magnetic Field Inside a Long Straight Solenoid (Ampere's Circuital Law)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Rectangular Amperian Loop $PQRS$",
+          "math": "Consider an infinitely long solenoid with $n = N/L$ turns per unit length carrying current $I$. Draw rectangular loop $PQRS$ of length $l$ with side $PQ$ inside along the axis and $RS$ far outside (where $B_{\\text{out}} \\approx 0$)."
+        },
+        {
+          "mark": "1M",
+          "label": "Evaluate $\\oint \\vec{B}\\cdot d\\vec{l}$ Along All 4 Sides",
+          "math": "$$\\oint_{PQRS} \\vec{B}\\cdot d\\vec{l} = \\int_P^Q B\\,dl + \\int_Q^R 0 + \\int_R^S 0 + \\int_S^P 0 = Bl$$ ($QR, SP \\perp \\vec{B}$ give zero; outside side $RS$ has $B = 0$.)"
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Ampere's Law ($I_{\\text{enc}} = nlI$)",
+          "math": "Number of turns enclosed in length $l$ is $nl$, so $I_{\\text{enc}} = nlI$: $$Bl = \\mu_0(nlI) \\implies \\boxed{B = \\mu_0 n I}$$ *(At either end of a long solenoid: $B_{\\text{end}} = \\frac{1}{2}\\mu_0 n I$.)*"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Magnetic Field Inside a Toroid (Ampere's Circuital Law)",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><rect width='400' height='185' fill='#ffffff'/><circle cx='145' cy='92' r='66' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='145' cy='92' r='34' fill='#ffffff' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='145' cy='92' r='50' fill='none' stroke='#dc2626' stroke-width='2' stroke-dasharray='5,3'/><text x='140' y='96' font-size='11' font-weight='bold' fill='#64748b'>B=0</text><text x='186' y='62' font-size='11' font-weight='bold' fill='#dc2626'>r</text><text x='232' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Toroid (N turns, mean r):</text><text x='232' y='76' font-size='11' font-weight='bold' fill='#64748b'>1. Open cavity (r &lt; a): B = 0</text><text x='232' y='100' font-size='12' font-weight='bold' fill='#dc2626'>2. Core: B = μ₀NI / (2πr) = μ₀nI</text><text x='232' y='124' font-size='11' font-weight='bold' fill='#64748b'>3. Outside (r &gt; b): B = 0</text><text x='232' y='152' font-size='10' font-weight='bold' fill='#1e3a8a'>(n = N / 2πr)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Circular Amperian Loop Inside Core (Mean Radius $r$)",
+          "math": "A toroid is an endless solenoid bent into a ring of $N$ total turns carrying current $I$. For a concentric circle of radius $r$ inside the core, $\\vec{B}$ is tangential everywhere and $I_{\\text{enc}} = NI$."
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Ampere's Law",
+          "math": "$$B(2\\pi r) = \\mu_0 N I \\implies \\boxed{B = \\frac{\\mu_0 N I}{2\\pi r} = \\mu_0 n I} \\quad \\left(n = \\frac{N}{2\\pi r}\\right)$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Open Interior & Exterior Regions",
+          "math": "Inside the central cavity ($I_{\\text{enc}} = 0$) and outside the toroid ($I_{\\text{enc}} = NI - NI = 0$), magnetic field is strictly **$B = 0$**."
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "Force on a Current-Carrying Conductor in a Uniform Magnetic Field",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Magnetic Force on All Free Electrons in Length $L$",
+          "math": "Consider a straight conductor of length $L$, cross-sectional area $A$, free electron density $n$, carrying steady current $I = neAv_d$ in uniform field $\\vec{B}$. Total free electrons in volume $AL$ is $N = nAL$."
+        },
+        {
+          "mark": "1M",
+          "label": "Total Lorentz Force $\\vec{F}$",
+          "math": "Force on one electron ($q = -e$, drift velocity $\\vec{v}_d$) is $\\vec{f} = -e(\\vec{v}_d \\times \\vec{B})$. Total force on all $N$ electrons: $$\\vec{F} = N\\vec{f} = -nALe(\\vec{v}_d \\times \\vec{B})$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Express in Terms of Current $I$ & Length Vector $\\vec{L}$",
+          "math": "Since $-neA\\vec{v}_d L = I\\vec{L}$ (conventional current is opposite to $\\vec{v}_d$): $$\\boxed{\\vec{F} = I(\\vec{L} \\times \\vec{B})}, \\qquad F = ILB\\sin\\theta$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Force Per Unit Length Between Two Long Parallel Currents & Definition of 1 Ampere",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Magnetic Field of Wire 1 at Location of Wire 2",
+          "math": "Wire 1 (current $I_1$) produces a perpendicular magnetic field at Wire 2 (distance $d$ away): $$B_1 = \\frac{\\mu_0 I_1}{2\\pi d}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Force on Length $L$ of Wire 2",
+          "math": "Wire 2 (current $I_2$) lies perpendicular to $B_1$ ($\\sin 90^\\circ = 1$), so force magnitude is $F_{21} = I_2 L B_1$: $$\\boxed{\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}}$$ By right-hand rule & Fleming's left-hand rule: **parallel currents attract**, **anti-parallel currents repel**."
+        },
+        {
+          "mark": "1M",
+          "label": "Definition of 1 Ampere",
+          "math": "Setting $I_1 = I_2 = 1\\text{ A}$ and $d = 1\\text{ m}$ in vacuum gives $\\frac{F}{L} = \\frac{4\\pi \\times 10^{-7}}{2\\pi} = \\boxed{2 \\times 10^{-7}\\text{ N m}^{-1}}$, which defines **1 Ampere**."
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Torque on a Rectangular Current Loop in a Uniform Magnetic Field",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Forces on All 4 Sides of Loop $PQRS$ (Length $a$, Breadth $b$)",
+          "math": "Suspend loop $PQRS$ (current $I$) in uniform horizontal field $\\vec{B}$ with area normal $\\hat{n}$ at angle $\\theta$ to $\\vec{B}$."
+        },
+        {
+          "mark": "- Forces on top ($QR$) and bottom ($SP$) arms are equal, opposite, and **collinear** $\\implies$ cancel out.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- Forces on vertical arms $PQ$ and $RS$ (length $a \\perp \\vec{B}$) have magnitude $F_1 = F_2 = IaB$, pointing in opposite directions (out of page & into page).",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Perpendicular Lever Arm & Torque",
+          "math": "Net translational force $\\vec{F}_{\\text{net}} = 0$, but $F_1$ and $F_2$ form a **couple** with perpendicular separation $b\\sin\\theta$: $$\\tau = (IaB)(b\\sin\\theta) = I(ab)B\\sin\\theta = IAB\\sin\\theta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Generalization to $N$ Turns & Vector Form",
+          "math": "For $N$ turns with magnetic dipole moment $\\vec{m} = NI\\vec{A}$: $$\\boxed{\\tau = NIAB\\sin\\theta \\implies \\vec{\\tau} = \\vec{m} \\times \\vec{B}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "Moving Coil Galvanometer Theory, Current Sensitivity & Voltage Sensitivity",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Deflecting Torque in Radial Field",
+          "math": "Because concave pole pieces and a soft iron core create a **radial magnetic field**, the plane of the coil stays parallel to $\\vec{B}$ ($\\theta_{\\text{normal}} = 90^\\circ$) for all deflections: $$\\tau_d = NIAB\\sin 90^\\circ = NIAB$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Equilibrium with Restoring Torque ($\\tau_r = k\\theta$)",
+          "math": "At steady deflection $\\theta$, deflecting torque equals spring restoring torque ($k$ = torsional constant): $$NIAB = k\\theta \\implies \\boxed{I = \\left(\\frac{k}{NAB}\\right)\\theta} \\implies \\theta \\propto I \\quad (\\text{linear scale!})$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Current & Voltage Sensitivities",
+          "math": "$$\\boxed{S_I = \\frac{\\theta}{I} = \\frac{NAB}{k}}, \\qquad \\boxed{S_V = \\frac{\\theta}{V} = \\frac{\\theta}{IR} = \\frac{NAB}{kR} = \\frac{S_I}{R}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "Conversion of a Galvanometer into an Ammeter & a Voltmeter",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "Conversion to Ammeter (Range $0$ to $I$)",
+          "math": "Connect low resistance shunt $S$ in **parallel** with galvanometer ($G$, full-scale current $I_g$). Remaining current $(I - I_g)$ bypasses through $S$. Since both share the same potential difference: $$I_g G = (I - I_g)S \\implies \\boxed{S = \\frac{I_g G}{I - I_g}}, \\qquad R_A = \\frac{GS}{G + S}$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Conversion to Voltmeter (Range $0$ to $V$)",
+          "math": "Connect high resistance $R$ in **series** with galvanometer ($G$) so full-scale voltage $V$ drives exactly $I_g$ through total resistance $(G + R)$: $$V = I_g(G + R) \\implies \\boxed{R = \\frac{V}{I_g} - G}, \\qquad R_V = G + R$$"
+        }
+      ]
+    },
+    {
+      "id": "der-15",
+      "title": "Cyclotron Frequency & Maximum Kinetic Energy of Accelerated Ions",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Semicircular Transit Time & Resonance Frequency",
+          "math": "Inside each hollow Dee ($E = 0$), magnetic field $B$ bends ion ($m, q$) in a semicircle of radius $r = \\frac{mv}{qB}$. Time spent in one Dee is $t = \\frac{\\pi r}{v} = \\frac{\\pi m}{qB}$. Full time period $T = 2t = \\frac{2\\pi m}{qB}$, giving cyclotron frequency: $$\\boxed{f_c = \\frac{qB}{2\\pi m}} \\quad (\\text{matches AC oscillator } f_{\\text{osc}})$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Maximum Speed at Exit Radius $R$",
+          "math": "Ion exits when its orbit radius reaches the Dee radius $R$: $$\\frac{mv_{\\max}}{qB} = R \\implies v_{\\max} = \\frac{qBR}{m}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Maximum Kinetic Energy ($K_{\\max}$)",
+          "math": "$$K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = \\frac{1}{2}m\\left(\\frac{qBR}{m}\\right)^2 = \\boxed{\\frac{q^2 B^2 R^2}{2m}}$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Motion of a Charged Particle in Uniform Magnetic Field: (a) Circular & (b) Helical Path",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) B into page (×), centripetal magnetic force F = qvB pointing strictly toward centre O, radius r = mv/qB; (b) v resolved into v∥ and v⊥, helix along B with pitch p = v∥T.",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch4-d1g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch4-d1b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><rect x='14' y='16' width='168' height='136' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.4' rx='6'/><text x='26' y='36' font-size='12' fill='#94a3b8'>×     ×     ×     ×</text><text x='26' y='142' font-size='12' fill='#94a3b8'>×     ×     ×     ×</text><circle cx='98' cy='84' r='44' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='98' cy='84' r='2.5' fill='#0f172a'/><circle cx='142' cy='84' r='5.5' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='142' y1='84' x2='106' y2='84' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch4-d1r)'/><line x1='142' y1='78' x2='142' y2='44' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch4-d1g)'/><text x='110' y='78' font-size='10' font-weight='bold' fill='#dc2626'>F</text><text x='148' y='54' font-size='10' font-weight='bold' fill='#15803d'>v</text><text x='64' y='96' font-size='10' font-weight='bold' fill='#1e3a8a'>r = mv/qB</text><text x='26' y='174' font-size='11' font-weight='bold' fill='#0f172a'>(a) Circular (θ = 90°)</text><line x1='210' y1='86' x2='408' y2='86' stroke='#1e3a8a' stroke-width='1.6' stroke-dasharray='5,3' marker-end='url(#arr-ch4-d1b)'/><path d='M 225,86 C 235,34 265,34 275,86 C 285,138 255,138 265,86 C 275,34 305,34 315,86 C 325,138 295,138 305,86 C 315,34 345,34 355,86 C 365,138 335,138 345,86 C 355,34 385,34 395,86' fill='none' stroke='#dc2626' stroke-width='2.3'/><line x1='250' y1='146' x2='290' y2='146' stroke='#15803d' stroke-width='1.8'/><text x='388' y='76' font-size='11' font-weight='bold' fill='#1e3a8a'>B →</text><text x='252' y='160' font-size='10' font-weight='bold' fill='#15803d'>Pitch p</text><text x='246' y='178' font-size='11' font-weight='bold' fill='#0f172a'>(b) Helical (0° &lt; θ &lt; 90°)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Magnetic Field on the Axis of a Circular Current Loop (Biot-Savart Law)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Circular loop of radius R in vertical plane, axial distance x to point P, hypotenuse r = √(R² + x²), dB perpendicular to r, vertical dB cos φ cancelling and axial dB sin φ adding.",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d2r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch4-d2g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch4-d2b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><ellipse cx='115' cy='102' rx='24' ry='64' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><line x1='85' y1='102' x2='385' y2='102' stroke='#0f172a' stroke-width='1.6' stroke-dasharray='4,3'/><line x1='115' y1='38' x2='285' y2='102' stroke='#1e3a8a' stroke-width='1.8'/><line x1='115' y1='166' x2='285' y2='102' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='115' y1='102' x2='115' y2='38' stroke='#0f172a' stroke-width='1.5'/><line x1='285' y1='102' x2='318' y2='42' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch4-d2r)'/><line x1='285' y1='102' x2='350' y2='102' stroke='#15803d' stroke-width='2.6' marker-end='url(#arr-ch4-d2g)'/><line x1='285' y1='102' x2='285' y2='46' stroke='#1e3a8a' stroke-width='1.6' stroke-dasharray='3,3' marker-end='url(#arr-ch4-d2b)'/><line x1='285' y1='102' x2='285' y2='158' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3,3'/><circle cx='115' cy='38' r='4' fill='#dc2626'/><circle cx='285' cy='102' r='3.5' fill='#0f172a'/><text x='100' y='30' font-size='11' font-weight='bold' fill='#dc2626'>I dl (⊙)</text><text x='100' y='74' font-size='11' font-weight='bold' fill='#0f172a'>R</text><text x='194' y='117' font-size='12' font-weight='bold' fill='#0f172a'>x</text><text x='195' y='64' font-size='11' font-weight='bold' fill='#1e3a8a'>r = √(R²+x²)</text><text x='320' y='44' font-size='11' font-weight='bold' fill='#dc2626'>dB</text><text x='352' y='96' font-size='11' font-weight='bold' fill='#15803d'>dB sin φ</text><text x='234' y='52' font-size='10' font-weight='bold' fill='#1e3a8a'>dB cos φ</text><text x='234' y='162' font-size='10' fill='#64748b'>(cancels)</text><text x='100' y='194' font-size='11' font-weight='bold' fill='#0f172a'>B = μ₀IR² / [2(R² + x²)³/²]</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Magnetic Field (B) vs. Distance (r) Graph for a Thick Straight Current-Carrying Wire",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Linear increase B ∝ r from origin to r = R; sharp peak Bmax = μ₀I/(2πR) at surface r = R; hyperbolic decay B ∝ 1/r for r > R.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='55' y1='148' x2='365' y2='148' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ch4-d3)'/><line x1='55' y1='148' x2='55' y2='22' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ch4-d3)'/><line x1='55' y1='148' x2='155' y2='48' stroke='#2563eb' stroke-width='2.6'/><path d='M 155,48 C 185,96 235,124 348,136' fill='none' stroke='#dc2626' stroke-width='2.6'/><line x1='155' y1='148' x2='155' y2='48' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='55' y1='48' x2='155' y2='48' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><circle cx='155' cy='48' r='3.5' fill='#dc2626'/><text x='64' y='32' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='352' y='165' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='145' y='166' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='16' y='52' font-size='10' font-weight='bold' fill='#dc2626'>Bmax</text><text x='86' y='112' font-size='11' font-weight='bold' fill='#2563eb'>B ∝ r</text><text x='236' y='100' font-size='11' font-weight='bold' fill='#dc2626'>B ∝ 1/r</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Ampere's Circuital Law for a Long Straight Solenoid (Amperian Loop PQRS)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Upper windings (⊙) and lower windings (×); uniform axial field B inside; rectangular Amperian loop PQRS of length l with PQ inside and RS outside (B = 0).",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><rect x='45' y='52' width='330' height='84' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.4'/><text x='66' y='66' font-size='13' font-weight='bold' fill='#dc2626'>⊙   ⊙   ⊙   ⊙   ⊙   ⊙   ⊙   ⊙   ⊙</text><text x='66' y='132' font-size='13' font-weight='bold' fill='#1e3a8a'>⊗   ⊗   ⊗   ⊗   ⊗   ⊗   ⊗   ⊗   ⊗</text><line x1='70' y1='84' x2='350' y2='84' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-ch4-d4)'/><line x1='70' y1='104' x2='350' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-ch4-d4)'/><rect x='135' y='24' width='150' height='70' fill='rgba(21,128,61,0.08)' stroke='#15803d' stroke-width='2.2' stroke-dasharray='5,3'/><text x='124' y='108' font-size='11' font-weight='bold' fill='#15803d'>P</text><text x='288' y='108' font-size='11' font-weight='bold' fill='#15803d'>Q</text><text x='288' y='24' font-size='11' font-weight='bold' fill='#15803d'>R</text><text x='124' y='24' font-size='11' font-weight='bold' fill='#15803d'>S</text><text x='198' y='18' font-size='11' font-weight='bold' fill='#64748b'>B = 0 (outside)</text><text x='194' y='162' font-size='12' font-weight='bold' fill='#0f172a'>Length PQ = l ⇒ B = μ₀nI</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Force Between Two Long Parallel Current-Carrying Conductors",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Same-direction currents I₁, I₂ attract (F₁₂ and F₂₁ inward); (b) Opposite-direction currents repel (F₁₂ and F₂₁ outward); label separation d.",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d5r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch4-d5g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><line x1='62' y1='148' x2='62' y2='28' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch4-d5r)'/><line x1='154' y1='148' x2='154' y2='28' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch4-d5r)'/><line x1='62' y1='88' x2='96' y2='88' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch4-d5g)'/><line x1='154' y1='88' x2='120' y2='88' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch4-d5g)'/><text x='44' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>I₁</text><text x='162' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>I₂</text><text x='104' y='78' font-size='11' font-weight='bold' fill='#15803d'>F</text><text x='104' y='138' font-size='11' font-weight='bold' fill='#0f172a'>d</text><text x='32' y='172' font-size='11' font-weight='bold' fill='#15803d'>(a) Parallel → ATTRACT</text><line x1='276' y1='148' x2='276' y2='28' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch4-d5r)'/><line x1='368' y1='28' x2='368' y2='148' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch4-d5r)'/><line x1='276' y1='88' x2='240' y2='88' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch4-d5r)'/><line x1='368' y1='88' x2='404' y2='88' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch4-d5r)'/><text x='284' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>I₁</text><text x='348' y='140' font-size='11' font-weight='bold' fill='#1e3a8a'>I₂</text><text x='318' y='138' font-size='11' font-weight='bold' fill='#0f172a'>d</text><text x='244' y='172' font-size='11' font-weight='bold' fill='#dc2626'>(b) Anti-Parallel → REPEL</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Torque on a Rectangular Current Loop (Top View Showing Couple Arm b sin θ)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Horizontal uniform B; loop breadth b viewed from above; area normal n̂ making angle θ with B; opposite forces F₁, F₂ forming couple with lever arm b sin θ.",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d6b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-ch4-d6r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch4-d6g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><line x1='30' y1='50' x2='385' y2='50' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch4-d6b)'/><line x1='30' y1='100' x2='385' y2='100' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch4-d6b)'/><line x1='30' y1='148' x2='385' y2='148' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch4-d6b)'/><line x1='150' y1='132' x2='260' y2='66' stroke='#1e3a8a' stroke-width='3.2'/><circle cx='150' cy='132' r='6' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><circle cx='260' cy='66' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><line x1='205' y1='99' x2='176' y2='50' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch4-d6g)'/><line x1='150' y1='132' x2='150' y2='168' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch4-d6r)'/><line x1='260' y1='66' x2='260' y2='28' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch4-d6r)'/><line x1='150' y1='132' x2='260' y2='132' stroke='#0f172a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='260' y1='66' x2='260' y2='132' stroke='#0f172a' stroke-width='1.4' stroke-dasharray='4,3'/><text x='362' y='44' font-size='12' font-weight='bold' fill='#475569'>B</text><text x='158' y='46' font-size='11' font-weight='bold' fill='#15803d'>m (n̂)</text><text x='268' y='42' font-size='11' font-weight='bold' fill='#dc2626'>F₂ = IaB</text><text x='92' y='162' font-size='11' font-weight='bold' fill='#dc2626'>F₁ = IaB</text><text x='190' y='146' font-size='11' font-weight='bold' fill='#0f172a'>b sin θ</text><text x='215' y='88' font-size='11' font-weight='bold' fill='#1e3a8a'>b</text><text x='272' y='176' font-size='11' font-weight='bold' fill='#0f172a'>τ = NIAB sin θ</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Radial Magnetic Field in a Moving Coil Galvanometer (Top View)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Concave cylindrical N and S magnetic poles, central soft iron core, radial magnetic field lines always parallel to the coil plane in every orientation.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d7' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><path d='M 65,30 L 135,30 A 62,62 0 0,0 135,154 L 65,154 Z' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><path d='M 335,30 L 265,30 A 62,62 0 0,1 265,154 L 335,154 Z' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='200' cy='92' r='34' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><line x1='125' y1='92' x2='275' y2='92' stroke='#dc2626' stroke-width='1.7' marker-end='url(#arr-ch4-d7)'/><line x1='132' y1='52' x2='268' y2='132' stroke='#dc2626' stroke-width='1.7' marker-end='url(#arr-ch4-d7)'/><line x1='132' y1='132' x2='268' y2='52' stroke='#dc2626' stroke-width='1.7' marker-end='url(#arr-ch4-d7)'/><text x='86' y='98' font-size='16' font-weight='bold' fill='#dc2626'>N</text><text x='298' y='98' font-size='16' font-weight='bold' fill='#1d4ed8'>S</text><text x='174' y='96' font-size='10' font-weight='bold' fill='#0f172a'>Soft Iron</text><text x='108' y='175' font-size='11' font-weight='bold' fill='#0f172a'>Radial B ⇒ Plane ∥ B ⇒ τ = NIAB (Linear Scale)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "Conversion of Galvanometer into (a) Ammeter & (b) Voltmeter",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Low shunt S in parallel with G carrying (I - Ig); (b) High resistance R in series with G carrying same Ig across full voltage V.",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><line x1='18' y1='84' x2='58' y2='84' stroke='#0f172a' stroke-width='2'/><line x1='58' y1='48' x2='58' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='58' y1='48' x2='172' y2='48' stroke='#0f172a' stroke-width='2'/><line x1='58' y1='120' x2='172' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='172' y1='48' x2='172' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='172' y1='84' x2='208' y2='84' stroke='#0f172a' stroke-width='2'/><circle cx='115' cy='48' r='14' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='109' y='53' font-size='12' font-weight='bold' fill='#1e3a8a'>G</text><rect x='92' y='110' width='46' height='20' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='110' y='124' font-size='12' font-weight='bold' fill='#15803d'>S</text><text x='22' y='76' font-size='11' font-weight='bold' fill='#dc2626'>I →</text><text x='64' y='40' font-size='10' font-weight='bold' fill='#1e3a8a'>Ig</text><text x='64' y='142' font-size='10' font-weight='bold' fill='#15803d'>I - Ig</text><text x='42' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(a) Ammeter: S = IgG/(I-Ig)</text><line x1='235' y1='84' x2='412' y2='84' stroke='#0f172a' stroke-width='2'/><circle cx='285' cy='84' r='14' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='279' y='89' font-size='12' font-weight='bold' fill='#1e3a8a'>G</text><rect x='330' y='74' width='50' height='20' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='350' y='88' font-size='12' font-weight='bold' fill='#dc2626'>R</text><text x='238' y='74' font-size='10' font-weight='bold' fill='#1e3a8a'>Ig →</text><text x='294' y='120' font-size='11' font-weight='bold' fill='#dc2626'>←── V ──→</text><text x='244' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(b) Voltmeter: R = V/Ig - G</text></svg>"
+    },
+    {
+      "id": "dia-9",
+      "title": "Schematic Diagram of a Cyclotron (Dees D₁, D₂ & Spiral Ion Path)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Two hollow semicircular Dees D₁ and D₂ with narrow gap, perpendicular B (×), ion source S at centre, outward spiral path, high-frequency AC oscillator, and exit deflector.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch4-d9' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><path d='M 150,24 A 66,66 0 0,0 150,156 Z' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><path d='M 170,24 A 66,66 0 0,1 170,156 Z' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><path d='M 160,90 A 10,10 0 0,1 160,110 A 18,18 0 0,1 160,74 A 28,28 0 0,1 160,130 A 38,38 0 0,1 160,54 A 50,50 0 0,1 160,152 L 245,152' fill='none' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch4-d9)'/><circle cx='160' cy='90' r='3.5' fill='#15803d'/><text x='98' y='95' font-size='12' font-weight='bold' fill='#1e3a8a'>D₁</text><text x='206' y='95' font-size='12' font-weight='bold' fill='#1e3a8a'>D₂</text><text x='250' y='156' font-size='11' font-weight='bold' fill='#dc2626'>Target Exit</text><text x='260' y='52' font-size='11' font-weight='bold' fill='#0f172a'>B ⊥ Dees (⊗)</text><text x='260' y='78' font-size='11' font-weight='bold' fill='#15803d'>fc = qB / (2πm)</text><text x='260' y='104' font-size='11' font-weight='bold' fill='#dc2626'>Kmax = q²B²R² / (2m)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Lorentz Force & Magnetic Force on a Moving Charge",
+      "expr": "$$\\vec{F} = q\\vec{E} + q(\\vec{v} \\times \\vec{B})$$\n$$F_m = qvB\\sin\\theta$$",
+      "units": "SI unit of $B$: tesla ($1\\text{ T} = 1\\text{ N A}^{-1}\\text{ m}^{-1} = 10^4\\text{ G}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Circular & Helical Trajectory in Uniform Magnetic Field",
+      "expr": "$$r = \\frac{mv\\sin\\theta}{qB}, \\quad T = \\frac{2\\pi m}{qB}, \\quad f = \\frac{qB}{2\\pi m}$$\n$$\\text{Pitch } p = v\\cos\\theta \\cdot T = \\frac{2\\pi m v\\cos\\theta}{qB}$$",
+      "units": "For $\\theta = 90^\\circ$: $r = \\frac{mv}{qB} = \\frac{\\sqrt{2mK}}{qB}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Velocity Selector (Crossed E & B Fields)",
+      "expr": "$$v = \\frac{E}{B}$$",
+      "units": "Independent of mass $m$ and charge $q$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Biot-Savart Law & Circular Loop / Arc",
+      "expr": "$$d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I(d\\vec{l} \\times \\vec{r})}{r^3}$$\n$$B_{\\text{centre}} = \\frac{\\mu_0 NI}{2R}, \\quad B_{\\text{axis}} = \\frac{\\mu_0 NIR^2}{2(R^2 + x^2)^{3/2}}$$\n$$B_{\\text{arc}} = \\frac{\\mu_0 I}{4\\pi R}\\alpha \\;(\\alpha \\text{ in rad})$$",
+      "units": "$\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Straight Wire (Finite, Infinite & Thick Wire)",
+      "expr": "$$B_{\\text{finite}} = \\frac{\\mu_0 I}{4\\pi a}(\\sin\\phi_1 + \\sin\\phi_2), \\quad B_{\\infty} = \\frac{\\mu_0 I}{2\\pi r}$$\n$$B_{\\text{inside thick wire}} = \\frac{\\mu_0 I r}{2\\pi R^2} \\; (r < R)$$",
+      "units": "$B \\propto r$ inside, $B \\propto 1/r$ outside",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Ampere's Circuital Law, Solenoid & Toroid",
+      "expr": "$$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$$\n$$B_{\\text{solenoid}} = \\mu_0 n I, \\quad B_{\\text{end}} = \\frac{1}{2}\\mu_0 n I$$\n$$B_{\\text{toroid}} = \\frac{\\mu_0 NI}{2\\pi r} = \\mu_0 n I$$",
+      "units": "$n = N/L$ = turns per unit length ($\\text{m}^{-1}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Force on Current Wire & Between Parallel Wires",
+      "expr": "$$\\vec{F} = I(\\vec{L} \\times \\vec{B}), \\qquad \\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$$",
+      "units": "Same direction $\\to$ Attract; Opposite $\\to$ Repel",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Torque on a Current Loop & Magnetic Dipole Moment",
+      "expr": "$$\\vec{m} = NI\\vec{A}, \\qquad \\vec{\\tau} = \\vec{m} \\times \\vec{B}$$\n$$\\tau = NIAB\\sin\\theta = NIAB\\cos\\alpha$$",
+      "units": "$\\theta$ = angle with normal; $\\alpha$ = angle with plane",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Moving Coil Galvanometer, Current & Voltage Sensitivity",
+      "expr": "$$I = \\left(\\frac{k}{NAB}\\right)\\theta$$\n$$S_I = \\frac{\\theta}{I} = \\frac{NAB}{k}, \\qquad S_V = \\frac{\\theta}{V} = \\frac{NAB}{kR} = \\frac{S_I}{R}$$",
+      "units": "Figure of merit $K = 1/S_I = \\frac{k}{NAB}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Conversion to Ammeter (Low Shunt S in Parallel)",
+      "expr": "$$S = \\frac{I_g G}{I - I_g}, \\qquad R_A = \\frac{GS}{G + S}$$",
+      "units": "Ideal ammeter: $R_A = 0$; connected in series",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Conversion to Voltmeter (High Resistance R in Series)",
+      "expr": "$$R = \\frac{V}{I_g} - G, \\qquad R_V = G + R$$",
+      "units": "Ideal voltmeter: $R_V = \\infty$; connected in parallel",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Cyclotron Frequency & Maximum Kinetic Energy",
+      "expr": "$$f_c = \\frac{qB}{2\\pi m}, \\qquad K_{\\max} = \\frac{q^2 B^2 R^2}{2m}$$",
+      "units": "ISC & WBCHSE syllabus ($R$ = radius of Dees)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Magnetic Force Changes Kinetic Energy Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Calculating $\\Delta K = F_m d$ for a charged particle moving in a pure magnetic field.",
+      "fix": "Magnetic force $\\vec{F}_m = q(\\vec{v} \\times \\vec{B})$ is ALWAYS perpendicular to $\\vec{v}$, so **work done is strictly ZERO**! It changes velocity *direction*, NEVER speed or kinetic energy."
+    },
+    {
+      "id": "trp-2",
+      "title": "Parallel Current Wires vs. Parallel Electron Beams!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying two parallel beams of electrons moving in the same direction attract each other just like two parallel current-carrying wires.",
+      "fix": "**HUGE BOARD TRAP!** Two metallic wires are electrically neutral, so only magnetic **attraction** acts. Two free electron beams experience BOTH magnetic attraction AND much stronger **electrostatic repulsion** ($F_e / F_m = c^2/v^2 \\gg 1$), so free electron beams **REPEL**!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Angle θ (Normal) vs. Angle α (Plane) in Torque Formula",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Plugging $\\theta = 30^\\circ$ into $\\tau = NIAB\\sin\\theta$ when the question states \"the **plane** of the coil makes $30^\\circ$ with $\\vec{B}$\".",
+      "fix": "In $\\tau = NIAB\\sin\\theta$, $\\theta$ is the angle between the **area normal** and $\\vec{B}$. If the **plane** makes angle $\\alpha = 30^\\circ$ with $\\vec{B}$, then $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$ (use $\\cos\\alpha$)!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Doubling Current Sensitivity Automatically Doubles Voltage Sensitivity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming doubling turns $N$ doubles both $S_I$ and $S_V$.",
+      "fix": "Doubling $N$ doubles wire length, which also **doubles coil resistance $R$**! Thus $S_I = \\frac{NAB}{k}$ doubles, while $S_V = \\frac{NAB}{kR}$ stays **UNCHANGED**!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Time Period Depends on Speed in Circular Magnetic Orbit",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying doubling a proton's speed halves its time period in a magnetic field.",
+      "fix": "Doubling $v$ doubles orbit radius $r = mv/(qB)$, so $T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{qB}$ remains **completely UNCHANGED**!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Solenoid n (Turns/Length) vs. Total Turns N",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Plugging total turns $N$ directly into $B = \\mu_0 n I$ without dividing by solenoid length $L$.",
+      "fix": "Always check units: $n = N/L$ is turns **per metre** (not per cm!). Also remember at the **ends** of a long solenoid, $B_{\\text{end}} = \\frac{1}{2}\\mu_0 n I$."
+    },
+    {
+      "id": "trp-7",
+      "title": "Ammeter vs. Voltmeter Connection & Shunt Placement",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Connecting a high resistance in parallel for a voltmeter or low shunt in series for an ammeter.",
+      "fix": "**Ammeter:** Low shunt $S$ in **parallel** with $G$, instrument wired in **series**. **Voltmeter:** High $R$ in **series** with $G$, instrument wired in **parallel**."
+    },
+    {
+      "id": "trp-8",
+      "title": "Why a Cyclotron Cannot Accelerate Electrons or Neutrons",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying electrons cannot be accelerated because they are negatively charged.",
+      "fix": "Charge sign doesn't stop a cyclotron—electrons fail because their **tiny mass** causes rapid **relativistic mass increase** ($m = m_0/\\sqrt{1-v^2/c^2}$), making $f_c = qB/(2\\pi m)$ drop out of resonance! Neutrons fail because $q = 0$."
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A proton enters a uniform magnetic field perpendicular to its velocity. Which quantity remains **constant** during its motion?",
+      "options": [
+        "Velocity vector",
+        "Momentum vector",
+        "Kinetic energy",
+        "Acceleration vector"
+      ],
+      "ans": 2,
+      "exp": "Magnetic force is always perpendicular to $\\vec{v}$, doing zero work—so speed and kinetic energy remain constant while direction changes continuously."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A proton and an $\\alpha$-particle enter a uniform magnetic field perpendicularly with the **same kinetic energy**. The ratio of their circular orbit radii $r_p : r_\\alpha$ is:",
+      "options": [
+        "$1 : 1$",
+        "$1 : 2$",
+        "$2 : 1$",
+        "$1 : 4$"
+      ],
+      "ans": 0,
+      "exp": "$r = \\frac{\\sqrt{2mK}}{qB} \\propto \\frac{\\sqrt{m}}{q}$. For $\\alpha$-particle, $m_\\alpha = 4m_p, q_\\alpha = 2q_p \\implies \\frac{\\sqrt{4}}{2} = 1$, so $r_p : r_\\alpha = 1 : 1$!"
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Two long parallel wires carrying steady currents in the **same direction**:",
+      "options": [
+        "Repel each other",
+        "Attract each other",
+        "Exert zero force on each other",
+        "Rotate perpendicular to each other"
+      ],
+      "ans": 1,
+      "exp": "Parallel currents attract with force per unit length $F/L = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If the number of turns in a moving coil galvanometer is doubled (keeping wire thickness and area constant), its current sensitivity $S_I$ and voltage sensitivity $S_V$ become:",
+      "options": [
+        "Both double",
+        "$S_I$ doubles, $S_V$ stays unchanged",
+        "$S_I$ stays unchanged, $S_V$ doubles",
+        "Both halve"
+      ],
+      "ans": 1,
+      "exp": "Doubling $N$ doubles both $S_I = NAB/k$ and coil resistance $R$, so $S_V = S_I/R$ remains unchanged."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The magnetic field at the centre of a circular loop of radius $R$ carrying current $I$ is $B_0$. At an axial distance $x = \\sqrt{3}R$ from the centre, the magnetic field is:",
+      "options": [
+        "$B_0 / 2$",
+        "$B_0 / 4$",
+        "$B_0 / 8$",
+        "$B_0 / 16$"
+      ],
+      "ans": 2,
+      "exp": "$B = B_0 \\frac{R^3}{(R^2 + 3R^2)^{3/2}} = B_0 \\frac{R^3}{(4R^2)^{3/2}} = \\frac{B_0}{8}$."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "To convert a galvanometer of resistance $G$ into a voltmeter of range $0$ to $V$, one connects:",
+      "options": [
+        "Low resistance in parallel",
+        "High resistance in parallel",
+        "Low resistance in series",
+        "High resistance in series"
+      ],
+      "ans": 3,
+      "exp": "A high resistance $R = \\frac{V}{I_g} - G$ is connected in series with the galvanometer."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A rectangular loop of area $A$ carrying current $I$ is placed with its **plane parallel** to a uniform magnetic field $B$. The torque acting on the loop is:",
+      "options": [
+        "$0$",
+        "$IAB$",
+        "$\\frac{1}{2}IAB$",
+        "$\\frac{\\sqrt{3}}{2}IAB$"
+      ],
+      "ans": 1,
+      "exp": "Plane parallel to $\\vec{B}$ means area normal is perpendicular to $\\vec{B}$ ($\\theta = 90^\\circ$), giving maximum torque $\\tau = IAB\\sin 90^\\circ = IAB$."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The magnetic field inside a long straight solenoid of $n$ turns per unit length carrying current $I$ is $B$. At either **end** of the solenoid, the field is:",
+      "options": [
+        "$0$",
+        "$B/2$",
+        "$B$",
+        "$2B$"
+      ],
+      "ans": 1,
+      "exp": "At the ends of a long solenoid, $B_{\\text{end}} = \\frac{1}{2}\\mu_0 n I = B/2$."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A charged particle enters a uniform magnetic field at an angle of $60^\\circ$ to $\\vec{B}$. Its trajectory will be a:",
+      "options": [
+        "Straight line",
+        "Circle",
+        "Helix",
+        "Parabola"
+      ],
+      "ans": 2,
+      "exp": "When $0^\\circ < \\theta < 90^\\circ$, $v_\\perp$ causes circular motion while $v_\\parallel$ moves it uniformly along $\\vec{B}$, tracing a helix."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> A uniform magnetic field cannot change the kinetic energy of a moving charged particle. <b>Reason (R):</b> The magnetic Lorentz force always acts perpendicular to the instantaneous velocity of the particle.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Since $\\vec{F}_m \\perp \\vec{v}$, power $P = \\vec{F}_m \\cdot \\vec{v} = 0$, so kinetic energy cannot change."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Increasing the current sensitivity of a galvanometer does not necessarily increase its voltage sensitivity. <b>Reason (R):</b> Increasing the number of turns increases the coil resistance proportionally.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "$S_V = S_I / R$. When $N$ increases, both $S_I$ and $R$ scale by the same factor, keeping $S_V$ constant."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Two parallel beams of free electrons moving in the same direction in vacuum will:",
+      "options": [
+        "Attract each other",
+        "Repel each other",
+        "Experience zero net force",
+        "Spiral around each other"
+      ],
+      "ans": 1,
+      "exp": "Electrostatic repulsion between free electrons is much stronger than their magnetic attraction ($F_e/F_m = c^2/v^2 \\gg 1$), so the beams repel!"
+    },
+    {
+      "id": "drl-13",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A cyclotron **cannot** be used to accelerate electrons to high energies primarily because:",
+      "options": [
+        "Electrons are negatively charged",
+        "Electrons have very small mass causing relativistic mass variation",
+        "Magnetic field does not act on electrons",
+        "Electrons move in straight lines inside Dees"
+      ],
+      "ans": 1,
+      "exp": "Small rest mass causes electrons to reach relativistic speeds quickly, increasing mass $m$ and breaking cyclotron resonance $f_c = qB/(2\\pi m)$."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The magnetic field in the open interior space and exterior space of an ideal current-carrying toroid is:",
+      "options": [
+        "$\\mu_0 n I$ everywhere",
+        "Zero in both regions",
+        "$\\mu_0 n I$ inside cavity, zero outside",
+        "Zero inside cavity, $\\mu_0 n I$ outside"
+      ],
+      "ans": 1,
+      "exp": "By Ampere's law, $I_{\\text{enc}} = 0$ both inside the central cavity and outside the toroid, so $B = 0$ in both regions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Work Done & Kinetic Energy in a Pure Magnetic Field (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A charged particle moves inside a uniform magnetic field $\\vec{B}$. How much work is done by the magnetic force, and what happens to its kinetic energy?",
+      "ans": "[0.5M] **Work Done:** Magnetic force $\\vec{F}_m = q(\\vec{v} \\times \\vec{B})$ is always **perpendicular** to velocity $\\vec{v}$ ($\\theta = 90^\\circ$), so work done $dW = \\vec{F}_m \\cdot d\\vec{r} = \\boxed{0}$.\n[0.5M] **Kinetic Energy:** By the work-energy theorem ($\\Delta K = W = 0$), its speed and **kinetic energy remain constant**.",
+      "tip": "Only velocity *direction* (and hence momentum vector) changes—never speed or kinetic energy!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Condition for Zero Magnetic Force on a Moving Charge (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Under what condition does a moving charge $q$ experience **zero force** in a uniform magnetic field $\\vec{B}$? What is its trajectory in this case?",
+      "ans": "[0.5M] **Condition:** From $F_m = qvB\\sin\\theta = 0$, force is zero when $\\theta = 0^\\circ$ or $180^\\circ$ (i.e., velocity $\\vec{v}$ is **parallel or anti-parallel** to $\\vec{B}$).\n[0.5M] **Trajectory:** The charge moves along an **undeflected straight line** at constant velocity.",
+      "tip": "Zero force also occurs if the charge is at rest ($v = 0$)."
+    },
+    {
+      "id": "bq-3",
+      "topic": "Two Parallel Free Electron Beams vs. Parallel Current Wires (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two parallel beams of free electrons moving in the same direction in vacuum are close to each other. Do they attract or repel each other? Give reason.",
+      "ans": "[0.5M] **Answer:** They **repel** each other.\n[0.5M] **Reason:** Although parallel currents produce magnetic attraction, free electrons also experience **electrostatic Coulomb repulsion**, which is far stronger than magnetic attraction ($F_e / F_m = c^2 / v^2 \\gg 1$).",
+      "tip": "Classic 1M trap—neutral metallic wires attract, but free electron beams REPEL!"
+    },
+    {
+      "id": "bq-4",
+      "topic": "Why Ammeter is in Series & Voltmeter in Parallel (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "Why is an ammeter always connected in **series** and a voltmeter in **parallel** in an electric circuit?",
+      "ans": "[0.5M] **Ammeter (Series):** Has **very low resistance** (shunted), so connecting it in series allows the entire circuit current to pass through without altering it.\n[0.5M] **Voltmeter (Parallel):** Has **very high resistance**, so connecting it in parallel measures potential difference across two points while drawing negligible current.",
+      "tip": "Mention \"very low resistance\" for ammeter and \"very high resistance\" for voltmeter!"
+    },
+    {
+      "id": "bq-5",
+      "topic": "Magnetic Field at Centre of a Semicircular Current Loop (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-3",
+      "q": "Write the expression for the magnetic field at the centre of a **semicircular** wire of radius $R$ carrying steady current $I$.",
+      "ans": "[0.5M] **Arc Formula:** For a circular arc subtending angle $\\alpha$ (rad) at centre: $B = \\frac{\\mu_0 I}{4\\pi R}\\alpha$.\n[0.5M] **Semicircle ($\\alpha = \\pi$):** $$B = \\frac{\\mu_0 I}{4\\pi R}(\\pi) = \\boxed{\\frac{\\mu_0 I}{4R}}$$",
+      "tip": "Half of a full circular loop ($\\frac{\\mu_0 I}{2R}$)."
+    },
+    {
+      "id": "bq-6",
+      "topic": "Role of Soft Iron Core & Phosphor-Bronze Strip in MCG (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "State one specific function each of (i) the cylindrical **soft iron core** and (ii) the **phosphor-bronze** suspension strip in a moving coil galvanometer.",
+      "ans": "[0.5M] **(i) Soft Iron Core:** Makes the magnetic field **radial** and increases field strength $B$ inside the coil (high permeability).\n[0.5M] **(ii) Phosphor-Bronze Strip:** Has a **very small torsional constant $k$** (increasing sensitivity), is non-magnetic, and resists rusting.",
+      "tip": "Both points are frequent 1M CBSE/ISC/WBCHSE theory hits."
+    },
+    {
+      "id": "bq-7",
+      "topic": "Why Cyclotron Cannot Accelerate Neutrons or Electrons (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "q": "Why can a cyclotron **not** be used to accelerate (i) neutrons and (ii) electrons?",
+      "ans": "[0.5M] **(i) Neutrons:** Electrically **neutral ($q = 0$)**, so neither electric nor magnetic fields exert any force on them.\n[0.5M] **(ii) Electrons:** Very small mass causes rapid **relativistic mass increase** ($m = m_0/\\sqrt{1 - v^2/c^2}$), dropping $f_c = \\frac{qB}{2\\pi m}$ out of resonance with the AC oscillator.",
+      "tip": "ISC & WBCHSE syllabus—never say electrons fail because they are negatively charged!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Proton vs. Alpha-Particle Orbit Radii & Time Periods (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "A proton ($m, e$) and an $\\alpha$-particle ($4m, 2e$) enter a uniform magnetic field perpendicularly. Find the ratio of their circular orbit radii $r_p : r_\\alpha$ when they enter with: (i) the **same speed $v$**, and (ii) the **same kinetic energy $K$**.",
+      "ans": "[1M] **(i) Same Speed $v$ ($r = \\frac{mv}{qB} \\propto \\frac{m}{q}$):** $$\\frac{r_p}{r_\\alpha} = \\frac{m_p / q_p}{m_\\alpha / q_\\alpha} = \\frac{m / e}{4m / 2e} = \\boxed{1 : 2}$$\n[1M] **(ii) Same Kinetic Energy $K$ ($r = \\frac{\\sqrt{2mK}}{qB} \\propto \\frac{\\sqrt{m}}{q}$):** $$\\frac{r_p}{r_\\alpha} = \\frac{\\sqrt{m} / e}{\\sqrt{4m} / 2e} = \\frac{1}{2 / 2} = \\boxed{1 : 1}$$",
+      "tip": "Also note: their time period ratio is always $T_p : T_\\alpha = (m_p/q_p) : (m_\\alpha/q_\\alpha) = 1 : 2$, regardless of $v$ or $K$!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Velocity Selector Condition & Numerical (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-2",
+      "q": "A beam of protons enters a region of mutually perpendicular uniform electric field $E = 3 \\times 10^4\\text{ V m}^{-1}$ and magnetic field $B = 0.06\\text{ T}$. State the condition for the protons to pass undeflected and calculate their speed.",
+      "ans": "[1M] **Condition:** Electric force and magnetic force must be equal and opposite ($qE = qvB$), giving $v = \\frac{E}{B}$.\n[1M] **Calculation:** $$v = \\frac{3 \\times 10^4}{0.06} = \\frac{3 \\times 10^4}{6 \\times 10^{-2}} = \\boxed{5 \\times 10^5\\text{ m s}^{-1}}$$",
+      "tip": "Independent of mass and charge—electrons with the same speed also pass undeflected!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Two Concentric Perpendicular Circular Coils (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-3",
+      "q": "Two identical circular coils of radius $10\\text{ cm}$ each are placed concentrically with their planes **perpendicular** to each other. If they carry currents $I_1 = 3\\text{ A}$ and $I_2 = 4\\text{ A}$ respectively, find the magnitude of the resultant magnetic field at their common centre.",
+      "ans": "[1M] **Individual Magnetic Fields ($R = 0.1\\text{ m}$):**\n$B_1 = \\frac{\\mu_0 I_1}{2R} = \\frac{(4\\pi \\times 10^{-7})(3)}{0.2} = 6\\pi \\times 10^{-6}\\text{ T}$; $B_2 = \\frac{(4\\pi \\times 10^{-7})(4)}{0.2} = 8\\pi \\times 10^{-6}\\text{ T}$.\n[1M] **Resultant Field ($\\vec{B}_1 \\perp \\vec{B}_2$):** $$B_{\\text{net}} = \\sqrt{B_1^2 + B_2^2} = \\sqrt{(6\\pi)^2 + (8\\pi)^2} \\times 10^{-6} = 10\\pi \\times 10^{-6} \\approx \\boxed{3.14 \\times 10^{-5}\\text{ T}}$$",
+      "tip": "Never add $B_1$ and $B_2$ scalarly—perpendicular planes mean perpendicular magnetic field vectors!"
+    },
+    {
+      "id": "bq-11",
+      "topic": "Why Increasing Current Sensitivity May Not Increase Voltage Sensitivity (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Define current sensitivity ($S_I$) and voltage sensitivity ($S_V$) of a moving coil galvanometer. Explain why increasing $S_I$ by doubling the number of turns $N$ does **not** increase $S_V$.",
+      "ans": "[1M] **Definitions:** $S_I = \\frac{\\theta}{I} = \\frac{NAB}{k}$ and $S_V = \\frac{\\theta}{V} = \\frac{NAB}{kR} = \\frac{S_I}{R}$.\n[1M] **Reason:** Doubling the number of turns ($N \\to 2N$) doubles wire length, which simultaneously **doubles coil resistance** ($R \\to 2R$). Thus $S_I' = 2S_I$, while $S_V' = \\frac{2S_I}{2R} = S_V$ remains **unchanged**.",
+      "tip": "Top-3 most repeated 2M conceptual question in CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "Force Between Two Parallel Current-Carrying Wires (NCERT Ex 4.6)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "Two long straight parallel wires $A$ and $B$ carrying currents of $8.0\\text{ A}$ and $5.0\\text{ A}$ in the **same direction** are separated by $4.0\\text{ cm}$. Calculate the magnitude and nature of the force on a $10\\text{ cm}$ section of wire $A$.",
+      "ans": "[0.5M] **Formula & Given:** $I_1 = 8\\text{ A},\\; I_2 = 5\\text{ A},\\; d = 0.04\\text{ m},\\; L = 0.10\\text{ m}$; $F = \\frac{\\mu_0 I_1 I_2 L}{2\\pi d}$.\n[1.5M] **Calculation:** $$F = \\frac{(2 \\times 10^{-7})(8)(5)(0.10)}{0.04} = \\frac{8 \\times 10^{-7}}{4 \\times 10^{-2}} = \\boxed{2 \\times 10^{-5}\\text{ N}} \\quad (\\textbf{attractive, toward } B)$$",
+      "tip": "Direct NCERT Exercise 4.6—always mention **attractive** (same direction) or **repulsive** (opposite)!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Torque on a Square Coil — Plane vs. Normal Angle Trap (NCERT Ex 4.9)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "A square coil of side $10\\text{ cm}$ consists of $20$ turns and carries a current of $12\\text{ A}$. The coil is suspended vertically in a uniform horizontal magnetic field of $0.80\\text{ T}$ such that the **plane** of the coil makes an angle of $60^\\circ$ with $\\vec{B}$. Calculate the magnitude of torque on the coil.",
+      "ans": "[0.5M] **Angle with Area Normal:** Plane makes $\\alpha = 60^\\circ$ with $\\vec{B} \\implies$ normal makes $\\theta = 90^\\circ - 60^\\circ = 30^\\circ$ with $\\vec{B}$. Area $A = (0.10)^2 = 0.01\\text{ m}^2$.\n[1.5M] **Torque Calculation:** $$\\tau = NIAB\\sin\\theta = (20)(12)(0.01)(0.80)\\sin 30^\\circ = 1.92 \\times 0.5 = \\boxed{0.96\\text{ N m}}$$",
+      "tip": "Direct NCERT Exercise 4.9—always convert \"angle with plane\" ($60^\\circ$) to \"angle with normal\" ($30^\\circ$)!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Magnetic Field at Centre & End of a Long Solenoid (NCERT Ex 4.8)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "A closely wound solenoid $80\\text{ cm}$ long has $5$ layers of windings of $400$ turns each and carries a current of $8.0\\text{ A}$. Calculate the magnetic field $B$ (i) near the centre inside the solenoid, and (ii) at either end.",
+      "ans": "[1M] **(i) Inside Near Centre:** Total turns $N = 5 \\times 400 = 2000$; $n = \\frac{N}{L} = \\frac{2000}{0.80} = 2500\\text{ m}^{-1}$. $$B = \\mu_0 n I = (4\\pi \\times 10^{-7})(2500)(8.0) = 8\\pi \\times 10^{-3} \\approx \\boxed{2.51 \\times 10^{-2}\\text{ T}}$$\n[1M] **(ii) At Either End:** $$B_{\\text{end}} = \\frac{1}{2}B = \\frac{2.51 \\times 10^{-2}}{2} \\approx \\boxed{1.26 \\times 10^{-2}\\text{ T}}$$",
+      "tip": "Direct NCERT Exercise 4.8—multiply layers $\\times$ turns per layer to get $N$!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Magnetic Field Inside an Ideal Toroid (ISC/WBCHSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-9",
+      "q": "A toroid has a non-ferromagnetic core of inner radius $25\\text{ cm}$ and outer radius $26\\text{ cm}$, around which $3500$ turns of wire are wound. If the current in the wire is $11\\text{ A}$, find the magnetic field inside the core of the toroid.",
+      "ans": "[0.5M] **Mean Radius:** $r = \\frac{25 + 26}{2} = 25.5\\text{ cm} = 0.255\\text{ m}$.\n[1.5M] **Toroid Field Formula:** $$B = \\frac{\\mu_0 NI}{2\\pi r} = \\frac{(2 \\times 10^{-7})(3500)(11)}{0.255} = \\frac{7.7 \\times 10^{-3}}{0.255} \\approx \\boxed{3.02 \\times 10^{-2}\\text{ T}}$$",
+      "tip": "ISC & WBCHSE classic—always use the **mean radius** $r = (r_1 + r_2)/2$!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Helical Path of a Proton — Radius, Time Period & Pitch (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "A proton ($m = 1.67 \\times 10^{-27}\\text{ kg},\\; q = 1.6 \\times 10^{-19}\\text{ C}$) enters a uniform magnetic field $B = 0.30\\text{ T}$ with speed $v = 4 \\times 10^5\\text{ m s}^{-1}$ at an angle of $60^\\circ$ to $\\vec{B}$. Calculate (i) radius of the helical path, (ii) time period, and (iii) pitch of the helix.",
+      "ans": "[0.5M] **Given & Velocity Components:**\n$m = 1.67 \\times 10^{-27}\\text{ kg},\\; q = 1.6 \\times 10^{-19}\\text{ C},\\; B = 0.30\\text{ T},\\; v = 4 \\times 10^5\\text{ m s}^{-1},\\; \\theta = 60^\\circ$.\n- Perpendicular component: $v_\\perp = v\\sin 60^\\circ = (4 \\times 10^5)(0.866) = 3.464 \\times 10^5\\text{ m s}^{-1}$.\n- Parallel component: $v_\\parallel = v\\cos 60^\\circ = (4 \\times 10^5)(0.5) = 2.0 \\times 10^5\\text{ m s}^{-1}$.\n[1M] **(i) Radius of the Helical Path ($r$):**\n$$r = \\frac{m v_\\perp}{qB} = \\frac{(1.67 \\times 10^{-27})(3.464 \\times 10^5)}{(1.6 \\times 10^{-19})(0.30)} = \\frac{5.785 \\times 10^{-22}}{4.8 \\times 10^{-20}} \\approx 1.21 \\times 10^{-2}\\text{ m} = \\boxed{1.21\\text{ cm}}$$\n[0.75M] **(ii) Time Period of Revolution ($T$):**\n$$T = \\frac{2\\pi m}{qB} = \\frac{2 \\times 3.1416 \\times 1.67 \\times 10^{-27}}{4.8 \\times 10^{-20}} = \\frac{10.493 \\times 10^{-27}}{4.8 \\times 10^{-20}} \\approx \\boxed{2.19 \\times 10^{-7}\\text{ s}}$$\n[0.75M] **(iii) Pitch of the Helix ($p$):**\n$$p = v_\\parallel T = (2.0 \\times 10^5)(2.186 \\times 10^{-7}) \\approx 4.37 \\times 10^{-2}\\text{ m} = \\boxed{4.37\\text{ cm}}$$",
+      "tip": "Remember: $v\\sin\\theta$ sets the **radius**, while $v\\cos\\theta$ sets the **pitch**!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "Magnetic Field at Centre & Axial Point of a Circular Coil (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "A circular coil of $100$ turns and radius $8.0\\text{ cm}$ carries a current of $0.40\\text{ A}$. Calculate the magnitude of the magnetic field (i) at the centre of the coil, and (ii) on its axis at a distance of $6.0\\text{ cm}$ from the centre.",
+      "ans": "[0.5M] **Given (in SI Units):**\nNumber of turns $N = 100$; radius $R = 8.0\\text{ cm} = 0.08\\text{ m}$; current $I = 0.40\\text{ A}$; axial distance $x = 6.0\\text{ cm} = 0.06\\text{ m}$; $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$.\n[1M] **(i) Magnetic Field at the Centre ($B_0$):**\n$$B_0 = \\frac{\\mu_0 N I}{2R} = \\frac{(4\\pi \\times 10^{-7})(100)(0.40)}{2 \\times 0.08} = \\frac{1.6\\pi \\times 10^{-5}}{0.16} = \\pi \\times 10^{-4}\\text{ T} \\approx \\boxed{3.14 \\times 10^{-4}\\text{ T}}$$\n[1.5M] **(ii) Magnetic Field on the Axis at $x = 0.06\\text{ m}$ ($B_{\\text{axis}}$):**\nFirst compute $\\sqrt{R^2 + x^2} = \\sqrt{(0.08)^2 + (0.06)^2} = \\sqrt{0.0064 + 0.0036} = \\sqrt{0.01} = 0.10\\text{ m}$.\nUsing the axial magnetic field formula:\n$$B_{\\text{axis}} = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}} = B_0 \\left(\\frac{R}{\\sqrt{R^2 + x^2}}\\right)^3$$\n$$B_{\\text{axis}} = (3.14 \\times 10^{-4})\\left(\\frac{0.08}{0.10}\\right)^3 = (3.14 \\times 10^{-4})(0.512) \\approx \\boxed{1.61 \\times 10^{-4}\\text{ T}}$$",
+      "tip": "Spot the 6-8-10 Pythagorean triple ($\\sqrt{6^2 + 8^2} = 10\\text{ cm}$) to keep arithmetic clean!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "Net Force on a Rectangular Current Loop Near a Straight Wire (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A rectangular loop of sides $25\\text{ cm}$ and $10\\text{ cm}$ carrying a current of $15\\text{ A}$ is placed with its longer side parallel to a long straight conductor $2.0\\text{ cm}$ away carrying a current of $25\\text{ A}$ (currents in the closer side and straight wire are in the **same direction**). Calculate the magnitude and direction of the net force on the loop.",
+      "ans": "[0.5M] **Given (in SI Units):**\nLonger side $l = 25\\text{ cm} = 0.25\\text{ m}$; breadth $b = 10\\text{ cm} = 0.10\\text{ m}$; straight wire current $I_1 = 25\\text{ A}$; loop current $I_2 = 15\\text{ A}$; near distance $d_1 = 2.0\\text{ cm} = 0.02\\text{ m}$; far distance $d_2 = d_1 + b = 12.0\\text{ cm} = 0.12\\text{ m}$.\n[0.5M] **Forces on the Two Shorter (Horizontal) Sides:**\nForces on the top and bottom arms of length $b$ are equal in magnitude and opposite in direction (collinear symmetry), so they **cancel out completely**.\n[1M] **Forces on the Near and Far Longer Sides ($F = \\frac{\\mu_0 I_1 I_2 l}{2\\pi d}$):**\n- **Near side ($d_1 = 0.02\\text{ m}$, parallel currents $\\implies$ attractive):**\n$$F_1 = \\frac{(2 \\times 10^{-7})(25)(15)(0.25)}{0.02} = \\frac{1.875 \\times 10^{-5}}{0.02} = 9.375 \\times 10^{-4}\\text{ N} \\quad (\\text{toward wire})$$\n- **Far side ($d_2 = 0.12\\text{ m}$, anti-parallel currents $\\implies$ repulsive):**\n$$F_2 = \\frac{(2 \\times 10^{-7})(25)(15)(0.25)}{0.12} = \\frac{1.875 \\times 10^{-5}}{0.12} = 1.5625 \\times 10^{-4}\\text{ N} \\quad (\\text{away from wire})$$\n[1M] **Net Force on the Loop:**\nSince $F_1 > F_2$ and they act in opposite directions:\n$$F_{\\text{net}} = F_1 - F_2 = (9.375 - 1.5625) \\times 10^{-4} = 7.8125 \\times 10^{-4}\\text{ N} \\approx \\boxed{7.81 \\times 10^{-4}\\text{ N}}$$\nDirection: **Attractive (directed toward the long straight conductor)**.",
+      "tip": "One of the top-3 highest-probability 3M numericals across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Three Parallel Current-Carrying Wires — Net Force & Zero-Force Position (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "Three infinitely long parallel straight wires $A, B, C$ lie in the same plane carrying currents $10\\text{ A}, 20\\text{ A},$ and $30\\text{ A}$ all in the **same upward direction**. Separation $AB = 10\\text{ cm}$ and $BC = 20\\text{ cm}$. Find (i) net force on a $1\\text{ m}$ length of middle wire $B$, and (ii) distance from $A$ where wire $B$ would experience zero net force.",
+      "ans": "[0.5M] **Given (in SI Units):**\n$I_A = 10\\text{ A},\\; I_B = 20\\text{ A},\\; I_C = 30\\text{ A}$ (all parallel); $d_{AB} = 0.10\\text{ m},\\; d_{BC} = 0.20\\text{ m}$ ($d_{AC} = 0.30\\text{ m}$); length $L = 1\\text{ m}$.\n[1.25M] **(i) Net Force on $1\\text{ m}$ Length of Wire $B$:**\nBecause all currents flow in the same direction, both $A$ and $C$ **attract** wire $B$:\n- Force on $B$ due to $A$ (toward $A$, left):\n$$F_{BA} = \\frac{\\mu_0 I_A I_B L}{2\\pi d_{AB}} = \\frac{(2 \\times 10^{-7})(10)(20)(1)}{0.10} = 4.0 \\times 10^{-4}\\text{ N} \\quad (\\text{left})$$\n- Force on $B$ due to $C$ (toward $C$, right):\n$$F_{BC} = \\frac{\\mu_0 I_B I_C L}{2\\pi d_{BC}} = \\frac{(2 \\times 10^{-7})(20)(30)(1)}{0.20} = 6.0 \\times 10^{-4}\\text{ N} \\quad (\\text{right})$$\n- Net force on wire $B$:\n$$F_{\\text{net}} = F_{BC} - F_{BA} = (6.0 - 4.0) \\times 10^{-4} = \\boxed{2.0 \\times 10^{-4}\\text{ N}} \\quad (\\text{toward wire } C)$$\n[1.25M] **(ii) Position of Zero Net Force on Wire $B$:**\nLet wire $B$ be placed at distance $x\\text{ cm}$ from $A$ (so $(30 - x)\\text{ cm}$ from $C$). For $F_{BA} = F_{BC}$:\n$$\\frac{\\mu_0 I_A I_B}{2\\pi x} = \\frac{\\mu_0 I_B I_C}{2\\pi (30 - x)} \\implies \\frac{10}{x} = \\frac{30}{30 - x}$$\n$$30 - x = 3x \\implies 4x = 30 \\implies \\boxed{x = 7.5\\text{ cm from wire } A}$$",
+      "tip": "Always state direction (\"toward wire C\") alongside magnitude for full 3M!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Magnetic Field Inside & Outside a Thick Cylindrical Wire (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A long straight cylindrical wire of radius $R = 4\\text{ mm}$ carries a steady current $I = 10\\text{ A}$ uniformly distributed over its cross-section. Using Ampere's law expressions, calculate the magnetic field at radial distances (i) $r_1 = 2\\text{ mm}$ (inside), (ii) $r_2 = 8\\text{ mm}$ (outside), and (iii) find the ratio $B_1 : B_2$.",
+      "ans": "[0.5M] **Given (in SI Units):**\nWire radius $R = 4\\text{ mm} = 4 \\times 10^{-3}\\text{ m}$; current $I = 10\\text{ A}$; $r_1 = 2 \\times 10^{-3}\\text{ m}$; $r_2 = 8 \\times 10^{-3}\\text{ m}$.\n[1M] **(i) Inside the Wire at $r_1 = 2\\text{ mm}$ ($r_1 < R$):**\nBy Ampere's circuital law inside a thick uniform wire, $B_{\\text{in}} = \\frac{\\mu_0 I r_1}{2\\pi R^2}$:\n$$B_1 = \\frac{(2 \\times 10^{-7})(10)(2 \\times 10^{-3})}{(4 \\times 10^{-3})^2} = \\frac{4 \\times 10^{-9}}{16 \\times 10^{-6}} = \\boxed{2.5 \\times 10^{-4}\\text{ T}}$$\n[1M] **(ii) Outside the Wire at $r_2 = 8\\text{ mm}$ ($r_2 > R$):**\nOutside the wire, all current $I$ is enclosed, so $B_{\\text{out}} = \\frac{\\mu_0 I}{2\\pi r_2}$:\n$$B_2 = \\frac{(2 \\times 10^{-7})(10)}{8 \\times 10^{-3}} = \\frac{2 \\times 10^{-6}}{8 \\times 10^{-3}} = \\boxed{2.5 \\times 10^{-4}\\text{ T}}$$\n[0.5M] **(iii) Ratio $B_1 : B_2$:**\n$$\\frac{B_1}{B_2} = \\frac{2.5 \\times 10^{-4}}{2.5 \\times 10^{-4}} = \\boxed{1 : 1}$$\n*(Key insight: Magnetic field at $r = R/2$ inside always equals magnetic field at $r = 2R$ outside!)*",
+      "tip": "Super clean Ampere's law numerical—memorize the $B(R/2) = B(2R)$ identity for quick verification!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Conversion of Galvanometer into Ammeter (NCERT Ex 4.10 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "A galvanometer coil has a resistance of $15\\,\\Omega$ and shows full-scale deflection for a current of $4\\text{ mA}$. How will you convert this galvanometer into an **ammeter of range $0$ to $6\\text{ A}$**? Also calculate the net resistance of the resulting ammeter.",
+      "ans": "[0.5M] **Given (in SI Units):**\nGalvanometer resistance $G = 15\\,\\Omega$; full-scale deflection current $I_g = 4\\text{ mA} = 4 \\times 10^{-3}\\text{ A}$; desired ammeter range $I = 6\\text{ A}$.\n[1M] **Method & Shunt Formula:**\nTo convert a galvanometer into an ammeter, a **low resistance shunt $S$** must be connected in **parallel** with the galvanometer so that excess current $(I - I_g)$ bypasses the coil:\n$$I_g G = (I - I_g)S \\implies S = \\frac{I_g G}{I - I_g}$$\n[0.75M] **Calculation of Shunt Resistance ($S$):**\n$$S = \\frac{(4 \\times 10^{-3})(15)}{6 - 0.004} = \\frac{0.06}{5.996} \\approx \\boxed{0.010\\,\\Omega = 10\\text{ m}\\Omega} \\quad (\\text{in parallel})$$\n[0.75M] **Effective Resistance of the Ammeter ($R_A$):**\nSince $G$ and $S$ are in parallel:\n$$R_A = \\frac{GS}{G + S} = \\frac{15 \\times 0.010}{15 + 0.010} = \\frac{0.15}{15.01} \\approx \\boxed{0.010\\,\\Omega}$$",
+      "tip": "Direct NCERT Exercise 4.10—always explicitly write **\"connected in parallel\"** for the final answer!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Conversion of Galvanometer into Voltmeter (NCERT Ex 4.11 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "A galvanometer coil has a resistance of $15\\,\\Omega$ and gives full-scale deflection for a current of $4\\text{ mA}$. How will you convert it into a **voltmeter of range $0$ to $18\\text{ V}$**? Also find the total resistance of the converted voltmeter.",
+      "ans": "[0.5M] **Given (in SI Units):**\nGalvanometer resistance $G = 15\\,\\Omega$; full-scale deflection current $I_g = 4\\text{ mA} = 4 \\times 10^{-3}\\text{ A}$; desired voltmeter range $V = 18\\text{ V}$.\n[1M] **Method & Series Resistance Formula:**\nTo convert a galvanometer into a voltmeter, a **high resistance $R$** must be connected in **series** with the galvanometer so that maximum voltage $V$ drives exactly $I_g$ through total resistance $(G + R)$:\n$$V = I_g(G + R) \\implies R = \\frac{V}{I_g} - G$$\n[0.75M] **Calculation of Series Resistance ($R$):**\n$$R = \\frac{18}{4 \\times 10^{-3}} - 15 = 4500 - 15 = \\boxed{4485\\,\\Omega} \\quad (\\text{in series})$$\n[0.75M] **Effective Resistance of the Voltmeter ($R_V$):**\n$$R_V = G + R = 15 + 4485 = \\boxed{4500\\,\\Omega}$$",
+      "tip": "Direct NCERT Exercise 4.11—don't forget to subtract $G$ ($4500 - 15 = 4485\\,\\Omega$)!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Comparison of Two Moving Coil Galvanometers (NCERT Ex 4.10 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Two moving coil meters $M_1$ and $M_2$ have the following parameters: $M_1$: $R_1 = 10\\,\\Omega,\\; N_1 = 30,\\; A_1 = 3.6 \\times 10^{-3}\\text{ m}^2,\\; B_1 = 0.25\\text{ T}$; $M_2$: $R_2 = 14\\,\\Omega,\\; N_2 = 42,\\; A_2 = 1.8 \\times 10^{-3}\\text{ m}^2,\\; B_2 = 0.50\\text{ T}$ (spring constants are identical, $k_1 = k_2 = k$). Determine the ratio of (i) current sensitivity and (ii) voltage sensitivity of $M_2$ to $M_1$.",
+      "ans": "[0.5M] **Formulas:**\nCurrent sensitivity $S_I = \\frac{NAB}{k}$ and voltage sensitivity $S_V = \\frac{NAB}{kR} = \\frac{S_I}{R}$. Here $k_1 = k_2 = k$.\n[1.25M] **(i) Ratio of Current Sensitivity ($S_{I2} / S_{I1}$):**\n$$\\frac{S_{I2}}{S_{I1}} = \\frac{N_2 A_2 B_2 / k}{N_1 A_1 B_1 / k} = \\left(\\frac{N_2}{N_1}\\right)\\left(\\frac{A_2}{A_1}\\right)\\left(\\frac{B_2}{B_1}\\right)$$\n$$\\frac{S_{I2}}{S_{I1}} = \\left(\\frac{42}{30}\\right)\\left(\\frac{1.8 \\times 10^{-3}}{3.6 \\times 10^{-3}}\\right)\\left(\\frac{0.50}{0.25}\\right) = \\left(\\frac{7}{5}\\right)\\left(\\frac{1}{2}\\right)(2) = \\boxed{\\frac{7}{5} = 1.4}$$\n[1.25M] **(ii) Ratio of Voltage Sensitivity ($S_{V2} / S_{V1}$):**\n$$\\frac{S_{V2}}{S_{V1}} = \\left(\\frac{S_{I2}}{S_{I1}}\\right)\\left(\\frac{R_1}{R_2}\\right) = \\left(\\frac{7}{5}\\right)\\left(\\frac{10}{14}\\right) = \\frac{70}{70} = \\boxed{1 : 1}$$\n*(Notice that $M_2$ is $1.4$ times more current-sensitive than $M_1$, yet both have identical voltage sensitivity!)*",
+      "tip": "Direct NCERT textbook exercise—check the requested order ($M_2$ to $M_1$, not $M_1$ to $M_2$)!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Magnetic Field at Centre of a Square Current Loop (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-5",
+      "q": "Using the Biot-Savart formula for a finite straight conductor, derive the magnetic field at the centre $O$ of a **square loop** of side $a$ carrying steady current $I$. Hence calculate $B$ if $a = 10\\text{ cm}$ and $I = 5\\text{ A}$.",
+      "ans": "[1M] **1. Geometry for One Side of the Square:**\nA square loop of side $a$ consists of $4$ identical straight segments. From centre $O$, perpendicular distance to each side is $d = \\frac{a}{2}$, and the diagonals join $O$ to the corners at angles $\\phi_1 = \\phi_2 = 45^\\circ$.\n[1M] **2. Magnetic Field Due to One Side & All 4 Sides:**\nUsing $B_{\\text{finite}} = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\phi_1 + \\sin\\phi_2)$:\n$$B_1 = \\frac{\\mu_0 I}{4\\pi (a/2)}(\\sin 45^\\circ + \\sin 45^\\circ) = \\frac{\\mu_0 I}{2\\pi a}\\left(\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}\\right) = \\frac{\\sqrt{2}\\,\\mu_0 I}{2\\pi a}$$\nBy the right-hand thumb rule, all $4$ sides produce magnetic fields in the **same direction** at $O$. Therefore:\n$$B = 4 B_1 = 4\\left(\\frac{\\sqrt{2}\\,\\mu_0 I}{2\\pi a}\\right) = \\boxed{\\frac{2\\sqrt{2}\\,\\mu_0 I}{\\pi a}}$$\n[1M] **3. Numerical Calculation ($a = 0.10\\text{ m},\\; I = 5\\text{ A}$):**\n$$B = \\frac{2\\sqrt{2}(4\\pi \\times 10^{-7})(5)}{\\pi (0.10)} = 40\\sqrt{2} \\times 10^{-6}\\text{ T} \\approx \\boxed{5.66 \\times 10^{-5}\\text{ T}}$$",
+      "tip": "ISC & WBCHSE favourite—cancelling $\\pi$ directly makes the numerical effortless!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Cyclotron Magnetic Field & Maximum Energy in MeV (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "q": "A cyclotron's oscillator frequency is $10\\text{ MHz}$. What should be the operating magnetic field $B$ for accelerating protons ($m = 1.67 \\times 10^{-27}\\text{ kg},\\; e = 1.6 \\times 10^{-19}\\text{ C}$)? If the radius of its Dees is $60\\text{ cm}$, calculate the maximum kinetic energy of the emerging proton beam in **MeV**.",
+      "ans": "[0.5M] **Given (in SI Units):**\nOscillator frequency $f = 10\\text{ MHz} = 10^7\\text{ Hz}$; Dee radius $R = 60\\text{ cm} = 0.60\\text{ m}$; $m = 1.67 \\times 10^{-27}\\text{ kg}$; $e = 1.6 \\times 10^{-19}\\text{ C}$.\n[1M] **1. Operating Magnetic Field ($B$):**\nAt cyclotron resonance, $f = \\frac{eB}{2\\pi m} \\implies B = \\frac{2\\pi m f}{e}$:\n$$B = \\frac{2 \\times 3.1416 \\times (1.67 \\times 10^{-27}) \\times 10^7}{1.6 \\times 10^{-19}} = \\frac{10.493 \\times 10^{-20}}{1.6 \\times 10^{-19}} \\approx \\boxed{0.66\\text{ T}}$$\n[1.5M] **2. Maximum Kinetic Energy ($K_{\\max}$) in Joules & MeV:**\nSince $v_{\\max} = 2\\pi f R$, maximum kinetic energy is $K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = 2\\pi^2 m f^2 R^2$:\n$$K_{\\max} = 2(3.1416)^2(1.67 \\times 10^{-27})(10^7)^2(0.60)^2 = 1.187 \\times 10^{-12}\\text{ J}$$\nConverting to MeV ($1\\text{ MeV} = 1.6 \\times 10^{-13}\\text{ J}$):\n$$K_{\\max} = \\frac{1.187 \\times 10^{-12}}{1.6 \\times 10^{-13}} \\approx \\boxed{7.42\\text{ MeV}}$$",
+      "tip": "Using $K_{\\max} = 2\\pi^2 m f^2 R^2$ avoids any rounding error from intermediate $B$!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Case Study 1: Velocity Selector & Mass Spectrometer",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-2",
+      "q": "<b>Passage:</b> In a mass spectrometer, singly ionised isotopes pass first through a **velocity selector** having crossed electric field $E = 2 \\times 10^4\\text{ V m}^{-1}$ and magnetic field $B_1 = 0.04\\text{ T}$. The undeflected ions then enter a deflection chamber containing only a perpendicular uniform magnetic field $B_2 = 0.10\\text{ T}$.\n(i) Calculate the speed $v$ of the ions emerging undeflected from the velocity selector. (1M)\n(ii) What happens to an ion entering the velocity selector with speed slightly **greater** than $v$? (1M)\n(iii) In the deflection chamber ($B_2$), how does the semicircular orbit radius $r$ depend on ion mass $m$? (1M)\n(iv) Does the magnetic field $B_2$ change the kinetic energy of the ions? Explain briefly. (1M)",
+      "ans": "[1M] **(i)** $v = \\frac{E}{B_1} = \\frac{2 \\times 10^4}{0.04} = \\boxed{5 \\times 10^5\\text{ m s}^{-1}}$.\n[1M] **(ii)** For speed $> E/B_1$, magnetic force $qvB_1$ exceeds electric force $qE$, so the ion **deflects in the direction of magnetic force $\\vec{F}_m$** and is blocked by the exit slit.\n[1M] **(iii)** Since $r = \\frac{mv}{qB_2}$ (with same $v, q, B_2$), radius is **directly proportional to mass ($r \\propto m$)**—heavier isotopes trace wider semicircles.\n[1M] **(iv)** **No**—magnetic force is always perpendicular to $\\vec{v}$, doing zero work, so kinetic energy stays constant.",
+      "tip": "High-probability CBSE Section D competency case study!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Case Study 2: Galvanometer Conversion in a Physics Lab",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "<b>Passage:</b> A student is given a sensitive moving coil galvanometer of coil resistance $G = 20\\,\\Omega$ showing full-scale deflection for current $I_g = 5\\text{ mA}$. She wants to convert it for measuring larger currents and voltages.\n(i) Why can't the bare galvanometer be used directly as a $5\\text{ A}$ ammeter? (1M)\n(ii) Calculate the shunt resistance $S$ needed to convert it into an ammeter of range $0$–$5\\text{ A}$. (1M)\n(iii) Calculate the series resistance $R$ needed to convert it into a voltmeter of range $0$–$10\\text{ V}$. (1M)\n(iv) Between a $0$–$10\\text{ V}$ voltmeter and a $0$–$50\\text{ V}$ voltmeter made from the same galvanometer, which has higher resistance? (1M)",
+      "ans": "[1M] **(i)** Its high resistance ($20\\,\\Omega$) alters the circuit current, and a $5\\text{ A}$ current ($1000\\times I_g$) would immediately burn the delicate coil.\n[1M] **(ii)** $S = \\frac{I_g G}{I - I_g} = \\frac{(5 \\times 10^{-3})(20)}{5 - 0.005} = \\frac{0.1}{4.995} \\approx \\boxed{0.02\\,\\Omega}$ (in parallel).\n[1M] **(iii)** $R = \\frac{V}{I_g} - G = \\frac{10}{5 \\times 10^{-3}} - 20 = 2000 - 20 = \\boxed{1980\\,\\Omega}$ (in series).\n[1M] **(iv)** The **$0$–$50\\text{ V}$ voltmeter** has higher resistance (since $R_V = V/I_g \\propto V$).",
+      "tip": "Tests every single practical concept of galvanometer conversion!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "Case Study 3: Solenoid Electromagnet",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "<b>Passage:</b> A laboratory electromagnet is built by winding $1000$ closely spaced turns of insulated copper wire uniformly over a hollow cylinder of length $50\\text{ cm}$. A steady current of $5.0\\text{ A}$ is passed through the coil.\n(i) Find the number of turns per unit length ($n$) of the solenoid. (1M)\n(ii) Calculate the uniform magnetic field inside the solenoid near its centre. (1M)\n(iii) What is the magnetic field at either open end of the solenoid? (1M)\n(iv) How does the internal magnetic field change if a soft iron rod of relative permeability $\\mu_r = 400$ is inserted into the solenoid? (1M)",
+      "ans": "[1M] **(i)** $n = \\frac{N}{L} = \\frac{1000}{0.50} = \\boxed{2000\\text{ m}^{-1}}$.\n[1M] **(ii)** $B = \\mu_0 n I = (4\\pi \\times 10^{-7})(2000)(5.0) = 4\\pi \\times 10^{-3} \\approx \\boxed{1.26 \\times 10^{-2}\\text{ T}}$.\n[1M] **(iii)** $B_{\\text{end}} = \\frac{B}{2} \\approx \\boxed{6.28 \\times 10^{-3}\\text{ T}}$.\n[1M] **(iv)** The magnetic field becomes **$\\mu_r$ ($400$) times stronger**: $B' = \\mu_r \\mu_0 n I \\approx \\boxed{5.03\\text{ T}}$.",
+      "tip": "Clean solenoid concept check bridging Chapter 4 and Chapter 5!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Biot-Savart Law + Circular Loop Axial Field + Dipole Limit & Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "(a) State **Biot-Savart law** in vector form. Using it, derive the expression for the magnetic field at a point on the axis of a circular loop of radius $R$ carrying steady current $I$, and show how it reduces to a magnetic dipole at large distances ($x \\gg R$). (3.5M)\n(b) A circular coil of $50$ turns and radius $10\\text{ cm}$ carries $2.0\\text{ A}$. Find $B$ at its centre and at axial distance $x = \\sqrt{3}\\,R$. (1.5M)",
+      "ans": "[1M] **(a) Biot-Savart Law (Vector Form):**\nThe elementary magnetic field $d\\vec{B}$ due to current element $I\\,d\\vec{l}$ at position vector $\\vec{r}$ is:\n$$d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I(d\\vec{l} \\times \\vec{r})}{r^3}$$\n[2M] **Derivation of Axial Magnetic Field:**\nConsider a circular loop of radius $R$ in the $yz$-plane carrying current $I$, and an axial point $P$ at distance $x$ from centre $O$. Distance of $P$ from top element $dl$ is $r = \\sqrt{R^2 + x^2}$. Since $d\\vec{l} \\perp \\vec{r}$ ($\\theta = 90^\\circ$):\n$$dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{r^2} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{R^2 + x^2}$$\nResolving $d\\vec{B}$ into axial ($dB\\sin\\phi$) and perpendicular ($dB\\cos\\phi$) components: by circular symmetry, perpendicular components of diametrically opposite elements **cancel**, while axial components **add**:\n$$B = \\oint dB\\sin\\phi = \\frac{\\mu_0 I}{4\\pi (R^2 + x^2)}\\left(\\frac{R}{\\sqrt{R^2 + x^2}}\\right)\\oint dl$$\nSubstituting $\\oint dl = 2\\pi R$:\n$$\\boxed{B = \\frac{\\mu_0 I R^2}{2(R^2 + x^2)^{3/2}}} \\qquad \\left(\\text{for } N \\text{ turns: } B = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}\\right)$$\n[0.5M] **Far-Field Magnetic Dipole Limit ($x \\gg R$):**\nNeglecting $R^2$ compared to $x^2$ and setting magnetic moment $m = IA = I(\\pi R^2)$:\n$$B \\approx \\frac{\\mu_0 I R^2}{2 x^3} = \\frac{\\mu_0}{4\\pi}\\frac{2(I\\pi R^2)}{x^3} = \\boxed{\\frac{\\mu_0}{4\\pi}\\frac{2m}{x^3}}$$\n[1.5M] **(b) Numerical ($N = 50,\\; R = 0.10\\text{ m},\\; I = 2.0\\text{ A}$):**\n- **At Centre ($x = 0$):** $B_0 = \\frac{\\mu_0 N I}{2R} = \\frac{(4\\pi \\times 10^{-7})(50)(2.0)}{0.20} = 2\\pi \\times 10^{-4} \\approx \\boxed{6.28 \\times 10^{-4}\\text{ T}}$.\n- **At $x = \\sqrt{3}\\,R$:** $R^2 + x^2 = 4R^2 \\implies (R^2 + x^2)^{3/2} = 8R^3 \\implies B = \\frac{B_0}{8} = \\frac{6.28 \\times 10^{-4}}{8} \\approx \\boxed{7.85 \\times 10^{-5}\\text{ T}}$.",
+      "tip": "The #1 most repeated 5M derivation in Chapter 4 across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "Ampere's Law + Long Solenoid Derivation + Thick Wire Graph & Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) State **Ampere's circuital law**. Using it, derive the expression $B = \\mu_0 n I$ for the magnetic field inside an infinitely long straight solenoid. (3M)\n(b) Sketch the variation of magnetic field $B$ with radial distance $r$ for a thick straight current-carrying wire of radius $R$. (1M)\n(c) Find the magnetic field inside a long solenoid having $1000$ turns per metre carrying $2.0\\text{ A}$. (1M)",
+      "ans": "[0.75M] **(a) Statement of Ampere's Circuital Law:**\nThe line integral of magnetic field $\\vec{B}$ around any closed Amperian loop in vacuum equals $\\mu_0$ times the net steady current threading the loop: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$.\n[2.25M] **Derivation of Magnetic Field Inside a Long Solenoid:**\nConsider a long closely wound solenoid with $n$ turns per unit length carrying current $I$. Inside, $\\vec{B}$ is uniform and parallel to the axis; outside, $B_{\\text{out}} \\approx 0$.\nConstruct a rectangular Amperian loop $PQRS$ of length $PQ = l$ with $PQ$ inside along the axis and $RS$ far outside:\n$$\\oint_{PQRS} \\vec{B}\\cdot d\\vec{l} = \\int_P^Q \\vec{B}\\cdot d\\vec{l} + \\int_Q^R \\vec{B}\\cdot d\\vec{l} + \\int_R^S \\vec{B}\\cdot d\\vec{l} + \\int_S^P \\vec{B}\\cdot d\\vec{l}$$\n- Along $PQ$: $\\vec{B} \\parallel d\\vec{l} \\implies \\int_P^Q B\\,dl = Bl$.\n- Along $QR$ and $SP$: $\\vec{B} \\perp d\\vec{l} \\implies$ integrals are **$0$**.\n- Along $RS$: $B = 0$ outside $\\implies$ integral is **$0$**.\nNumber of turns enclosed by the loop is $nl$, so net enclosed current $I_{\\text{enc}} = nlI$. Applying Ampere's law:\n$$Bl = \\mu_0(nlI) \\implies \\boxed{B = \\mu_0 n I}$$\n[1M] **(b) $B$ vs. $r$ Graph for a Thick Straight Wire (Radius $R$):**\nPlot a straight line increasing linearly from origin ($B \\propto r$) up to maximum $B_{\\max} = \\frac{\\mu_0 I}{2\\pi R}$ at $r = R$, followed by a hyperbolic decay ($B \\propto 1/r$) for $r > R$.\n[1M] **(c) Numerical ($n = 1000\\text{ m}^{-1},\\; I = 2.0\\text{ A}$):**\n$$B = \\mu_0 n I = (4\\pi \\times 10^{-7})(1000)(2.0) = 8\\pi \\times 10^{-4} \\approx \\boxed{2.51 \\times 10^{-3}\\text{ T}}$$",
+      "tip": "Explicitly evaluate all **four sides** ($PQ, QR, RS, SP$) of the Amperian loop for full marks!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Force Between Two Parallel Currents + 1 Ampere + Suspended Wire (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Derive the expression for the force per unit length between two infinitely long straight parallel conductors carrying currents $I_1$ and $I_2$, and hence define **1 Ampere**. (3M)\n(b) A long horizontal wire carries $I_1 = 50\\text{ A}$. Directly $2.0\\text{ cm}$ above it lies a parallel wire of linear mass density $2.0 \\times 10^{-4}\\text{ kg m}^{-1}$. Find the magnitude and direction of current $I_2$ required in the upper wire so that it remains suspended in mid-air ($g = 10\\text{ m s}^{-2}$). (2M)",
+      "ans": "[2M] **(a) Derivation of Force Per Unit Length:**\nConsider two long parallel wires 1 and 2 separated by distance $d$ carrying steady currents $I_1$ and $I_2$ in the same direction.\n- Magnetic field produced by wire 1 at the location of wire 2 is $B_1 = \\frac{\\mu_0 I_1}{2\\pi d}$ (directed into the page by right-hand thumb rule).\n- Wire 2 (length $L$) lies perpendicular to $\\vec{B}_1$ ($\\sin 90^\\circ = 1$), so magnetic force on length $L$ of wire 2 is:\n$$F_{21} = I_2 L B_1 = I_2 L\\left(\\frac{\\mu_0 I_1}{2\\pi d}\\right) \\implies \\boxed{\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}}$$\nBy Fleming's left-hand rule, $\\vec{F}_{21}$ acts **toward wire 1** (and $\\vec{F}_{12}$ toward wire 2)—so parallel currents **attract**, while anti-parallel currents **repel**.\n[1M] **Definition of 1 Ampere:**\nPutting $I_1 = I_2 = 1\\text{ A}$ and $d = 1\\text{ m}$ in vacuum gives $F/L = 2 \\times 10^{-7}\\text{ N m}^{-1}$. Thus, **1 Ampere** is the steady current which, flowing in each of two infinitely long parallel conductors of negligible cross-section placed $1\\text{ m}$ apart in vacuum, produces a force of **$2 \\times 10^{-7}\\text{ N m}^{-1}$** between them.\n[2M] **(b) Suspended Wire Numerical:**\n**Given:** $I_1 = 50\\text{ A},\\; d = 2.0\\text{ cm} = 0.02\\text{ m},\\; \\lambda_m = \\frac{m}{L} = 2.0 \\times 10^{-4}\\text{ kg m}^{-1},\\; g = 10\\text{ m s}^{-2}$.\n- **Direction:** To balance downward gravity, the magnetic force must be **upward (repulsive)** $\\implies I_2$ must flow in the **opposite direction** to $I_1$.\n- **Magnitude ($\\frac{F}{L} = \\lambda_m g$):**\n$$\\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\lambda_m g \\implies \\frac{(2 \\times 10^{-7})(50) I_2}{0.02} = (2.0 \\times 10^{-4})(10)$$\n$$(5 \\times 10^{-4}) I_2 = 2.0 \\times 10^{-3} \\implies \\boxed{I_2 = 4.0\\text{ A}} \\quad (\\text{opposite to } I_1)$$",
+      "tip": "Classic 5M CBSE/ISC/WBCHSE combo—never forget to specify **opposite direction**!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Torque on a Rectangular Current Loop + Numerical Combo (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(a) Derive the expression $\\vec{\\tau} = \\vec{m} \\times \\vec{B}$ for the torque acting on a rectangular current-carrying loop of $N$ turns placed in a uniform magnetic field $\\vec{B}$. When is the torque maximum and minimum? (3.5M)\n(b) A rectangular coil of $50$ turns ($10\\text{ cm} \\times 20\\text{ cm}$) carrying $5.0\\text{ A}$ is placed in a uniform field $B = 0.40\\text{ T}$ such that its **plane** makes $30^\\circ$ with $\\vec{B}$. Find its magnetic moment $m$ and torque $\\tau$. (1.5M)",
+      "ans": "[1.5M] **(a) Forces on All 4 Sides of Loop $PQRS$ (Length $a$, Breadth $b$):**\nSuspend loop $PQRS$ carrying current $I$ in uniform horizontal field $\\vec{B}$ with area normal $\\hat{n}$ at angle $\\theta$ to $\\vec{B}$.\n- **Top ($QR$) & bottom ($SP$) arms:** Forces are equal, opposite, and collinear $\\implies$ cancel out.\n- **Vertical arms $PQ$ and $RS$ (length $a \\perp \\vec{B}$):** Each experiences force magnitude $F_1 = F_2 = IaB$, acting in opposite directions (out of page on $PQ$, into page on $RS$). Net translational force is **zero**.\n[1.5M] **Couple Lever Arm, Torque & Vector Form:**\nFrom top view, the perpendicular distance between the lines of action of $F_1$ and $F_2$ is $b\\sin\\theta$. Therefore, torque on 1 turn is:\n$$\\tau = (\\text{Force}) \\times (\\perp\\text{ arm}) = (IaB)(b\\sin\\theta) = I(ab)B\\sin\\theta = IAB\\sin\\theta$$\nFor $N$ turns, defining magnetic dipole moment $\\vec{m} = NI\\vec{A}$:\n$$\\boxed{\\tau = NIAB\\sin\\theta = mB\\sin\\theta \\implies \\vec{\\tau} = \\vec{m} \\times \\vec{B}}$$\n[0.5M] **Extremes:** Maximum ($\\tau_{\\max} = NIAB$) when $\\theta = 90^\\circ$ (**plane parallel** to $\\vec{B}$); minimum ($\\tau = 0$) when $\\theta = 0^\\circ, 180^\\circ$ (**plane perpendicular** to $\\vec{B}$).\n[1.5M] **(b) Numerical ($N = 50,\\; A = 0.10 \\times 0.20 = 0.02\\text{ m}^2,\\; I = 5.0\\text{ A},\\; B = 0.40\\text{ T}$):**\n- **Magnetic Moment:** $m = NIA = (50)(5.0)(0.02) = \\boxed{5.0\\text{ A m}^2}$.\n- **Torque (Plane at $30^\\circ \\implies$ normal at $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$):**\n$$\\tau = mB\\sin 60^\\circ = (5.0)(0.40)\\left(\\frac{\\sqrt{3}}{2}\\right) = \\sqrt{3} \\approx \\boxed{1.73\\text{ N m}}$$",
+      "tip": "Drawing the crisp top-view diagram showing lever arm $b\\sin\\theta$ secures full derivation marks!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Moving Coil Galvanometer Theory + Radial Field + Voltmeter Conversion (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "(a) State the principle of a **Moving Coil Galvanometer** and derive the relation between steady deflection $\\theta$ and current $I$. Why is a **radial magnetic field** essential? (3M)\n(b) A galvanometer of resistance $G = 12\\,\\Omega$ gives full-scale deflection for $I_g = 3\\text{ mA}$. How will you convert it into a voltmeter of range $0$–$18\\text{ V}$? (2M)",
+      "ans": "[1.5M] **(a) Principle & Theory of Moving Coil Galvanometer:**\nA current-carrying coil ($N$ turns, area $A$) suspended in a uniform magnetic field $B$ experiences a deflecting torque $\\tau_d = NIAB\\sin\\theta_{\\text{normal}}$.\nWith a **radial magnetic field**, the plane of the coil always stays parallel to $\\vec{B}$ ($\\theta_{\\text{normal}} = 90^\\circ \\implies \\sin 90^\\circ = 1$), so $\\tau_d = NIAB$.\nAs the coil rotates through angle $\\theta$, the suspension spring produces an opposing restoring torque $\\tau_r = k\\theta$ ($k$ = torsional constant). At equilibrium ($\\tau_d = \\tau_r$):\n$$NIAB = k\\theta \\implies \\boxed{I = \\left(\\frac{k}{NAB}\\right)\\theta} \\implies \\theta \\propto I$$\n[1.5M] **Role of Radial Magnetic Field:**\nProduced using **concave cylindrical pole pieces** and a **cylindrical soft iron core**, it ensures $\\sin\\theta_{\\text{normal}} = 1$ in every orientation, giving (1) a **uniform linear scale** ($\\theta \\propto I$), and (2) **maximum deflecting torque**.\n[2M] **(b) Voltmeter Conversion Numerical:**\n**Given:** $G = 12\\,\\Omega$, $I_g = 3\\text{ mA} = 3 \\times 10^{-3}\\text{ A}$, desired range $V = 18\\text{ V}$.\nConnect a high resistance $R$ in **series** with the galvanometer:\n$$R = \\frac{V}{I_g} - G = \\frac{18}{3 \\times 10^{-3}} - 12 = 6000 - 12 = \\boxed{5988\\,\\Omega} \\quad (\\text{connected in series})$$",
+      "tip": "Flagship 5M instrumentation question across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Cyclotron Principle, Derivation, Limitations & Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "q": "(a) With a neat schematic diagram, explain the working principle of a **Cyclotron**. Derive expressions for (i) cyclotron frequency $f_c$ and (ii) maximum kinetic energy $K_{\\max}$ of emerging ions. State two limitations. (3.5M)\n(b) Calculate the cyclotron frequency and maximum kinetic energy (in MeV) of protons accelerated in a cyclotron with $B = 1.5\\text{ T}$ and Dee radius $R = 0.50\\text{ m}$. (1.5M)",
+      "ans": "[1.5M] **(a) Principle & Cyclotron Resonance Frequency ($f_c$):**\nA cyclotron uses a high-frequency alternating electric field across the narrow gap between two hollow semicircular Dees ($D_1, D_2$) to accelerate positive ions repeatedly, while a perpendicular uniform magnetic field $B$ bends them in semicircular paths inside the field-free Dees.\nInside each Dee, $\\frac{mv^2}{r} = qvB \\implies r = \\frac{mv}{qB}$. Time spent in one semicircle is $t = \\frac{\\pi r}{v} = \\frac{\\pi m}{qB}$ (independent of speed $v$!). Full period $T = 2t = \\frac{2\\pi m}{qB}$, giving resonance frequency:\n$$\\boxed{f_c = \\frac{1}{T} = \\frac{qB}{2\\pi m}}$$\n[1M] **Maximum Kinetic Energy ($K_{\\max}$):**\nIons exit when orbit radius equals Dee radius $R$: $v_{\\max} = \\frac{qBR}{m}$. Therefore:\n$$K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = \\frac{1}{2}m\\left(\\frac{qBR}{m}\\right)^2 = \\boxed{\\frac{q^2 B^2 R^2}{2m}}$$\n[1M] **Two Limitations:** (1) Cannot accelerate uncharged particles (neutrons); (2) Cannot accelerate electrons due to relativistic mass increase breaking resonance.\n[1.5M] **(b) Numerical ($B = 1.5\\text{ T},\\; R = 0.50\\text{ m},\\; m = 1.67 \\times 10^{-27}\\text{ kg},\\; q = 1.6 \\times 10^{-19}\\text{ C}$):**\n- **Frequency:** $f_c = \\frac{(1.6 \\times 10^{-19})(1.5)}{2 \\times 3.1416 \\times (1.67 \\times 10^{-27})} = \\frac{2.4 \\times 10^{-19}}{1.049 \\times 10^{-26}} \\approx \\boxed{22.9\\text{ MHz}}$.\n- **Max Kinetic Energy:**\n$$K_{\\max} = \\frac{(1.6 \\times 10^{-19})^2 (1.5)^2 (0.50)^2}{2(1.67 \\times 10^{-27})} = \\frac{1.44 \\times 10^{-38}}{3.34 \\times 10^{-27}} = 4.31 \\times 10^{-12}\\text{ J} = \\frac{4.31 \\times 10^{-12}}{1.6 \\times 10^{-13}} \\approx \\boxed{26.9\\text{ MeV}}$$",
+      "tip": "Complete 5M ISC & WBCHSE Cyclotron answer—remember $1\\text{ MeV} = 1.6 \\times 10^{-13}\\text{ J}$!"
+    }
+  ]
+}
