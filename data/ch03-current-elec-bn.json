@@ -1,0 +1,826 @@
+{
+  "id": "ch03-current-elec",
+  "number": 3,
+  "title": "প্রবাহী তড়িৎ",
+  "unit": "অধ্যায় ৩: প্রবাহী তড়িৎ",
+  "weightage": {
+    "CBSE": 7,
+    "ISC": 7,
+    "WBCHSE": 7
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "তড়িৎপ্রবাহ, প্রবাহ ঘনত্ব ও বিচলন বেগ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**তড়িৎপ্রবাহমাত্রা:** পরিবাহীর যে-কোনো প্রস্থচ্ছেদের মধ্য দিয়ে আধান প্রবাহের হার: $I = \\frac{dq}{dt}$ (স্কেলার রাশি; SI একক: **অ্যাম্পিয়ার**, $\\text{A}$)।\n**প্রবাহ ঘনত্ব:** একক লম্ব প্রস্থচ্ছেদের মধ্য দিয়ে প্রবাহমাত্রা: $\\vec{J} = \\frac{I}{A}\\hat{n}$ (ভেক্টর রাশি; $\\text{A m}^{-2}$)।\n**বিচলন বেগ ($\\vec{v}_d$):** বাহ্যিক তড়িৎক্ষেত্র $\\vec{E}$-এর বিপরীত দিকে মুক্ত ইলেকট্রনগুলি যে গড় স্থির বেগ অর্জন করে: $$\\vec{v}_d = -\\frac{e\\vec{E}\\tau}{m}$$ এখানে $\\tau$ হল দুটি পরপর সংঘর্ষের মধ্যবর্তী গড় **বিশ্রাম কাল (relaxation time)**।",
+      "note": "তামার তারে বিচলন বেগ অতি ক্ষুদ্র ($\\sim 10^{-4}\\text{ m s}^{-1}$), তবু সুইচ অন করা মাত্র বাল্ব জ্বলে ওঠে কারণ তড়িৎক্ষেত্র প্রায় আলোর বেগে ($c$) সঞ্চালিত হয়!"
+    },
+    {
+      "id": "law-2",
+      "title": "আধান বাহকের সচলতা (Mobility)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "একক তড়িৎক্ষেত্র প্রাবল্যের জন্য আধান বাহক যে মানের বিচলন বেগ লাভ করে, তাকে **সচলতা ($\\mu$)** বলে: $$\\mu = \\frac{|\\vec{v}_d|}{E} = \\frac{e\\tau}{m}$$ SI একক: **$\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$**। সচলতার আকারে পরিবাহিতাঙ্ক: $\\sigma = n e \\mu$।",
+      "note": "ইলেকট্রন ও হোল উভয়ের ক্ষেত্রেই সচলতার মান সর্বদা **ধনাত্মক** ধরা হয়।"
+    },
+    {
+      "id": "law-3",
+      "title": "ওহমের সূত্র (স্থূল ও আণুবীক্ষণিক রূপ) ও সীমাবদ্ধতা",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "উষ্ণতা ও অন্যান্য ভৌত অবস্থা অপরিবর্তিত থাকলে কোনো পরিবাহীর মধ্য দিয়ে তড়িৎপ্রবাহমাত্রা $I$ তার দুই প্রান্তের বিভব প্রভেদ $V$-এর সমানুপাতিক: $$V = IR, \\qquad \\vec{J} = \\sigma \\vec{E}$$ **সীমাবদ্ধতা (অ-ওহমীয় পরিবাহী):** (১) উচ্চ প্রবাহে তাপ বৃদ্ধির ফলে $V$ ও $I$ সমানুপাতিক থাকে না; (২) $V$-এর চিহ্নের ওপর $I$ নির্ভর করে (p-n সংযোগী ডায়োড); (৩) $I$-এর একই মানের জন্য একাধিক $V$ পাওয়া যায় (GaAs-এর ঋণাত্মক রোধ অঞ্চল)।",
+      "note": "ওহমের সূত্র বিবৃত করার সময় **স্থির উষ্ণতা** কথাটি অবশ্যই উল্লেখ করবে।"
+    },
+    {
+      "id": "law-4",
+      "title": "রোধাঙ্কের ওপর উষ্ণতার প্রভাব (ধাতু, সংকর ধাতু ও অর্ধপরিবাহী)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "রোধাঙ্ক $\\rho = \\frac{m}{ne^2\\tau}$। সীমিত উষ্ণতা পাল্লায়: $\\rho_T = \\rho_0[1 + \\alpha(T - T_0)]$।\n- **ধাতু (তামা):** $n$ ধ্রুবক, উষ্ণতা বাড়লে $\\tau$ কমে $\\implies \\alpha > 0$ ($\\rho$ বাড়ে)।\n- **সংকর ধাতু (নাইক্রোম, ম্যাঙ্গানিন):** $\\rho_0$ খুব বেশি এবং **$\\alpha$ প্রায় শূন্য** (প্রমাণ রোধক তৈরিতে ব্যবহৃত হয়)।\n- **অর্ধপরিবাহী (Si, Ge):** উষ্ণতা বাড়লে $n$ সূচকীয়ভাবে বাড়ে $\\implies \\alpha < 0$ ($\\rho$ কমে)।",
+      "note": "উচ্চমাধ্যমিক ও বোর্ড পরীক্ষার ২ ও ৩ নম্বরের অত্যন্ত গুরুত্বপূর্ণ প্রশ্ন।"
+    },
+    {
+      "id": "law-5",
+      "title": "তড়িৎশক্তি ও তড়িৎ ক্ষমতা (জুলের তাপীয় ক্রিয়া)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "$R$ রোধকে তাপশক্তি রূপে তড়িৎশক্তি ব্যয়ের হারকে তড়িৎ ক্ষমতা বলে: $$P = VI = I^2 R = \\frac{V^2}{R}$$ $t$ সময়ে উৎপন্ন মোট তাপ: $H = I^2 R t$। বাণিজ্যিক একক: $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$।",
+      "note": "**শ্রেণি সমবায়ে** $P = I^2 R$ (সমান $I$) এবং **সমান্তরাল সমবায়ে** $P = V^2/R$ (সমান $V$) ব্যবহার করবে।"
+    },
+    {
+      "id": "law-6",
+      "title": "তড়িচ্চালক বল (EMF), প্রান্তীয় বিভব প্রভেদ ও অভ্যন্তরীণ রোধ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**তড়িচ্চালক বল ($\\mathcal{E}$):** মুক্ত বর্তনীতে ($I = 0$) কোষের দুই তড়িৎদ্বারের মধ্যবর্তী সর্বোচ্চ বিভব প্রভেদ।\n**অভ্যন্তরীণ রোধ ($r$):** কোষের অভ্যন্তরে তড়িৎ-বিশ্লেষ্য পদার্থ প্রবাহের বিরুদ্ধে যে বাধা দেয়।\n- **ক্ষরণকালে (Discharging):** $V = \\mathcal{E} - Ir$ ($V < \\mathcal{E}$)।\n- **আহিতকরণে (Charging):** $V = \\mathcal{E} + Ir$ ($V > \\mathcal{E}$)।",
+      "note": "তড়িৎদ্বার দুটির দূরত্ব বাড়লে $r$ বাড়ে, কিন্তু ক্ষেত্রফল বা উষ্ণতা বাড়লে $r$ কমে।"
+    },
+    {
+      "id": "law-7",
+      "title": "কার্শফের সূত্রাবলি (সন্ধি সূত্র ও লুপ সূত্র)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **প্রথম সূত্র (সন্ধি সূত্র / KCL):** কোনো তড়িৎ বর্তনীর যে-কোনো সন্ধিবিন্দুতে মিলিত প্রবাহমাত্রাগুলির বীজগাণিতিক যোগফল শূন্য: $\\sum I = 0$। এটি **আধানের সংরক্ষণ নীতির** ওপর প্রতিষ্ঠিত।\n২. **দ্বিতীয় সূত্র (লুপ সূত্র / KVL):** যে-কোনো বদ্ধ লুপ বরাবর বিভব পরিবর্তনগুলির বীজগাণিতিক যোগফল শূন্য: $\\sum \\Delta V = 0$ (বা $\\sum \\mathcal{E} = \\sum IR$)। এটি **শক্তির সংরক্ষণ নীতির** ওপর প্রতিষ্ঠিত।",
+      "note": "পূর্ণ ২ নম্বরের জন্য সংরক্ষণ নীতি দুটি (**আধান** ও **শক্তি**) অবশ্যই উল্লেখ করবে।"
+    },
+    {
+      "id": "law-8",
+      "title": "প্রতিমিত হুইটস্টোন ব্রিজের নীতি",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "চারটি রোধ ($P, Q, R, S$) ও মাঝের কর্ণে গ্যালভানোমিটারযুক্ত ব্রিজে গ্যালভানোমিটারের মধ্য দিয়ে **কোনো প্রবাহ না গেলে** ($I_g = 0$, নিস্পন্দ অবস্থান) ব্রিজটি প্রতিমিত হয় এবং: $$\\frac{P}{Q} = \\frac{R}{S}$$",
+      "note": "নিস্পন্দ পদ্ধতি ব্যাটারির তড়িচ্চালক বল ও গ্যালভানোমিটারের রোধের ওপর অনির্ভরশীল।"
+    },
+    {
+      "id": "law-9",
+      "title": "মিটার ব্রিজের মূলনীতি",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**মিটার ব্রিজ** হল প্রতিমিত হুইটস্টোন ব্রিজের ব্যবহারিক রূপ, যাতে $100\\text{ cm}$ দীর্ঘ সুষম ম্যাঙ্গানিন/কনস্ট্যান্টান তার থাকে। বাম প্রান্ত থেকে $l\\text{ cm}$ দূরত্বে নিস্পন্দ বিন্দু পাওয়া গেলে: $$\\frac{R}{S} = \\frac{l}{100 - l}$$",
+      "note": "নিস্পন্দ বিন্দু **মধ্যবিন্দুর ($50\\text{ cm}$) কাছে** থাকলে মিটার ব্রিজ সর্বাধিক সুবেদী হয়।"
+    },
+    {
+      "id": "law-10",
+      "title": "পোটেনশিওমিটারের মূলনীতি ও সুবেদিতা",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "সুষম প্রস্থচ্ছেদের পোটেনশিওমিটার তারের মধ্য দিয়ে **স্থির প্রবাহ** গেলে তারের যে-কোনো $l$ দৈর্ঘ্যের দুই প্রান্তের বিভব পতন দৈর্ঘ্যের সমানুপাতিক হয়: $$V = k l \\quad \\left(k = \\frac{V}{L} = \\text{বিভব নতিমাত্রা}\\right)$$ বিভব নতিমাত্রা $k$ **কমালে** (তারের দৈর্ঘ্য $L$ বাড়িয়ে বা শ্রেণিতে রিওস্ট্যাট যুক্ত করে) **সুবেদিতা বাড়ে**।",
+      "note": "নিস্পন্দ বিন্দুতে পোটেনশিওমিটার পরীক্ষামূলক কোষ থেকে **শূন্য প্রবাহ** নেয় বলে এটি আদর্শ ভোল্টমিটার হিসেবে কাজ করে।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "তড়িৎপ্রবাহমাত্রা ও বিচলন বেগের সম্পর্ক (I = n e A vd)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$l$ দৈর্ঘ্যে মোট মুক্ত ইলেকট্রন",
+          "math": "$A$ প্রস্থচ্ছেদ, $l$ দৈর্ঘ্য ও প্রতি একক আয়তনে $n$ মুক্ত ইলেকট্রনযুক্ত পরিবাহীর $Al$ আয়তনে মোট ইলেকট্রন $N = nAl$ এবং মোট আধান $q = n e A l$।"
+        },
+        {
+          "mark": "1M",
+          "label": "প্রয়োজনীয় সময় ও প্রবাহমাত্রা $I$",
+          "math": "$v_d$ বিচলন বেগে $l$ দৈর্ঘ্য অতিক্রম করতে সময় $t = \\frac{l}{v_d}$। অতএব: $$I = \\frac{q}{t} = \\frac{n e A l}{l / v_d} \\implies \\boxed{I = n e A v_d}$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "প্রবাহ ঘনত্ব ভেক্টর",
+          "math": "$A$ দিয়ে ভাগ করে: $\\boxed{\\vec{J} = -n e \\vec{v}_d}$ (মান $J = n e v_d$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "ওহমের সূত্রের আণুবীক্ষণিক রূপ ও রোধাঙ্কের রাশিমালা (ρ = m / ne²τ)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বিশ্রাম কাল $\\tau$ থেকে বিচলন বেগ",
+          "math": "$E = V/l$ ক্ষেত্রে ইলেকট্রনের ত্বরণ $a = \\frac{eE}{m}$। বিশ্রাম কাল $\\tau$-তে অর্জিত গড় বিচলন বেগ: $$v_d = a\\tau = \\frac{eE\\tau}{m} = \\frac{eV\\tau}{ml}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$I = neAv_d$ সমীকরণে $v_d$ বসিয়ে",
+          "math": "$$I = n e A\\left(\\frac{eV\\tau}{ml}\\right) = \\left(\\frac{n e^2 \\tau A}{ml}\\right)V \\implies \\frac{V}{I} = R = \\left(\\frac{m}{n e^2 \\tau}\\right)\\frac{l}{A}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "রোধাঙ্ক ($\\rho$) ও পরিবাহিতাঙ্ক ($\\sigma$)",
+          "math": "$R = \\rho\\frac{l}{A}$-এর সাথে তুলনা করে: $$\\boxed{\\rho = \\frac{m}{n e^2 \\tau}}, \\qquad \\boxed{\\sigma = \\frac{1}{\\rho} = \\frac{n e^2 \\tau}{m}}, \\qquad \\boxed{\\vec{J} = \\sigma \\vec{E}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "তড়িচ্চালক বল, প্রান্তীয় বিভব প্রভেদ ও অভ্যন্তরীণ রোধের সম্পর্ক",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বদ্ধ বর্তনীতে প্রবাহমাত্রা",
+          "math": "$(\\mathcal{E}, r)$ কোষকে $R$ বহিঃরোধের সাথে যুক্ত করলে মোট রোধ $R + r$, তাই $I = \\frac{\\mathcal{E}}{R + r} \\implies \\mathcal{E} = IR + Ir$।"
+        },
+        {
+          "mark": "1M",
+          "label": "প্রান্তীয় বিভব $V$ ও অভ্যন্তরীণ রোধ $r$",
+          "math": "যেহেতু $V = IR$: $$\\boxed{V = \\mathcal{E} - Ir} \\implies \\boxed{r = \\frac{\\mathcal{E} - V}{I} = R\\left(\\frac{\\mathcal{E}}{V} - 1\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "শ্রেণি সমবায়ে দুটি কোষের তুল্য EMF ও অভ্যন্তরীণ রোধ",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "প্রতিটি কোষের প্রান্তীয় বিভব",
+          "math": "শ্রেণিতে যুক্ত $(\\mathcal{E}_1, r_1)$ ও $(\\mathcal{E}_2, r_2)$ কোষে সমান প্রবাহ $I$: $V_{AB} = \\mathcal{E}_1 - I r_1$ এবং $V_{BC} = \\mathcal{E}_2 - I r_2$।"
+        },
+        {
+          "mark": "1M",
+          "label": "মোট বিভব প্রভেদ $V_{AC}$",
+          "math": "$$V_{AC} = V_{AB} + V_{BC} = (\\mathcal{E}_1 + \\mathcal{E}_2) - I(r_1 + r_2)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "তুল্য কোষের সাথে তুলনা",
+          "math": "$$\\boxed{\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 + \\mathcal{E}_2}, \\qquad \\boxed{r_{\\text{eq}} = r_1 + r_2}$$ (দ্বিতীয় কোষ উল্টো থাকলে $\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 - \\mathcal{E}_2$, কিন্তু $r_{\\text{eq}} = r_1 + r_2$!)"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "সমান্তরাল সমবায়ে দুটি কোষের তুল্য EMF ও অভ্যন্তরীণ রোধ",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সাধারণ বিভব $V$ থেকে শাখা প্রবাহ",
+          "math": "সমান্তরালে যুক্ত দুটি কোষের সাধারণ প্রান্তীয় বিভব $V$: $$I_1 = \\frac{\\mathcal{E}_1 - V}{r_1}, \\qquad I_2 = \\frac{\\mathcal{E}_2 - V}{r_2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "মোট প্রবাহ ($I = I_1 + I_2$) থেকে $V$ নির্ণয়",
+          "math": "$$I = \\left(\\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}\\right) - V\\left(\\frac{1}{r_1} + \\frac{1}{r_2}\\right) \\implies V = \\frac{\\mathcal{E}_1 r_2 + \\mathcal{E}_2 r_1}{r_1 + r_2} - I\\left(\\frac{r_1 r_2}{r_1 + r_2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "তুল্য EMF ও অভ্যন্তরীণ রোধ",
+          "math": "$$\\boxed{\\frac{\\mathcal{E}_{\\text{eq}}}{r_{\\text{eq}}} = \\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}}, \\qquad \\boxed{\\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "কোষের মিশ্র সমবায় ও সর্বোচ্চ প্রবাহমাত্রার শর্ত",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "তুল্য EMF ও অভ্যন্তরীণ রোধ",
+          "math": "$m$ টি সমান্তরাল সারিতে প্রতিটি সারিতে $n$ টি অভিন্ন কোষ ($\\mathcal{E}, r$) শ্রেণিতে থাকলে: $\\mathcal{E}_{\\text{eq}} = n\\mathcal{E}$ এবং $r_{\\text{eq}} = \\frac{nr}{m}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বর্তনীর প্রবাহমাত্রা $I$",
+          "math": "$$I = \\frac{n\\mathcal{E}}{R + \\frac{nr}{m}} = \\frac{mn\\mathcal{E}}{mR + nr}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "সর্বোচ্চ প্রবাহের শর্ত",
+          "math": "হর $mR + nr = (\\sqrt{mR} - \\sqrt{nr})^2 + 2\\sqrt{mnRr}$ সর্বনিম্ন হবে যখন: $$\\boxed{R = \\frac{nr}{m} = r_{\\text{eq}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "কার্শফের সূত্রের সাহায্যে হুইটস্টোন ব্রিজের প্রতিসাম্য শর্ত",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "প্রতিসাম্য অবস্থা ($I_g = 0$)",
+          "math": "নিস্পন্দ অবস্থানে $I_g = 0$। KCL অনুযায়ী $P$ ও $Q$-এর মধ্য দিয়ে $I_1$ এবং $R$ ও $S$-এর মধ্য দিয়ে $I_2$ প্রবাহ যায়।"
+        },
+        {
+          "mark": "1M",
+          "label": "লুপ $ABDA$ ও $BCDB$-তে KVL",
+          "math": "লুপ $ABDA$: $I_1 P = I_2 R$ --- (1)। লুপ $BCDB$: $I_1 Q = I_2 S$ --- (2)।"
+        },
+        {
+          "mark": "1M",
+          "label": "(1)-কে (2) দিয়ে ভাগ করে",
+          "math": "$$\\frac{I_1 P}{I_1 Q} = \\frac{I_2 R}{I_2 S} \\implies \\boxed{\\frac{P}{Q} = \\frac{R}{S}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "সর্বোচ্চ ক্ষমতা সঞ্চালন উপপাদ্য (R = r)",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বহিঃরোধ $R$-এ ব্যয়িত ক্ষমতা",
+          "math": "$I = \\frac{\\mathcal{E}}{R + r}$ হওয়ায় ক্ষমতা: $$P = I^2 R = \\frac{\\mathcal{E}^2 R}{(R + r)^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "অবকলন করে $\\frac{dP}{dR} = 0$",
+          "math": "$$\\frac{dP}{dR} = \\mathcal{E}^2 \\frac{(R + r)^2 - 2R(R + r)}{(R + r)^4} = 0 \\implies \\boxed{R = r}$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "সর্বোচ্চ ক্ষমতা ও কর্মদক্ষতা",
+          "math": "$$\\boxed{P_{\\max} = \\frac{\\mathcal{E}^2}{4r}}, \\qquad \\text{কর্মদক্ষতা} = 50\\%$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "মিটার ব্রিজের সাহায্যে অজ্ঞাত রোধ নির্ণয়",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "হুইটস্টোন ব্রিজের সাথে তুলনা",
+          "math": "বাম ফাঁকে অজ্ঞাত $R$, ডান ফাঁকে প্রমাণ রোধ $S$। $100\\text{ cm}$ সুষম তারের $l\\text{ cm}$ দূরত্বে নিস্পন্দ বিন্দু পেলে দুই অংশের রোধ $P = l\\rho_{\\text{len}}$ এবং $Q = (100 - l)\\rho_{\\text{len}}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "প্রতিসাম্য সমীকরণ",
+          "math": "$$\\frac{R}{S} = \\frac{l\\rho_{\\text{len}}}{(100 - l)\\rho_{\\text{len}}} \\implies \\boxed{R = S\\left(\\frac{l}{100 - l}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "পোটেনশিওমিটারের সাহায্যে দুটি কোষের তড়িচ্চালক বলের তুলনা",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "মূলনীতি",
+          "math": "সুষম তার $AB$-তে স্থির প্রবাহের জন্য বিভব নতিমাত্রা $k = V/L$ ধ্রুবক।"
+        },
+        {
+          "mark": "1M",
+          "label": "নিস্পন্দ দৈর্ঘ্য $l_1$ ও $l_2$",
+          "math": "দ্বিমুখী চাবি দিয়ে প্রথমে $\\mathcal{E}_1$ যুক্ত করলে $\\mathcal{E}_1 = k l_1$ --- (1) এবং পরে $\\mathcal{E}_2$ যুক্ত করলে $\\mathcal{E}_2 = k l_2$ --- (2)।"
+        },
+        {
+          "mark": "1M",
+          "label": "অনুপাত",
+          "math": "$$\\boxed{\\frac{\\mathcal{E}_1}{\\mathcal{E}_2} = \\frac{l_1}{l_2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "পোটেনশিওমিটারের সাহায্যে কোষের অভ্যন্তরীণ রোধ নির্ণয়",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "মুক্ত বর্তনীতে নিস্পন্দ দৈর্ঘ্য ($K_2$ খোলা)",
+          "math": "শান্ট রোধ $R$ বিচ্ছিন্ন থাকলে কোষের প্রকৃত EMF মাপা হয়: $\\mathcal{E} = k l_1$ --- (1)।"
+        },
+        {
+          "mark": "1M",
+          "label": "বদ্ধ বর্তনীতে নিস্পন্দ দৈর্ঘ্য ($K_2$ বন্ধ)",
+          "math": "$R$ যুক্ত করে $K_2$ বন্ধ করলে প্রান্তীয় বিভব $V$ মাপা হয়: $V = k l_2$ --- (2)।"
+        },
+        {
+          "mark": "1M",
+          "label": "অভ্যন্তরীণ রোধের সূত্র",
+          "math": "$$r = R\\left(\\frac{\\mathcal{E}}{V} - 1\\right) = R\\left(\\frac{k l_1}{k l_2} - 1\\right) \\implies \\boxed{r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "তার টেনে লম্বা করলে রোধের পরিবর্তন (R' = n²R)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "আয়তন সংরক্ষণ",
+          "math": "প্রাথমিক দৈর্ঘ্য $l$, প্রস্থচ্ছেদ $A$, রোধ $R = \\rho\\frac{l}{A}$। টেনে $l' = nl$ করলে আয়তন স্থির থাকায় $A' l' = A l \\implies A' = \\frac{A}{n}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "নতুন রোধ $R'$",
+          "math": "$$R' = \\rho\\frac{nl}{A/n} = n^2\\left(\\rho\\frac{l}{A}\\right) \\implies \\boxed{R' = n^2 R}$$ (ব্যাসার্ধ $r' = r/k$ হলে $R' = k^4 R$!)"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "জুলের তাপীয় ক্রিয়া ও তড়িৎ ক্ষমতার রাশিমালা",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "তড়িৎক্ষেত্র দ্বারা কৃতকার্য",
+          "math": "$V$ বিভব প্রভেদে $R$ রোধের মধ্য দিয়ে $t$ সময়ে $I$ প্রবাহ গেলে মোট আধান $q = It$ এবং কৃতকার্য $W = qV = VIt$।"
+        },
+        {
+          "mark": "1M",
+          "label": "উৎপন্ন তাপ ও ক্ষমতা ($V = IR$)",
+          "math": "$$\\boxed{H = VIt = I^2 Rt = \\frac{V^2}{R}t}, \\qquad \\boxed{P = \\frac{H}{t} = VI = I^2 R = \\frac{V^2}{R}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "বহিঃরোধ R-এর সাথে প্রান্তীয় বিভব V-এর পরিবর্তন ও লেখচিত্র",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$R$-এর অপেক্ষক হিসেবে $V$",
+          "math": "$I = \\frac{\\mathcal{E}}{R + r}$ হওয়ায় প্রান্তীয় বিভব: $$\\boxed{V = IR = \\frac{\\mathcal{E}R}{R + r} = \\frac{\\mathcal{E}}{1 + r/R}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "তিনটি সীমাস্থ অবস্থা",
+          "math": "(i) $R = 0$ (শর্ট সার্কিট): $V = 0$; (ii) $R = r$: $V = \\mathcal{E}/2$; (iii) $R \\to \\infty$ (মুক্ত বর্তনী): $V \\to \\mathcal{E}$।"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "ধাতব পরিবাহীতে মুক্ত ইলেকট্রনের বিচলন বেগ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: তড়িৎক্ষেত্র E ও প্রচলিত প্রবাহ I ডানদিকে; ইলেকট্রনের বিচলন বেগ vd বামদিকে (E-এর বিপরীতে)।",
+      "svg": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-dv1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-dv2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='185' fill='#ffffff'/><ellipse cx='90' cy='90' rx='16' ry='42' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><ellipse cx='330' cy='90' rx='16' ry='42' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><line x1='90' y1='48' x2='330' y2='48' stroke='#1e3a8a' stroke-width='2'/><line x1='90' y1='132' x2='330' y2='132' stroke='#1e3a8a' stroke-width='2'/><line x1='130' y1='26' x2='290' y2='26' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-dv1)'/><circle cx='240' cy='80' r='6' fill='#1e3a8a'/><text x='237' y='84' font-size='10' font-weight='bold' fill='#ffffff'>-</text><line x1='232' y1='80' x2='172' y2='80' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-dv2)'/><circle cx='265' cy='106' r='6' fill='#1e3a8a'/><text x='262' y='110' font-size='10' font-weight='bold' fill='#ffffff'>-</text><line x1='257' y1='106' x2='197' y2='106' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-dv2)'/><line x1='90' y1='154' x2='330' y2='154' stroke='#0f172a' stroke-width='1.3'/><text x='184' y='20' font-size='12' font-weight='bold' fill='#dc2626'>E &amp; Current I →</text><text x='188' y='73' font-size='11' font-weight='bold' fill='#1e3a8a'>← vd (e⁻)</text><text x='56' y='94' font-size='12' font-weight='bold' fill='#1e3a8a'>A</text><text x='206' y='170' font-size='12' font-weight='bold' fill='#0f172a'>l</text><text x='352' y='94' font-size='11' font-weight='bold' fill='#dc2626'>I = neAvd</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "রোধাঙ্ক (ρ) বনাম উষ্ণতা (T) লেখচিত্র: তামা, নাইক্রোম ও অর্ধপরিবাহী",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: তামায় ঊর্ধ্বমুখী বক্ররেখা; নাইক্রোমে প্রায় অনুভূমিক সরলরেখা; অর্ধপরিবাহীতে সূচকীয়ভাবে নিম্নমুখী বক্ররেখা।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-rt' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='26' y1='145' x2='128' y2='145' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='26' y1='145' x2='26' y2='30' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><path d='M 28,143 Q 68,136 116,42' fill='none' stroke='#dc2626' stroke-width='2.4'/><text x='32' y='40' font-size='11' font-weight='bold' fill='#0f172a'>ρ</text><text x='120' y='158' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='26' y='174' font-size='11' font-weight='bold' fill='#dc2626'>(a) Copper (Metal)</text><line x1='164' y1='145' x2='266' y2='145' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='164' y1='145' x2='164' y2='30' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='164' y1='86' x2='256' y2='68' stroke='#1e3a8a' stroke-width='2.4'/><text x='170' y='40' font-size='11' font-weight='bold' fill='#0f172a'>ρ</text><text x='258' y='158' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='164' y='174' font-size='11' font-weight='bold' fill='#1e3a8a'>(b) Nichrome (Alloy)</text><line x1='304' y1='145' x2='406' y2='145' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='304' y1='145' x2='304' y2='30' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><path d='M 314,38 Q 332,116 398,134' fill='none' stroke='#15803d' stroke-width='2.4'/><text x='310' y='40' font-size='11' font-weight='bold' fill='#0f172a'>ρ</text><text x='398' y='158' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='296' y='174' font-size='11' font-weight='bold' fill='#15803d'>(c) Semiconductor</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "অ-ওহমীয় V-I লেখচিত্র: GaAs (ঋণাত্মক রোধ অঞ্চল)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: রৈখিক অংশ, শীর্ষবিন্দু এবং তারপর ঋণাত্মক নতির (ঋণাত্মক রোধ) অঞ্চল স্পষ্টভাবে চিহ্নিত।",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ga' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='55' y1='150' x2='365' y2='150' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ga)'/><line x1='55' y1='150' x2='55' y2='22' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ga)'/><path d='M 55,150 L 125,85 Q 165,45 190,62 Q 225,88 250,112 Q 275,130 335,44' fill='none' stroke='#2563eb' stroke-width='2.6'/><rect x='190' y='52' width='65' height='98' fill='rgba(220,38,38,0.1)' stroke='#dc2626' stroke-width='1.2' stroke-dasharray='4,3'/><text x='62' y='32' font-size='12' font-weight='bold' fill='#0f172a'>Current I</text><text x='320' y='168' font-size='12' font-weight='bold' fill='#0f172a'>Voltage V</text><text x='186' y='46' font-size='10' font-weight='bold' fill='#dc2626'>Negative Resistance</text><text x='72' y='118' font-size='10' font-weight='bold' fill='#15803d'>Linear</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "কোষের প্রান্তীয় বিভব (V) বনাম প্রবাহমাত্রা (I) লেখচিত্র",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: ঋণাত্মক নতি (-r); y-অক্ষে ছেদিতাংশ ε (I = 0) এবং x-অক্ষে Imax = ε/r (V = 0)।",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-vi' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='65' y1='148' x2='350' y2='148' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-vi)'/><line x1='65' y1='148' x2='65' y2='22' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-vi)'/><line x1='65' y1='48' x2='285' y2='148' stroke='#dc2626' stroke-width='2.6'/><circle cx='65' cy='48' r='3.5' fill='#dc2626'/><circle cx='285' cy='148' r='3.5' fill='#dc2626'/><text x='74' y='32' font-size='12' font-weight='bold' fill='#0f172a'>Terminal PD (V)</text><text x='326' y='165' font-size='12' font-weight='bold' fill='#0f172a'>I</text><text x='44' y='52' font-size='12' font-weight='bold' fill='#dc2626'>ε</text><text x='272' y='166' font-size='11' font-weight='bold' fill='#dc2626'>Imax = ε/r</text><text x='186' y='88' font-size='11' font-weight='bold' fill='#1e3a8a'>V = ε - Ir</text><text x='186' y='105' font-size='11' font-weight='bold' fill='#1e3a8a'>Slope = -r</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "কোষের সমবায়: (a) শ্রেণি সমবায় ও (b) সমান্তরাল সমবায়",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: শ্রেণিতে সমান প্রবাহ I; সমান্তরালে সাধারণ দুই প্রান্তের মাঝে I = I₁ + I₂।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><line x1='20' y1='86' x2='55' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='68' x2='55' y2='104' stroke='#dc2626' stroke-width='2.5'/><line x1='63' y1='76' x2='63' y2='96' stroke='#0f172a' stroke-width='3'/><line x1='63' y1='86' x2='80' y2='86' stroke='#0f172a' stroke-width='2'/><rect x='80' y='78' width='26' height='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='106' y1='86' x2='128' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='128' y1='68' x2='128' y2='104' stroke='#dc2626' stroke-width='2.5'/><line x1='136' y1='76' x2='136' y2='96' stroke='#0f172a' stroke-width='3'/><line x1='136' y1='86' x2='152' y2='86' stroke='#0f172a' stroke-width='2'/><rect x='152' y='78' width='26' height='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='178' y1='86' x2='202' y2='86' stroke='#0f172a' stroke-width='2'/><text x='52' y='60' font-size='11' font-weight='bold' fill='#dc2626'>ε₁</text><text x='87' y='72' font-size='11' font-weight='bold' fill='#1e3a8a'>r₁</text><text x='125' y='60' font-size='11' font-weight='bold' fill='#dc2626'>ε₂</text><text x='159' y='72' font-size='11' font-weight='bold' fill='#1e3a8a'>r₂</text><text x='46' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(a) Series: εeq = ε₁+ε₂</text><line x1='235' y1='86' x2='265' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='265' y1='52' x2='265' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='265' y1='52' x2='300' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='300' y1='38' x2='300' y2='66' stroke='#dc2626' stroke-width='2.5'/><line x1='308' y1='44' x2='308' y2='60' stroke='#0f172a' stroke-width='3'/><line x1='308' y1='52' x2='324' y2='52' stroke='#0f172a' stroke-width='2'/><rect x='324' y='45' width='24' height='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='348' y1='52' x2='380' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='265' y1='120' x2='300' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='300' y1='106' x2='300' y2='134' stroke='#dc2626' stroke-width='2.5'/><line x1='308' y1='112' x2='308' y2='128' stroke='#0f172a' stroke-width='3'/><line x1='308' y1='120' x2='324' y2='120' stroke='#0f172a' stroke-width='2'/><rect x='324' y='113' width='24' height='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='348' y1='120' x2='380' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='380' y1='52' x2='380' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='380' y1='86' x2='410' y2='86' stroke='#0f172a' stroke-width='2'/><text x='298' y='32' font-size='11' font-weight='bold' fill='#dc2626'>ε₁, r₁</text><text x='298' y='100' font-size='11' font-weight='bold' fill='#dc2626'>ε₂, r₂</text><text x='255' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(b) Parallel: I = I₁ + I₂</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "প্রতিমিত হুইটস্টোন ব্রিজ বর্তনী (P/Q = R/S)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: চারটি বাহু P, Q, R, S; মাঝে গ্যালভানোমিটার G (Ig = 0) এবং প্রবাহ তিরচিহ্ন I₁, I₂।",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='205' fill='#ffffff'/><polygon points='100,92 210,30 320,92 210,154' fill='none' stroke='#0f172a' stroke-width='2.2'/><line x1='210' y1='30' x2='210' y2='154' stroke='#1e3a8a' stroke-width='2'/><circle cx='210' cy='92' r='16' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='204' y='97' font-size='13' font-weight='bold' fill='#1e3a8a'>G</text><line x1='100' y1='92' x2='65' y2='92' stroke='#0f172a' stroke-width='2'/><line x1='65' y1='92' x2='65' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='320' y1='92' x2='355' y2='92' stroke='#0f172a' stroke-width='2'/><line x1='355' y1='92' x2='355' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='65' y1='184' x2='196' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='224' y1='184' x2='355' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='196' y1='172' x2='196' y2='196' stroke='#dc2626' stroke-width='2.5'/><line x1='206' y1='178' x2='206' y2='190' stroke='#0f172a' stroke-width='3'/><line x1='206' y1='184' x2='224' y2='184' stroke='#0f172a' stroke-width='2'/><text x='84' y='86' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='205' y='22' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='326' y='86' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='205' y='170' font-size='12' font-weight='bold' fill='#0f172a'>D</text><text x='138' y='52' font-size='12' font-weight='bold' fill='#dc2626'>P (I₁)</text><text x='268' y='52' font-size='12' font-weight='bold' fill='#dc2626'>Q (I₁)</text><text x='138' y='140' font-size='12' font-weight='bold' fill='#15803d'>R (I₂)</text><text x='268' y='140' font-size='12' font-weight='bold' fill='#15803d'>S (I₂)</text><text x='232' y='96' font-size='11' font-weight='bold' fill='#1e3a8a'>Ig = 0</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "মিটার ব্রিজ বর্তনী চিত্র (R/S = l / (100 - l))",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: বাম ফাঁকে অজ্ঞাত R, ডান ফাঁকে প্রমাণ রোধ S, 100 cm তার ও জকি B।",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='190' fill='#ffffff'/><line x1='55' y1='125' x2='365' y2='125' stroke='#b45309' stroke-width='3.5'/><line x1='55' y1='48' x2='55' y2='125' stroke='#0f172a' stroke-width='2.4'/><line x1='365' y1='48' x2='365' y2='125' stroke='#0f172a' stroke-width='2.4'/><line x1='55' y1='48' x2='110' y2='48' stroke='#0f172a' stroke-width='2.4'/><rect x='110' y='38' width='48' height='20' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='158' y1='48' x2='262' y2='48' stroke='#0f172a' stroke-width='2.4'/><rect x='262' y='38' width='48' height='20' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='310' y1='48' x2='365' y2='48' stroke='#0f172a' stroke-width='2.4'/><line x1='210' y1='48' x2='210' y2='82' stroke='#15803d' stroke-width='2'/><circle cx='210' cy='94' r='12' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='205' y='98' font-size='11' font-weight='bold' fill='#15803d'>G</text><line x1='210' y1='106' x2='185' y2='125' stroke='#15803d' stroke-width='2'/><text x='128' y='52' font-size='12' font-weight='bold' fill='#dc2626'>R</text><text x='280' y='52' font-size='12' font-weight='bold' fill='#1e3a8a'>S</text><text x='46' y='142' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='180' y='142' font-size='11' font-weight='bold' fill='#15803d'>B (Jockey)</text><text x='362' y='142' font-size='11' font-weight='bold' fill='#0f172a'>C</text><text x='112' y='118' font-size='11' font-weight='bold' fill='#0f172a'>l</text><text x='268' y='118' font-size='11' font-weight='bold' fill='#0f172a'>100 - l</text><text x='132' y='172' font-size='11' font-weight='bold' fill='#0f172a'>Null point: R / S = l / (100 - l)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "পোটেনশিওমিটার বর্তনী (EMF তুলনা ও অভ্যন্তরীণ রোধ)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: চালক ব্যাটারি ε₀ ও পরীক্ষামূলক কোষ ε উভয়ের ধনাত্মক মেরু একই প্রান্ত A-তে যুক্ত।",
+      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='200' fill='#ffffff'/><line x1='55' y1='105' x2='365' y2='105' stroke='#b45309' stroke-width='3.5'/><line x1='55' y1='38' x2='55' y2='105' stroke='#0f172a' stroke-width='2'/><line x1='365' y1='38' x2='365' y2='105' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='38' x2='155' y2='38' stroke='#0f172a' stroke-width='2'/><line x1='155' y1='24' x2='155' y2='52' stroke='#dc2626' stroke-width='2.6'/><line x1='164' y1='30' x2='164' y2='46' stroke='#0f172a' stroke-width='3'/><line x1='164' y1='38' x2='245' y2='38' stroke='#0f172a' stroke-width='2'/><rect x='245' y='28' width='56' height='20' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='301' y1='38' x2='365' y2='38' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='105' x2='55' y2='158' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='158' x2='135' y2='158' stroke='#0f172a' stroke-width='2'/><line x1='135' y1='144' x2='135' y2='172' stroke='#dc2626' stroke-width='2.6'/><line x1='144' y1='150' x2='144' y2='166' stroke='#0f172a' stroke-width='3'/><line x1='144' y1='158' x2='215' y2='158' stroke='#0f172a' stroke-width='2'/><circle cx='228' cy='158' r='12' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='223' y='162' font-size='11' font-weight='bold' fill='#15803d'>G</text><line x1='240' y1='158' x2='265' y2='158' stroke='#15803d' stroke-width='2'/><line x1='265' y1='158' x2='265' y2='105' stroke='#15803d' stroke-width='2'/><text x='148' y='20' font-size='11' font-weight='bold' fill='#dc2626'>ε₀ (Driver)</text><text x='262' y='42' font-size='11' font-weight='bold' fill='#1e3a8a'>Rh</text><text x='42' y='109' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='372' y='109' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='260' y='96' font-size='11' font-weight='bold' fill='#15803d'>J (l)</text><text x='128' y='188' font-size='11' font-weight='bold' fill='#dc2626'>Test Cell ε (ε &lt; ε₀)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "প্রবাহমাত্রা, বিচলন বেগ ও সচলতা",
+      "expr": "$$I = n e A v_d, \\quad J = \\frac{I}{A} = n e v_d$$\n$$v_d = \\frac{eE\\tau}{m}, \\quad \\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$$",
+      "units": "$\\mu$-এর একক $\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "রোধ, রোধাঙ্ক ও আণুবীক্ষণিক ওহমের সূত্র",
+      "expr": "$$R = \\rho\\frac{l}{A}, \\quad \\rho = \\frac{m}{n e^2 \\tau}, \\quad \\vec{J} = \\sigma \\vec{E}$$",
+      "units": "$\\rho$-এর একক $\\Omega\\text{ m}$; $\\sigma = 1/\\rho$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "তার টেনে লম্বা করার শর্টকাট",
+      "expr": "$$\\text{দৈর্ঘ্য } l' = n l \\implies R' = n^2 R$$\n$$\\text{ব্যাসার্ধ } r' = r/k \\implies R' = k^4 R$$",
+      "units": "আয়তন $Al$ ধ্রুবক থাকে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "রোধ ও রোধাঙ্কের উষ্ণতা নির্ভরতা",
+      "expr": "$$R_T = R_0[1 + \\alpha(T - T_0)]$$\n$$\\rho_T = \\rho_0[1 + \\alpha(T - T_0)]$$",
+      "units": "$\\alpha > 0$ (ধাতু), $\\alpha \\approx 0$ (সংকর), $\\alpha < 0$ (অর্ধপরিবাহী)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "তড়িৎ ক্ষমতা ও জুলের তাপীয় ক্রিয়া",
+      "expr": "$$P = VI = I^2 R = \\frac{V^2}{R}, \\quad H = I^2 R t$$\n$$1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$$",
+      "units": "শ্রেণিতে $P \\propto R$; সমান্তরালে $P \\propto 1/R$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "EMF, প্রান্তীয় বিভব ও অভ্যন্তরীণ রোধ",
+      "expr": "$$V = \\mathcal{E} - Ir \\;(\\text{ক্ষরণ}), \\quad V = \\mathcal{E} + Ir \\;(\\text{আহিতকরণ})$$\n$$r = R\\left(\\frac{\\mathcal{E}}{V} - 1\\right)$$",
+      "units": "শর্ট-সার্কিট প্রবাহ: $I_{\\max} = \\mathcal{E}/r$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "কোষের শ্রেণি ও সমান্তরাল সমবায়",
+      "expr": "$$\\text{শ্রেণি: } \\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 + \\mathcal{E}_2, \\quad r_{\\text{eq}} = r_1 + r_2$$\n$$\\text{সমান্তরাল: } \\frac{\\mathcal{E}_{\\text{eq}}}{r_{\\text{eq}}} = \\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}, \\quad \\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2}$$",
+      "units": "উল্টো কোষে $\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 - \\mathcal{E}_2$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "কার্শফের সূত্র ও প্রতিমিত হুইটস্টোন ব্রিজ",
+      "expr": "$$\\sum I = 0 \\;(\\text{KCL}), \\qquad \\sum \\Delta V = 0 \\;(\\text{KVL})$$\n$$\\text{প্রতিমিত ব্রিজ ($I_g = 0$): } \\frac{P}{Q} = \\frac{R}{S}$$",
+      "units": "KCL = আধান সংরক্ষণ; KVL = শক্তি সংরক্ষণ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "মিশ্র সমবায় ও সর্বোচ্চ ক্ষমতা সঞ্চালন",
+      "expr": "$$I_{\\max} \\text{ যখন } R = \\frac{nr}{m}$$\n$$P_{\\max} = \\frac{\\mathcal{E}^2}{4r} \\;(\\text{যখন } R = r)$$",
+      "units": "সর্বোচ্চ ক্ষমতায় কর্মদক্ষতা $50\\%$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "মিটার ব্রিজের সূত্র",
+      "expr": "$$\\frac{R}{S} = \\frac{l}{100 - l}$$",
+      "units": "$l = 50\\text{ cm}$-এর কাছে সর্বাধিক সুবেদী",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "পোটেনশিওমিটার: বিভব নতিমাত্রা ও EMF তুলনা",
+      "expr": "$$k = \\frac{V}{L} = \\frac{I R_w}{L}, \\qquad \\frac{\\mathcal{E}_1}{\\mathcal{E}_2} = \\frac{l_1}{l_2}$$",
+      "units": "$k$ কম হলে সুবেদিতা বেশি হয়",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "পোটেনশিওমিটার: কোষের অভ্যন্তরীণ রোধ",
+      "expr": "$$r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)$$",
+      "units": "$l_1$ = মুক্ত বর্তনী, $l_2$ = $R$ যুক্ত অবস্থায়",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "তার টেনে দ্বিগুণ লম্বা করলে রোধের ভুল",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "তার টেনে দৈর্ঘ্য দ্বিগুণ করলে রোধ দ্বিগুণ ($2R$) হবে বলা।",
+      "fix": "টেনে লম্বা করলে **আয়তন ধ্রুবক** থাকায় প্রস্থচ্ছেদ অর্ধেক হয়! তাই রোধ $R' = n^2 R = \\mathbf{4R}$ হয়!"
+    },
+    {
+      "id": "trp-2",
+      "title": "শ্রেণি বনাম সমান্তরালে কোন বাল্ব বেশি উজ্জ্বল",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$100\\text{ W}$ বাল্ব সর্বদা $40\\text{ W}$ বাল্বের চেয়ে বেশি উজ্জ্বল হবে ভাবা।",
+      "fix": "$R = V^2/P$ হওয়ায় **$40\\text{ W}$ বাল্বের রোধ বেশি**। সমান্তরালে $100\\text{ W}$ বেশি জ্বলে, কিন্তু **শ্রেণি সমবায়ে** ($P = I^2 R$) **$40\\text{ W}$ বাল্ব বেশি উজ্জ্বল** হয়!"
+    },
+    {
+      "id": "trp-3",
+      "title": "আহিতকরণে প্রান্তীয় বিভব EMF-এর চেয়ে বেশি হয়",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "প্রান্তীয় বিভব $V$ সর্বদা $\\mathcal{E}$-এর চেয়ে কম হয় লেখা।",
+      "fix": "**ক্ষরণকালে** $V = \\mathcal{E} - Ir < \\mathcal{E}$, কিন্তু **আহিতকরণে (charging)** $V = \\mathcal{E} + Ir > \\mathcal{E}$ হয়!"
+    },
+    {
+      "id": "trp-4",
+      "title": "অভিমুখ থাকা সত্ত্বেও প্রবাহমাত্রা স্কেলার রাশি",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "বর্তনীতে তিরচিহ্ন থাকে বলে প্রবাহমাত্রাকে ভেক্টর বলা।",
+      "fix": "প্রবাহমাত্রা ভেক্টর যোগের ত্রিভুজ সূত্র মানে না, সাধারণ **বীজগাণিতিক যোগ** মানে—তাই $I$ স্কেলার রাশি (কিন্তু $\\vec{J}$ ভেক্টর)।"
+    },
+    {
+      "id": "trp-5",
+      "title": "প্রমাণ রোধকে ম্যাঙ্গানিন ব্যবহারের কারণ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "\"ম্যাঙ্গানিনের রোধ শূন্য\" লেখা।",
+      "fix": "ম্যাঙ্গানিনের **উচ্চ রোধাঙ্ক ($\\rho$)** এবং **অতি ক্ষুদ্র উষ্ণতা গুণাঙ্ক ($\\alpha \\approx 0$)** থাকে, ফলে উষ্ণতা বদলালেও রোধ স্থির থাকে!"
+    },
+    {
+      "id": "trp-6",
+      "title": "শ্রেণিতে উল্টো কোষের অভ্যন্তরীণ রোধ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "একটি কোষ উল্টো লাগালে অভ্যন্তরীণ রোধ বিয়োগ ($r_1 - r_2$) করা।",
+      "fix": "তড়িচ্চালক বল বিয়োগ হয় ($\\mathcal{E}_1 - \\mathcal{E}_2$), কিন্তু **অভ্যন্তরীণ রোধ সর্বদা যোগ** হয় ($r_1 + r_2$)!"
+    },
+    {
+      "id": "trp-7",
+      "title": "প্রতিমিত হুইটস্টোন ব্রিজে ব্যাটারি ও গ্যালভানোমিটার বদল",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ব্যাটারি ও গ্যালভানোমিটারের স্থান বিনিময় করলে প্রতিসাম্য নষ্ট হবে ভাবা।",
+      "fix": "প্রতিমিত ব্রিজে ($P/Q = R/S$) ব্যাটারি ও গ্যালভানোমিটার **বদল করলেও ব্রিজটি সম্পূর্ণ প্রতিমিতই থাকে** ($I_g = 0$)!"
+    },
+    {
+      "id": "trp-8",
+      "title": "পোটেনশিওমিটারে নিস্পন্দ বিন্দু না পাওয়ার কারণ",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "গ্যালভানোমিটার সর্বদা একদিকেই বিক্ষেপ দেখানোর কারণ না জানা।",
+      "fix": "দুটি কারণ: (১) চালক ব্যাটারির $\\mathcal{E}_0 < \\mathcal{E}$; অথবা (২) উভয় কোষের ধনাত্মক মেরু **একই প্রান্ত $A$-তে** যুক্ত নেই!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
