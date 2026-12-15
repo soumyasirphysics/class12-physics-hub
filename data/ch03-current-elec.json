@@ -1,0 +1,1414 @@
+{
+  "id": "ch03-current-elec",
+  "number": 3,
+  "title": "Current Electricity",
+  "unit": "Unit II: Current Electricity",
+  "weightage": {
+    "CBSE": 7,
+    "ISC": 7,
+    "WBCHSE": 7
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Electric Current, Current Density & Drift Velocity",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Electric current:** Rate of flow of charge: $I = \\frac{dq}{dt}$ (scalar; SI unit: **ampere**, $\\text{A}$).\n**Current density:** Current per unit normal cross-sectional area: $\\vec{J} = \\frac{I}{A}\\hat{n}$ (vector; $\\text{A m}^{-2}$).\n**Drift velocity ($\\vec{v}_d$):** Average steady velocity acquired by free electrons opposite to applied $\\vec{E}$: $$\\vec{v}_d = -\\frac{e\\vec{E}\\tau}{m}$$ where $\\tau$ is average **relaxation time** between collisions.",
+      "note": "Typical drift velocity in copper is tiny ($\\sim 10^{-4}\\text{ m s}^{-1}$), yet a bulb lights instantly because the electric field propagates at $\\approx c$!"
+    },
+    {
+      "id": "law-2",
+      "title": "Mobility of Charge Carriers",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Mobility ($\\mu$)** is the magnitude of drift velocity acquired per unit electric field: $$\\mu = \\frac{|\\vec{v}_d|}{E} = \\frac{e\\tau}{m}$$ SI unit: **$\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$**. Conductivity in terms of mobility: $\\sigma = n e \\mu$.",
+      "note": "Mobility is always **positive** for both electrons and holes."
+    },
+    {
+      "id": "law-3",
+      "title": "Ohm's Law (Macroscopic & Microscopic) & Limitations",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "At constant physical conditions (temperature, strain), current $I$ through a conductor is directly proportional to potential difference $V$: $$V = IR, \\qquad \\vec{J} = \\sigma \\vec{E}$$ **Limitations (Non-Ohmic devices):** (1) $V$ ceases to be proportional to $I$ at high currents due to heating; (2) $V$-$I$ depends on sign of $V$ (p-n junction diode); (3) $V$-$I$ is non-unique (GaAs shows negative resistance region).",
+      "note": "Always mention **constant temperature** when stating Ohm's law!"
+    },
+    {
+      "id": "law-4",
+      "title": "Temperature Dependence of Resistivity (Metals, Alloys, Semiconductors)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Resistivity is $\\rho = \\frac{m}{ne^2\\tau}$. Over a limited temperature range: $\\rho_T = \\rho_0[1 + \\alpha(T - T_0)]$.\n- **Metals (Cu):** $n$ is constant, $\\tau$ decreases with $T \\implies \\alpha > 0$ ($\\rho$ increases).\n- **Alloys (Nichrome, Manganin):** Very high $\\rho_0$ and **negligibly small $\\alpha$** (used for standard resistors).\n- **Semiconductors (Si, Ge):** $n$ increases exponentially with $T$, dominating $\\tau$ drop $\\implies \\alpha < 0$ ($\\rho$ decreases).",
+      "note": "Top-3 most repeated 2M/3M reasoning & graph question across all boards!"
+    },
+    {
+      "id": "law-5",
+      "title": "Electrical Energy & Electric Power (Joule Heating)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Rate of dissipation of electrical energy as heat in a resistor $R$: $$P = VI = I^2 R = \\frac{V^2}{R}$$ Total heat dissipated in time $t$: $H = I^2 R t$. Commercial unit: $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$.",
+      "note": "Use $P = I^2 R$ for **series** comparisons (same $I$) and $P = V^2/R$ for **parallel** comparisons (same $V$)!"
+    },
+    {
+      "id": "law-6",
+      "title": "EMF, Terminal Potential Difference & Internal Resistance",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**EMF ($\\mathcal{E}$):** Maximum potential difference between cell electrodes in **open circuit** ($I = 0$).\n**Internal resistance ($r$):** Opposition offered by the electrolyte to current flow inside the cell.\n- **Discharging:** $V = \\mathcal{E} - Ir$ ($V < \\mathcal{E}$).\n- **Charging:** $V = \\mathcal{E} + Ir$ ($V > \\mathcal{E}$).",
+      "note": "Internal resistance $r$ increases with electrode separation, decreases with plate area, and decreases with rising temperature."
+    },
+    {
+      "id": "law-7",
+      "title": "Kirchhoff's Rules (Junction Rule & Loop Rule)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Junction Rule (KCL):** At any junction, the algebraic sum of currents is zero: $\\sum I = 0$ (current entering = current leaving). Based on **Conservation of Charge**.\n2. **Loop Rule (KVL):** Around any closed mesh, the algebraic sum of changes in potential is zero: $\\sum \\Delta V = 0$ (or $\\sum \\mathcal{E} = \\sum IR$). Based on **Conservation of Energy**.",
+      "note": "Always state the underlying conservation law (**Charge** for KCL, **Energy** for KVL) for full 2M!"
+    },
+    {
+      "id": "law-8",
+      "title": "Balanced Wheatstone Bridge Principle",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "In a four-resistor bridge ($P, Q, R, S$) with a galvanometer across the central diagonal, when **no current flows through the galvanometer** ($I_g = 0$, null deflection), the bridge is balanced and: $$\\frac{P}{Q} = \\frac{R}{S}$$",
+      "note": "Null method is independent of battery EMF and galvanometer resistance!"
+    },
+    {
+      "id": "law-9",
+      "title": "Meter Bridge Principle",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A **Meter Bridge** is the practical form of a balanced Wheatstone bridge using a $100\\text{ cm}$ uniform resistance wire (Manganin/Constantan). If null point occurs at length $l$ cm from the left end: $$\\frac{R}{S} = \\frac{l}{100 - l}$$",
+      "note": "ISC & WBCHSE syllabus. Bridge is most sensitive when the null point lies near the **midpoint ($50\\text{ cm}$)**!"
+    },
+    {
+      "id": "law-10",
+      "title": "Potentiometer Principle & Sensitivity",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "When a **steady current** flows through a potentiometer wire of uniform cross-section, the potential drop across any length $l$ is directly proportional to $l$: $$V = k l \\quad \\left(k = \\frac{V}{L} = \\text{potential gradient}\\right)$$ **Sensitivity** increases by **decreasing potential gradient $k$** (i.e., increasing wire length $L$ or adding a series rheostat).",
+      "note": "ISC & WBCHSE syllabus. A potentiometer is an **ideal voltmeter** at null point because it draws **zero current** from the test cell!"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Relation Between Electric Current & Drift Velocity (I = n e A vd)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Free Electrons in Length $l$",
+          "math": "Consider a conductor of cross-sectional area $A$, length $l$, and free electron number density $n$ (electrons per unit volume). Total free electrons in volume $Al$ is $N = nAl$, carrying total charge $q = n e A l$."
+        },
+        {
+          "mark": "1M",
+          "label": "Time Taken & Current $I$",
+          "math": "Under electric field $\\vec{E}$, electrons drift opposite to $\\vec{E}$ with average speed $v_d$, crossing length $l$ in time $t = \\frac{l}{v_d}$. Therefore: $$I = \\frac{q}{t} = \\frac{n e A l}{l / v_d} \\implies \\boxed{I = n e A v_d}$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Current Density Vector",
+          "math": "Dividing by $A$: $\\boxed{\\vec{J} = -n e \\vec{v}_d}$ (magnitude $J = n e v_d$)."
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Microscopic Ohm's Law & Expression for Resistivity (ρ = m / ne²τ)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Drift Velocity from Relaxation Time $\\tau$",
+          "math": "Acceleration of each free electron in field $E = V/l$ is $a = \\frac{eE}{m}$. Average drift velocity gained between collisions (relaxation time $\\tau$): $$v_d = a\\tau = \\frac{eE\\tau}{m} = \\frac{eV\\tau}{ml}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute $v_d$ into $I = neAv_d$",
+          "math": "$$I = n e A\\left(\\frac{eV\\tau}{ml}\\right) = \\left(\\frac{n e^2 \\tau A}{ml}\\right)V \\implies \\frac{V}{I} = R = \\left(\\frac{m}{n e^2 \\tau}\\right)\\frac{l}{A}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Resistivity ($\\rho$) & Conductivity ($\\sigma$)",
+          "math": "Comparing with $R = \\rho\\frac{l}{A}$: $$\\boxed{\\rho = \\frac{m}{n e^2 \\tau}}, \\qquad \\boxed{\\sigma = \\frac{1}{\\rho} = \\frac{n e^2 \\tau}{m}}, \\qquad \\boxed{\\vec{J} = \\sigma \\vec{E}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Relation Between EMF, Terminal PD & Internal Resistance",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Closed Circuit Current",
+          "math": "Connect a cell ($\\mathcal{E}, r$) across external resistor $R$. Total resistance is $R + r$, so current $I = \\frac{\\mathcal{E}}{R + r} \\implies \\mathcal{E} = IR + Ir$."
+        },
+        {
+          "mark": "1M",
+          "label": "Terminal Voltage $V$ & Internal Resistance $r$",
+          "math": "Since terminal PD across $R$ is $V = IR$: $$\\boxed{V = \\mathcal{E} - Ir} \\implies \\boxed{r = \\frac{\\mathcal{E} - V}{I} = R\\left(\\frac{\\mathcal{E}}{V} - 1\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Equivalent EMF & Internal Resistance of Two Cells in Series",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Terminal PD Across Each Cell",
+          "math": "Two cells ($\\mathcal{E}_1, r_1$) and ($\\mathcal{E}_2, r_2$) connected in series carry the same current $I$: $$V_{AB} = \\mathcal{E}_1 - I r_1, \\qquad V_{BC} = \\mathcal{E}_2 - I r_2$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Total Potential Difference $V_{AC}$",
+          "math": "$$V_{AC} = V_{AB} + V_{BC} = (\\mathcal{E}_1 + \\mathcal{E}_2) - I(r_1 + r_2)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Compare with Equivalent Cell ($V_{AC} = \\mathcal{E}_{\\text{eq}} - I r_{\\text{eq}}$)",
+          "math": "$$\\boxed{\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 + \\mathcal{E}_2}, \\qquad \\boxed{r_{\\text{eq}} = r_1 + r_2}$$ (If second cell is reversed: $\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 - \\mathcal{E}_2$, while $r_{\\text{eq}} = r_1 + r_2$ still adds!)"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Equivalent EMF & Internal Resistance of Two Cells in Parallel",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Branch Currents from Common Terminal PD $V$",
+          "math": "Two cells ($\\mathcal{E}_1, r_1$) and ($\\mathcal{E}_2, r_2$) connected in parallel share the same terminal voltage $V$: $$I_1 = \\frac{\\mathcal{E}_1 - V}{r_1}, \\qquad I_2 = \\frac{\\mathcal{E}_2 - V}{r_2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Sum Currents ($I = I_1 + I_2$) & Solve for $V$",
+          "math": "$$I = \\left(\\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}\\right) - V\\left(\\frac{1}{r_1} + \\frac{1}{r_2}\\right) \\implies V = \\frac{\\mathcal{E}_1 r_2 + \\mathcal{E}_2 r_1}{r_1 + r_2} - I\\left(\\frac{r_1 r_2}{r_1 + r_2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Equivalent EMF & Internal Resistance",
+          "math": "$$\\boxed{\\frac{\\mathcal{E}_{\\text{eq}}}{r_{\\text{eq}}} = \\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}}, \\qquad \\boxed{\\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Mixed Grouping of Cells & Condition for Maximum Current",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Total EMF & Internal Resistance",
+          "math": "Arrange $m$ parallel rows, each having $n$ identical cells ($\\mathcal{E}, r$) in series, across external load $R$. Each row has EMF $n\\mathcal{E}$ and resistance $nr$. For $m$ parallel rows: $$\\mathcal{E}_{\\text{eq}} = n\\mathcal{E}, \\qquad r_{\\text{eq}} = \\frac{nr}{m}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Circuit Current $I$",
+          "math": "$$I = \\frac{n\\mathcal{E}}{R + \\frac{nr}{m}} = \\frac{mn\\mathcal{E}}{mR + nr}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Condition for Maximum Current",
+          "math": "Rewrite denominator: $mR + nr = (\\sqrt{mR} - \\sqrt{nr})^2 + 2\\sqrt{mnRr}$. Denominator is minimum (hence $I$ is **maximum**) when: $$\\boxed{R = \\frac{nr}{m} = r_{\\text{eq}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Balanced Wheatstone Bridge Condition Using Kirchhoff's Rules",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Current Distribution & Balance Condition ($I_g = 0$)",
+          "math": "At balance, galvanometer current $I_g = 0$. By KCL at junctions $B$ and $D$: current through $P$ and $Q$ is $I_1$; current through $R$ and $S$ is $I_2$."
+        },
+        {
+          "mark": "1M",
+          "label": "Apply KVL to Closed Loops $ABDA$ and $BCDB$",
+          "math": "Loop $ABDA$: $-I_1 P + I_2 R = 0 \\implies I_1 P = I_2 R$ --- (1). Loop $BCDB$: $-I_1 Q + I_2 S = 0 \\implies I_1 Q = I_2 S$ --- (2)."
+        },
+        {
+          "mark": "1M",
+          "label": "Divide (1) by (2)",
+          "math": "$$\\frac{I_1 P}{I_1 Q} = \\frac{I_2 R}{I_2 S} \\implies \\boxed{\\frac{P}{Q} = \\frac{R}{S}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Maximum Power Transfer Theorem (R = r)",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Power Delivered to External Load $R$",
+          "math": "Current $I = \\frac{\\mathcal{E}}{R + r}$, so power dissipated in $R$ is: $$P = I^2 R = \\frac{\\mathcal{E}^2 R}{(R + r)^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Differentiate & Set $\\frac{dP}{dR} = 0$",
+          "math": "$$\\frac{dP}{dR} = \\mathcal{E}^2 \\frac{(R + r)^2 - 2R(R + r)}{(R + r)^4} = 0 \\implies (R + r) - 2R = 0 \\implies \\boxed{R = r}$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Maximum Power & Efficiency",
+          "math": "$$\\boxed{P_{\\max} = \\frac{\\mathcal{E}^2}{4r}}, \\qquad \\text{Efficiency at } P_{\\max} = 50\\%$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Meter Bridge Principle & Determination of Unknown Resistance",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Wheatstone Bridge Analogy",
+          "math": "Unknown resistance $R$ in left gap, standard resistance $S$ in right gap, uniform $100\\text{ cm}$ wire $AC$ of resistance $\\rho_{\\text{len}}$ per cm. Jockey $B$ finds null deflection at $AB = l\\text{ cm}$ and $BC = (100 - l)\\text{ cm}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Balance Equation",
+          "math": "Resistances of wire segments are $P = l\\rho_{\\text{len}}$ and $Q = (100 - l)\\rho_{\\text{len}}$. By balanced Wheatstone bridge: $$\\frac{R}{S} = \\frac{l\\rho_{\\text{len}}}{(100 - l)\\rho_{\\text{len}}} \\implies \\boxed{R = S\\left(\\frac{l}{100 - l}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "Potentiometer: Comparison of EMFs of Two Primary Cells",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Principle of Potentiometer",
+          "math": "Auxiliary battery drives steady current $I$ through uniform wire $AB$, creating constant potential gradient $k = V/L$."
+        },
+        {
+          "mark": "1M",
+          "label": "Balancing Lengths $l_1$ and $l_2$",
+          "math": "Connect cell $\\mathcal{E}_1$ via two-way key; at null point ($I_g = 0$), $\\mathcal{E}_1 = k l_1$ --- (1). Next connect cell $\\mathcal{E}_2$; at null point, $\\mathcal{E}_2 = k l_2$ --- (2)."
+        },
+        {
+          "mark": "1M",
+          "label": "Divide (1) by (2)",
+          "math": "$$\\boxed{\\frac{\\mathcal{E}_1}{\\mathcal{E}_2} = \\frac{l_1}{l_2}}$$ (Auxiliary battery EMF must strictly exceed both $\\mathcal{E}_1$ and $\\mathcal{E}_2$!)"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Potentiometer: Measurement of Internal Resistance of a Cell",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Open-Circuit Balance ($K_2$ Open)",
+          "math": "With shunt resistance box $R$ disconnected, jockey balances cell EMF directly at length $l_1$: $$\\mathcal{E} = k l_1 \\quad \\text{--- (1)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Closed-Circuit Balance ($K_2$ Closed)",
+          "math": "Close key $K_2$ across known resistor $R$; jockey now balances terminal PD $V$ at shorter length $l_2$: $$V = k l_2 \\quad \\text{--- (2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute into Internal Resistance Formula",
+          "math": "$$r = R\\left(\\frac{\\mathcal{E}}{V} - 1\\right) = R\\left(\\frac{k l_1}{k l_2} - 1\\right) \\implies \\boxed{r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Effect of Stretching a Wire on Resistance (R' = n²R)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Constant Volume Conservation",
+          "math": "Initial wire: length $l$, area $A$, resistance $R = \\rho\\frac{l}{A}$. When stretched to $l' = nl$, volume remains constant ($A' l' = A l$): $$A' = \\frac{A}{n}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "New Resistance $R'$",
+          "math": "$$R' = \\rho\\frac{l'}{A'} = \\rho\\frac{nl}{A/n} = n^2\\left(\\rho\\frac{l}{A}\\right) \\implies \\boxed{R' = n^2 R}$$ (In terms of radius $r' = r/k$: $R' = k^4 R$!)"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Drift Velocity of Free Electrons in a Metallic Conductor",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Cylindrical conductor of length l and area A; electric field E and conventional current I point right; electron drift velocity vd points LEFT (opposite to E).",
+      "svg": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-dv1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-dv2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='185' fill='#ffffff'/><ellipse cx='90' cy='90' rx='16' ry='42' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><ellipse cx='330' cy='90' rx='16' ry='42' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><line x1='90' y1='48' x2='330' y2='48' stroke='#1e3a8a' stroke-width='2'/><line x1='90' y1='132' x2='330' y2='132' stroke='#1e3a8a' stroke-width='2'/><line x1='130' y1='26' x2='290' y2='26' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-dv1)'/><circle cx='240' cy='80' r='6' fill='#1e3a8a'/><text x='237' y='84' font-size='10' font-weight='bold' fill='#ffffff'>-</text><line x1='232' y1='80' x2='172' y2='80' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-dv2)'/><circle cx='265' cy='106' r='6' fill='#1e3a8a'/><text x='262' y='110' font-size='10' font-weight='bold' fill='#ffffff'>-</text><line x1='257' y1='106' x2='197' y2='106' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-dv2)'/><line x1='90' y1='154' x2='330' y2='154' stroke='#0f172a' stroke-width='1.3'/><text x='184' y='20' font-size='12' font-weight='bold' fill='#dc2626'>E &amp; Current I →</text><text x='188' y='73' font-size='11' font-weight='bold' fill='#1e3a8a'>← vd (e⁻)</text><text x='56' y='94' font-size='12' font-weight='bold' fill='#1e3a8a'>A</text><text x='206' y='170' font-size='12' font-weight='bold' fill='#0f172a'>l</text><text x='352' y='94' font-size='11' font-weight='bold' fill='#dc2626'>I = neAvd</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Resistivity (ρ) vs. Temperature (T) Graphs: Copper, Nichrome & Semiconductor",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Copper curves upward non-linearly at low T, then linear; (b) Nichrome is a nearly flat straight line with high y-intercept; (c) Semiconductor drops exponentially.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-rt' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='26' y1='145' x2='128' y2='145' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='26' y1='145' x2='26' y2='30' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><path d='M 28,143 Q 68,136 116,42' fill='none' stroke='#dc2626' stroke-width='2.4'/><text x='32' y='40' font-size='11' font-weight='bold' fill='#0f172a'>ρ</text><text x='120' y='158' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='26' y='174' font-size='11' font-weight='bold' fill='#dc2626'>(a) Copper (Metal)</text><line x1='164' y1='145' x2='266' y2='145' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='164' y1='145' x2='164' y2='30' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='164' y1='86' x2='256' y2='68' stroke='#1e3a8a' stroke-width='2.4'/><text x='170' y='40' font-size='11' font-weight='bold' fill='#0f172a'>ρ</text><text x='258' y='158' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='164' y='174' font-size='11' font-weight='bold' fill='#1e3a8a'>(b) Nichrome (Alloy)</text><line x1='304' y1='145' x2='406' y2='145' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><line x1='304' y1='145' x2='304' y2='30' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-rt)'/><path d='M 314,38 Q 332,116 398,134' fill='none' stroke='#15803d' stroke-width='2.4'/><text x='310' y='40' font-size='11' font-weight='bold' fill='#0f172a'>ρ</text><text x='398' y='158' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='296' y='174' font-size='11' font-weight='bold' fill='#15803d'>(c) Semiconductor</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Non-Ohmic V-I Characteristic: GaAs (Negative Resistance Region)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Linear region OA, non-linear peak B, negative-resistance downward slope BC (I decreases as V increases), and rising region CD.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ga' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='55' y1='150' x2='365' y2='150' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ga)'/><line x1='55' y1='150' x2='55' y2='22' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ga)'/><path d='M 55,150 L 125,85 Q 165,45 190,62 Q 225,88 250,112 Q 275,130 335,44' fill='none' stroke='#2563eb' stroke-width='2.6'/><rect x='190' y='52' width='65' height='98' fill='rgba(220,38,38,0.1)' stroke='#dc2626' stroke-width='1.2' stroke-dasharray='4,3'/><text x='62' y='32' font-size='12' font-weight='bold' fill='#0f172a'>Current I</text><text x='320' y='168' font-size='12' font-weight='bold' fill='#0f172a'>Voltage V</text><text x='186' y='46' font-size='10' font-weight='bold' fill='#dc2626'>Negative Resistance</text><text x='72' y='118' font-size='10' font-weight='bold' fill='#15803d'>Linear</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Terminal Voltage (V) vs. Current (I) Graph for a Cell",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Straight line with negative slope (-r); y-intercept at I = 0 equals EMF (ε); x-intercept at V = 0 equals short-circuit current Imax = ε/r.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-vi' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='65' y1='148' x2='350' y2='148' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-vi)'/><line x1='65' y1='148' x2='65' y2='22' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-vi)'/><line x1='65' y1='48' x2='285' y2='148' stroke='#dc2626' stroke-width='2.6'/><circle cx='65' cy='48' r='3.5' fill='#dc2626'/><circle cx='285' cy='148' r='3.5' fill='#dc2626'/><text x='74' y='32' font-size='12' font-weight='bold' fill='#0f172a'>Terminal PD (V)</text><text x='326' y='165' font-size='12' font-weight='bold' fill='#0f172a'>I</text><text x='44' y='52' font-size='12' font-weight='bold' fill='#dc2626'>ε</text><text x='272' y='166' font-size='11' font-weight='bold' fill='#dc2626'>Imax = ε/r</text><text x='186' y='88' font-size='11' font-weight='bold' fill='#1e3a8a'>V = ε - Ir</text><text x='186' y='105' font-size='11' font-weight='bold' fill='#1e3a8a'>Slope = -r</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Combination of Cells: (a) Series & (b) Parallel",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Series shows (ε₁, r₁) followed by (ε₂, r₂) with same current I; Parallel shows both cells connected between common nodes A and B with I = I₁ + I₂.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><line x1='20' y1='86' x2='55' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='68' x2='55' y2='104' stroke='#dc2626' stroke-width='2.5'/><line x1='63' y1='76' x2='63' y2='96' stroke='#0f172a' stroke-width='3'/><line x1='63' y1='86' x2='80' y2='86' stroke='#0f172a' stroke-width='2'/><rect x='80' y='78' width='26' height='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='106' y1='86' x2='128' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='128' y1='68' x2='128' y2='104' stroke='#dc2626' stroke-width='2.5'/><line x1='136' y1='76' x2='136' y2='96' stroke='#0f172a' stroke-width='3'/><line x1='136' y1='86' x2='152' y2='86' stroke='#0f172a' stroke-width='2'/><rect x='152' y='78' width='26' height='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='178' y1='86' x2='202' y2='86' stroke='#0f172a' stroke-width='2'/><text x='52' y='60' font-size='11' font-weight='bold' fill='#dc2626'>ε₁</text><text x='87' y='72' font-size='11' font-weight='bold' fill='#1e3a8a'>r₁</text><text x='125' y='60' font-size='11' font-weight='bold' fill='#dc2626'>ε₂</text><text x='159' y='72' font-size='11' font-weight='bold' fill='#1e3a8a'>r₂</text><text x='46' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(a) Series: εeq = ε₁+ε₂</text><line x1='235' y1='86' x2='265' y2='86' stroke='#0f172a' stroke-width='2'/><line x1='265' y1='52' x2='265' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='265' y1='52' x2='300' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='300' y1='38' x2='300' y2='66' stroke='#dc2626' stroke-width='2.5'/><line x1='308' y1='44' x2='308' y2='60' stroke='#0f172a' stroke-width='3'/><line x1='308' y1='52' x2='324' y2='52' stroke='#0f172a' stroke-width='2'/><rect x='324' y='45' width='24' height='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='348' y1='52' x2='380' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='265' y1='120' x2='300' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='300' y1='106' x2='300' y2='134' stroke='#dc2626' stroke-width='2.5'/><line x1='308' y1='112' x2='308' y2='128' stroke='#0f172a' stroke-width='3'/><line x1='308' y1='120' x2='324' y2='120' stroke='#0f172a' stroke-width='2'/><rect x='324' y='113' width='24' height='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='348' y1='120' x2='380' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='380' y1='52' x2='380' y2='120' stroke='#0f172a' stroke-width='2'/><line x1='380' y1='86' x2='410' y2='86' stroke='#0f172a' stroke-width='2'/><text x='298' y='32' font-size='11' font-weight='bold' fill='#dc2626'>ε₁, r₁</text><text x='298' y='100' font-size='11' font-weight='bold' fill='#dc2626'>ε₂, r₂</text><text x='255' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(b) Parallel: I = I₁ + I₂</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Balanced Wheatstone Bridge Circuit (P/Q = R/S)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Diamond ABCD with P, Q, R, S; central galvanometer G between B and D showing Ig = 0; current arrows I₁ (top) and I₂ (bottom); battery across A and C.",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='205' fill='#ffffff'/><polygon points='100,92 210,30 320,92 210,154' fill='none' stroke='#0f172a' stroke-width='2.2'/><line x1='210' y1='30' x2='210' y2='154' stroke='#1e3a8a' stroke-width='2'/><circle cx='210' cy='92' r='16' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='204' y='97' font-size='13' font-weight='bold' fill='#1e3a8a'>G</text><line x1='100' y1='92' x2='65' y2='92' stroke='#0f172a' stroke-width='2'/><line x1='65' y1='92' x2='65' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='320' y1='92' x2='355' y2='92' stroke='#0f172a' stroke-width='2'/><line x1='355' y1='92' x2='355' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='65' y1='184' x2='196' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='224' y1='184' x2='355' y2='184' stroke='#0f172a' stroke-width='2'/><line x1='196' y1='172' x2='196' y2='196' stroke='#dc2626' stroke-width='2.5'/><line x1='206' y1='178' x2='206' y2='190' stroke='#0f172a' stroke-width='3'/><line x1='206' y1='184' x2='224' y2='184' stroke='#0f172a' stroke-width='2'/><text x='84' y='86' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='205' y='22' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='326' y='86' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='205' y='170' font-size='12' font-weight='bold' fill='#0f172a'>D</text><text x='138' y='52' font-size='12' font-weight='bold' fill='#dc2626'>P (I₁)</text><text x='268' y='52' font-size='12' font-weight='bold' fill='#dc2626'>Q (I₁)</text><text x='138' y='140' font-size='12' font-weight='bold' fill='#15803d'>R (I₂)</text><text x='268' y='140' font-size='12' font-weight='bold' fill='#15803d'>S (I₂)</text><text x='232' y='96' font-size='11' font-weight='bold' fill='#1e3a8a'>Ig = 0</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Meter Bridge Circuit Diagram (R/S = l / (100 - l))",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Unknown R in left gap, known resistance box S in right gap; 100 cm wire AC; galvanometer from central copper strip to sliding jockey B at length l.",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='190' fill='#ffffff'/><line x1='55' y1='125' x2='365' y2='125' stroke='#b45309' stroke-width='3.5'/><line x1='55' y1='48' x2='55' y2='125' stroke='#0f172a' stroke-width='2.4'/><line x1='365' y1='48' x2='365' y2='125' stroke='#0f172a' stroke-width='2.4'/><line x1='55' y1='48' x2='110' y2='48' stroke='#0f172a' stroke-width='2.4'/><rect x='110' y='38' width='48' height='20' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='158' y1='48' x2='262' y2='48' stroke='#0f172a' stroke-width='2.4'/><rect x='262' y='38' width='48' height='20' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='310' y1='48' x2='365' y2='48' stroke='#0f172a' stroke-width='2.4'/><line x1='210' y1='48' x2='210' y2='82' stroke='#15803d' stroke-width='2'/><circle cx='210' cy='94' r='12' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='205' y='98' font-size='11' font-weight='bold' fill='#15803d'>G</text><line x1='210' y1='106' x2='185' y2='125' stroke='#15803d' stroke-width='2'/><text x='128' y='52' font-size='12' font-weight='bold' fill='#dc2626'>R</text><text x='280' y='52' font-size='12' font-weight='bold' fill='#1e3a8a'>S</text><text x='46' y='142' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='180' y='142' font-size='11' font-weight='bold' fill='#15803d'>B (Jockey)</text><text x='362' y='142' font-size='11' font-weight='bold' fill='#0f172a'>C</text><text x='112' y='118' font-size='11' font-weight='bold' fill='#0f172a'>l</text><text x='268' y='118' font-size='11' font-weight='bold' fill='#0f172a'>100 - l</text><text x='132' y='172' font-size='11' font-weight='bold' fill='#0f172a'>Null point: R / S = l / (100 - l)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "Potentiometer Circuit (EMF Comparison & Internal Resistance)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Driver battery ε₀ + Rheostat Rh in primary circuit across wire AB; test cell ε with positive terminal connected to same end A as driver battery; galvanometer + jockey J.",
+      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='200' fill='#ffffff'/><line x1='55' y1='105' x2='365' y2='105' stroke='#b45309' stroke-width='3.5'/><line x1='55' y1='38' x2='55' y2='105' stroke='#0f172a' stroke-width='2'/><line x1='365' y1='38' x2='365' y2='105' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='38' x2='155' y2='38' stroke='#0f172a' stroke-width='2'/><line x1='155' y1='24' x2='155' y2='52' stroke='#dc2626' stroke-width='2.6'/><line x1='164' y1='30' x2='164' y2='46' stroke='#0f172a' stroke-width='3'/><line x1='164' y1='38' x2='245' y2='38' stroke='#0f172a' stroke-width='2'/><rect x='245' y='28' width='56' height='20' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='301' y1='38' x2='365' y2='38' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='105' x2='55' y2='158' stroke='#0f172a' stroke-width='2'/><line x1='55' y1='158' x2='135' y2='158' stroke='#0f172a' stroke-width='2'/><line x1='135' y1='144' x2='135' y2='172' stroke='#dc2626' stroke-width='2.6'/><line x1='144' y1='150' x2='144' y2='166' stroke='#0f172a' stroke-width='3'/><line x1='144' y1='158' x2='215' y2='158' stroke='#0f172a' stroke-width='2'/><circle cx='228' cy='158' r='12' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='223' y='162' font-size='11' font-weight='bold' fill='#15803d'>G</text><line x1='240' y1='158' x2='265' y2='158' stroke='#15803d' stroke-width='2'/><line x1='265' y1='158' x2='265' y2='105' stroke='#15803d' stroke-width='2'/><text x='148' y='20' font-size='11' font-weight='bold' fill='#dc2626'>ε₀ (Driver)</text><text x='262' y='42' font-size='11' font-weight='bold' fill='#1e3a8a'>Rh</text><text x='42' y='109' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='372' y='109' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='260' y='96' font-size='11' font-weight='bold' fill='#15803d'>J (l)</text><text x='128' y='188' font-size='11' font-weight='bold' fill='#dc2626'>Test Cell ε (ε &lt; ε₀)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Current, Drift Velocity & Mobility",
+      "expr": "$$I = n e A v_d, \\quad J = \\frac{I}{A} = n e v_d$$\n$$v_d = \\frac{eE\\tau}{m}, \\quad \\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$$",
+      "units": "$\\mu$ in $\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$; $e = 1.6 \\times 10^{-19}\\text{ C}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Resistance, Resistivity & Microscopic Ohm's Law",
+      "expr": "$$R = \\rho\\frac{l}{A}, \\quad \\rho = \\frac{m}{n e^2 \\tau}, \\quad \\vec{J} = \\sigma \\vec{E}$$",
+      "units": "$\\rho$ in $\\Omega\\text{ m}$; $\\sigma = 1/\\rho$ in $\\text{S m}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Wire Stretching Scaling Shortcuts",
+      "expr": "$$\\text{Length } l' = n l \\implies R' = n^2 R$$\n$$\\text{Radius } r' = r/k \\implies R' = k^4 R$$",
+      "units": "Volume $Al$ stays constant during stretching",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Temperature Dependence of Resistance & Resistivity",
+      "expr": "$$R_T = R_0[1 + \\alpha(T - T_0)]$$\n$$\\rho_T = \\rho_0[1 + \\alpha(T - T_0)]$$",
+      "units": "$\\alpha > 0$ (metals), $\\alpha \\approx 0$ (alloys), $\\alpha < 0$ (semiconductors)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Electrical Power & Joule Heating",
+      "expr": "$$P = VI = I^2 R = \\frac{V^2}{R}, \\quad H = I^2 R t$$\n$$1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$$",
+      "units": "Series bulbs: $P \\propto R$; Parallel bulbs: $P \\propto 1/R$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "EMF, Terminal PD & Internal Resistance",
+      "expr": "$$V = \\mathcal{E} - Ir \\;(\\text{discharging}), \\quad V = \\mathcal{E} + Ir \\;(\\text{charging})$$\n$$r = R\\left(\\frac{\\mathcal{E}}{V} - 1\\right)$$",
+      "units": "Short-circuit current: $I_{\\max} = \\mathcal{E}/r$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Cells in Series & Parallel",
+      "expr": "$$\\text{Series: } \\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 + \\mathcal{E}_2, \\quad r_{\\text{eq}} = r_1 + r_2$$\n$$\\text{Parallel: } \\frac{\\mathcal{E}_{\\text{eq}}}{r_{\\text{eq}}} = \\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}, \\quad \\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2}$$",
+      "units": "For reversed cell in series: $\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 - \\mathcal{E}_2$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Kirchhoff's Rules & Balanced Wheatstone Bridge",
+      "expr": "$$\\sum I = 0 \\;(\\text{KCL}), \\qquad \\sum \\Delta V = 0 \\;(\\text{KVL})$$\n$$\\text{Balanced Bridge ($I_g = 0$): } \\frac{P}{Q} = \\frac{R}{S}$$",
+      "units": "KCL = Charge conservation; KVL = Energy conservation",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Mixed Grouping of Cells & Max Power Transfer",
+      "expr": "$$I_{\\max} \\text{ when } R = \\frac{nr}{m}$$\n$$P_{\\max} = \\frac{\\mathcal{E}^2}{4r} \\;(\\text{at } R = r)$$",
+      "units": "ISC & WBCHSE syllabus; efficiency at $P_{\\max}$ is $50\\%$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Meter Bridge Formula",
+      "expr": "$$\\frac{R}{S} = \\frac{l}{100 - l}$$",
+      "units": "ISC & WBCHSE; most sensitive near $l = 50\\text{ cm}$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Potentiometer: Potential Gradient & EMF Comparison",
+      "expr": "$$k = \\frac{V}{L} = \\frac{I R_w}{L}, \\qquad \\frac{\\mathcal{E}_1}{\\mathcal{E}_2} = \\frac{l_1}{l_2}$$",
+      "units": "ISC & WBCHSE; lower $k$ means higher sensitivity",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Potentiometer: Internal Resistance of a Cell",
+      "expr": "$$r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)$$",
+      "units": "ISC & WBCHSE; $l_1$ = open circuit, $l_2$ = closed with $R$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Stretching a Wire Doubles Resistance Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying stretching a wire to double its length ($l' = 2l$) doubles its resistance ($2R$).",
+      "fix": "Stretching keeps **volume constant**, so area halves ($A' = A/2$)! Thus $R' = n^2 R = \\mathbf{4R}$!"
+    },
+    {
+      "id": "trp-2",
+      "title": "Which Bulb Glows Brighter in Series vs. Parallel",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Assuming a $100\\text{ W}$ bulb always glows brighter than a $40\\text{ W}$ bulb.",
+      "fix": "Rated resistance $R = V^2/P$, so the **$40\\text{ W}$ bulb has HIGHER resistance**. In **parallel** (same $V$), $100\\text{ W}$ glows brighter. In **series** (same $I$, $P = I^2 R$), the **$40\\text{ W}$ bulb glows brighter**!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Terminal PD Can Exceed EMF During Charging",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming terminal potential difference $V$ is always less than EMF $\\mathcal{E}$.",
+      "fix": "During **discharging**, $V = \\mathcal{E} - Ir < \\mathcal{E}$. During **charging**, current enters the positive terminal, so $V = \\mathcal{E} + Ir > \\mathcal{E}$!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Current is a Scalar Despite Having Direction",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Calling electric current a vector because we draw arrows for it in circuits.",
+      "fix": "Electric current obeys **ordinary scalar addition** at junctions, NOT the vector triangle law—hence $I$ is strictly a **scalar** (whereas current density $\\vec{J}$ is a vector)."
+    },
+    {
+      "id": "trp-5",
+      "title": "Why Alloys Like Manganin Are Used in Standard Resistors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing \"Manganin has zero resistance\".",
+      "fix": "Manganin has **high resistivity ($\\rho$)** and **extremely low temperature coefficient ($\\alpha \\approx 0$)**, so its resistance stays constant even when heated!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Reversed Cell in Series Internal Resistance Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Subtracting internal resistances ($r_1 - r_2$) when one cell is connected with reversed polarity.",
+      "fix": "EMFs subtract ($\\mathcal{E}_{\\text{eq}} = \\mathcal{E}_1 - \\mathcal{E}_2$), but **internal resistances ALWAYS add** ($r_{\\text{eq}} = r_1 + r_2$)!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Interchanging Battery & Galvanometer in Balanced Wheatstone Bridge",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Thinking swapping the battery and galvanometer disturbs the balance point.",
+      "fix": "In a balanced bridge ($P/Q = R/S$), **swapping the battery and galvanometer keeps the bridge 100% balanced** ($I_g = 0$ still holds)!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Potentiometer No-Null-Point Error",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Forgetting why the galvanometer deflects only to one side along the entire potentiometer wire.",
+      "fix": "Two exact causes: (1) Driver battery EMF $\\mathcal{E}_0$ is **less** than test cell EMF $\\mathcal{E}$; or (2) Positive terminals of driver and test cell are NOT connected to the **same end $A$**!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A uniform copper wire of resistance $R$ is stretched uniformly to $3$ times its original length. Its new resistance is:",
+      "options": [
+        "$3R$",
+        "$6R$",
+        "$9R$",
+        "$R/9$"
+      ],
+      "ans": 2,
+      "exp": "Volume stays constant, so $R' = n^2 R = 3^2 R = 9R$."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The SI unit of mobility ($\\mu = v_d / E$) of charge carriers is:",
+      "options": [
+        "$\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$",
+        "$\\text{m V}^{-1}\\text{ s}^{-1}$",
+        "$\\text{V m}^{-1}\\text{ s}^{-1}$",
+        "$\\text{m}^2\\text{ V s}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "$\\mu = \\frac{\\text{m s}^{-1}}{\\text{V m}^{-1}} = \\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "With an increase in temperature, the resistivity of a semiconductor:",
+      "options": [
+        "Increases linearly",
+        "Decreases exponentially",
+        "Remains constant",
+        "First increases then decreases"
+      ],
+      "ans": 1,
+      "exp": "In semiconductors, carrier density $n$ increases exponentially with $T$, causing $\\rho = m/(ne^2\\tau)$ to decrease."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Kirchhoff's loop rule ($\\sum \\Delta V = 0$) is a direct consequence of the law of conservation of:",
+      "options": [
+        "Charge",
+        "Momentum",
+        "Energy",
+        "Mass"
+      ],
+      "ans": 2,
+      "exp": "Loop rule = Conservation of Energy; Junction rule = Conservation of Charge."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Two bulbs rated $40\\text{ W}, 220\\text{ V}$ and $60\\text{ W}, 220\\text{ V}$ are connected in **series** across $220\\text{ V}$. Which bulb glows brighter?",
+      "options": [
+        "$60\\text{ W}$ bulb",
+        "$40\\text{ W}$ bulb",
+        "Both glow equally",
+        "Neither glows"
+      ],
+      "ans": 1,
+      "exp": "$R_{40} > R_{60}$. In series, $P = I^2 R \\propto R$, so the $40\\text{ W}$ bulb dissipates more power and glows brighter."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The terminal voltage $V$ of a cell of EMF $\\mathcal{E}$ and internal resistance $r$ while being **charged** with current $I$ is:",
+      "options": [
+        "$\\mathcal{E} - Ir$",
+        "$\\mathcal{E} + Ir$",
+        "$\\mathcal{E}$",
+        "$Ir$"
+      ],
+      "ans": 1,
+      "exp": "During charging, current flows into the positive terminal, so $V = \\mathcal{E} + Ir > \\mathcal{E}$."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A cell of EMF $2\\text{ V}$ gives a short-circuit current of $4\\text{ A}$. Its internal resistance is:",
+      "options": [
+        "$0.25\\,\\Omega$",
+        "$0.5\\,\\Omega$",
+        "$2\\,\\Omega$",
+        "$8\\,\\Omega$"
+      ],
+      "ans": 1,
+      "exp": "$I_{\\max} = \\mathcal{E}/r \\implies r = 2/4 = 0.5\\,\\Omega$."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In a balanced Wheatstone bridge, if the battery and galvanometer are interchanged, the galvanometer will show:",
+      "options": [
+        "Full-scale deflection",
+        "Half-scale deflection",
+        "Zero (null) deflection",
+        "Reverse deflection"
+      ],
+      "ans": 2,
+      "exp": "Interchanging battery and galvanometer preserves the balance condition $P/Q = R/S$, so $I_g = 0$."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Electric current is a scalar quantity because:",
+      "options": [
+        "It has no direction",
+        "It obeys ordinary algebraic addition, not vector addition",
+        "It is always constant",
+        "It depends on temperature"
+      ],
+      "ans": 1,
+      "exp": "Current has direction along a wire, yet adds algebraically at junctions (failing the vector parallelogram law)."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Alloys like Manganin and Constantan are used for making standard resistance coils. <b>Reason (R):</b> They have high resistivity and a very small temperature coefficient of resistance.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "High $\\rho$ keeps coil size small and near-zero $\\alpha$ keeps resistance stable with temperature."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> When a metallic wire is heated, the drift velocity of free electrons decreases for a fixed applied voltage. <b>Reason (R):</b> Rising temperature decreases the average relaxation time $\\tau$ of electrons.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Since $v_d = \\frac{eV\\tau}{mL}$, a drop in $\\tau$ directly reduces $v_d$."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A Meter Bridge is most sensitive when the balance (null) point is obtained near:",
+      "options": [
+        "$10\\text{ cm}$",
+        "$25\\text{ cm}$",
+        "$50\\text{ cm}$",
+        "$90\\text{ cm}$"
+      ],
+      "ans": 2,
+      "exp": "Percentage error in $R = S\\frac{l}{100-l}$ is minimum when $l = 50\\text{ cm}$."
+    },
+    {
+      "id": "drl-13",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The sensitivity of a potentiometer can be increased by:",
+      "options": [
+        "Decreasing the length of the wire",
+        "Increasing the current in the primary circuit",
+        "Decreasing the potential gradient along the wire",
+        "Using a thinner wire of higher resistance"
+      ],
+      "ans": 2,
+      "exp": "Sensitivity is inversely proportional to potential gradient $k = V/L$."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A cell of EMF $\\mathcal{E}$ and internal resistance $r$ delivers maximum power to an external load $R$ when:",
+      "options": [
+        "$R = 0$",
+        "$R = r/2$",
+        "$R = r$",
+        "$R = 2r$"
+      ],
+      "ans": 2,
+      "exp": "By the Maximum Power Transfer Theorem, $P_{\\max} = \\mathcal{E}^2/(4r)$ occurs at $R = r$."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Drift Velocity vs. Instantaneous Lighting of Bulb (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "The drift velocity of free electrons in copper is only $\\sim 10^{-4}\\text{ m s}^{-1}$. Why does an electric bulb light up almost instantly when the switch is closed?",
+      "ans": "[0.5M] **Electric Field Propagation:** Closing the switch establishes an electric field throughout the entire circuit at nearly the **speed of light ($\\approx 3 \\times 10^8\\text{ m s}^{-1}$)**.\n[0.5M] **Simultaneous Drift:** Free electrons already present inside the bulb filament immediately begin to drift simultaneously, producing current at once.",
+      "tip": "Never say electrons travel from the switch to the bulb at the speed of light!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Why Manganin/Constantan Are Used for Standard Resistors (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "Why are alloys like Manganin and Constantan used for making standard resistance coils and Meter Bridge wires?",
+      "ans": "[0.5M] **Reason 1:** They have **high resistivity ($\\rho$)** (so compact lengths give usable resistance).\n[0.5M] **Reason 2:** They have an **extremely small temperature coefficient of resistance ($\\alpha \\approx 0$)**, so resistance barely changes with heating.",
+      "tip": "Both properties (high $\\rho$ + very low $\\alpha$) are required for full 1M."
+    },
+    {
+      "id": "bq-3",
+      "topic": "Wire Stretched to Double Its Length (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A uniform wire of resistance $10\\,\\Omega$ is stretched uniformly to double its original length. Calculate its new resistance and state what happens to its resistivity.",
+      "ans": "[0.5M] **New Resistance:** Since $R' = n^2 R$ with $n = 2$, $R' = 2^2 \\times 10 = \\boxed{40\\,\\Omega}$.\n[0.5M] **Resistivity:** Remains **unchanged** (depends only on material and temperature, not dimensions).",
+      "tip": "Classic 1M trap—resistivity NEVER changes on stretching!"
+    },
+    {
+      "id": "bq-4",
+      "topic": "Conservation Laws Behind Kirchhoff's Rules (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Name the fundamental conservation laws on which Kirchhoff's first rule (Junction rule) and second rule (Loop rule) are based.",
+      "ans": "[0.5M] **First Rule (Junction Rule):** Law of **Conservation of Electric Charge**.\n[0.5M] **Second Rule (Loop Rule):** Law of **Conservation of Energy**.",
+      "tip": "Direct 1M board favourite across CBSE, ISC, and WBCHSE."
+    },
+    {
+      "id": "bq-5",
+      "topic": "When Terminal PD Exceeds EMF (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Under what condition is the terminal potential difference $V$ of a cell (i) greater than its EMF $\\mathcal{E}$, and (ii) equal to its EMF $\\mathcal{E}$?",
+      "ans": "[0.5M] **(i) $V > \\mathcal{E}$:** When the cell is being **charged** by an external source ($V = \\mathcal{E} + Ir$).\n[0.5M] **(ii) $V = \\mathcal{E}$:** In **open circuit** ($I = 0$) or for an ideal cell ($r = 0$).",
+      "tip": "Always write $V = \\mathcal{E} + Ir$ for the charging case."
+    },
+    {
+      "id": "bq-6",
+      "topic": "Why Potentiometer is Preferred Over a Voltmeter (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Why is a potentiometer preferred over a moving-coil voltmeter for measuring the EMF of a cell?",
+      "ans": "[0.5M] **Null Method:** At the balance point, a potentiometer draws **zero current** from the test cell, measuring its **true EMF**.\n[0.5M] **Voltmeter Error:** A voltmeter always draws a small current, measuring only terminal PD ($V = \\mathcal{E} - Ir < \\mathcal{E}$).",
+      "tip": "Keywords: \"null method\" and \"draws zero current\"."
+    },
+    {
+      "id": "bq-7",
+      "topic": "V-I Graph of a Cell — Finding EMF & Internal Resistance (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "The plot of terminal voltage $V$ versus current $I$ for a cell is a straight line with y-intercept $6\\text{ V}$ (at $I = 0$) and x-intercept $3\\text{ A}$ (at $V = 0$). Determine (i) EMF $\\mathcal{E}$, and (ii) internal resistance $r$ of the cell.",
+      "ans": "[1M] **(i) EMF ($\\mathcal{E}$):** From $V = \\mathcal{E} - Ir$, at $I = 0$, $V = \\mathcal{E} \\implies \\boxed{\\mathcal{E} = 6\\text{ V}}$.\n[1M] **(ii) Internal Resistance ($r$):** Magnitude of slope $= \\frac{\\mathcal{E}}{I_{\\max}} = \\frac{6}{3} = \\boxed{2\\,\\Omega}$.",
+      "tip": "Top-5 most repeated CBSE 2M graph-based PYQ!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Effect of Temperature on Resistivity of Metals vs. Semiconductors (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "Using $\\rho = \\frac{m}{ne^2\\tau}$, explain why resistivity increases with temperature for metals but decreases with temperature for semiconductors.",
+      "ans": "[1M] **Metals:** Free electron density $n$ is practically constant; rising temperature increases lattice vibrations, reducing relaxation time $\\tau \\implies \\rho$ **increases**.\n[1M] **Semiconductors:** Rising temperature breaks covalent bonds, causing $n$ to **increase exponentially**, which far outweighs the slight drop in $\\tau \\implies \\rho$ **decreases**.",
+      "tip": "Always anchor your explanation to the formula $\\rho = m/(ne^2\\tau)$!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Two Bulbs (40 W & 100 W) in Series vs. Parallel (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two bulbs rated $40\\text{ W}, 220\\text{ V}$ and $100\\text{ W}, 220\\text{ V}$ are connected in **series** across a $220\\text{ V}$ supply. Which bulb glows brighter and why?",
+      "ans": "[1M] **Resistance Comparison ($R = V^2/P$):** Since $R \\propto 1/P$, the **$40\\text{ W}$ bulb has higher resistance** ($R_{40} > R_{100}$).\n[1M] **Series Power ($P = I^2 R$):** Same current $I$ flows through both in series, so power dissipated is proportional to $R$. Hence the **$40\\text{ W}$ bulb glows brighter**.",
+      "tip": "In parallel ($P = V^2/R$), the $100\\text{ W}$ bulb glows brighter!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Drift Velocity Numerical (NCERT Ex 3.13 PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A copper wire of cross-sectional area $1.0 \\times 10^{-7}\\text{ m}^2$ carries a current of $1.5\\text{ A}$. Given free electron density $n = 8.5 \\times 10^{28}\\text{ m}^{-3}$, calculate the drift velocity of electrons.",
+      "ans": "[0.5M] **Formula:** $I = n e A v_d \\implies v_d = \\frac{I}{n e A}$.\n[1.5M] **Calculation:** $$v_d = \\frac{1.5}{(8.5 \\times 10^{28})(1.6 \\times 10^{-19})(1.0 \\times 10^{-7})} = \\frac{1.5}{1360} \\approx \\boxed{1.1 \\times 10^{-3}\\text{ m s}^{-1}}$$",
+      "tip": "Direct NCERT Solved Example 3.1 / Ex 3.13 numerical!"
+    },
+    {
+      "id": "bq-11",
+      "topic": "Temperature Coefficient Numerical (NCERT Ex 3.5 PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "At room temperature ($27^\\circ\\text{C}$), the resistance of a heating element is $100\\,\\Omega$. What is the temperature of the element if its resistance rises to $117\\,\\Omega$, given $\\alpha = 1.70 \\times 10^{-4}\\,^\\circ\\text{C}^{-1}$?",
+      "ans": "[0.5M] **Formula:** $R_T = R_0[1 + \\alpha(T - T_0)] \\implies T - T_0 = \\frac{R_T - R_0}{R_0 \\alpha}$.\n[1.5M] **Calculation:** $$T - 27 = \\frac{117 - 100}{100 \\times 1.70 \\times 10^{-4}} = \\frac{17}{0.017} = 1000^\\circ\\text{C} \\implies \\boxed{T = 1027^\\circ\\text{C}}$$",
+      "tip": "Direct NCERT Exercise 3.5—don't forget to add $T_0 = 27^\\circ\\text{C}$ at the end!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "How to Increase Sensitivity of a Potentiometer (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Define sensitivity of a potentiometer. State two ways to increase the sensitivity of a given potentiometer.",
+      "ans": "[1M] **Definition:** Sensitivity is the smallest potential difference it can measure accurately (inversely proportional to potential gradient $k = V/L$).\n[1M] **Two Ways:** (1) **Increase length $L$** of the potentiometer wire; (2) **Decrease current $I$** in the primary circuit by increasing the series rheostat resistance.",
+      "tip": "ISC & WBCHSE recurring 2M question."
+    },
+    {
+      "id": "bq-13",
+      "topic": "Kirchhoff's Rules — Two-Loop Circuit Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two cells $\\mathcal{E}_1 = 10\\text{ V}$ ($r_1 = 1\\,\\Omega$) and $\\mathcal{E}_2 = 4\\text{ V}$ ($r_2 = 2\\,\\Omega$) are connected in parallel with like polarities joined across an external resistor $R = 4\\,\\Omega$. Using Kirchhoff's rules, find the current through each branch.",
+      "ans": "[1M] **Loop Equations ($I_1$ from $10\\text{ V}$, $I_2$ from $4\\text{ V}$, $I_1 + I_2$ through $4\\,\\Omega$):**\n- Loop 1: $10 - 1(I_1) - 4(I_1 + I_2) = 0 \\implies 5I_1 + 4I_2 = 10$ --- (1)\n- Loop 2: $4 - 2(I_2) - 4(I_1 + I_2) = 0 \\implies 4I_1 + 6I_2 = 4 \\implies 2I_1 + 3I_2 = 2$ --- (2)\n[1M] **Solve (1) & (2):** Multiply (1) by $3$ and (2) by $4$ and subtract: $7I_1 = 22 \\implies \\boxed{I_1 = \\frac{22}{7} \\approx 3.14\\text{ A}}$.\n[1M] **Remaining Currents:** $I_2 = \\frac{2 - 2(22/7)}{3} = \\boxed{-\\frac{10}{7} \\approx -1.43\\text{ A}}$ (being charged!); current in $4\\,\\Omega$: $I_1 + I_2 = \\boxed{\\frac{12}{7} \\approx 1.71\\text{ A}}$.",
+      "tip": "A negative $I_2$ simply means the $4\\text{ V}$ cell is being **charged** by the $10\\text{ V}$ cell!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Wheatstone Bridge — Finding Current in Each Branch (NCERT Ex 3.9)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "In a Wheatstone bridge $ABCD$, $AB = 10\\,\\Omega$, $BC = 5\\,\\Omega$, $AD = 5\\,\\Omega$, $DC = 10\\,\\Omega$, and galvanometer $BD = 5\\,\\Omega$ is connected across a $10\\text{ V}$ battery between $A$ and $C$ (with $10\\,\\Omega$ in series with the battery). Find the current through the galvanometer using Kirchhoff's rules.",
+      "ans": "[1M] **Symmetry Setup:** By symmetry of $10/5$ and $5/10$, if total current is $I$, then $I_{AB} = I_{DC} = I_1$ and $I_{AD} = I_{BC} = I_2$, with $I_g = I_1 - I_2$ from $B$ to $D$.\n[1M] **Loop $ABDA$:** $-10I_1 - 5(I_1 - I_2) + 5I_2 = 0 \\implies 15I_1 = 10I_2 \\implies I_2 = 1.5I_1$.\n[1M] **Outer Loop ($A \\to B \\to C \\to \\text{Battery}$):** $10I_1 + 5I_2 + 10(I_1 + I_2) = 10$. Substituting $I_2 = 1.5I_1$: $42.5 I_1 = 10 \\implies I_1 = \\frac{4}{17}\\text{ A}, I_2 = \\frac{6}{17}\\text{ A} \\implies |I_g| = \\boxed{\\frac{2}{17}\\text{ A}}$.",
+      "tip": "Direct NCERT Exercise 3.9—using symmetry reduces 3 equations to just 2!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Two Cells in Parallel — Equivalent EMF & Terminal PD (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "Two cells of EMFs $1.5\\text{ V}$ ($r_1 = 0.5\\,\\Omega$) and $2.0\\text{ V}$ ($r_2 = 1.0\\,\\Omega$) are connected in parallel across a $5\\,\\Omega$ external resistor. Find (i) equivalent EMF and internal resistance, and (ii) current through the $5\\,\\Omega$ resistor.",
+      "ans": "[1.5M] **(i) Equivalent EMF & Internal Resistance:** $$r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2} = \\frac{0.5 \\times 1.0}{1.5} = \\frac{1}{3}\\,\\Omega, \\qquad \\mathcal{E}_{\\text{eq}} = \\frac{\\mathcal{E}_1 r_2 + \\mathcal{E}_2 r_1}{r_1 + r_2} = \\frac{1.5(1) + 2.0(0.5)}{1.5} = \\boxed{\\frac{5}{3}\\text{ V}}$$\n[1.5M] **(ii) Current Through $5\\,\\Omega$:** $$I = \\frac{\\mathcal{E}_{\\text{eq}}}{R + r_{\\text{eq}}} = \\frac{5/3}{5 + 1/3} = \\frac{5}{16} = \\boxed{0.3125\\text{ A}}$$",
+      "tip": "Using the parallel-cell formula is much faster than writing two KVL loops!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Storage Battery Charging Numerical (NCERT Ex 3.8 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A storage battery of EMF $8.0\\text{ V}$ and internal resistance $0.5\\,\\Omega$ is being charged by a $120\\text{ V}$ DC supply using a series resistor of $15.5\\,\\Omega$. Calculate (i) charging current, (ii) terminal voltage of the battery during charging, and (iii) purpose of the series resistor.",
+      "ans": "[1M] **(i) Charging Current:** Net opposing EMF $= 120 - 8 = 112\\text{ V}$; total resistance $= 15.5 + 0.5 = 16\\,\\Omega$. $$I = \\frac{112}{16} = \\boxed{7\\text{ A}}$$\n[1M] **(ii) Terminal Voltage During Charging ($V = \\mathcal{E} + Ir$):** $$V = 8.0 + (7)(0.5) = \\boxed{11.5\\text{ V}}$$\n[1M] **(iii) Purpose of Series Resistor:** Limits the charging current to a safe value so the battery is not damaged by overheating.",
+      "tip": "Direct NCERT Exercise 3.8—remember to use **plus** ($V = \\mathcal{E} + Ir$) during charging!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "High-Voltage Power Transmission Loss Proof (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Explain mathematically why electric power from generating stations is transmitted over long distances at very high voltage ($V$) rather than low voltage.",
+      "ans": "[1M] **Transmission Current:** To deliver fixed power $P$ at voltage $V$, line current required is $I = \\frac{P}{V}$.\n[1M] **Power Loss in Transmission Cables (Resistance $R_c$):** $$P_{\\text{loss}} = I^2 R_c = \\frac{P^2 R_c}{V^2} \\implies \\boxed{P_{\\text{loss}} \\propto \\frac{1}{V^2}}$$\n[1M] **Conclusion:** Stepping up voltage $10$ times reduces $I^2 R$ heat loss in cables by a factor of **$100$**.",
+      "tip": "Direct NCERT Section 3.11 concept—always show $P_{\\text{loss}} = P^2 R_c / V^2$!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "Meter Bridge Null Point Shift Numerical (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "In a Meter Bridge, the null point is found at $40\\text{ cm}$ from end $A$. When a $12\\,\\Omega$ resistor is connected in **parallel** with $S$, the null point shifts to $50\\text{ cm}$. Find the values of $R$ and $S$.",
+      "ans": "[1M] **Case 1 ($l_1 = 40\\text{ cm}$):** $\\frac{R}{S} = \\frac{40}{60} = \\frac{2}{3}$ --- (1).\n[1M] **Case 2 ($S' = \\frac{12S}{12 + S}$, $l_2 = 50\\text{ cm}$):** $\\frac{R}{S'} = \\frac{50}{50} = 1 \\implies R = \\frac{12S}{12 + S}$ --- (2).\n[1M] **Solve (1) & (2):** Substitute $R = \\frac{2}{3}S$ into (2): $\\frac{2}{3} = \\frac{12}{12 + S} \\implies 12 + S = 18 \\implies \\boxed{S = 6\\,\\Omega}, \\; \\boxed{R = 4\\,\\Omega}$.",
+      "tip": "Classic ISC & WBCHSE 3M Meter Bridge numerical!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Potentiometer Internal Resistance Numerical (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "A cell gives a null point at $76.3\\text{ cm}$ on a potentiometer wire in open circuit. When shunted by a $9.5\\,\\Omega$ resistor, the null point shifts to $64.8\\text{ cm}$. Calculate the internal resistance of the cell.",
+      "ans": "[1M] **Formula:** $r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)$.\n[1M] **Substitution ($R = 9.5\\,\\Omega, l_1 = 76.3\\text{ cm}, l_2 = 64.8\\text{ cm}$):** $$r = 9.5\\left(\\frac{76.3 - 64.8}{64.8}\\right) = 9.5 \\times \\frac{11.5}{64.8}$$\n[1M] **Result:** $r \\approx \\boxed{1.69\\,\\Omega}$.",
+      "tip": "Check: $l_2$ is ALWAYS smaller than $l_1$ because $V < \\mathcal{E}$!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Cube of 12 Identical Resistors — Equivalent Resistance (NCERT Ex 3.7)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A network of 12 identical resistors, each of resistance $R = 1\\,\\Omega$, forms the edges of a cube. Find the equivalent resistance across the **body diagonal** of the cube.",
+      "ans": "[1M] **Symmetry of Currents:** Send total current $6I$ into corner $A$. By 3-fold symmetry, each of the 3 edges leaving $A$ carries $2I$, which splits into $I$ along each of the 6 middle edges, and recombines to $2I$ into the 3 edges meeting opposite corner $G$.\n[1M] **Potential Drop Along One Path ($A \\to B \\to C \\to G$):** $$V_{AG} = (2I)R + (I)R + (2I)R = 5IR$$\n[1M] **Equivalent Resistance:** $$R_{\\text{eq}} = \\frac{V_{AG}}{6I} = \\frac{5IR}{6I} = \\boxed{\\frac{5}{6}R = \\frac{5}{6}\\,\\Omega}$$",
+      "tip": "Direct NCERT Solved Example 3.6 / Ex 3.7—choosing $6I$ avoids all fractions!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Case Study 1: Internal Resistance & Car Starter Battery",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "<b>Passage:</b> A car battery has an EMF of $12\\text{ V}$ and internal resistance $r = 0.04\\,\\Omega$. When the ignition key is turned, the starter motor draws a heavy current of $100\\text{ A}$ for a few seconds.\n(i) Calculate the terminal voltage across the battery while the starter motor is running. (1M)\n(ii) What is the maximum (short-circuit) current the battery can ever deliver? (1M)\n(iii) Why do the car headlights momentarily dim when the engine is started? (1M)\n(iv) Why must a car battery have very low internal resistance compared to a dry cell? (1M)",
+      "ans": "[1M] **(i)** $V = \\mathcal{E} - Ir = 12 - (100)(0.04) = \\boxed{8\\text{ V}}$.\n[1M] **(ii)** $I_{\\max} = \\frac{\\mathcal{E}}{r} = \\frac{12}{0.04} = \\boxed{300\\text{ A}}$.\n[1M] **(iii)** Heavy starter current ($100\\text{ A}$) causes a large internal voltage drop ($Ir = 4\\text{ V}$), dropping terminal voltage across the headlights from $12\\text{ V}$ to $8\\text{ V}$.\n[1M] **(iv)** Very low $r$ is required to supply huge starting currents ($I_{\\max} = \\mathcal{E}/r$) without excessive voltage drop or overheating.",
+      "tip": "Real-world CBSE Section D 4M Case Study blueprint!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Case Study 2: Drift Velocity, Mobility & Temperature Effects",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "<b>Passage:</b> A uniform metallic wire of length $L$ and cross-section $A$ is connected across a DC battery of voltage $V$, producing a steady current $I$ and electron drift velocity $v_d$.\n(i) How does $v_d$ change if the battery voltage $V$ is doubled (keeping $L$ and $T$ constant)? (1M)\n(ii) How does $v_d$ change if the temperature of the wire is increased (keeping $V$ constant)? (1M)\n(iii) Express electrical conductivity $\\sigma$ in terms of $n, e,$ and mobility $\\mu$. (1M)\n(iv) If the wire is replaced by one of the same material and length but **double the diameter**, how does $v_d$ change for the same $V$? (1M)",
+      "ans": "[1M] **(i)** Since $v_d = \\frac{eV\\tau}{mL} \\propto V$, doubling $V$ **doubles $v_d$**.\n[1M] **(ii)** Rising temperature decreases relaxation time $\\tau$, so $v_d$ **decreases**.\n[1M] **(iii)** $\\sigma = n e \\mu$.\n[1M] **(iv)** Since $v_d = \\frac{eV\\tau}{mL}$ is **independent of cross-sectional area/diameter**, $v_d$ remains **unchanged**!",
+      "tip": "Watch part (iv)—for fixed $V$, $v_d$ does NOT depend on wire diameter!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Case Study 3: Potentiometer Precision Lab (ISC/WBCHSE)",
+      "marks": "4M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "<b>Passage:</b> A $10\\text{ m}$ potentiometer wire of resistance $20\\,\\Omega$ is connected in series with a $4\\text{ V}$ driver battery (negligible internal resistance) and a $20\\,\\Omega$ series resistor.\n(i) Find the current in the potentiometer wire. (1M)\n(ii) Calculate the potential gradient $k$ along the wire (in $\\text{V/m}$). (1M)\n(iii) At what length $l$ will a standard cell of EMF $1.2\\text{ V}$ balance on this wire? (1M)\n(iv) What happens if a $3\\text{ V}$ cell is tested on this setup? (1M)",
+      "ans": "[1M] **(i)** $I = \\frac{4}{20 + 20} = \\boxed{0.1\\text{ A}}$.\n[1M] **(ii)** Total drop across wire $= IR_w = 0.1 \\times 20 = 2\\text{ V} \\implies k = \\frac{2\\text{ V}}{10\\text{ m}} = \\boxed{0.2\\text{ V m}^{-1}}$.\n[1M] **(iii)** $l = \\frac{\\mathcal{E}}{k} = \\frac{1.2}{0.2} = \\boxed{6.0\\text{ m}}$.\n[1M] **(iv)** Since $3\\text{ V} > 2\\text{ V}$ (max drop across the wire), **no null point** will be obtained on the wire!",
+      "tip": "Complete ISC/WBCHSE Potentiometer competency check!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Drift Velocity + Microscopic Ohm's Law + Resistivity Derivation (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(a) Define drift velocity and relaxation time. Derive the relation $I = n e A v_d$ and hence deduce Ohm's law and the expression for resistivity $\\rho = \\frac{m}{n e^2 \\tau}$. (3.5M)\n(b) Plot the variation of resistivity with temperature for (i) Copper and (ii) Silicon. (1.5M)",
+      "ans": "[1.5M] **Part (a) $I = neAv_d$:** Total free charge in volume $Al$ is $q = neAl$; crossing time $t = l/v_d \\implies \\boxed{I = neAv_d}$.\n[2M] **Ohm's Law & Resistivity:** Substituting $v_d = \\frac{eV\\tau}{ml}$ gives $R = \\frac{V}{I} = \\left(\\frac{m}{ne^2\\tau}\\right)\\frac{l}{A} \\implies \\boxed{\\rho = \\frac{m}{ne^2\\tau}}$.\n[1.5M] **Part (b) Graphs:** Draw upward-curving $\\rho$-$T$ for Copper ($\\alpha > 0$) and exponentially falling $\\rho$-$T$ for Silicon ($\\alpha < 0$).",
+      "tip": "Top-3 most repeated 5M Current Electricity board question!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Cells in Parallel Derivation + Numerical Combo (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Two cells of EMFs $\\mathcal{E}_1, \\mathcal{E}_2$ and internal resistances $r_1, r_2$ are connected in parallel. Derive expressions for the equivalent EMF $\\mathcal{E}_{\\text{eq}}$ and equivalent internal resistance $r_{\\text{eq}}$. (3M)\n(b) Two identical cells of EMF $2\\text{ V}$ each are connected in parallel across an external resistor $R = 5\\,\\Omega$. If the terminal voltage is $1.8\\text{ V}$, find the internal resistance $r$ of each cell. (2M)",
+      "ans": "[3M] **Part (a) Derivation:** $I = I_1 + I_2 = \\frac{\\mathcal{E}_1 - V}{r_1} + \\frac{\\mathcal{E}_2 - V}{r_2}$. Rearranging for $V = \\mathcal{E}_{\\text{eq}} - I r_{\\text{eq}}$ gives $\\boxed{\\frac{\\mathcal{E}_{\\text{eq}}}{r_{\\text{eq}}} = \\frac{\\mathcal{E}_1}{r_1} + \\frac{\\mathcal{E}_2}{r_2}}$ and $\\boxed{\\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2}}$.\n[2M] **Part (b) Numerical ($\\mathcal{E}_{\\text{eq}} = 2\\text{ V}, r_{\\text{eq}} = r/2$):** $$r_{\\text{eq}} = R\\left(\\frac{\\mathcal{E}_{\\text{eq}}}{V} - 1\\right) = 5\\left(\\frac{2}{1.8} - 1\\right) = \\frac{5}{9}\\,\\Omega \\implies r = 2 r_{\\text{eq}} = \\boxed{\\frac{10}{9} \\approx 1.11\\,\\Omega}$$",
+      "tip": "Direct CBSE 2025/2026 5M blueprint!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Kirchhoff's Rules + Balanced Wheatstone Bridge + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(a) State Kirchhoff's two rules. Using them, derive the balance condition $\\frac{P}{Q} = \\frac{R}{S}$ for a Wheatstone bridge. (3M)\n(b) In a Wheatstone bridge, $P = 2\\,\\Omega, Q = 4\\,\\Omega, R = 3\\,\\Omega, S = 6\\,\\Omega$ with a $10\\,\\Omega$ galvanometer across $BD$ and a $6\\text{ V}$ ideal battery across $AC$. Find the total current drawn from the battery. (2M)",
+      "ans": "[1M] **Part (a) Kirchhoff's Rules:** KCL ($\\sum I = 0$, charge conservation) and KVL ($\\sum \\Delta V = 0$, energy conservation).\n[2M] **Balance Proof ($I_g = 0$):** Loop $ABDA$: $I_1 P = I_2 R$; Loop $BCDB$: $I_1 Q = I_2 S$. Dividing gives $\\boxed{\\frac{P}{Q} = \\frac{R}{S}}$.\n[2M] **Part (b) Numerical:** Since $\\frac{2}{4} = \\frac{3}{6}$, bridge is balanced ($10\\,\\Omega$ removed). Upper branch $= 6\\,\\Omega$, lower branch $= 9\\,\\Omega$. $R_{\\text{eq}} = \\frac{6 \\times 9}{6 + 9} = 3.6\\,\\Omega \\implies I = \\frac{6}{3.6} = \\boxed{1.67\\text{ A}}$.",
+      "tip": "Cleanest 5M scoring question in Current Electricity!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Potentiometer EMF Comparison & Internal Resistance (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "(a) State the principle of a potentiometer. With a labelled circuit diagram, derive the formula $r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)$ to measure the internal resistance of a primary cell. (3.5M)\n(b) Why is a $10\\text{ m}$ wire preferred over a $4\\text{ m}$ wire in a potentiometer? (1.5M)",
+      "ans": "[1M] **Part (a) Principle:** For steady current in a uniform wire, $V \\propto l$ ($V = kl$).\n[2.5M] **Derivation:** Open circuit ($K_2$ open): $\\mathcal{E} = kl_1$. Closed circuit ($K_2$ closed with $R$): $V = kl_2$. Substituting into $r = R(\\mathcal{E}/V - 1)$ gives $\\boxed{r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)}$.\n[1.5M] **Part (b) Longer Wire Advantage:** Larger length $L$ reduces potential gradient $k = V/L$, which **increases sensitivity** and gives larger balancing lengths with smaller percentage error.",
+      "tip": "Flagship 5M ISC & WBCHSE practical-theory combo!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "Mixed Grouping of Cells + Maximum Power Transfer (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) $mn$ identical cells (each $\\mathcal{E}, r$) are arranged in $m$ parallel rows of $n$ cells in series across external load $R$. Derive the condition for maximum current through $R$. (3M)\n(b) Find the best grouping of $24$ identical cells ($\\mathcal{E} = 1.5\\text{ V}, r = 0.5\\,\\Omega$) to send maximum current through $R = 3\\,\\Omega$, and calculate $I_{\\max}$. (2M)",
+      "ans": "[3M] **Part (a) Derivation:** $I = \\frac{mn\\mathcal{E}}{mR + nr}$. Writing denominator as $(\\sqrt{mR} - \\sqrt{nr})^2 + 2\\sqrt{mnRr}$, $I$ is maximum when $\\boxed{R = \\frac{nr}{m}}$.\n[2M] **Part (b) Numerical ($mn = 24, r = 0.5, R = 3$):** $3 = \\frac{n(0.5)}{m} \\implies n = 6m$. Substituting into $mn = 24$: $6m^2 = 24 \\implies \\boxed{m = 2 \\text{ rows}, \\; n = 12 \\text{ cells/row}}$. $$I_{\\max} = \\frac{12(1.5)}{3 + 3} = \\boxed{3\\text{ A}}$$",
+      "tip": "Classic 5M ISC & WBCHSE problem!"
+    }
+  ]
+}
