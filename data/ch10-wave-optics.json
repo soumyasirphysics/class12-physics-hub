@@ -54,7 +54,7 @@
         "ISC",
         "WBCHSE"
       ],
-      "statement": "**Coherent sources** emit waves of identical frequency/wavelength with a **zero or constant phase difference** over time.\n**Conditions for sustained interference:** (1) Sources must be **coherent** and **monochromatic**; (2) Amplitudes should be nearly equal (for sharp contrast); (3) Slits must be **narrow** and **very close** ($d \\ll D$).",
+      "statement": "**Coherent sources** emit waves of identical frequency/wavelength with a **zero or constant phase difference** over time.\n**Conditions for sustained interference:** (1) Sources must be **coherent** and **monochromatic**; (2) Amplitudes should be nearly equal (for sharp contrast); (3) Slits must be **narrow** and **very close** ($d \\ll D$); (4) Source-slit condition $s/S < \\lambda/d$.",
       "note": "Two independent bulbs can NEVER be coherent because atomic emissions occur randomly every $\\sim 10^{-8}\\text{ s}$."
     },
     {
@@ -71,6 +71,18 @@
     },
     {
       "id": "law-6",
+      "title": "Fresnel Distance & Validity of Ray Optics",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Fresnel distance ($z_F$)** is the minimum distance a beam of light of wavelength $\\lambda$ travels from an aperture of size $a$ before diffraction spreading equals the aperture size itself: $$z_F = \\frac{a^2}{\\lambda}$$ For distances $z \\ll z_F$, ray optics holds accurately; for $z \\gtrsim z_F$, wave optics (diffraction) dominates.",
+      "note": "Direct NCERT Section 10.6 concept—explains why sunlight casts sharp shadows of everyday objects ($z_F$ is several metres)."
+    },
+    {
+      "id": "law-7",
       "title": "Interference vs. Diffraction (Board Comparison)",
       "marks": "2M-3M",
       "boards": [
@@ -82,7 +94,7 @@
       "note": "Top-3 most repeated 2M/3M theory comparison across CBSE, ISC, and WBCHSE!"
     },
     {
-      "id": "law-7",
+      "id": "law-8",
       "title": "Polarisation & Transverse Nature of Light",
       "marks": "2M",
       "boards": [
@@ -92,7 +104,7 @@
       "note": "WBCHSE Semester IV syllabus (excluded from CBSE & ISC 2027)."
     },
     {
-      "id": "law-8",
+      "id": "law-9",
       "title": "Malus's Law",
       "marks": "2M",
       "boards": [
@@ -102,24 +114,34 @@
       "note": "Watch the trap: when **unpolarised** light ($I_{\\text{un}}$) enters the first polaroid, its intensity halves to $I_0 = I_{\\text{un}}/2$ first!"
     },
     {
-      "id": "law-9",
+      "id": "law-10",
       "title": "Brewster's Law of Polarisation by Reflection",
       "marks": "2M",
       "boards": [
         "WBCHSE"
       ],
-      "statement": "When unpolarised light is incident on a transparent dielectric at the **polarising angle ($i_p$)**, the reflected light is **completely plane-polarised** perpendicular to the plane of incidence, and the refractive index equals the tangent of $i_p$: $$\\mu = \\tan i_p$$ At this angle, the reflected and refracted rays are **mutually perpendicular** ($i_p + r_p = 90^\\circ$).",
+      "statement": "When unpolarised light is incident on a transparent dielectric at the **polarising angle ($i_p$)**, the reflected light is **completely plane-polarised** perpendicular to the plane of incidence, and the refractive index equals the tangent of $i_p$: $$\\mu = \\tan i_p$$ At this angle, reflected and refracted rays are **mutually perpendicular** ($i_p + r_p = 90^\\circ$).",
       "note": "WBCHSE Semester IV high-yield law & proof."
     },
     {
-      "id": "law-10",
+      "id": "law-11",
+      "title": "Polarisation by Scattering & Uses of Polaroids",
+      "marks": "2M",
+      "boards": [
+        "WBCHSE"
+      ],
+      "statement": "When unpolarised sunlight scatters off tiny air molecules, light scattered at **$90^\\circ$** to the incident beam is **completely plane-polarised** because oscillating molecular dipoles cannot radiate along their vibration axis.\n**Uses of Polaroids:** (1) Anti-glare sunglasses, (2) 3D cinema glasses, (3) Aircraft window light-intensity control, (4) Photoelastic stress analysis.",
+      "note": "WBCHSE Semester IV recurring 2M question."
+    },
+    {
+      "id": "law-12",
       "title": "Rayleigh's Criterion & Resolving Power",
       "marks": "2M",
       "boards": [
         "WBCHSE"
       ],
       "statement": "Two point objects are **just resolved** when the central diffraction maximum of one falls directly on the **first minimum** of the other.\n**Microscope:** $\\text{RP} = \\frac{1}{d_{\\min}} = \\frac{2\\mu\\sin\\theta}{\\lambda}$. **Telescope:** $\\text{RP} = \\frac{1}{\\Delta\\theta_{\\min}} = \\frac{D}{1.22\\lambda}$.",
-      "note": "WBCHSE Semester IV syllabus. Oil immersion ($\\mu > 1$) and shorter $\\lambda$ (UV/electrons) increase microscope resolving power."
+      "note": "WBCHSE Semester IV syllabus. Oil immersion ($\\mu > 1$) and shorter $\\lambda$ increase microscope resolving power."
     }
   ],
   "derivations": [
@@ -138,7 +160,7 @@
         {
           "mark": "1M",
           "label": "Wavefront Construction & Geometry",
-          "math": "A plane wavefront $AB$ is incident obliquely at angle $i$ on plane reflecting surface $MN$. Let wave speed be $v$. Secondary wavelet from $B$ reaches $C$ in time $t = \\frac{BC}{v}$. In the same time $t$, wavelet from $A$ expands into a hemisphere of radius $AE = vt = BC$. Tangent $CE$ from $C$ is the **reflected wavefront**."
+          "math": "Plane wavefront $AB$ strikes reflecting surface $MN$ at angle $i$ (between incident ray and normal $N_1$, hence $\\angle BAC = i$). Wavelet from $B$ reaches $C$ in time $t = \\frac{BC}{v}$. In the same time $t$, secondary wavelet from $A$ forms a hemisphere of radius $AE = vt = BC$. Tangent $CE$ is the **reflected wavefront** ($\\angle ECA = r$)."
         },
         {
           "mark": "1M",
@@ -148,7 +170,7 @@
         {
           "mark": "1M",
           "label": "Equality of Angles & Coplanarity",
-          "math": "By CPCT, $\\angle BAC = \\angle ECA \\implies \\boxed{\\angle i = \\angle r}$. Also incident wavefront, reflected wavefront, and reflecting surface are all perpendicular to the plane of paper, so incident ray, reflected ray, and normal lie in the **same plane**."
+          "math": "By CPCT, $\\angle BAC = \\angle ECA \\implies \\boxed{\\angle i = \\angle r}$. Since incident wavefront, reflected wavefront, and reflecting surface are all perpendicular to the plane of paper, the incident ray, reflected ray, and normal lie in the **same plane**."
         }
       ]
     },
@@ -167,12 +189,12 @@
         {
           "mark": "1M",
           "label": "Wavefront Construction ($v_1 > v_2$)",
-          "math": "Plane wavefront $AB$ travels in medium 1 (speed $v_1$) and strikes interface $PP'$ at angle $i$. Wavelet from $B$ reaches $C$ in time $t = \\frac{BC}{v_1}$. Meanwhile, wavelet from $A$ enters denser medium 2 (speed $v_2 < v_1$) and travels radius $AE = v_2 t$. Tangent $CE$ is the **refracted wavefront** at angle $r$."
+          "math": "Plane wavefront $AB$ in rarer medium 1 (speed $v_1$) strikes interface $PP'$ at angle $i$ (angle between ray and normal $N_1 N_1'$, so $\\angle BAC = i$). Wavelet from $B$ reaches $C$ in time $t = \\frac{BC}{v_1}$. Meanwhile, wavelet from $A$ enters denser medium 2 (speed $v_2 < v_1$) covering radius $AE = v_2 t$. Tangent $CE$ is the **refracted wavefront** ($\\angle ECA = r$)."
         },
         {
           "mark": "1M",
-          "label": "Sine Ratios from $\\triangle ABC$ and $\\triangle AEC$",
-          "math": "From right $\\triangle ABC$: $\\sin i = \\frac{BC}{AC} = \\frac{v_1 t}{AC}$. From right $\\triangle AEC$: $\\sin r = \\frac{AE}{AC} = \\frac{v_2 t}{AC}$."
+          "label": "Sine Ratios from Right Triangles $\\triangle ABC$ and $\\triangle AEC$",
+          "math": "In $\\triangle ABC$ ($\\angle B = 90^\\circ$): $\\sin i = \\frac{BC}{AC} = \\frac{v_1 t}{AC}$. In $\\triangle AEC$ ($\\angle E = 90^\\circ$): $\\sin r = \\frac{AE}{AC} = \\frac{v_2 t}{AC}$."
         },
         {
           "mark": "1M",
@@ -191,22 +213,22 @@
         "ISC",
         "WBCHSE"
       ],
-      "diagram": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-d2r-w' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='220' fill='#ffffff'/><rect x='20' y='15' width='380' height='100' fill='#eff6ff'/><line x1='20' y1='115' x2='400' y2='115' stroke='#0f172a' stroke-width='2.2'/><line x1='65' y1='25' x2='115' y2='115' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-d2r-w)'/><line x1='155' y1='25' x2='205' y2='115' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-d2r-w)'/><line x1='115' y1='115' x2='182' y2='76' stroke='#dc2626' stroke-width='2.4'/><line x1='115' y1='115' x2='235' y2='202' stroke='#15803d' stroke-width='2' marker-end='url(#arr-d2r-w)'/><line x1='205' y1='115' x2='325' y2='202' stroke='#15803d' stroke-width='2' marker-end='url(#arr-d2r-w)'/><line x1='205' y1='115' x2='160' y2='176' stroke='#7c3aed' stroke-width='2.4'/><path d='M 115,115 m 45,61 A 76,76 0 0,0 189,134' fill='none' stroke='#7c3aed' stroke-width='1.3' stroke-dasharray='4,3'/><text x='98' y='132' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='186' y='74' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='206' y='108' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='146' y='189' font-size='12' font-weight='bold' fill='#7c3aed'>E</text><text x='136' y='108' font-size='11' font-weight='bold' fill='#dc2626'>i</text><text x='172' y='130' font-size='11' font-weight='bold' fill='#7c3aed'>r</text><text x='262' y='40' font-size='11' font-weight='bold' fill='#1d4ed8'>Denser Medium (v₁)</text><text x='262' y='142' font-size='11' font-weight='bold' fill='#475569'>Rarer Medium (v₂ &gt; v₁)</text></svg>",
+      "diagram": "REF:dia-9",
       "steps": [
         {
           "mark": "1M",
           "label": "Wavefront Construction ($v_2 > v_1$)",
-          "math": "Plane wavefront $AB$ travels in denser medium 1 (speed $v_1$) and hits interface at angle $i$. In time $t = \\frac{BC}{v_1}$, secondary wavelet from $A$ enters rarer medium 2 (speed $v_2 > v_1$) and expands to a **larger** radius $AE = v_2 t > BC$. Tangent $CE$ is the refracted wavefront bending **away** from normal ($r > i$)."
+          "math": "Plane wavefront $AB$ in denser medium 1 (speed $v_1$) hits interface $PP'$ at angle $i$ to normal $N_1 N_1'$. In time $t = \\frac{BC}{v_1}$, wavelet from $A$ enters rarer medium 2 (speed $v_2 > v_1$) and expands to a **larger** radius $AE = v_2 t > BC$. Tangent $CE$ is the refracted wavefront bending **away** from normal ($r > i$)."
         },
         {
           "mark": "1M",
           "label": "Derive Snell Law",
-          "math": "From right $\\triangle ABC$ and $\\triangle AEC$: $$\\frac{\\sin i}{\\sin r} = \\frac{BC/AC}{AE/AC} = \\frac{v_1}{v_2} < 1 \\implies r > i$$"
+          "math": "From right $\\triangle ABC$ ($\\angle B = 90^\\circ$) and $\\triangle AEC$ ($\\angle E = 90^\\circ$): $$\\frac{\\sin i}{\\sin r} = \\frac{BC/AC}{AE/AC} = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1} < 1 \\implies r > i$$"
         },
         {
           "mark": "1M",
           "label": "Critical Angle ($i = i_c$) & TIR",
-          "math": "When $r = 90^\\circ$, $AE = AC$ so $\\sin i_c = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1}$. For $i > i_c$, $AE = v_2 t > AC$, so no real tangent $CE$ can be drawn—the wave undergoes **Total Internal Reflection**."
+          "math": "When $r = 90^\\circ$, $AE = AC$ giving $\\boxed{\\sin i_c = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1}}$. For $i > i_c$, $AE = v_2 t > AC$, so no real tangent $CE$ can be drawn—the wave undergoes **Total Internal Reflection**."
         }
       ]
     },
@@ -316,7 +338,7 @@
         {
           "mark": "1M",
           "label": "Setup & Path Difference Across Slit of Width $a$",
-          "math": "Parallel monochromatic beam ($\\lambda$) hits single slit $AB$ of width $a$. Secondary wavelets diffracted at angle $\\theta$ focus at $P$ on screen at distance $D$. Extreme path difference between $A$ and $B$ is: $$\\Delta x = BN = a\\sin\\theta$$"
+          "math": "Parallel monochromatic beam ($\\lambda$) hits single slit $AB$ of width $a$. Secondary wavelets diffracted at angle $\\theta$ focus at $P$ on screen at distance $D$. Dropping perpendicular $AN$ onto lower ray gives extreme path difference: $$\\Delta x = BN = a\\sin\\theta$$"
         },
         {
           "mark": "1M",
@@ -336,6 +358,35 @@
       ]
     },
     {
+      "id": "der-11",
+      "title": "Condition for Missing Interference Orders in Double-Slit Pattern",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Overlap of YDSE Maxima & Diffraction Minima",
+          "math": "In a real double-slit setup (slit separation $d$, individual slit width $a$), interference maxima are modulated by the single-slit diffraction envelope. An $m$-th interference maximum is **missing** when it coincides with a $p$-th diffraction minimum at the same angle $\\theta$."
+        },
+        {
+          "mark": "1M",
+          "label": "Divide Both Conditions",
+          "math": "Interference maximum: $d\\sin\\theta = m\\lambda$. Diffraction minimum: $a\\sin\\theta = p\\lambda$. Dividing the two equations: $$\\boxed{\\frac{d}{a} = \\frac{m}{p}} \\implies m = p\\left(\\frac{d}{a}\\right) \\quad (p = 1, 2, 3, \\dots)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Number of Interference Maxima Inside Central Diffraction Maximum",
+          "math": "For example, if $d = 2a$, orders $m = 2, 4, 6\\dots$ are missing, and total bright fringes inside the central diffraction envelope is $N = 2(d/a) - 1 = 3$ (orders $-1, 0, +1$)."
+        }
+      ]
+    },
+    {
       "id": "der-8",
       "title": "Fringe Shift in YDSE due to Thin Transparent Slab",
       "marks": "3M",
@@ -344,7 +395,7 @@
         "ISC",
         "WBCHSE"
       ],
-      "diagram": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-slb' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='185' fill='#ffffff'/><line x1='85' y1='20' x2='85' y2='52' stroke='#0f172a' stroke-width='3'/><line x1='85' y1='64' x2='85' y2='120' stroke='#0f172a' stroke-width='3'/><line x1='85' y1='132' x2='85' y2='168' stroke='#0f172a' stroke-width='3'/><rect x='108' y='42' width='14' height='34' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1.6'/><line x1='355' y1='18' x2='355' y2='172' stroke='#0f172a' stroke-width='2.5'/><line x1='85' y1='92' x2='355' y2='92' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='85' y1='58' x2='355' y2='52' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-slb)'/><line x1='85' y1='126' x2='355' y2='52' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-slb)'/><circle cx='355' cy='92' r='3' fill='#64748b'/><circle cx='355' cy='52' r='3.5' fill='#dc2626'/><text x='64' y='62' font-size='11' font-weight='bold' fill='#0f172a'>S₁</text><text x='64' y='130' font-size='11' font-weight='bold' fill='#0f172a'>S₂</text><text x='98' y='34' font-size='10' font-weight='bold' fill='#1d4ed8'>Slab (μ, t)</text><text x='362' y='96' font-size='11' fill='#64748b'>O</text><text x='362' y='55' font-size='11' font-weight='bold' fill='#dc2626'>O' (Shifted)</text><text x='205' y='170' font-size='11' fill='#0f172a'>Shift towards slab: x₀ = (D/d)(μ - 1)t</text></svg>",
+      "diagram": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-slb' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='185' fill='#ffffff'/><line x1='85' y1='20' x2='85' y2='52' stroke='#0f172a' stroke-width='3'/><line x1='85' y1='64' x2='85' y2='120' stroke='#0f172a' stroke-width='3'/><line x1='85' y1='132' x2='85' y2='168' stroke='#0f172a' stroke-width='3'/><rect x='108' y='42' width='14' height='34' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1.6'/><line x1='355' y1='18' x2='355' y2='172' stroke='#0f172a' stroke-width='2.5'/><line x1='85' y1='92' x2='355' y2='92' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='85' y1='58' x2='220' y2='55' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-slb)'/><line x1='220' y1='55' x2='355' y2='52' stroke='#1e3a8a' stroke-width='1.8'/><line x1='85' y1='126' x2='220' y2='89' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-slb)'/><line x1='220' y1='89' x2='355' y2='52' stroke='#1e3a8a' stroke-width='1.8'/><circle cx='355' cy='92' r='3' fill='#64748b'/><circle cx='355' cy='52' r='3.5' fill='#dc2626'/><text x='64' y='62' font-size='11' font-weight='bold' fill='#0f172a'>S₁</text><text x='64' y='130' font-size='11' font-weight='bold' fill='#0f172a'>S₂</text><text x='98' y='34' font-size='10' font-weight='bold' fill='#1d4ed8'>Slab (μ, t)</text><text x='362' y='96' font-size='11' fill='#64748b'>O</text><text x='362' y='55' font-size='11' font-weight='bold' fill='#dc2626'>O' (Shifted)</text><text x='182' y='170' font-size='11' fill='#0f172a'>Shift towards slab: x₀ = (D/d)(μ - 1)t</text></svg>",
       "steps": [
         {
           "mark": "1M",
@@ -376,7 +427,7 @@
         {
           "mark": "1M",
           "label": "Physical Explanation & Perpendicularity Condition",
-          "math": "Unpolarised light strikes dielectric interface at polarising angle $i_p$. At $i = i_p$, reflected light is completely plane-polarised (vibrations $\\perp$ plane of incidence) because oscillating dipoles in the medium cannot radiate along their own vibration axis—making reflected and refracted rays **mutually perpendicular**: $$i_p + r_p = 90^\\circ \\implies r_p = 90^\\circ - i_p$$"
+          "math": "Unpolarised light strikes dielectric interface at polarising angle $i_p$ to normal $NN'$. At $i = i_p$, reflected light is completely plane-polarised (vibrations $\\perp$ plane of incidence) because oscillating dipoles cannot radiate along their own vibration axis—making reflected and refracted rays **mutually perpendicular**: $$i_p + r_p = 90^\\circ \\implies r_p = 90^\\circ - i_p$$"
         },
         {
           "mark": "1M",
@@ -398,7 +449,7 @@
       "boards": [
         "WBCHSE"
       ],
-      "diagram": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-mal' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='200' y1='165' x2='200' y2='22' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='95' y1='135' x2='305' y2='135' stroke='#94a3b8' stroke-width='1.2'/><line x1='200' y1='135' x2='200' y2='38' stroke='#1e3a8a' stroke-width='2.5' marker-end='url(#arr-mal)'/><line x1='200' y1='135' x2='276' y2='58' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-mal)'/><line x1='200' y1='38' x2='276' y2='58' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='3,3'/><path d='M 200,90 A 45,45 0 0,1 232,103' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='150' y='45' font-size='12' font-weight='bold' fill='#1e3a8a'>E₀ (Polariser)</text><text x='280' y='56' font-size='12' font-weight='bold' fill='#dc2626'>E₀ cos θ (Analyser)</text><text x='212' y='88' font-size='12' font-weight='bold' fill='#dc2626'>θ</text><text x='62' y='175' font-size='11' fill='#334155'>Transmitted component along analyser pass-axis: E = E₀ cos θ</text></svg>",
+      "diagram": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-mal' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='200' y1='165' x2='200' y2='22' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='95' y1='135' x2='305' y2='135' stroke='#94a3b8' stroke-width='1.2'/><line x1='200' y1='135' x2='200' y2='38' stroke='#1e3a8a' stroke-width='2.5' marker-end='url(#arr-mal)'/><line x1='200' y1='135' x2='276' y2='58' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-mal)'/><line x1='200' y1='38' x2='276' y2='58' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='3,3'/><path d='M 200,90 A 45,45 0 0,1 232,103' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='108' y='45' font-size='12' font-weight='bold' fill='#1e3a8a'>E₀ (Polariser)</text><text x='280' y='56' font-size='12' font-weight='bold' fill='#dc2626'>E₀ cos θ (Analyser)</text><text x='212' y='88' font-size='12' font-weight='bold' fill='#dc2626'>θ</text><text x='62' y='175' font-size='11' fill='#334155'>Transmitted component along analyser pass-axis: E = E₀ cos θ</text></svg>",
       "steps": [
         {
           "mark": "1M",
@@ -423,8 +474,8 @@
         "ISC",
         "WBCHSE"
       ],
-      "checklist": "Check: Incident parallel vertical wavefronts; prism tilts wavefront away from apex; convex lens & concave mirror convert plane wavefront into spherical wavefront converging to focus F.",
-      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='190' fill='#ffffff'/><polygon points='72,34 45,132 100,132' fill='#eff6ff' stroke='#0f172a' stroke-width='1.8'/><line x1='22' y1='48' x2='22' y2='120' stroke='#1e3a8a' stroke-width='2'/><line x1='34' y1='48' x2='34' y2='120' stroke='#1e3a8a' stroke-width='2'/><line x1='102' y1='48' x2='128' y2='118' stroke='#dc2626' stroke-width='2'/><line x1='114' y1='42' x2='140' y2='112' stroke='#dc2626' stroke-width='2'/><text x='36' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(a) Thin Prism</text><path d='M 208,35 Q 222,84 208,133 Q 194,84 208,35 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><line x1='164' y1='44' x2='164' y2='124' stroke='#1e3a8a' stroke-width='2'/><line x1='176' y1='44' x2='176' y2='124' stroke='#1e3a8a' stroke-width='2'/><path d='M 228,46 A 52,52 0 0,1 228,122' fill='none' stroke='#dc2626' stroke-width='2'/><path d='M 244,58 A 34,34 0 0,1 244,110' fill='none' stroke='#dc2626' stroke-width='2'/><circle cx='272' cy='84' r='3' fill='#dc2626'/><text x='276' y='88' font-size='11' font-weight='bold' fill='#dc2626'>F</text><text x='172' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(b) Convex Lens</text><path d='M 382,34 A 80,80 0 0,1 382,134' fill='none' stroke='#0f172a' stroke-width='2.8'/><line x1='314' y1='44' x2='314' y2='124' stroke='#1e3a8a' stroke-width='2'/><line x1='326' y1='44' x2='326' y2='124' stroke='#1e3a8a' stroke-width='2'/><path d='M 368,52 A 42,42 0 0,0 368,116' fill='none' stroke='#dc2626' stroke-width='2'/><circle cx='336' cy='84' r='3' fill='#dc2626'/><text x='324' y='88' font-size='11' font-weight='bold' fill='#dc2626'>F</text><text x='304' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(c) Concave Mirror</text></svg>"
+      "checklist": "Check: Draw rays perpendicular to wavefronts; prism tilts plane wavefront away from apex; convex lens & concave mirror convert plane wavefront into spherical wavefront converging to focus F.",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-wf' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#64748b'/></marker></defs><rect width='430' height='195' fill='#ffffff'/><polygon points='72,34 45,134 100,134' fill='#eff6ff' stroke='#0f172a' stroke-width='1.8'/><line x1='10' y1='64' x2='55' y2='64' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><line x1='10' y1='104' x2='48' y2='104' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><line x1='22' y1='48' x2='22' y2='122' stroke='#1e3a8a' stroke-width='2.2'/><line x1='34' y1='48' x2='34' y2='122' stroke='#1e3a8a' stroke-width='2.2'/><line x1='102' y1='48' x2='128' y2='118' stroke='#dc2626' stroke-width='2.2'/><line x1='114' y1='42' x2='140' y2='112' stroke='#dc2626' stroke-width='2.2'/><line x1='86' y1='78' x2='135' y2='62' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><text x='36' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(a) Thin Prism</text><path d='M 210,34 Q 224,84 210,134 Q 196,84 210,34 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><line x1='154' y1='62' x2='196' y2='62' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><line x1='154' y1='106' x2='196' y2='106' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><line x1='166' y1='44' x2='166' y2='124' stroke='#1e3a8a' stroke-width='2.2'/><line x1='178' y1='44' x2='178' y2='124' stroke='#1e3a8a' stroke-width='2.2'/><line x1='218' y1='62' x2='274' y2='84' stroke='#64748b' stroke-width='1.2'/><line x1='218' y1='106' x2='274' y2='84' stroke='#64748b' stroke-width='1.2'/><path d='M 230,46 A 52,52 0 0,1 230,122' fill='none' stroke='#dc2626' stroke-width='2.2'/><path d='M 246,58 A 34,34 0 0,1 246,110' fill='none' stroke='#dc2626' stroke-width='2.2'/><circle cx='274' cy='84' r='3' fill='#dc2626'/><text x='278' y='88' font-size='11' font-weight='bold' fill='#dc2626'>F</text><text x='172' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(b) Convex Lens</text><path d='M 386,34 A 80,80 0 0,1 386,134' fill='none' stroke='#0f172a' stroke-width='2.8'/><line x1='306' y1='62' x2='384' y2='62' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><line x1='306' y1='106' x2='384' y2='106' stroke='#64748b' stroke-width='1.2' marker-end='url(#arr-wf)'/><line x1='318' y1='44' x2='318' y2='124' stroke='#1e3a8a' stroke-width='2.2'/><line x1='330' y1='44' x2='330' y2='124' stroke='#1e3a8a' stroke-width='2.2'/><path d='M 370,52 A 42,42 0 0,0 370,116' fill='none' stroke='#dc2626' stroke-width='2.2'/><circle cx='338' cy='84' r='3' fill='#dc2626'/><text x='326' y='88' font-size='11' font-weight='bold' fill='#dc2626'>F</text><text x='306' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(c) Concave Mirror</text></svg>"
     },
     {
       "id": "dia-2",
@@ -435,8 +486,8 @@
         "ISC",
         "WBCHSE"
       ],
-      "checklist": "Check: Right-angle marks at B and E; arc of radius AE = BC = vt centred at A; incident wavefront AB and reflected wavefront CE clearly labelled with angles i and r.",
-      "svg": "<svg viewBox='0 0 420 210' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-hrf' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='210' fill='#ffffff'/><line x1='25' y1='170' x2='395' y2='170' stroke='#0f172a' stroke-width='2.6'/><line x1='52' y1='35' x2='115' y2='170' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrf)'/><line x1='168' y1='35' x2='231' y2='170' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrf)'/><line x1='115' y1='170' x2='218' y2='122' stroke='#dc2626' stroke-width='2.5'/><line x1='115' y1='170' x2='178' y2='35' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrf)'/><line x1='231' y1='170' x2='294' y2='35' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrf)'/><line x1='231' y1='170' x2='137' y2='122' stroke='#7c3aed' stroke-width='2.5'/><path d='M 115,170 m 12,-52 A 53,53 0 0,1 162,145' fill='none' stroke='#7c3aed' stroke-width='1.3' stroke-dasharray='4,3'/><text x='108' y='188' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='220' y='120' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='228' y='188' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='124' y='118' font-size='12' font-weight='bold' fill='#7c3aed'>E</text><text x='30' y='188' font-size='11' font-weight='bold' fill='#0f172a'>M</text><text x='382' y='188' font-size='11' font-weight='bold' fill='#0f172a'>N</text><text x='145' y='164' font-size='12' font-weight='bold' fill='#dc2626'>i</text><text x='194' y='164' font-size='12' font-weight='bold' fill='#7c3aed'>r</text><text x='262' y='105' font-size='11' fill='#dc2626'>AB = Incident WF</text><text x='262' y='125' font-size='11' fill='#7c3aed'>CE = Reflected WF</text><text x='262' y='145' font-size='11' fill='#0f172a'>AE = BC = vt</text></svg>"
+      "checklist": "Check: Dashed normals N₁ & N₂ at A and C; right-angle squares (90°) at B and E; angles i and r marked with arcs at BOTH ray–normal and wavefront–mirror; wavelet arc radius AE = BC = vt.",
+      "svg": "<svg viewBox='0 0 430 225' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-hrf' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-hrf2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='225' fill='#ffffff'/><line x1='20' y1='175' x2='410' y2='175' stroke='#0f172a' stroke-width='2.6'/><path d='M 35,175 l -8,9 M 55,175 l -8,9 M 75,175 l -8,9 M 95,175 l -8,9 M 135,175 l -8,9 M 155,175 l -8,9 M 175,175 l -8,9 M 195,175 l -8,9 M 215,175 l -8,9 M 235,175 l -8,9 M 255,175 l -8,9 M 285,175 l -8,9 M 305,175 l -8,9 M 325,175 l -8,9 M 345,175 l -8,9 M 365,175 l -8,9 M 385,175 l -8,9' stroke='#94a3b8' stroke-width='1.1'/><line x1='115' y1='28' x2='115' y2='175' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='265' y1='28' x2='265' y2='175' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='31' y1='63' x2='73' y2='119' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrf)'/><line x1='73' y1='119' x2='115' y2='175' stroke='#1e3a8a' stroke-width='2'/><line x1='178' y1='59' x2='196' y2='83' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrf)'/><line x1='196' y1='83' x2='265' y2='175' stroke='#1e3a8a' stroke-width='2'/><line x1='115' y1='175' x2='169' y2='103' stroke='#15803d' stroke-width='2'/><line x1='169' y1='103' x2='193' y2='71' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrf2)'/><line x1='193' y1='71' x2='211' y2='47' stroke='#15803d' stroke-width='2'/><line x1='265' y1='175' x2='313' y2='111' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrf2)'/><line x1='313' y1='111' x2='355' y2='55' stroke='#15803d' stroke-width='2'/><line x1='115' y1='175' x2='211' y2='103' stroke='#dc2626' stroke-width='2.5'/><line x1='265' y1='175' x2='169' y2='103' stroke='#7c3aed' stroke-width='2.5'/><path d='M 148.7,91.6 A 90,90 0 0,1 188.7,123.4' fill='none' stroke='#7c3aed' stroke-width='1.4' stroke-dasharray='4,3'/><polyline points='203,109 209,117 217,111' fill='none' stroke='#0f172a' stroke-width='1.3'/><polyline points='163,111 171,117 177,109' fill='none' stroke='#0f172a' stroke-width='1.3'/><path d='M 88.6,139.8 A 44,44 0 0,1 115,131' fill='none' stroke='#1e3a8a' stroke-width='1.4'/><path d='M 115,131 A 44,44 0 0,1 141.4,139.8' fill='none' stroke='#15803d' stroke-width='1.4'/><path d='M 143.8,153.4 A 36,36 0 0,1 151,175' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 229,175 A 36,36 0 0,1 236.2,153.4' fill='none' stroke='#7c3aed' stroke-width='1.4'/><path d='M 238.6,139.8 A 44,44 0 0,1 265,131' fill='none' stroke='#1e3a8a' stroke-width='1.4'/><path d='M 265,131 A 44,44 0 0,1 291.4,139.8' fill='none' stroke='#15803d' stroke-width='1.4'/><text x='109' y='21' font-size='11' font-weight='bold' fill='#64748b'>N₁</text><text x='259' y='21' font-size='11' font-weight='bold' fill='#64748b'>N₂</text><text x='108' y='198' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='215' y='101' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='261' y='198' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='155' y='98' font-size='12' font-weight='bold' fill='#7c3aed'>E</text><text x='24' y='196' font-size='11' font-weight='bold' fill='#0f172a'>M</text><text x='396' y='196' font-size='11' font-weight='bold' fill='#0f172a'>N</text><text x='98' y='127' font-size='11' font-weight='bold' fill='#1e3a8a'>i</text><text x='125' y='127' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='153' y='168' font-size='11' font-weight='bold' fill='#dc2626'>i</text><text x='220' y='168' font-size='11' font-weight='bold' fill='#7c3aed'>r</text><text x='249' y='127' font-size='11' font-weight='bold' fill='#1e3a8a'>i</text><text x='275' y='127' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='314' y='140' font-size='10' font-weight='bold' fill='#dc2626'>AB: Incident WF</text><text x='314' y='155' font-size='10' font-weight='bold' fill='#7c3aed'>CE: Reflected WF</text><text x='314' y='170' font-size='10' fill='#0f172a'>AE = BC = vt</text></svg>"
     },
     {
       "id": "dia-3",
@@ -447,8 +498,20 @@
         "ISC",
         "WBCHSE"
       ],
-      "checklist": "Check: Shade denser medium 2 (v2 < v1); smaller arc radius AE = v2 t < BC = v1 t; right angles at B and E; refracted wavefront CE bends toward normal.",
-      "svg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-hrr' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='220' fill='#ffffff'/><rect x='20' y='115' width='380' height='92' fill='#eff6ff'/><line x1='20' y1='115' x2='400' y2='115' stroke='#0f172a' stroke-width='2.2'/><line x1='45' y1='25' x2='115' y2='115' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrr)'/><line x1='155' y1='25' x2='225' y2='115' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrr)'/><line x1='115' y1='115' x2='184' y2='62' stroke='#dc2626' stroke-width='2.5'/><line x1='115' y1='115' x2='152' y2='202' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrr)'/><line x1='225' y1='115' x2='262' y2='202' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrr)'/><line x1='225' y1='115' x2='137' y2='167' stroke='#7c3aed' stroke-width='2.5'/><path d='M 115,115 m 22,52 A 56,56 0 0,0 165,141' fill='none' stroke='#7c3aed' stroke-width='1.3' stroke-dasharray='4,3'/><text x='98' y='132' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='189' y='60' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='230' y='108' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='124' y='182' font-size='12' font-weight='bold' fill='#7c3aed'>E</text><text x='144' y='108' font-size='12' font-weight='bold' fill='#dc2626'>i</text><text x='184' y='133' font-size='12' font-weight='bold' fill='#7c3aed'>r</text><text x='275' y='40' font-size='11' font-weight='bold' fill='#475569'>Medium 1 (v₁, μ₁)</text><text x='275' y='145' font-size='11' font-weight='bold' fill='#1d4ed8'>Medium 2 (v₂ &lt; v₁)</text><text x='275' y='168' font-size='10' fill='#0f172a'>BC = v₁t, AE = v₂t</text></svg>"
+      "checklist": "Check: Vertical dashed normals N₁N₁' & N₂N₂' across boundary PP'; exact 90° squares at B and E; arcs for i and r at BOTH ray–normal and wavefront–interface; smaller wavelet arc AE = v₂t < BC = v₁t.",
+      "svg": "<svg viewBox='0 0 430 238' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-hrr1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-hrr2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='238' fill='#ffffff'/><rect x='20' y='122' width='390' height='102' fill='#eff6ff'/><line x1='20' y1='122' x2='410' y2='122' stroke='#0f172a' stroke-width='2.4'/><line x1='120' y1='18' x2='120' y2='224' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='255' y1='18' x2='255' y2='224' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='24' y1='50' x2='72' y2='86' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrr1)'/><line x1='72' y1='86' x2='120' y2='122' stroke='#1e3a8a' stroke-width='2'/><line x1='132.6' y1='30.2' x2='152' y2='44.8' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-hrr1)'/><line x1='152' y1='44.8' x2='255' y2='122' stroke='#1e3a8a' stroke-width='2'/><line x1='120' y1='122' x2='153.8' y2='180.5' stroke='#15803d' stroke-width='2'/><line x1='153.8' y1='180.5' x2='169' y2='206.8' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrr2)'/><line x1='169' y1='206.8' x2='176' y2='219' stroke='#15803d' stroke-width='2'/><line x1='255' y1='122' x2='286' y2='175.7' stroke='#15803d' stroke-width='2' marker-end='url(#arr-hrr2)'/><line x1='286' y1='175.7' x2='311' y2='219' stroke='#15803d' stroke-width='2'/><line x1='120' y1='122' x2='168.6' y2='57.2' stroke='#dc2626' stroke-width='2.5'/><line x1='255' y1='122' x2='153.8' y2='180.5' stroke='#7c3aed' stroke-width='2.5'/><path d='M 137.5,187.2 A 67.5,67.5 0 0,0 175.3,160.7' fill='none' stroke='#7c3aed' stroke-width='1.4' stroke-dasharray='4,3'/><polyline points='162.6,65.2 170.6,71.2 176.6,63.2' fill='none' stroke='#0f172a' stroke-width='1.3'/><polyline points='148.8,171.8 157.5,166.8 162.5,175.5' fill='none' stroke='#0f172a' stroke-width='1.3'/><path d='M 91.2,100.4 A 36,36 0 0,1 120,86' fill='none' stroke='#1e3a8a' stroke-width='1.4'/><path d='M 120,162 A 40,40 0 0,0 140,156.6' fill='none' stroke='#15803d' stroke-width='1.4'/><path d='M 136.8,99.6 A 28,28 0 0,1 148,122' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 215,122 A 40,40 0 0,0 220.4,142' fill='none' stroke='#7c3aed' stroke-width='1.4'/><path d='M 255,162 A 40,40 0 0,0 275,156.6' fill='none' stroke='#15803d' stroke-width='1.4'/><text x='114' y='14' font-size='11' font-weight='bold' fill='#64748b'>N₁</text><text x='112' y='234' font-size='11' font-weight='bold' fill='#64748b'>N₁'</text><text x='249' y='14' font-size='11' font-weight='bold' fill='#64748b'>N₂</text><text x='247' y='234' font-size='11' font-weight='bold' fill='#64748b'>N₂'</text><text x='22' y='117' font-size='11' font-weight='bold' fill='#0f172a'>P</text><text x='396' y='117' font-size='11' font-weight='bold' fill='#0f172a'>P'</text><text x='106' y='136' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='172' y='54' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='260' y='117' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='139' y='193' font-size='12' font-weight='bold' fill='#7c3aed'>E</text><text x='98' y='86' font-size='11' font-weight='bold' fill='#1e3a8a'>i</text><text x='127' y='174' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='149' y='113' font-size='11' font-weight='bold' fill='#dc2626'>i</text><text x='204' y='138' font-size='11' font-weight='bold' fill='#7c3aed'>r</text><text x='262' y='174' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='294' y='40' font-size='11' font-weight='bold' fill='#475569'>Medium 1 (v₁, μ₁)</text><text x='294' y='56' font-size='10' fill='#475569'>Rarer (BC = v₁t)</text><text x='304' y='148' font-size='11' font-weight='bold' fill='#1d4ed8'>Medium 2 (v₂ &lt; v₁)</text><text x='304' y='164' font-size='10' fill='#1d4ed8'>Denser (AE = v₂t)</text></svg>"
+    },
+    {
+      "id": "dia-9",
+      "title": "Refraction of a Plane Wavefront (Denser to Rarer, Huygens' Proof)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Shade upper denser medium (v₁ < v₂); vertical dashed normals N₁N₁' & N₂N₂'; exact 90° squares at B and E; larger wavelet arc AE = v₂t > BC = v₁t; refracted ray bends away from normal (r > i).",
+      "svg": "<svg viewBox='0 0 430 236' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-d2r1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-d2r2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='236' fill='#ffffff'/><rect x='20' y='16' width='390' height='99' fill='#eff6ff'/><line x1='20' y1='115' x2='410' y2='115' stroke='#0f172a' stroke-width='2.4'/><line x1='115' y1='18' x2='115' y2='222' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='240' y1='18' x2='240' y2='222' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='65' y1='28.4' x2='90' y2='71.7' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-d2r1)'/><line x1='90' y1='71.7' x2='115' y2='115' stroke='#1e3a8a' stroke-width='2'/><line x1='188.8' y1='26.2' x2='199' y2='43.9' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-d2r1)'/><line x1='199' y1='43.9' x2='240' y2='115' stroke='#1e3a8a' stroke-width='2'/><line x1='115' y1='115' x2='195' y2='175' stroke='#15803d' stroke-width='2'/><line x1='195' y1='175' x2='219' y2='193' stroke='#15803d' stroke-width='2' marker-end='url(#arr-d2r2)'/><line x1='219' y1='193' x2='235' y2='205' stroke='#15803d' stroke-width='2'/><line x1='240' y1='115' x2='312' y2='169' stroke='#15803d' stroke-width='2' marker-end='url(#arr-d2r2)'/><line x1='312' y1='169' x2='356' y2='202' stroke='#15803d' stroke-width='2'/><line x1='115' y1='115' x2='208.8' y2='60.9' stroke='#dc2626' stroke-width='2.5'/><line x1='240' y1='115' x2='195' y2='175' stroke='#7c3aed' stroke-width='2.5'/><path d='M 176.6,193.8 A 100,100 0 0,0 207.7,152.5' fill='none' stroke='#7c3aed' stroke-width='1.4' stroke-dasharray='4,3'/><polyline points='200.1,65.9 205.1,74.6 213.8,69.6' fill='none' stroke='#0f172a' stroke-width='1.3'/><polyline points='187,169 193,161 201,167' fill='none' stroke='#0f172a' stroke-width='1.3'/><path d='M 94,78.6 A 42,42 0 0,1 115,73' fill='none' stroke='#1e3a8a' stroke-width='1.4'/><path d='M 115,149 A 34,34 0 0,0 142.2,135.4' fill='none' stroke='#15803d' stroke-width='1.4'/><path d='M 151.4,94 A 42,42 0 0,1 157,115' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 212,115 A 28,28 0 0,0 223.2,137.4' fill='none' stroke='#7c3aed' stroke-width='1.4'/><path d='M 240,149 A 34,34 0 0,0 267.2,135.4' fill='none' stroke='#15803d' stroke-width='1.4'/><text x='109' y='14' font-size='11' font-weight='bold' fill='#64748b'>N₁</text><text x='107' y='232' font-size='11' font-weight='bold' fill='#64748b'>N₁'</text><text x='234' y='14' font-size='11' font-weight='bold' fill='#64748b'>N₂</text><text x='232' y='232' font-size='11' font-weight='bold' fill='#64748b'>N₂'</text><text x='22' y='110' font-size='11' font-weight='bold' fill='#0f172a'>P</text><text x='396' y='110' font-size='11' font-weight='bold' fill='#0f172a'>P'</text><text x='100' y='129' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='214' y='58' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='246' y='110' font-size='12' font-weight='bold' fill='#0f172a'>C</text><text x='184' y='192' font-size='12' font-weight='bold' fill='#7c3aed'>E</text><text x='101' y='69' font-size='11' font-weight='bold' fill='#1e3a8a'>i</text><text x='128' y='158' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='161' y='108' font-size='11' font-weight='bold' fill='#dc2626'>i</text><text x='206' y='133' font-size='11' font-weight='bold' fill='#7c3aed'>r</text><text x='253' y='158' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='272' y='40' font-size='11' font-weight='bold' fill='#1d4ed8'>Denser Medium (v₁)</text><text x='272' y='56' font-size='10' fill='#1d4ed8'>BC = v₁t</text><text x='295' y='138' font-size='11' font-weight='bold' fill='#475569'>Rarer (v₂ &gt; v₁)</text><text x='295' y='154' font-size='10' fill='#475569'>AE = v₂t &gt; BC</text></svg>"
     },
     {
       "id": "dia-4",
@@ -459,8 +522,8 @@
         "ISC",
         "WBCHSE"
       ],
-      "checklist": "Check: Label slits S1, S2 separated by d, screen distance D >> d, central point O, point P at distance y, and path difference S2P - S1P = d sin θ ≈ yd/D.",
-      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='200' fill='#ffffff'/><line x1='95' y1='20' x2='95' y2='58' stroke='#0f172a' stroke-width='3'/><line x1='95' y1='68' x2='95' y2='132' stroke='#0f172a' stroke-width='3'/><line x1='95' y1='142' x2='95' y2='182' stroke='#0f172a' stroke-width='3'/><line x1='355' y1='18' x2='355' y2='185' stroke='#0f172a' stroke-width='2.6'/><line x1='95' y1='100' x2='355' y2='100' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='95' y1='63' x2='355' y2='45' stroke='#1e3a8a' stroke-width='1.9'/><line x1='95' y1='137' x2='355' y2='45' stroke='#1e3a8a' stroke-width='1.9'/><line x1='95' y1='100' x2='355' y2='45' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='95' y1='63' x2='116' y2='129' stroke='#15803d' stroke-width='1.6'/><circle cx='355' cy='45' r='3.5' fill='#dc2626'/><circle cx='355' cy='100' r='3' fill='#0f172a'/><text x='72' y='67' font-size='12' font-weight='bold' fill='#0f172a'>S₁</text><text x='72' y='142' font-size='12' font-weight='bold' fill='#0f172a'>S₂</text><text x='70' y='105' font-size='12' font-weight='bold' fill='#dc2626'>d</text><text x='363' y='49' font-size='12' font-weight='bold' fill='#dc2626'>P</text><text x='363' y='104' font-size='12' font-weight='bold' fill='#0f172a'>O</text><text x='363' y='76' font-size='12' font-weight='bold' fill='#15803d'>y</text><text x='218' y='118' font-size='12' font-weight='bold' fill='#0f172a'>D</text><text x='150' y='96' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='110' y='146' font-size='10' font-weight='bold' fill='#15803d'>Δx = d sin θ</text></svg>"
+      "checklist": "Check: Slits S₁, S₂ separated by d; screen at distance D >> d; perpendicular S₁N with 90° box giving Δx = S₂N = d sin θ; angle θ marked at both midpoint M and S₁.",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='205' fill='#ffffff'/><line x1='95' y1='20' x2='95' y2='58' stroke='#0f172a' stroke-width='3'/><line x1='95' y1='68' x2='95' y2='132' stroke='#0f172a' stroke-width='3'/><line x1='95' y1='142' x2='95' y2='184' stroke='#0f172a' stroke-width='3'/><line x1='355' y1='18' x2='355' y2='186' stroke='#0f172a' stroke-width='2.6'/><line x1='95' y1='100' x2='355' y2='100' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='95' y1='63' x2='355' y2='45' stroke='#1e3a8a' stroke-width='1.9'/><line x1='95' y1='137' x2='355' y2='45' stroke='#1e3a8a' stroke-width='1.9'/><line x1='95' y1='100' x2='355' y2='45' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='95' y1='63' x2='118.3' y2='128.8' stroke='#15803d' stroke-width='1.8'/><polyline points='115.6,121.3 123.1,118.6 125.8,126.1' fill='none' stroke='#0f172a' stroke-width='1.2'/><path d='M 151.7,88.0 A 58,58 0 0,1 153,100' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 95,91 A 28,28 0 0,0 104.3,89.4' fill='none' stroke='#15803d' stroke-width='1.4'/><circle cx='355' cy='45' r='3.5' fill='#dc2626'/><circle cx='355' cy='100' r='3' fill='#0f172a'/><text x='72' y='67' font-size='12' font-weight='bold' fill='#0f172a'>S₁</text><text x='72' y='142' font-size='12' font-weight='bold' fill='#0f172a'>S₂</text><text x='72' y='105' font-size='12' font-weight='bold' fill='#dc2626'>d</text><text x='117' y='143' font-size='11' font-weight='bold' fill='#15803d'>N</text><text x='363' y='49' font-size='12' font-weight='bold' fill='#dc2626'>P</text><text x='363' y='104' font-size='12' font-weight='bold' fill='#0f172a'>O</text><text x='363' y='76' font-size='12' font-weight='bold' fill='#15803d'>y</text><text x='220' y='118' font-size='12' font-weight='bold' fill='#0f172a'>D</text><text x='158' y='96' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='100' y='86' font-size='10' font-weight='bold' fill='#15803d'>θ</text><text x='134' y='156' font-size='10' font-weight='bold' fill='#15803d'>S₂N = Δx = d sin θ</text></svg>"
     },
     {
       "id": "dia-5",
@@ -472,7 +535,7 @@
         "WBCHSE"
       ],
       "checklist": "Check: All bright peaks reach EQUAL height 4I₀ at φ = 0, ±2π, ±4π; all dark minima touch zero at ±π, ±3π; dashed average line at 2I₀ shows energy conservation.",
-      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ig' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='30' y1='155' x2='395' y2='155' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ig)'/><line x1='210' y1='168' x2='210' y2='18' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ig)'/><line x1='45' y1='100' x2='375' y2='100' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='5,4'/><path d='M 50,155 C 68,155 74,45 90,45 C 106,45 112,155 130,155 C 148,155 154,45 170,45 C 186,45 192,155 210,155' fill='none' stroke='none'/><path d='M 50,45 C 66,45 74,155 90,155 C 106,155 114,45 130,45 C 146,45 154,155 170,155 C 186,155 194,45 210,45 C 226,45 234,155 250,155 C 266,155 274,45 290,45 C 306,45 314,155 330,155 C 346,155 354,45 370,45' fill='none' stroke='#2563eb' stroke-width='2.5'/><text x='216' y='28' font-size='12' font-weight='bold' fill='#0f172a'>Intensity (I)</text><text x='216' y='46' font-size='11' font-weight='bold' fill='#2563eb'>4I₀</text><text x='324' y='95' font-size='11' font-weight='bold' fill='#dc2626'>Iavg = 2I₀</text><text x='206' y='172' font-size='11' font-weight='bold' fill='#0f172a'>0</text><text x='161' y='172' font-size='10' fill='#475569'>-π</text><text x='120' y='172' font-size='10' fill='#475569'>-2π</text><text x='244' y='172' font-size='10' fill='#475569'>+π</text><text x='281' y='172' font-size='10' fill='#475569'>+2π</text><text x='362' y='172' font-size='11' font-weight='bold' fill='#0f172a'>Phase φ</text></svg>"
+      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ig' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='30' y1='155' x2='395' y2='155' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ig)'/><line x1='210' y1='168' x2='210' y2='18' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-ig)'/><line x1='45' y1='100' x2='375' y2='100' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='5,4'/><path d='M 50,45 C 66,45 74,155 90,155 C 106,155 114,45 130,45 C 146,45 154,155 170,155 C 186,155 194,45 210,45 C 226,45 234,155 250,155 C 266,155 274,45 290,45 C 306,45 314,155 330,155 C 346,155 354,45 370,45' fill='none' stroke='#2563eb' stroke-width='2.5'/><text x='216' y='28' font-size='12' font-weight='bold' fill='#0f172a'>Intensity (I)</text><text x='216' y='46' font-size='11' font-weight='bold' fill='#2563eb'>4I₀</text><text x='324' y='95' font-size='11' font-weight='bold' fill='#dc2626'>Iavg = 2I₀</text><text x='206' y='172' font-size='11' font-weight='bold' fill='#0f172a'>0</text><text x='161' y='172' font-size='10' fill='#475569'>-π</text><text x='120' y='172' font-size='10' fill='#475569'>-2π</text><text x='244' y='172' font-size='10' fill='#475569'>+π</text><text x='281' y='172' font-size='10' fill='#475569'>+2π</text><text x='362' y='172' font-size='11' font-weight='bold' fill='#0f172a'>Phase φ</text></svg>"
     },
     {
       "id": "dia-6",
@@ -483,8 +546,8 @@
         "ISC",
         "WBCHSE"
       ],
-      "checklist": "Check: Slit AB of width a, parallel rays diffracted at angle θ, perpendicular AN giving path difference BN = a sin θ, and converging lens focusing parallel rays onto screen point P.",
-      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-df' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='85' y1='18' x2='85' y2='62' stroke='#0f172a' stroke-width='3.2'/><line x1='85' y1='132' x2='85' y2='180' stroke='#0f172a' stroke-width='3.2'/><line x1='24' y1='75' x2='82' y2='75' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><line x1='24' y1='97' x2='82' y2='97' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><line x1='24' y1='119' x2='82' y2='119' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><path d='M 215,24 Q 229,97 215,170 Q 201,97 215,24 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><line x1='365' y1='18' x2='365' y2='180' stroke='#0f172a' stroke-width='2.6'/><line x1='85' y1='62' x2='215' y2='36' stroke='#1e3a8a' stroke-width='1.7'/><line x1='85' y1='132' x2='215' y2='106' stroke='#1e3a8a' stroke-width='1.7'/><line x1='215' y1='36' x2='365' y2='58' stroke='#1e3a8a' stroke-width='1.7' marker-end='url(#arr-df)'/><line x1='215' y1='106' x2='365' y2='58' stroke='#1e3a8a' stroke-width='1.7' marker-end='url(#arr-df)'/><line x1='85' y1='62' x2='100' y2='129' stroke='#dc2626' stroke-width='1.8'/><line x1='85' y1='97' x2='365' y2='97' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='4,3'/><circle cx='365' cy='58' r='3.5' fill='#dc2626'/><text x='68' y='62' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='68' y='138' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='72' y='101' font-size='12' font-weight='bold' fill='#dc2626'>a</text><text x='104' y='142' font-size='11' font-weight='bold' fill='#dc2626'>N (BN = a sin θ)</text><text x='372' y='62' font-size='12' font-weight='bold' fill='#dc2626'>P</text><text x='372' y='101' font-size='12' font-weight='bold' fill='#0f172a'>O</text><text x='204' y='184' font-size='11' font-weight='bold' fill='#0f172a'>Lens</text></svg>"
+      "checklist": "Check: Slit AB of width a; diffraction angle θ marked with arc; perpendicular AN with 90° box giving BN = a sin θ; converging lens focuses parallel diffracted rays to screen point P.",
+      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-df' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='200' fill='#ffffff'/><line x1='85' y1='18' x2='85' y2='62' stroke='#0f172a' stroke-width='3.2'/><line x1='85' y1='132' x2='85' y2='182' stroke='#0f172a' stroke-width='3.2'/><line x1='24' y1='75' x2='80' y2='75' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><line x1='24' y1='97' x2='80' y2='97' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><line x1='24' y1='119' x2='80' y2='119' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><path d='M 215,24 Q 229,97 215,170 Q 201,97 215,24 Z' fill='#dbeafe' stroke='#0f172a' stroke-width='1.8'/><line x1='365' y1='18' x2='365' y2='182' stroke='#0f172a' stroke-width='2.6'/><line x1='85' y1='62' x2='150' y2='62' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='85' y1='62' x2='215' y2='36' stroke='#1e3a8a' stroke-width='1.8'/><line x1='85' y1='132' x2='215' y2='106' stroke='#1e3a8a' stroke-width='1.8'/><line x1='215' y1='36' x2='365' y2='58' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><line x1='215' y1='106' x2='365' y2='58' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-df)'/><line x1='85' y1='62' x2='98.5' y2='129.3' stroke='#dc2626' stroke-width='1.8'/><polyline points='96.9,121.5 104.8,119.9 106.3,127.7' fill='none' stroke='#0f172a' stroke-width='1.2'/><path d='M 128.1,53.4 A 44,44 0 0,1 129,62' fill='none' stroke='#dc2626' stroke-width='1.4'/><line x1='85' y1='97' x2='365' y2='97' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='4,3'/><circle cx='365' cy='58' r='3.5' fill='#dc2626'/><text x='68' y='62' font-size='12' font-weight='bold' fill='#0f172a'>A</text><text x='68' y='138' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='72' y='101' font-size='12' font-weight='bold' fill='#dc2626'>a</text><text x='134' y='59' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='101' y='145' font-size='11' font-weight='bold' fill='#dc2626'>N (BN = a sin θ)</text><text x='372' y='62' font-size='12' font-weight='bold' fill='#dc2626'>P</text><text x='372' y='101' font-size='12' font-weight='bold' fill='#0f172a'>O</text><text x='204' y='186' font-size='11' font-weight='bold' fill='#0f172a'>Lens</text></svg>"
     },
     {
       "id": "dia-7",
@@ -505,8 +568,8 @@
       "boards": [
         "WBCHSE"
       ],
-      "checklist": "Check: Unpolarised incident ray (dots + double arrows); reflected ray completely polarised (ONLY dots ⊥ plane); refracted ray partially polarised; mark 90° angle between reflected and refracted rays.",
-      "svg": "<svg viewBox='0 0 420 215' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-br' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='215' fill='#ffffff'/><rect x='25' y='110' width='370' height='92' fill='#eff6ff'/><line x1='25' y1='110' x2='395' y2='110' stroke='#0f172a' stroke-width='2.2'/><line x1='210' y1='18' x2='210' y2='202' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='85' y1='25' x2='208' y2='108' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-br)'/><line x1='210' y1='110' x2='335' y2='25' stroke='#dc2626' stroke-width='2.1' marker-end='url(#arr-br)'/><line x1='210' y1='110' x2='272' y2='198' stroke='#15803d' stroke-width='2.1' marker-end='url(#arr-br)'/><circle cx='252' cy='81' r='3.5' fill='#dc2626'/><circle cx='286' cy='58' r='3.5' fill='#dc2626'/><circle cx='135' cy='59' r='3.2' fill='#1e3a8a'/><line x1='154' y1='61' x2='168' y2='81' stroke='#1e3a8a' stroke-width='1.6'/><text x='184' y='66' font-size='12' font-weight='bold' fill='#1e3a8a'>iₚ</text><text x='220' y='66' font-size='12' font-weight='bold' fill='#dc2626'>iₚ</text><text x='218' y='162' font-size='12' font-weight='bold' fill='#15803d'>rₚ</text><text x='256' y='118' font-size='12' font-weight='bold' fill='#0f172a'>90°</text><text x='282' y='88' font-size='10' font-weight='bold' fill='#dc2626'>Plane Polarised (dots)</text><text x='36' y='44' font-size='10' font-weight='bold' fill='#1e3a8a'>Unpolarised</text><text x='284' y='182' font-size='10' font-weight='bold' fill='#15803d'>Partially Polarised</text></svg>"
+      "checklist": "Check: Vertical dashed normal NN'; angle arcs for ip, ip, and rp; exact 90° square between reflected and refracted rays; ONLY dots on reflected ray (plane polarised).",
+      "svg": "<svg viewBox='0 0 430 228' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-br1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-br2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-br3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='228' fill='#ffffff'/><rect x='25' y='115' width='380' height='98' fill='#eff6ff'/><line x1='25' y1='115' x2='405' y2='115' stroke='#0f172a' stroke-width='2.2'/><line x1='200' y1='18' x2='200' y2='214' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='83.5' y1='37.3' x2='141.8' y2='76.2' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-br1)'/><line x1='141.8' y1='76.2' x2='200' y2='115' stroke='#1e3a8a' stroke-width='2.1'/><line x1='200' y1='115' x2='258.2' y2='76.2' stroke='#dc2626' stroke-width='2.1' marker-end='url(#arr-br2)'/><line x1='258.2' y1='76.2' x2='316.5' y2='37.3' stroke='#dc2626' stroke-width='2.1'/><line x1='200' y1='115' x2='230.5' y2='160.8' stroke='#15803d' stroke-width='2.1' marker-end='url(#arr-br3)'/><line x1='230.5' y1='160.8' x2='261.1' y2='206.5' stroke='#15803d' stroke-width='2.1'/><polyline points='211.6,107.2 219.4,118.8 207.8,126.6' fill='none' stroke='#0f172a' stroke-width='1.4'/><path d='M 168.4,93.9 A 38,38 0 0,1 200,77' fill='none' stroke='#1e3a8a' stroke-width='1.4'/><path d='M 200,77 A 38,38 0 0,1 231.6,93.9' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 200,159 A 44,44 0 0,0 224.4,151.6' fill='none' stroke='#15803d' stroke-width='1.4'/><circle cx='116' cy='59' r='3' fill='#1e3a8a'/><line x1='124' y1='76' x2='136' y2='58' stroke='#1e3a8a' stroke-width='1.5'/><circle cx='280' cy='61.7' r='3.5' fill='#dc2626'/><circle cx='298' cy='49.7' r='3.5' fill='#dc2626'/><line x1='238' y1='188' x2='254' y2='176' stroke='#15803d' stroke-width='1.5'/><circle cx='241' cy='176.5' r='2.5' fill='#15803d'/><text x='195' y='14' font-size='11' font-weight='bold' fill='#64748b'>N</text><text x='194' y='224' font-size='11' font-weight='bold' fill='#64748b'>N'</text><text x='176' y='74' font-size='12' font-weight='bold' fill='#1e3a8a'>iₚ</text><text x='215' y='74' font-size='12' font-weight='bold' fill='#dc2626'>iₚ</text><text x='209' y='175' font-size='12' font-weight='bold' fill='#15803d'>rₚ</text><text x='224' y='121' font-size='11' font-weight='bold' fill='#0f172a'>90°</text><text x='275' y='92' font-size='10' font-weight='bold' fill='#dc2626'>Plane Polarised (dots)</text><text x='32' y='44' font-size='10' font-weight='bold' fill='#1e3a8a'>Unpolarised</text><text x='274' y='186' font-size='10' font-weight='bold' fill='#15803d'>Partially Polarised</text></svg>"
     }
   ],
   "formulas": [
@@ -578,6 +641,28 @@
     },
     {
       "id": "for-7",
+      "name": "Fresnel Distance (Validity of Ray Optics)",
+      "expr": "$$z_F = \\frac{a^2}{\\lambda}$$",
+      "units": "$z \\ll z_F$: Ray optics valid; $z \\gtrsim z_F$: Wave optics (diffraction) dominates",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Missing Orders & Source-Slit Visibility Condition",
+      "expr": "$$\\frac{d}{a} = \\frac{m}{p} \\;(\\text{missing } m\\text{-th YDSE max})$$\n$$\\frac{s}{S} < \\frac{\\lambda}{d} \\;(\\text{sharp YDSE fringes})$$",
+      "units": "$s$ = source slit width, $S$ = distance from source slit to double-slit plane",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
       "name": "Fringe Shift by Thin Transparent Slab in YDSE",
       "expr": "$$\\Delta x_{\\text{opt}} = (\\mu - 1)t$$\n$$x_0 = \\frac{D}{d}(\\mu - 1)t = \\frac{\\beta}{\\lambda}(\\mu - 1)t$$",
       "units": "Pattern shifts toward the slit carrying the slab; $\\beta$ stays unchanged",
@@ -587,7 +672,7 @@
       ]
     },
     {
-      "id": "for-8",
+      "id": "for-10",
       "name": "Malus's Law (Polariser-Analyser Pair)",
       "expr": "$$I_{\\text{after } P_1} = \\frac{I_{\\text{unpolarised}}}{2}$$\n$$I_{\\text{after } P_2} = I_0 \\cos^2\\theta$$",
       "units": "Always halve unpolarised intensity at the 1st polaroid first!",
@@ -596,7 +681,7 @@
       ]
     },
     {
-      "id": "for-9",
+      "id": "for-11",
       "name": "Brewster's Law",
       "expr": "$$\\mu = \\tan i_p$$\n$$i_p + r_p = 90^\\circ$$",
       "units": "Reflected and refracted rays are mutually perpendicular at $i_p$",
@@ -605,7 +690,7 @@
       ]
     },
     {
-      "id": "for-10",
+      "id": "for-12",
       "name": "Resolving Power of Microscope & Telescope",
       "expr": "$$\\text{RP}_{\\text{micro}} = \\frac{2\\mu\\sin\\theta}{\\lambda}$$\n$$\\text{RP}_{\\text{tele}} = \\frac{D}{1.22\\lambda}$$",
       "units": "$D$ = objective diameter; smaller $\\lambda$ gives higher resolving power",
@@ -694,6 +779,28 @@
     },
     {
       "id": "trp-8",
+      "title": "Angular Width vs. Linear Width ($D$-Dependence Trap)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying angular fringe width $\\theta$ doubles when the screen is moved twice as far ($D \\to 2D$).",
+      "fix": "**Linear** width ($\\beta = \\frac{\\lambda D}{d}$ or $w_0 = \\frac{2\\lambda D}{a}$) doubles with $D$, but **angular** width ($\\theta = \\frac{\\lambda}{d}$ or $\\frac{2\\lambda}{a}$) is **completely independent of $D$**!"
+    },
+    {
+      "id": "trp-9",
+      "title": "Source Slit Too Wide or Too Close in YDSE",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Thinking making the single source slit $S$ wider always gives brighter, better fringes.",
+      "fix": "If $s/S \\ge \\lambda/d$, overlapping patterns from different points of the wide source slit **wash out the contrast** and the fringes completely disappear into uniform illumination!"
+    },
+    {
+      "id": "trp-10",
       "title": "Unpolarised Light Entering Polariser-Analyser Pair",
       "boards": [
         "WBCHSE"
@@ -848,6 +955,42 @@
       "exp": "Single-slit minima occur at $a\\sin\\theta = n\\lambda$. For $n = 2$, $a\\sin\\theta = 2\\lambda$."
     },
     {
+      "id": "drl-13",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "For an aperture of width $3\\text{ mm}$ illuminated by light of wavelength $500\\text{ nm}$, the Fresnel distance up to which ray optics holds is:",
+      "options": [
+        "$9\\text{ m}$",
+        "$18\\text{ m}$",
+        "$27\\text{ m}$",
+        "$36\\text{ m}$"
+      ],
+      "ans": 1,
+      "exp": "$z_F = \\frac{a^2}{\\lambda} = \\frac{(3 \\times 10^{-3})^2}{500 \\times 10^{-9}} = \\frac{9 \\times 10^{-6}}{5 \\times 10^{-7}} = 18\\text{ m}$."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In a double-slit experiment with slit separation $d = 3a$ (where $a$ is each slit width), which interference maximum orders are missing due to single-slit diffraction minima?",
+      "options": [
+        "$m = 1, 2, 3\\dots$",
+        "$m = 2, 4, 6\\dots$",
+        "$m = 3, 6, 9\\dots$",
+        "No orders are missing"
+      ],
+      "ans": 2,
+      "exp": "Missing orders satisfy $m = p(d/a) = 3p$, so orders $m = 3, 6, 9\\dots$ vanish!"
+    },
+    {
       "id": "drl-9",
       "type": "1M Assertion-Reason",
       "boards": [
@@ -988,6 +1131,20 @@
       "tip": "Classic 2025/2026 CBSE 1M competency twist—doubling $a$ quadruples peak intensity!"
     },
     {
+      "id": "bq-29",
+      "topic": "Fresnel Distance Numerical (NCERT Ex 10.8 PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Estimate the distance for which ray optics is a good approximation for an aperture of width $4\\text{ mm}$ and wavelength $400\\text{ nm}$.",
+      "ans": "[0.5M] **Fresnel Distance Formula:** $$z_F = \\frac{a^2}{\\lambda}$$\n[0.5M] **Substitution ($a = 4 \\times 10^{-3}\\text{ m}, \\lambda = 400 \\times 10^{-9}\\text{ m}$):** $$z_F = \\frac{(4 \\times 10^{-3})^2}{400 \\times 10^{-9}} = \\frac{16 \\times 10^{-6}}{4 \\times 10^{-7}} = \\boxed{40\\text{ m}}$$",
+      "tip": "Direct NCERT Exercise 10.8—ray optics holds well up to $40\\text{ m}$!"
+    },
+    {
       "id": "bq-6",
       "topic": "Brewster's Angle for Glass (WBCHSE PYQ)",
       "marks": "1M",
@@ -1067,7 +1224,7 @@
       "diagram": "REF:dia-1",
       "q": "Sketch the emergent wavefront when a plane wavefront passes through (i) a thin glass prism, and (ii) a thin convex lens. Briefly explain the shape change.",
       "ans": "[1M] **(i) Thin Prism:** The lower thicker glass section slows the wavefront longer than the thin apex, tilting the emergent plane wavefront **away from the apex** toward the base.\n[1M] **(ii) Convex Lens:** The thicker central glass delays the centre of the wavefront more than the thin edges, converting the plane wavefront into a **converging spherical wavefront** focused at $F$.",
-      "tip": "Always draw at least 2 incident and 2 emergent wavefronts with perpendicular rays."
+      "tip": "Always draw perpendicular ray arrows alongside at least 2 incident and 2 emergent wavefronts."
     },
     {
       "id": "bq-12",
@@ -1084,6 +1241,34 @@
       "tip": "Present in a crisp 2-column table in the board exam for instant full marks!"
     },
     {
+      "id": "bq-30",
+      "topic": "Source-Slit Width & Fringe Visibility Condition (NCERT PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "In Young's double-slit experiment, how does the interference pattern change if (i) the source slit $S$ is moved closer to the double-slit plane, or (ii) the width $s$ of the source slit is increased?",
+      "ans": "[1M] **Visibility Condition:** Sharp fringes require the condition $$\\frac{s}{S} < \\frac{\\lambda}{d}$$ where $s$ is source-slit width and $S$ is its distance from the double-slit plane.\n[1M] **Effect of Both Changes:** Moving $S$ closer (decreasing $S$) or widening the source slit (increasing $s$) increases $s/S$. Fringes from different points of the source overlap progressively—**sharpness/contrast decreases**, and once $s/S \\ge \\lambda/d$, the fringes **completely disappear** into uniform illumination.",
+      "tip": "Classic NCERT Exercise 10.12(c)&(d)—always state the inequality $s/S < \\lambda/d$!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Sound vs. Light Diffraction Around Corners (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "We can easily hear a person speaking behind a wall or around an open doorway, yet we cannot see them. Explain using wave optics.",
+      "ans": "[1M] **Condition for Prominent Diffraction:** Significant bending around an obstacle requires the aperture/obstacle size $a$ to be **comparable to the wavelength $\\lambda$**.\n[1M] **Comparison of Wavelengths:** Audible sound waves have $\\lambda \\sim 0.1\\text{ m to } 1\\text{ m}$, comparable to doorways and walls—so sound diffracts easily. Visible light has $\\lambda \\sim 5 \\times 10^{-7}\\text{ m}$ ($\\ll a$), so light travels almost straight with negligible diffraction around doors.",
+      "tip": "State the numerical order of magnitude of $\\lambda$ for both sound and visible light for full 2M."
+    },
+    {
       "id": "bq-13",
       "topic": "Three Polaroids Malus Law Numerical (WBCHSE PYQ)",
       "marks": "2M",
@@ -1094,6 +1279,18 @@
       "q": "Unpolarised light of intensity $I_0$ falls on two crossed polaroids $P_1$ and $P_3$. A third polaroid $P_2$ is inserted between them at $45^\\circ$ to $P_1$. Find the final transmitted intensity.",
       "ans": "[0.5M] **After Polaroid $P_1$ (unpolarised $\\to$ polarised):** $$I_1 = \\frac{I_0}{2}$$\n[0.75M] **After Middle Polaroid $P_2$ ($\\theta = 45^\\circ$):** $$I_2 = I_1 \\cos^2 45^\\circ = \\frac{I_0}{2} \\times \\frac{1}{2} = \\frac{I_0}{4}$$\n[0.75M] **After Final Polaroid $P_3$ (angle with $P_2$ is $90^\\circ - 45^\\circ = 45^\\circ$):** $$I_3 = I_2 \\cos^2 45^\\circ = \\frac{I_0}{4} \\times \\frac{1}{2} = \\boxed{\\frac{I_0}{8}}$$",
       "tip": "Classic surprise: two crossed polaroids transmit ZERO, yet inserting a third polaroid between them lets $I_0/8$ pass!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Polarisation by Scattering & Uses of Polaroids (WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Why is sunlight scattered at $90^\\circ$ by air molecules completely plane-polarised? State any two practical uses of Polaroids.",
+      "ans": "[1M] **Scattering Mechanism:** Electric field of unpolarised sunlight sets electrons in air molecules oscillating perpendicular to the incident beam. Since an oscillating dipole radiates **zero energy along its own axis of oscillation**, light scattered at $90^\\circ$ contains vibrations strictly in one direction (**plane-polarised**).\n[1M] **Two Uses of Polaroids (0.5M each):** (1) Cutting road/water glare in **Polaroid sunglasses**; (2) Viewing **3D stereoscopic movies** and controlling brightness in aircraft windows.",
+      "tip": "WBCHSE Semester IV short-answer favourite."
     },
     {
       "id": "bq-14",
@@ -1162,8 +1359,36 @@
       ],
       "diagram": "REF:dia-2",
       "q": "Using Huygens' principle, draw a labelled diagram showing reflection of a plane wavefront from a plane reflecting surface and prove the laws of reflection.",
-      "ans": "[1M] **Diagram & Wavelet Construction:** Plane wavefront $AB$ hits surface $MN$ at angle $i$. In time $t = BC/v$, secondary wavelet from $A$ forms an arc of radius $AE = vt = BC$. Tangent $CE$ is the reflected wavefront.\n[1M] **Congruence Proof:** In right $\\triangle ABC$ and $\\triangle AEC$: $BC = AE = vt$, $AC$ is common, and $\\angle B = \\angle E = 90^\\circ$. Hence $\\triangle ABC \\cong \\triangle AEC$ (RHS).\n[1M] **Conclusion:** By CPCT, $\\angle BAC = \\angle ECA \\implies \\boxed{\\angle i = \\angle r}$. Also incident ray, reflected ray, and normal lie in the same plane.",
-      "tip": "Do NOT forget the 90° symbols at B & E and the second law (coplanarity) for full 3M!"
+      "ans": "[1M] **Diagram & Wavelet Construction:** Draw normals $N_1, N_2$, incident wavefront $AB$, and reflected wavefront $CE$ with $AE = BC = vt$ and right angles at $B, E$.\n[1M] **Congruence Proof:** In right $\\triangle ABC$ and $\\triangle AEC$: $BC = AE = vt$, $AC$ is common, and $\\angle B = \\angle E = 90^\\circ$. Hence $\\triangle ABC \\cong \\triangle AEC$ (RHS).\n[1M] **Conclusion:** By CPCT, $\\angle BAC = \\angle ECA \\implies \\boxed{\\angle i = \\angle r}$. Also incident ray, reflected ray, and normal lie in the same plane.",
+      "tip": "Always draw normals $N_1, N_2$, $90^\\circ$ boxes at $B, E$, and state coplanarity for full 3M!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Huygens Proof of Refraction (Denser to Rarer) & Critical Angle (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "q": "Using Huygens' wave theory, draw a labelled diagram of refraction of a plane wavefront travelling from a **denser medium ($v_1$)** into a **rarer medium ($v_2 > v_1$)** and deduce Snell's law and the critical angle $i_c$.",
+      "ans": "[1M] **Diagram & Wavelet Arc ($AE > BC$):** Draw normals $N_1 N_1', N_2 N_2'$, incident wavefront $AB$ in denser medium, and larger wavelet radius $AE = v_2 t > BC = v_1 t$ in rarer medium so tangent $CE$ tilts away from normal ($r > i$).\n[1M] **Snell Law Proof:** From right $\\triangle ABC$ and $\\triangle AEC$: $$\\frac{\\sin i}{\\sin r} = \\frac{BC/AC}{AE/AC} = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1}$$\n[1M] **Critical Angle Deduction:** Setting $r = 90^\\circ$ gives $i = i_c$: $$\\boxed{\\sin i_c = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1}}$$",
+      "tip": "Frequently asked CBSE/ISC twist on the standard rarer-to-denser Huygens proof!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Unequal-Amplitude Interference & Phase Angle Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two coherent waves of amplitudes $3a$ and $a$ superpose at a point. Find (i) the ratio $I_{\\max} / I_{\\min}$, and (ii) the phase difference $\\phi$ at which the resultant intensity equals half the maximum intensity ($I = I_{\\max}/2$).",
+      "ans": "[1M] **Part (i) Ratio $I_{\\max}/I_{\\min}$:** $$\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{3a + a}{3a - a}\\right)^2 = \\left(\\frac{4a}{2a}\\right)^2 = \\boxed{4 : 1}$$\n[1M] **Part (ii) Resultant Intensity Formula ($I_1 = 9I_0, I_2 = I_0, I_{\\max} = 16I_0$):** $$I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\phi = 9I_0 + I_0 + 6I_0\\cos\\phi = 10I_0 + 6I_0\\cos\\phi$$\n[1M] **Set $I = I_{\\max}/2 = 8I_0$:** $$10I_0 + 6I_0\\cos\\phi = 8I_0 \\implies 6\\cos\\phi = -2 \\implies \\cos\\phi = -\\frac{1}{3} \\implies \\boxed{\\phi = \\cos^{-1}\\left(-\\frac{1}{3}\\right)}$$",
+      "tip": "Careful: do NOT use $I = 4I_0\\cos^2(\\phi/2)$ when amplitudes are unequal—always use $I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\phi$!"
     },
     {
       "id": "bq-19",
@@ -1202,7 +1427,7 @@
       "diagram": "REF:dia-4",
       "q": "<b>Passage:</b> In a physics lab, a student sets up Young's double-slit experiment using a monochromatic laser of wavelength $\\lambda = 500\\text{ nm}$, slit separation $d = 1.0\\text{ mm}$, and screen distance $D = 1.0\\text{ m}$. Each slit alone produces intensity $I_0$ on the screen.\n(i) Calculate the fringe width $\\beta$ on the screen. (1M)\n(ii) What is the resultant intensity at a point where the path difference is $\\lambda/4$? (1M)\n(iii) If one slit is completely covered with opaque paper, what happens to the pattern on the screen? (1M)\n(iv) How does $\\beta$ change if the green laser ($500\\text{ nm}$) is replaced by a red laser ($650\\text{ nm}$)? (1M)",
       "ans": "[1M] **(i) Fringe Width:** $$\\beta = \\frac{\\lambda D}{d} = \\frac{500 \\times 10^{-9} \\times 1.0}{1.0 \\times 10^{-3}} = 5 \\times 10^{-4}\\text{ m} = 0.5\\text{ mm}$$\n[1M] **(ii) Intensity at $\\Delta x = \\lambda/4$:** Phase $\\phi = \\frac{2\\pi}{\\lambda}(\\lambda/4) = \\frac{\\pi}{2}$. Thus $I = 4I_0\\cos^2(\\pi/4) = 4I_0 \\times \\frac{1}{2} = 2I_0$.\n[1M] **(iii) Covering One Slit:** The two-slit interference fringes **disappear** and are replaced by a **single-slit diffraction pattern** (broad central maximum of intensity $I_0$).\n[1M] **(iv) Green to Red Laser:** Since $\\beta \\propto \\lambda$ and $\\lambda_{\\text{red}} > \\lambda_{\\text{green}}$, fringe width **increases** ($\\beta_{\\text{red}} = 0.65\\text{ mm}$).",
-      "tip": "Direct CBSE/ISC Section D 4M Case Study blueprint—remember covering one slit leaves a single-slit diffraction pattern, not just blank light!"
+      "tip": "Direct CBSE/ISC Section D 4M Case Study blueprint—covering one slit leaves single-slit diffraction, not blank uniform light!"
     },
     {
       "id": "bq-22",
@@ -1226,7 +1451,7 @@
         "WBCHSE"
       ],
       "diagram": "REF:dia-8",
-      "q": "<b>Passage:</b> Sunlight reflecting off a wet asphalt road ($mu = 1.33$) causes harsh horizontal glare for drivers. Polaroid sunglasses filter out this glare effectively.\n(i) Why is light reflected from a horizontal road predominantly horizontally polarised? (1M)\n(ii) How must the pass-axis of Polaroid sunglasses be oriented to block this glare? (1M)\n(iii) Calculate Brewster's polarising angle for water ($mu = 1.33$, given $\tan 53^\\circ \\approx 1.33$). (1M)\n(iv) If plane-polarised light of intensity $40\\text{ W/m}^2$ falls on a polaroid with pass-axis at $60^\\circ$, find the transmitted intensity. (1M)",
+      "q": "<b>Passage:</b> Sunlight reflecting off a wet asphalt road ($\\mu = 1.33$) causes harsh horizontal glare for drivers. Polaroid sunglasses filter out this glare effectively.\n(i) Why is light reflected from a horizontal road predominantly horizontally polarised? (1M)\n(ii) How must the pass-axis of Polaroid sunglasses be oriented to block this glare? (1M)\n(iii) Calculate Brewster's polarising angle for water ($\\mu = 1.33$, given $\\tan 53^\\circ \\approx 1.33$). (1M)\n(iv) If plane-polarised light of intensity $40\\text{ W/m}^2$ falls on a polaroid with pass-axis at $60^\\circ$, find the transmitted intensity. (1M)",
       "ans": "[1M] **(i) Cause of Horizontal Polarisation:** Reflected light at or near Brewster's angle contains electric-field vibrations predominantly **parallel to the reflecting surface** (i.e., horizontal for a flat road).\n[1M] **(ii) Pass-Axis Orientation:** The pass-axis of Polaroid sunglasses must be aligned **vertically** so it blocks the horizontal glare vibrations completely.\n[1M] **(iii) Brewster Angle:** $\\tan i_p = \\mu = 1.33 \\implies i_p \\approx 53^\\circ$.\n[1M] **(iv) Malus Law Calculation:** $$I = I_0 \\cos^2 60^\\circ = 40 \\times \\left(\\frac{1}{2}\\right)^2 = \\boxed{10\\text{ W/m}^2}$$",
       "tip": "Real-world application case study ideal for WBCHSE Semester IV."
     },
@@ -1241,8 +1466,8 @@
       ],
       "diagram": "REF:dia-3",
       "q": "(a) State Huygens' principle. Using it, draw a labelled diagram of refraction of a plane wavefront from a rarer medium ($v_1$) into a denser medium ($v_2$) and prove **Snell's Law**. (3M)\n(b) Monochromatic light of wavelength $589\\text{ nm}$ is incident from air onto water ($\\mu = 1.33$). Calculate the wavelength, frequency, and speed of the refracted light inside water. (2M)",
-      "ans": "[1M] **Part (a) Huygens Statement & Diagram:** Every point on a primary wavefront emits secondary wavelets spreading at speed $v$; their forward tangent envelope gives the new wavefront. Draw incident wavefront $AB$ and refracted wavefront $CE$ with $AE = v_2 t < BC = v_1 t$.\n[1M] **Sine Ratios:** From right $\\triangle ABC$: $\\sin i = \\frac{BC}{AC} = \\frac{v_1 t}{AC}$. From right $\\triangle AEC$: $\\sin r = \\frac{AE}{AC} = \\frac{v_2 t}{AC}$.\n[1M] **Snell Law Proof:** $$\\frac{\\sin i}{\\sin r} = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1} = {^1\\mu_2}$$\n[2M] **Part (b) Numerical (NCERT Ex 10.1):**\n- **Frequency (unchanged):** $\\nu = \\frac{c}{\\lambda_a} = \\frac{3 \\times 10^8}{589 \\times 10^{-9}} \\approx 5.09 \\times 10^{14}\\text{ Hz}$.\n- **Speed in water:** $v_w = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{1.33} \\approx 2.26 \\times 10^8\\text{ m/s}$.\n- **Wavelength in water:** $\\lambda_w = \\frac{\\lambda_a}{\\mu} = \\frac{589}{1.33} \\approx 443\\text{ nm}$.",
-      "tip": "Most repeated 5M Wave Optics question in CBSE & ISC history—draw right-angle marks at B & E!"
+      "ans": "[1M] **Part (a) Huygens Statement & Diagram:** Every point on a primary wavefront emits secondary wavelets spreading at speed $v$; their forward tangent envelope gives the new wavefront. Draw normals $N_1 N_1', N_2 N_2'$, incident wavefront $AB$, and refracted wavefront $CE$ with $AE = v_2 t < BC = v_1 t$.\n[1M] **Sine Ratios:** From right $\\triangle ABC$: $\\sin i = \\frac{BC}{AC} = \\frac{v_1 t}{AC}$. From right $\\triangle AEC$: $\\sin r = \\frac{AE}{AC} = \\frac{v_2 t}{AC}$.\n[1M] **Snell Law Proof:** $$\\frac{\\sin i}{\\sin r} = \\frac{v_1}{v_2} = \\frac{\\mu_2}{\\mu_1} = {^1\\mu_2}$$\n[2M] **Part (b) Numerical (NCERT Ex 10.1):**\n- **Frequency (unchanged):** $\\nu = \\frac{c}{\\lambda_a} = \\frac{3 \\times 10^8}{589 \\times 10^{-9}} \\approx 5.09 \\times 10^{14}\\text{ Hz}$.\n- **Speed in water:** $v_w = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{1.33} \\approx 2.26 \\times 10^8\\text{ m/s}$.\n- **Wavelength in water:** $\\lambda_w = \\frac{\\lambda_a}{\\mu} = \\frac{589}{1.33} \\approx 443\\text{ nm}$.",
+      "tip": "Most repeated 5M Wave Optics question in CBSE & ISC history—draw normals and $90^\\circ$ marks at $B, E$!"
     },
     {
       "id": "bq-25",
@@ -1294,7 +1519,7 @@
       ],
       "diagram": "REF:dia-8",
       "q": "(a) State and prove **Brewster's Law** of polarisation by reflection, showing that reflected and refracted rays are perpendicular at the polarising angle. (2.5M)\n(b) State **Malus's Law**. Unpolarised light of intensity $32\\text{ W/m}^2$ passes through three polaroids such that the 1st and 3rd are crossed and the 2nd makes $30^\\circ$ with the 1st. Find the emergent intensity. (2.5M)",
-      "ans": "[1.5M] **Part (a) Brewster Proof:** At polarising angle $i_p$, reflected light is completely plane-polarised and perpendicular to refracted ray ($i_p + r_p = 90^\\circ \\implies r_p = 90^\\circ - i_p$). By Snell law: $$\\mu = \\frac{\\sin i_p}{\\sin(90^\\circ - i_p)} = \\frac{\\sin i_p}{\\cos i_p} \\implies \\boxed{\\mu = \\tan i_p}$$\n[1M] **Diagram:** Draw incident unpolarised ray, completely polarised reflected ray (dots only), partially polarised refracted ray, and $90^\\circ$ mark.\n[0.5M] **Part (b) Malus Law:** $I = I_0 \\cos^2\\theta$ for plane-polarised light.\n[2M] **Step-by-Step Numerical:**\n- After $P_1$: $I_1 = 32/2 = 16\\text{ W/m}^2$.\n- After $P_2$ ($\\theta_1 = 30^\\circ$): $I_2 = 16 \\cos^2 30^\\circ = 16 \\times \\frac{3}{4} = 12\\text{ W/m}^2$.\n- After $P_3$ ($\\theta_2 = 90^\\circ - 30^\\circ = 60^\\circ$): $I_3 = 12 \\cos^2 60^\\circ = 12 \\times \\frac{1}{4} = \\boxed{3\\text{ W/m}^2}$.",
+      "ans": "[1.5M] **Part (a) Brewster Proof:** At polarising angle $i_p$, reflected light is completely plane-polarised and perpendicular to refracted ray ($i_p + r_p = 90^\\circ \\implies r_p = 90^\\circ - i_p$). By Snell law: $$\\mu = \\frac{\\sin i_p}{\\sin(90^\\circ - i_p)} = \\frac{\\sin i_p}{\\cos i_p} \\implies \\boxed{\\mu = \\tan i_p}$$\n[1M] **Diagram:** Draw vertical normal $NN'$, incident unpolarised ray, completely polarised reflected ray (dots only), partially polarised refracted ray, and $90^\\circ$ mark.\n[0.5M] **Part (b) Malus Law:** $I = I_0 \\cos^2\\theta$ for plane-polarised light.\n[2M] **Step-by-Step Numerical:**\n- After $P_1$: $I_1 = 32/2 = 16\\text{ W/m}^2$.\n- After $P_2$ ($\\theta_1 = 30^\\circ$): $I_2 = 16 \\cos^2 30^\\circ = 16 \\times \\frac{3}{4} = 12\\text{ W/m}^2$.\n- After $P_3$ ($\\theta_2 = 90^\\circ - 30^\\circ = 60^\\circ$): $I_3 = 12 \\cos^2 60^\\circ = 12 \\times \\frac{1}{4} = \\boxed{3\\text{ W/m}^2}$.",
       "tip": "Complete 5M WBCHSE Polarisation topper answer—notice $\\theta_2 = 90^\\circ - 30^\\circ = 60^\\circ$!"
     }
   ]
