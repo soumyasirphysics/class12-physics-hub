@@ -1,0 +1,1302 @@
+{
+  "id": "ch01-charges-fields",
+  "number": 1,
+  "title": "Electric Charges & Fields",
+  "unit": "Unit I: Electrostatics",
+  "weightage": {
+    "CBSE": 8,
+    "ISC": 8,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Basic Properties of Electric Charge",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Additivity:** Total charge is the algebraic sum: $Q = q_1 + q_2 + \\dots + q_n$.\n2. **Conservation:** Total electric charge of an isolated system always remains constant.\n3. **Quantisation:** Every free charge is an integral multiple of $e = 1.6 \\times 10^{-19}\\text{ C}$: $$q = \\pm ne \\quad (n = 1, 2, 3, \\dots)$$",
+      "note": "Charge is **invariant** (independent of speed), unlike relativistic mass."
+    },
+    {
+      "id": "law-2",
+      "title": "Coulomb's Law & Dielectric Constant (K)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Electrostatic force between two stationary point charges $q_1, q_2$ separated by $r$ in vacuum acts along the line joining them: $$F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$$ In a medium of dielectric constant $K = \\varepsilon_r = \\frac{\\varepsilon}{\\varepsilon_0}$, force drops to $F_m = \\frac{F_{\\text{vac}}}{K}$.",
+      "note": "$\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$; $\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$."
+    },
+    {
+      "id": "law-3",
+      "title": "Principle of Superposition of Forces",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Net electrostatic force on any charge due to a system of charges is the **vector sum** of individual forces exerted by each charge independently: $$\\vec{F}_1 = \\vec{F}_{12} + \\vec{F}_{13} + \\dots + \\vec{F}_{1n}$$ The force between any two charges is **unaffected** by other charges.",
+      "note": "Resolve forces into $x$ and $y$ components for triangle/square board numericals."
+    },
+    {
+      "id": "law-4",
+      "title": "Electric Field & Properties of Field Lines",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Electric field:** Force per unit vanishingly small positive test charge: $\\vec{E} = \\lim_{q_0 \\to 0} \\frac{\\vec{F}}{q_0}$ ($\\text{N C}^{-1}$ or $\\text{V m}^{-1}$).\n**Properties:** (1) Start on $+q$ and end on $-q$ (never form closed loops); (2) Tangent gives direction of $\\vec{E}$; (3) **Two field lines NEVER intersect**; (4) Always **perpendicular** to a conductor surface; (5) Crowding indicates field strength.",
+      "note": "Electrostatic field lines never form closed loops because the electrostatic field is **conservative**."
+    },
+    {
+      "id": "law-5",
+      "title": "Electric Dipole & Dipole Moment",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Two equal and opposite charges ($+q, -q$) separated by small distance $2a$. Its **dipole moment** is a vector directed from **$-q$ to $+q$**: $$\\vec{p} = q(2\\vec{a})$$ SI unit: **coulomb-metre ($\\text{C m}$)**.",
+      "note": "Ideal (point) dipole: $2a \\to 0, q \\to \\infty$ with finite $p = 2qa$."
+    },
+    {
+      "id": "law-6",
+      "title": "Dipole Equilibrium in Uniform vs. Non-Uniform Field",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "In a **uniform** field $\\vec{E}$: $\\vec{F}_{\\text{net}} = 0$ and $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$.\n- **Stable equilibrium:** $\\theta = 0^\\circ$ ($\\vec{p} \\parallel \\vec{E}$, $U = -pE$ min).\n- **Unstable equilibrium:** $\\theta = 180^\\circ$ ($\\vec{p}$ antiparallel to $\\vec{E}$, $U = +pE$ max).\nIn a **non-uniform** field, a dipole experiences **both** a net force and a torque.",
+      "note": "Always distinguish uniform vs. non-uniform fields in 1M/2M conceptual questions."
+    },
+    {
+      "id": "law-7",
+      "title": "Electric Flux",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Electric flux** ($\\Phi_E$) measures the total electric field lines crossing a surface normally: $$\\Phi_E = \\int \\vec{E} \\cdot d\\vec{S} = EA\\cos\\theta \\quad (\\text{uniform } \\vec{E})$$ where $\\theta$ is the angle between $\\vec{E}$ and outward normal $\\hat{n}$. Scalar; SI unit: $\\text{N m}^2\\text{ C}^{-1}$ (or $\\text{V m}$).",
+      "note": "If the *plane* makes $30^\\circ$ with $\\vec{E}$, the normal makes $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$."
+    },
+    {
+      "id": "law-8",
+      "title": "Gauss's Law in Electrostatics",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Total electric flux through any **closed surface** (Gaussian surface) in vacuum equals $\\frac{1}{\\varepsilon_0}$ times the **net enclosed charge** ($q_{\\text{enc}}$): $$\\Phi_E = \\oint \\vec{E} \\cdot d\\vec{S} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$$",
+      "note": "Flux depends ONLY on $q_{\\text{enc}}$ (independent of shape/size), whereas $\\vec{E}$ on the surface depends on ALL charges."
+    },
+    {
+      "id": "law-9",
+      "title": "Continuous Charge Distributions (λ, σ, ρ)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Linear charge density:** $\\lambda = \\frac{dq}{dl}$ ($\\text{C m}^{-1}$).\n2. **Surface charge density:** $\\sigma = \\frac{dq}{dS}$ ($\\text{C m}^{-2}$).\n3. **Volume charge density:** $\\rho = \\frac{dq}{dV}$ ($\\text{C m}^{-3}$).",
+      "note": "Used directly in all Gauss's law applications."
+    },
+    {
+      "id": "law-10",
+      "title": "Charging by Induction",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Electrostatic induction** charges an insulated conductor without contact: bring a charged rod near it, earth the far side so free electrons flow to/from earth, remove the earth connection **first**, then remove the rod—leaving an **opposite charge**.",
+      "note": "ISC & WBCHSE syllabus (trimmed from rationalised CBSE). Always disconnect earthing BEFORE removing the rod."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Coulomb's Law in Vector Form & Newton's Third Law",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Position & Displacement Vectors",
+          "math": "Charges $q_1, q_2$ lie at $\\vec{r}_1, \\vec{r}_2$ from origin $O$. Vector from $q_1$ to $q_2$ is $\\vec{r}_{21} = \\vec{r}_2 - \\vec{r}_1$ with unit vector $\\hat{r}_{21} = \\frac{\\vec{r}_{21}}{ | \\vec{r}_{21} | }$, and $\\vec{r}_{12} = -\\vec{r}_{21}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Force Vectors $\\vec{F}_{21}$ and $\\vec{F}_{12}$",
+          "math": "$$\\boxed{\\vec{F}_{21} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{21}^2}\\hat{r}_{21} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{ | \\vec{r}_2 - \\vec{r}_1 | ^3}(\\vec{r}_2 - \\vec{r}_1)}$$ Similarly $\\vec{F}_{12} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r_{12}^2}\\hat{r}_{12}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Newton's Third Law",
+          "math": "Since $\\hat{r}_{12} = -\\hat{r}_{21}$ and $r_{12} = r_{21}$: $$\\boxed{\\vec{F}_{12} = -\\vec{F}_{21}}$$ Electrostatic force is a central force obeying Newton's Third Law."
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Electric Field on the Axial Line of an Electric Dipole",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Individual Fields at Axial Point $P$",
+          "math": "Dipole ($-q$ at $A$, $+q$ at $B$, length $2a$, $\\vec{p} = 2qa\\hat{p}$). At axial point $P$ at distance $r$ from centre $O$: $$\\vec{E}_{+q} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{(r - a)^2}\\hat{p}, \\qquad \\vec{E}_{-q} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{(r + a)^2}\\hat{p}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Vector Addition Along Axis",
+          "math": "$$\\vec{E}_{\\text{axial}} = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{(r - a)^2} - \\frac{1}{(r + a)^2}\\right]\\hat{p} = \\frac{q}{4\\pi\\varepsilon_0}\\frac{4ar}{(r^2 - a^2)^2}\\hat{p}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute $p = 2qa$ & Short-Dipole Limit ($r \\gg a$)",
+          "math": "$$\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2pr}{(r^2 - a^2)^2}\\hat{p} \\xrightarrow{r \\gg a} \\boxed{\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2\\vec{p}}{r^3}}$$ (Directed **parallel** to $\\vec{p}$.)"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Electric Field on the Equatorial Line of an Electric Dipole",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Equal Field Magnitudes at Equatorial Point $P$",
+          "math": "At distance $r$ on perpendicular bisector, $AP = BP = \\sqrt{r^2 + a^2}$: $$E_{+q} = E_{-q} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2 + a^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Component Resolution",
+          "math": "Vertical components ($E\\sin\\theta$) cancel out. Horizontal components add **antiparallel to $\\vec{p}$**: $$E_{\\text{eq}} = 2E_{+q}\\cos\\theta = \\frac{2q}{4\\pi\\varepsilon_0(r^2 + a^2)}\\cos\\theta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute $\\cos\\theta = \\frac{a}{\\sqrt{r^2 + a^2}}$ & Short-Dipole Limit",
+          "math": "$$\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{(r^2 + a^2)^{3/2}} \\xrightarrow{r \\gg a} \\boxed{\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3}}$$ At equal large $r$: $ | \\vec{E}_{\\text{axial}} | = 2 | \\vec{E}_{\\text{eq}} | $."
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Torque on an Electric Dipole in a Uniform Electric Field",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Forces Forming a Couple",
+          "math": "Dipole $AB$ ($2a$, charges $\\pm q$) at angle $\\theta$ to uniform $\\vec{E}$ experiences $\\vec{F}_+ = +q\\vec{E}$ and $\\vec{F}_- = -q\\vec{E}$. Net force $\\vec{F}_{\\text{net}} = 0$, but different lines of action form a couple."
+        },
+        {
+          "mark": "1M",
+          "label": "Torque Magnitude",
+          "math": "From right $\\triangle ABC$, perpendicular arm $BC = 2a\\sin\\theta$: $$\\tau = qE(2a\\sin\\theta) = (2qa)E\\sin\\theta = pE\\sin\\theta$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Vector Form & Equilibrium",
+          "math": "$$\\boxed{\\vec{\\tau} = \\vec{p} \\times \\vec{E}}$$ Max torque $\\tau_{\\max} = pE$ at $\\theta = 90^\\circ$; $\\tau = 0$ at $\\theta = 0^\\circ$ (stable) and $180^\\circ$ (unstable)."
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Deduction of Coulomb's Law from Gauss's Law",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Spherical Gaussian Surface",
+          "math": "Enclose point charge $+q$ at centre of sphere of radius $r$. By symmetry, $\\vec{E} \\parallel d\\vec{S}$ ($\\theta = 0^\\circ$) and $E$ is uniform everywhere on the surface."
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Gauss's Law & Force on $q_0$",
+          "math": "$$\\oint \\vec{E} \\cdot d\\vec{S} = E(4\\pi r^2) = \\frac{q}{\\varepsilon_0} \\implies E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2} \\implies \\boxed{F = q_0 E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q q_0}{r^2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Electric Field of an Infinitely Long Straight Charged Wire (Gauss's Law)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Coaxial Cylindrical Gaussian Surface",
+          "math": "Infinite wire of linear density $+\\lambda$. Enclose length $l$ in coaxial cylinder of radius $r$ ($q_{\\text{enc}} = \\lambda l$). By symmetry, $\\vec{E}$ is radially outward."
+        },
+        {
+          "mark": "1M",
+          "label": "Total Flux Across 3 Surfaces",
+          "math": "Top & bottom caps have $\\vec{E} \\perp d\\vec{S}$ ($\\cos 90^\\circ = 0$); curved surface has $\\vec{E} \\parallel d\\vec{S}$ ($\\cos 0^\\circ = 1$): $$\\Phi_E = 0 + 0 + E(2\\pi r l)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Gauss's Law",
+          "math": "$$E(2\\pi r l) = \\frac{\\lambda l}{\\varepsilon_0} \\implies \\boxed{\\vec{E} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}\\hat{n}} \\quad \\left(E \\propto \\frac{1}{r}\\right)$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Electric Field of a Uniformly Charged Infinite Plane Sheet (Gauss's Law)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Cylindrical Pillbox Surface",
+          "math": "Infinite thin sheet of density $+\\sigma$. Construct horizontal Gaussian cylinder of cap area $A$ piercing symmetrically ($q_{\\text{enc}} = \\sigma A$)."
+        },
+        {
+          "mark": "1M",
+          "label": "Total Flux Across Pillbox",
+          "math": "Curved wall has $\\vec{E} \\perp d\\vec{S}$ (flux $0$). Both flat end caps have $\\vec{E} \\parallel d\\vec{S}$: $$\\Phi_E = EA + EA + 0 = 2EA$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Gauss's Law",
+          "math": "$$2EA = \\frac{\\sigma A}{\\varepsilon_0} \\implies \\boxed{\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}\\hat{n}}$$ (Independent of distance $r$ from the sheet!)"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Electric Field of Two Parallel Infinite Charged Sheets",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-2sh1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-2sh2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><rect x='136' y='28' width='8' height='132' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='276' y='28' width='8' height='132' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><text x='128' y='20' font-size='12' font-weight='bold' fill='#dc2626'>+σ (A)</text><text x='268' y='20' font-size='12' font-weight='bold' fill='#1e3a8a'>-σ (B)</text><line x1='85' y1='78' x2='42' y2='78' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-2sh1)'/><line x1='52' y1='104' x2='95' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-2sh2)'/><line x1='176' y1='78' x2='244' y2='78' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-2sh1)'/><line x1='176' y1='104' x2='244' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-2sh2)'/><line x1='325' y1='78' x2='375' y2='78' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-2sh1)'/><line x1='375' y1='104' x2='325' y2='104' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-2sh2)'/><text x='36' y='180' font-size='11' font-weight='bold' fill='#0f172a'>Region I: E = 0</text><text x='158' y='180' font-size='11' font-weight='bold' fill='#15803d'>Region II: E = σ/ε₀</text><text x='304' y='180' font-size='11' font-weight='bold' fill='#0f172a'>Region III: E = 0</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Individual Fields",
+          "math": "For sheets with densities $\\sigma_1, \\sigma_2$, each produces uniform $E_1 = \\frac{\\sigma_1}{2\\varepsilon_0}$ and $E_2 = \\frac{\\sigma_2}{2\\varepsilon_0}$."
+        },
+        {
+          "mark": "1M",
+          "label": "General Fields in Regions I, II, III",
+          "math": "$E_{\\text{I}} = -\\frac{\\sigma_1 + \\sigma_2}{2\\varepsilon_0}$, $E_{\\text{II}} = \\frac{\\sigma_1 - \\sigma_2}{2\\varepsilon_0}$, $E_{\\text{III}} = +\\frac{\\sigma_1 + \\sigma_2}{2\\varepsilon_0}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Special Case ($\\sigma_1 = +\\sigma, \\sigma_2 = -\\sigma$)",
+          "math": "$$E_{\\text{I}} = 0, \\qquad \\boxed{E_{\\text{II}} = \\frac{\\sigma}{\\varepsilon_0}}, \\qquad E_{\\text{III}} = 0$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Electric Field of a Uniformly Charged Thin Spherical Shell (Gauss's Law)",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Outside ($r > R$)",
+          "math": "Concentric Gaussian sphere of radius $r > R$ encloses $Q = 4\\pi R^2\\sigma$: $$E(4\\pi r^2) = \\frac{Q}{\\varepsilon_0} \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "On Surface ($r = R$)",
+          "math": "$$\\boxed{E_{\\text{surface}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2} = \\frac{\\sigma}{\\varepsilon_0}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Inside ($r < R$)",
+          "math": "Concentric Gaussian sphere of radius $r < R$ encloses zero charge ($q_{\\text{enc}} = 0$): $$E(4\\pi r^2) = 0 \\implies \\boxed{E_{\\text{in}} = 0}$$ (Electrostatic shielding.)"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "Electric Field on Axis of a Uniformly Charged Circular Ring",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-rng' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-rng2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><ellipse cx='105' cy='102' rx='22' ry='64' fill='#eff6ff' stroke='#0f172a' stroke-width='2.4'/><line x1='40' y1='102' x2='395' y2='102' stroke='#334155' stroke-width='1.5'/><line x1='105' y1='102' x2='105' y2='38' stroke='#64748b' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='105' y1='38' x2='275' y2='102' stroke='#1e3a8a' stroke-width='1.8'/><line x1='105' y1='166' x2='275' y2='102' stroke='#1e3a8a' stroke-width='1.8'/><line x1='275' y1='102' x2='348' y2='129' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-rng)'/><line x1='275' y1='102' x2='348' y2='75' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-rng)'/><line x1='275' y1='102' x2='382' y2='102' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-rng2)'/><path d='M 240,102 A 35,35 0 0,1 242.5,89.8' fill='none' stroke='#dc2626' stroke-width='1.4'/><circle cx='105' cy='38' r='3.5' fill='#dc2626'/><circle cx='275' cy='102' r='3.2' fill='#0f172a'/><text x='98' y='28' font-size='11' font-weight='bold' fill='#dc2626'>dq</text><text x='110' y='74' font-size='12' font-weight='bold' fill='#0f172a'>R</text><text x='184' y='116' font-size='12' font-weight='bold' fill='#0f172a'>x</text><text x='232' y='96' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='352' y='73' font-size='11' font-weight='bold' fill='#1e3a8a'>dE</text><text x='338' y='118' font-size='11' font-weight='bold' fill='#dc2626'>Enet</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Element Field",
+          "math": "Ring of radius $R$, charge $Q$. Element $dq$ at $r = \\sqrt{R^2 + x^2}$ gives $dE = \\frac{1}{4\\pi\\varepsilon_0}\\frac{dq}{R^2 + x^2}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Symmetry & Integration",
+          "math": "Opposite elements cancel $dE\\sin\\theta$; axial $dE\\cos\\theta$ adds with $\\cos\\theta = \\frac{x}{\\sqrt{R^2 + x^2}}$: $$E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{x}{(R^2 + x^2)^{3/2}}\\int dq$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Result",
+          "math": "$$\\boxed{E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^2 + x^2)^{3/2}}}$$ ($E = 0$ at $x = 0$; $E_{\\max}$ at $x = \\pm R/\\sqrt{2}$.)"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Electric Field of a Uniformly Charged Solid Non-Conducting Sphere",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Outside ($r > R$) & Surface ($r = R$)",
+          "math": "Total charge $Q = \\frac{4}{3}\\pi R^3\\rho$. For $r > R$: $\\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Enclosed Charge Inside ($r < R$)",
+          "math": "Inside concentric Gaussian sphere of radius $r < R$: $q_{\\text{enc}} = \\rho\\left(\\frac{4}{3}\\pi r^3\\right) = Q\\frac{r^3}{R^3}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Apply Gauss's Law Inside",
+          "math": "$$E(4\\pi r^2) = \\frac{Q r^3}{\\varepsilon_0 R^3} \\implies \\boxed{E_{\\text{in}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} = \\frac{\\rho r}{3\\varepsilon_0}} \\quad (E \\propto r)$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Electric Field Lines: (a) Isolated +q, (b) Dipole, (c) Two Equal +q Charges",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Outward arrows for +q; smooth non-intersecting curves from +q to -q in dipole; neutral point N (E = 0) between two equal +q charges.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-fl' viewBox='0 0 10 10' refX='7' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><circle cx='58' cy='82' r='11' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='53' y='87' font-size='13' font-weight='bold' fill='#dc2626'>+</text><line x1='58' y1='68' x2='58' y2='36' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='58' y1='96' x2='58' y2='128' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='44' y1='82' x2='14' y2='82' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='72' y1='82' x2='102' y2='82' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='48' y1='72' x2='26' y2='50' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='68' y1='72' x2='90' y2='50' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='48' y1='92' x2='26' y2='114' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><line x1='68' y1='92' x2='90' y2='114' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><text x='18' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(a) Isolated +q</text><circle cx='165' cy='82' r='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='245' cy='82' r='10' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='161' y='87' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='242' y='86' font-size='13' font-weight='bold' fill='#1d4ed8'>-</text><line x1='176' y1='82' x2='232' y2='82' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 171,73 Q 205,34 239,73' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 171,91 Q 205,130 239,91' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 166,71 C 174,18 236,18 244,71' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 166,93 C 174,146 236,146 244,93' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><text x='158' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(b) Electric Dipole</text><circle cx='325' cy='82' r='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='395' cy='82' r='10' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='321' y='87' font-size='12' font-weight='bold' fill='#dc2626'>+</text><text x='391' y='87' font-size='12' font-weight='bold' fill='#dc2626'>+</text><path d='M 333,75 Q 355,66 355,34' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 333,89 Q 355,98 355,130' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 387,75 Q 365,66 365,34' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><path d='M 387,89 Q 365,98 365,130' fill='none' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-fl)'/><circle cx='360' cy='82' r='2.8' fill='#16a34a'/><text x='356' y='74' font-size='10' font-weight='bold' fill='#16a34a'>N</text><text x='314' y='162' font-size='11' font-weight='bold' fill='#0f172a'>(c) +q, +q (Null N)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Coulomb's Law in Vector Form (Position & Force Vectors)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Origin O; position vectors r₁, r₂; displacement r₂₁ = r₂ - r₁; equal opposite forces F₁₂ and F₂₁ along line joining q₁ and q₂.",
+      "svg": "<svg viewBox='0 0 420 210' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-cv1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker><marker id='arr-cv2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-cv3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='210' fill='#ffffff'/><line x1='55' y1='178' x2='370' y2='178' stroke='#64748b' stroke-width='1.5' marker-end='url(#arr-cv1)'/><line x1='55' y1='178' x2='55' y2='22' stroke='#64748b' stroke-width='1.5' marker-end='url(#arr-cv1)'/><line x1='55' y1='178' x2='158' y2='106' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-cv2)'/><line x1='55' y1='178' x2='288' y2='66' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-cv2)'/><line x1='164' y1='102' x2='285' y2='66' stroke='#15803d' stroke-width='2.1' marker-end='url(#arr-cv1)'/><line x1='154' y1='105' x2='104' y2='120' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-cv3)'/><line x1='297' y1='62' x2='350' y2='46' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-cv3)'/><circle cx='162' cy='103' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='292' cy='64' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='38' y='190' font-size='12' font-weight='bold' fill='#0f172a'>O</text><text x='98' y='136' font-size='12' font-weight='bold' fill='#1e3a8a'>r₁</text><text x='184' y='132' font-size='12' font-weight='bold' fill='#1e3a8a'>r₂</text><text x='212' y='76' font-size='11' font-weight='bold' fill='#15803d'>r₂₁ = r₂ - r₁</text><text x='158' y='92' font-size='12' font-weight='bold' fill='#0f172a'>q₁</text><text x='286' y='52' font-size='12' font-weight='bold' fill='#0f172a'>q₂</text><text x='86' y='112' font-size='12' font-weight='bold' fill='#dc2626'>F₁₂</text><text x='352' y='48' font-size='12' font-weight='bold' fill='#dc2626'>F₂₁</text><text x='220' y='166' font-size='11' font-weight='bold' fill='#dc2626'>F₁₂ = -F₂₁ (Collinear)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Electric Field on the Axial Line of an Electric Dipole",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Label -q at A, +q at B, midpoint O, p pointing -q to +q, distance r = OP, and vector E(+q) strictly longer than E(-q) at P.",
+      "svg": "<svg viewBox='0 0 420 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ax1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ax2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ax3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='180' fill='#ffffff'/><line x1='25' y1='88' x2='402' y2='88' stroke='#334155' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='65' y1='88' x2='185' y2='88' stroke='#0f172a' stroke-width='2.6'/><circle cx='65' cy='88' r='8' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='185' cy='88' r='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='125' cy='88' r='3' fill='#0f172a'/><circle cx='305' cy='88' r='3.5' fill='#0f172a'/><line x1='98' y1='64' x2='152' y2='64' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ax3)'/><line x1='305' y1='88' x2='392' y2='88' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ax1)'/><line x1='305' y1='88' x2='252' y2='88' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ax2)'/><line x1='125' y1='144' x2='305' y2='144' stroke='#0f172a' stroke-width='1.3'/><text x='56' y='74' font-size='12' font-weight='bold' fill='#1d4ed8'>-q</text><text x='178' y='74' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='60' y='112' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='120' y='112' font-size='11' font-weight='bold' fill='#0f172a'>O</text><text x='180' y='112' font-size='11' font-weight='bold' fill='#0f172a'>B</text><text x='120' y='56' font-size='12' font-weight='bold' fill='#15803d'>p</text><text x='301' y='74' font-size='12' font-weight='bold' fill='#0f172a'>P</text><text x='352' y='74' font-size='11' font-weight='bold' fill='#dc2626'>E(+q)</text><text x='246' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>E(-q)</text><text x='212' y='138' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='242' y='168' font-size='11' font-weight='bold' fill='#dc2626'>Enet parallel to p</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Electric Field on the Equatorial Line of an Electric Dipole",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Isosceles triangle APB; angle θ arcs at A, B, and P; vertical E sin θ cancel and horizontal Enet points antiparallel to p.",
+      "svg": "<svg viewBox='0 0 420 225' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-eq1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-eq2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-eq3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='225' fill='#ffffff'/><line x1='120' y1='186' x2='300' y2='186' stroke='#0f172a' stroke-width='2.5'/><line x1='210' y1='186' x2='210' y2='30' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='120' y1='186' x2='210' y2='82' stroke='#1e3a8a' stroke-width='1.8'/><line x1='300' y1='186' x2='210' y2='82' stroke='#1e3a8a' stroke-width='1.8'/><line x1='210' y1='82' x2='168' y2='33' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-eq1)'/><line x1='210' y1='82' x2='168' y2='131' stroke='#1e3a8a' stroke-width='2.1' marker-end='url(#arr-eq1)'/><line x1='210' y1='82' x2='112' y2='82' stroke='#dc2626' stroke-width='2.7' marker-end='url(#arr-eq2)'/><line x1='182' y1='204' x2='238' y2='204' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-eq3)'/><path d='M 146,186 A 26,26 0 0,0 137,166' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 274,186 A 26,26 0 0,1 283,166' fill='none' stroke='#dc2626' stroke-width='1.4'/><path d='M 178,82 A 32,32 0 0,1 189,58' fill='none' stroke='#dc2626' stroke-width='1.4'/><circle cx='120' cy='186' r='7.5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='300' cy='186' r='7.5' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='210' cy='82' r='3.2' fill='#0f172a'/><text x='96' y='191' font-size='12' font-weight='bold' fill='#1d4ed8'>-q</text><text x='312' y='191' font-size='12' font-weight='bold' fill='#dc2626'>+q</text><text x='216' y='145' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='206' y='219' font-size='12' font-weight='bold' fill='#15803d'>p</text><text x='218' y='86' font-size='12' font-weight='bold' fill='#0f172a'>P</text><text x='146' y='175' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='266' y='175' font-size='11' font-weight='bold' fill='#dc2626'>θ</text><text x='134' y='28' font-size='11' font-weight='bold' fill='#1e3a8a'>E(+q)</text><text x='128' y='142' font-size='11' font-weight='bold' fill='#1e3a8a'>E(-q)</text><text x='46' y='86' font-size='11' font-weight='bold' fill='#dc2626'>Enet (∥ -p)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Torque on an Electric Dipole in a Uniform Electric Field",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Uniform parallel field lines E; dipole tilted at θ; equal opposite forces +qE and -qE; right-angle box at C with arm BC = 2a sin θ.",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-tq1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-tq2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-tq3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1d4ed8'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><line x1='30' y1='42' x2='390' y2='42' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-tq1)'/><line x1='30' y1='96' x2='390' y2='96' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-tq1)'/><line x1='30' y1='150' x2='390' y2='150' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-tq1)'/><line x1='145' y1='150' x2='265' y2='58' stroke='#0f172a' stroke-width='2.8'/><line x1='145' y1='150' x2='265' y2='150' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='265' y1='58' x2='265' y2='150' stroke='#15803d' stroke-width='1.8' stroke-dasharray='4,3'/><polyline points='255,150 255,140 265,140' fill='none' stroke='#0f172a' stroke-width='1.3'/><path d='M 183,150 A 38,38 0 0,0 175,127' fill='none' stroke='#dc2626' stroke-width='1.5'/><line x1='265' y1='58' x2='348' y2='58' stroke='#dc2626' stroke-width='2.5' marker-end='url(#arr-tq2)'/><line x1='145' y1='150' x2='62' y2='150' stroke='#1d4ed8' stroke-width='2.5' marker-end='url(#arr-tq3)'/><circle cx='145' cy='150' r='7.5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='265' cy='58' r='7.5' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='366' y='34' font-size='12' font-weight='bold' fill='#475569'>Uniform E</text><text x='140' y='172' font-size='11' font-weight='bold' fill='#1d4ed8'>A (-q)</text><text x='246' y='46' font-size='11' font-weight='bold' fill='#dc2626'>B (+q)</text><text x='269' y='166' font-size='11' font-weight='bold' fill='#0f172a'>C</text><text x='186' y='142' font-size='12' font-weight='bold' fill='#dc2626'>θ</text><text x='190' y='98' font-size='12' font-weight='bold' fill='#0f172a'>2a</text><text x='272' y='110' font-size='11' font-weight='bold' fill='#15803d'>2a sin θ</text><text x='304' y='74' font-size='12' font-weight='bold' fill='#dc2626'>+qE</text><text x='62' y='138' font-size='12' font-weight='bold' fill='#1d4ed8'>-qE</text><text x='145' y='194' font-size='11' font-weight='bold' fill='#0f172a'>τ = pE sin θ (Vector: τ = p × E)</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Gauss's Law: Infinite Straight Charged Wire (Cylindrical Surface)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Coaxial cylinder of radius r, length l; 90° boxes between dS and E on top/bottom caps (zero flux); dS ∥ E on curved surface.",
+      "svg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-gw1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-gw2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='220' fill='#ffffff'/><ellipse cx='190' cy='58' rx='66' ry='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><path d='M 124,58 L 124,166 A 66,14 0 0,0 256,166 L 256,58' fill='rgba(239,246,255,0.55)' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='190' cy='166' rx='66' ry='14' fill='none' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='190' y1='14' x2='190' y2='208' stroke='#dc2626' stroke-width='3'/><text x='194' y='34' font-size='12' font-weight='bold' fill='#dc2626'>+λ</text><line x1='228' y1='52' x2='228' y2='20' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gw2)'/><line x1='228' y1='52' x2='264' y2='52' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-gw1)'/><polyline points='228,43 237,43 237,52' fill='none' stroke='#0f172a' stroke-width='1.2'/><line x1='228' y1='172' x2='228' y2='204' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gw2)'/><line x1='228' y1='172' x2='264' y2='172' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-gw1)'/><polyline points='228,181 237,181 237,172' fill='none' stroke='#0f172a' stroke-width='1.2'/><line x1='256' y1='112' x2='324' y2='112' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gw1)'/><line x1='256' y1='122' x2='298' y2='122' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gw2)'/><line x1='124' y1='112' x2='68' y2='112' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gw1)'/><line x1='190' y1='112' x2='256' y2='112' stroke='#0f172a' stroke-width='1.3' stroke-dasharray='3,3'/><text x='234' y='24' font-size='11' font-weight='bold' fill='#15803d'>dS₁ (θ=90°)</text><text x='234' y='204' font-size='11' font-weight='bold' fill='#15803d'>dS₂ (θ=90°)</text><text x='328' y='115' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='302' y='132' font-size='11' font-weight='bold' fill='#15803d'>dS₃ (θ=0°)</text><text x='218' y='107' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='106' y='128' font-size='12' font-weight='bold' fill='#0f172a'>l</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Gauss's Law: Infinite Plane Sheet (Gaussian Pillbox)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Horizontal pillbox of cap area A piercing sheet symmetrically; E ∥ dS on both end caps (flux = 2EA); E ⊥ dS on curved wall.",
+      "svg": "<svg viewBox='0 0 420 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-gs1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-gs2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='205' fill='#ffffff'/><polygon points='175,26 245,48 245,180 175,158' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><ellipse cx='100' cy='104' rx='12' ry='30' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='320' cy='104' rx='12' ry='30' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='100' y1='74' x2='320' y2='74' stroke='#1e3a8a' stroke-width='1.8'/><line x1='100' y1='134' x2='320' y2='134' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='210' cy='104' rx='10' ry='30' fill='rgba(254,243,199,0.75)' stroke='#dc2626' stroke-width='1.6' stroke-dasharray='3,2'/><line x1='100' y1='100' x2='32' y2='100' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gs1)'/><line x1='100' y1='110' x2='55' y2='110' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gs2)'/><line x1='320' y1='100' x2='388' y2='100' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-gs1)'/><line x1='320' y1='110' x2='365' y2='110' stroke='#15803d' stroke-width='2' marker-end='url(#arr-gs2)'/><line x1='278' y1='74' x2='278' y2='42' stroke='#15803d' stroke-width='1.9' marker-end='url(#arr-gs2)'/><line x1='278' y1='74' x2='310' y2='74' stroke='#dc2626' stroke-width='1.8' marker-end='url(#arr-gs1)'/><polyline points='278,66 286,66 286,74' fill='none' stroke='#0f172a' stroke-width='1.2'/><text x='188' y='20' font-size='12' font-weight='bold' fill='#b45309'>Sheet (+σ)</text><text x='24' y='94' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='382' y='94' font-size='12' font-weight='bold' fill='#dc2626'>E</text><text x='284' y='46' font-size='10' font-weight='bold' fill='#15803d'>dS (⊥ E)</text><text x='145' y='196' font-size='11' font-weight='bold' fill='#0f172a'>Total Flux = 2EA = σA/ε₀ → E = σ/2ε₀</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "Thin Spherical Shell Gaussian Surfaces & E vs. r Graph",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Concentric Gaussian spheres for r < R and r > R; graph shows E = 0 inside (r < R), sharp peak at r = R, and 1/r² decay outside.",
+      "svg": "<svg viewBox='0 0 430 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-sh1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker><marker id='arr-sh2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='205' fill='#ffffff'/><circle cx='98' cy='100' r='70' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='5,3'/><circle cx='98' cy='100' r='44' fill='#fee2e2' stroke='#dc2626' stroke-width='2.4'/><circle cx='98' cy='100' r='24' fill='#ffffff' stroke='#15803d' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='98' y1='100' x2='130' y2='70' stroke='#dc2626' stroke-width='1.5'/><line x1='168' y1='100' x2='196' y2='100' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-sh2)'/><text x='114' y='78' font-size='11' font-weight='bold' fill='#dc2626'>R</text><text x='184' y='92' font-size='11' font-weight='bold' fill='#dc2626'>E</text><text x='42' y='188' font-size='11' font-weight='bold' fill='#0f172a'>Shell (+Q on surface)</text><line x1='235' y1='162' x2='412' y2='162' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sh1)'/><line x1='235' y1='162' x2='235' y2='24' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sh1)'/><line x1='235' y1='162' x2='295' y2='162' stroke='#2563eb' stroke-width='3.2'/><line x1='295' y1='162' x2='295' y2='52' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><path d='M 295,52 C 315,108 345,140 402,152' fill='none' stroke='#2563eb' stroke-width='2.6'/><circle cx='295' cy='52' r='3.5' fill='#dc2626'/><circle cx='295' cy='162' r='3.2' fill='#ffffff' stroke='#2563eb' stroke-width='2'/><text x='242' y='34' font-size='12' font-weight='bold' fill='#0f172a'>E</text><text x='398' y='178' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='287' y='178' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='246' y='152' font-size='10' font-weight='bold' fill='#2563eb'>E = 0</text><text x='324' y='96' font-size='11' font-weight='bold' fill='#2563eb'>E ∝ 1/r²</text><text x='302' y='54' font-size='10' font-weight='bold' fill='#dc2626'>σ/ε₀</text></svg>"
+    },
+    {
+      "id": "dia-9",
+      "title": "Solid Non-Conducting Sphere (Uniform ρ) & E vs. r Graph",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Straight line through origin (E ∝ r) inside sphere for 0 ≤ r ≤ R; continuous peak at r = R; 1/r² decay outside for r > R.",
+      "svg": "<svg viewBox='0 0 430 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-sp1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='205' fill='#ffffff'/><circle cx='98' cy='100' r='58' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='98' cy='100' r='34' fill='rgba(255,255,255,0.5)' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='98' y1='100' x2='124' y2='78' stroke='#dc2626' stroke-width='1.6'/><line x1='98' y1='100' x2='152' y2='122' stroke='#1e3a8a' stroke-width='1.6'/><text x='110' y='84' font-size='11' font-weight='bold' fill='#dc2626'>r</text><text x='132' y='128' font-size='11' font-weight='bold' fill='#1e3a8a'>R</text><text x='32' y='188' font-size='11' font-weight='bold' fill='#0f172a'>Solid Sphere (Uniform ρ)</text><line x1='235' y1='162' x2='412' y2='162' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sp1)'/><line x1='235' y1='162' x2='235' y2='24' stroke='#0f172a' stroke-width='1.8' marker-end='url(#arr-sp1)'/><line x1='235' y1='162' x2='295' y2='52' stroke='#2563eb' stroke-width='2.6'/><line x1='295' y1='162' x2='295' y2='52' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='4,3'/><path d='M 295,52 C 315,108 345,140 402,152' fill='none' stroke='#2563eb' stroke-width='2.6'/><circle cx='295' cy='52' r='3.5' fill='#dc2626'/><text x='242' y='34' font-size='12' font-weight='bold' fill='#0f172a'>E</text><text x='398' y='178' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='287' y='178' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='242' y='100' font-size='10' font-weight='bold' fill='#2563eb'>E ∝ r</text><text x='324' y='96' font-size='11' font-weight='bold' fill='#2563eb'>E ∝ 1/r²</text><text x='302' y='54' font-size='10' font-weight='bold' fill='#dc2626'>ρR/3ε₀</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Quantisation of Charge",
+      "expr": "$$q = \\pm ne$$\n$$e = 1.6 \\times 10^{-19}\\text{ C}$$",
+      "units": "$1\\text{ C} = 6.25 \\times 10^{18}$ electrons",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Coulomb's Law (Vacuum & Dielectric)",
+      "expr": "$$F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$$\n$$F_{\\text{med}} = \\frac{F_{\\text{vac}}}{K}, \\quad K = \\frac{\\varepsilon}{\\varepsilon_0}$$",
+      "units": "$k = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$; $\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Electric Field of a Point Charge",
+      "expr": "$$\\vec{E} = \\frac{\\vec{F}}{q_0} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\hat{r}$$",
+      "units": "SI unit: $\\text{N C}^{-1}$ or $\\text{V m}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Dipole Moment & Short-Dipole Fields",
+      "expr": "$$\\vec{p} = q(2\\vec{a}) \\quad (-q \\to +q)$$\n$$\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2\\vec{p}}{r^3}$$\n$$\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3}$$",
+      "units": "For $r \\gg a$: $|\\vec{E}_{\\text{axial}}| = 2|\\vec{E}_{\\text{eq}}|$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Torque on Dipole in Uniform Field",
+      "expr": "$$\\vec{\\tau} = \\vec{p} \\times \\vec{E}$$\n$$\\tau = pE\\sin\\theta$$",
+      "units": "SI unit: $\\text{N m}$; $\\tau_{\\max} = pE$ at $90^\\circ$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Electric Flux & Gauss's Law",
+      "expr": "$$\\Phi_E = \\oint \\vec{E} \\cdot d\\vec{S} = EA\\cos\\theta$$\n$$\\Phi_E = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$$",
+      "units": "SI unit: $\\text{N m}^2\\text{ C}^{-1}$; $\\theta$ is angle with normal $\\hat{n}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Cube Symmetry Flux Shortcuts",
+      "expr": "$$\\text{Centre: } \\Phi_{\\text{1 face}} = \\frac{q}{6\\varepsilon_0}$$\n$$\\text{Face centre: } \\Phi_{\\text{cube}} = \\frac{q}{2\\varepsilon_0}$$\n$$\\text{Corner: } \\Phi_{\\text{cube}} = \\frac{q}{8\\varepsilon_0}$$",
+      "units": "Edge midpoint: $\\Phi_{\\text{cube}} = \\frac{q}{4\\varepsilon_0}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Infinite Straight Charged Wire",
+      "expr": "$$E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2k\\lambda}{r}$$",
+      "units": "$\\lambda = q/l$ ($\\text{C m}^{-1}$); $E \\propto 1/r$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Infinite Plane Sheet & Parallel Sheets",
+      "expr": "$$E_{\\text{single sheet}} = \\frac{\\sigma}{2\\varepsilon_0}$$\n$$E_{\\text{between } (+\\sigma,-\\sigma)} = \\frac{\\sigma}{\\varepsilon_0}$$",
+      "units": "Independent of distance $r$ from sheet",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Thin Spherical Shell (Radius R)",
+      "expr": "$$E_{\\text{in}} = 0 \\; (r < R), \\quad E_s = \\frac{\\sigma}{\\varepsilon_0}$$\n$$E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2} \\; (r > R)$$",
+      "units": "Zero field inside hollow charged shell",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Uniformly Charged Circular Ring",
+      "expr": "$$E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^2 + x^2)^{3/2}}$$",
+      "units": "ISC & WBCHSE; $E_{\\max}$ at $x = \\pm R/\\sqrt{2}$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Uniformly Charged Solid Non-Conducting Sphere",
+      "expr": "$$E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} \\; (r < R)$$\n$$E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2} \\; (r > R)$$",
+      "units": "ISC & WBCHSE; $E \\propto r$ inside",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Flux Angle θ with Plane vs. Normal",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $\\theta = 30^\\circ$ in $\\Phi = EA\\cos\\theta$ when the *plane* makes $30^\\circ$ with $\\vec{E}$.",
+      "fix": "$\\theta$ is ALWAYS the angle with the **normal $\\hat{n}$**! Plane at $30^\\circ \\implies \\theta = 90^\\circ - 30^\\circ = 60^\\circ$."
+    },
+    {
+      "id": "trp-2",
+      "title": "Gaussian Surface Size & Shape Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Thinking doubling the radius of a Gaussian sphere changes the total flux.",
+      "fix": "Flux $\\Phi = q_{\\text{enc}}/\\varepsilon_0$ is **strictly independent** of radius, size, or shape of the closed surface!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Inside vs. Outside Charges in Gauss's Law",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming outside charges do not affect $\\vec{E}$ on the Gaussian surface.",
+      "fix": "Outside charges give **zero net flux**, but $\\vec{E}$ at points on the surface depends on **ALL** charges (inside + outside)."
+    },
+    {
+      "id": "trp-4",
+      "title": "Dipole Net Force in Uniform vs. Non-Uniform Field",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing \"net force on a dipole is always zero in any electric field\".",
+      "fix": "Zero net force holds **ONLY in a uniform field**. In a **non-uniform field**, a dipole feels BOTH net force and torque!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Direction of Axial vs. Equatorial Field",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Assuming both axial and equatorial fields point along $\\vec{p}$.",
+      "fix": "Axial field is **parallel** to $\\vec{p}$ ($0^\\circ$), while equatorial field is **antiparallel** to $\\vec{p}$ ($180^\\circ$)!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Thin Sheet vs. Charged Metal Plate",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $E = \\sigma / (2\\varepsilon_0)$ for a conducting metal plate.",
+      "fix": "**Single thin non-conducting sheet:** $\\frac{\\sigma}{2\\varepsilon_0}$. **Conducting plate** (charge on both faces, $E=0$ inside): $\\frac{\\sigma}{\\varepsilon_0}$!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Null Point Between Like vs. Unlike Charges",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Looking for $E = 0$ between two opposite-sign charges ($+q_1, -q_2$).",
+      "fix": "**Like charges:** null point lies **between** them near the smaller charge. **Unlike charges:** lies **outside** near the smaller charge!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Charge at Corner of a Cube Flux Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Dividing $q/\\varepsilon_0$ by $6$ when $q$ sits at a cube corner.",
+      "fix": "8 cubes surround a corner, so flux through 1 cube is **$q/(8\\varepsilon_0)$**, and through each of the 3 far faces is **$q/(24\\varepsilon_0)$**!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which of the following charges CANNOT exist freely in nature?",
+      "options": [
+        "$1.6 \\times 10^{-19}\\text{ C}$",
+        "$3.2 \\times 10^{-19}\\text{ C}$",
+        "$2.4 \\times 10^{-19}\\text{ C}$",
+        "$4.8 \\times 10^{-19}\\text{ C}$"
+      ],
+      "ans": 2,
+      "exp": "By quantisation ($q = ne$), $2.4 \\times 10^{-19} / 1.6 \\times 10^{-19} = 1.5$ (not an integer)."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Two point charges $+q$ and $+4q$ are separated by distance $r$. The distance of the null point ($E = 0$) from $+q$ is:",
+      "options": [
+        "$r/2$",
+        "$r/3$",
+        "$2r/3$",
+        "$r/4$"
+      ],
+      "ans": 1,
+      "exp": "$\\frac{kq}{x^2} = \\frac{k(4q)}{(r-x)^2} \\implies \\frac{1}{x} = \\frac{2}{r-x} \\implies 3x = r \\implies x = r/3$."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The electric field at distance $r$ on the axial line of a short dipole is $E$. At the same distance $r$ on the equatorial line, its magnitude is:",
+      "options": [
+        "$2E$",
+        "$E$",
+        "$E/2$",
+        "$E/4$"
+      ],
+      "ans": 2,
+      "exp": "$|\\vec{E}_{\\text{axial}}| = 2|\\vec{E}_{\\text{eq}}| \\implies E_{\\text{eq}} = E/2$."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An electric dipole is placed in a **non-uniform** electric field. It experiences:",
+      "options": [
+        "Only a torque, zero net force",
+        "Only a net force, zero torque",
+        "Both a net force and a torque (in general)",
+        "Neither force nor torque"
+      ],
+      "ans": 2,
+      "exp": "Unequal field strengths at $+q$ and $-q$ create a net translational force in addition to torque."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A point charge $q$ is placed at one **corner** of a cube of side $a$. The total electric flux linked with this cube is:",
+      "options": [
+        "$q / \\varepsilon_0$",
+        "$q / (2\\varepsilon_0)$",
+        "$q / (6\\varepsilon_0)$",
+        "$q / (8\\varepsilon_0)$"
+      ],
+      "ans": 3,
+      "exp": "8 identical cubes are needed to enclose the corner charge symmetrically, so flux through 1 cube is $q/(8\\varepsilon_0)$."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A square of side $0.2\\text{ m}$ lies in a uniform field $E = 500\\text{ N C}^{-1}$ such that the **plane** of the square makes $30^\\circ$ with $\\vec{E}$. The electric flux is:",
+      "options": [
+        "$10\\text{ N m}^2\\text{ C}^{-1}$",
+        "$17.3\\text{ N m}^2\\text{ C}^{-1}$",
+        "$20\\text{ N m}^2\\text{ C}^{-1}$",
+        "$5\\text{ N m}^2\\text{ C}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Angle with normal is $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$. $\\Phi = (500)(0.04)\\cos 60^\\circ = 20 \\times 0.5 = 10\\text{ N m}^2\\text{ C}^{-1}$."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The electric field near a single infinite thin non-conducting sheet of surface charge density $\\sigma$ is:",
+      "options": [
+        "$\\sigma / \\varepsilon_0$",
+        "$\\sigma / (2\\varepsilon_0)$",
+        "$2\\sigma / \\varepsilon_0$",
+        "$\\sigma / (4\\pi\\varepsilon_0)$"
+      ],
+      "ans": 1,
+      "exp": "By Gauss's law on a pillbox, $2EA = \\sigma A/\\varepsilon_0 \\implies E = \\sigma/(2\\varepsilon_0)$."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The electric field inside a uniformly charged hollow spherical conducting shell of radius $R$ is:",
+      "options": [
+        "Proportional to $r$",
+        "Proportional to $1/r^2$",
+        "Constant $\\sigma/\\varepsilon_0$",
+        "Zero everywhere"
+      ],
+      "ans": 3,
+      "exp": "No charge is enclosed inside ($q_{\\text{enc}} = 0$), so $E_{\\text{in}} = 0$ everywhere inside."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The electric field due to an infinitely long straight wire of linear charge density $\\lambda$ varies with distance $r$ as:",
+      "options": [
+        "$r$",
+        "$1/r$",
+        "$1/r^2$",
+        "$1/r^3$"
+      ],
+      "ans": 1,
+      "exp": "$E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} \\propto \\frac{1}{r}$."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Two electric field lines can never intersect each other. <b>Reason (R):</b> Tangent at any point on an electric field line gives the unique direction of electric field at that point.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Intersection would require two different tangents (two directions of $\\vec{E}$) at one point, which is impossible."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Doubling the radius of a Gaussian sphere enclosing a point charge $+q$ doubles the electric flux through it. <b>Reason (R):</b> Total electric flux through a closed surface depends only on the net charge enclosed inside it.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 3,
+      "exp": "Assertion is FALSE (flux stays unchanged when radius doubles), while Reason is TRUE."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Inside a uniformly charged **solid non-conducting sphere** of radius $R$, the electric field $E$ varies with distance $r$ from the centre as:",
+      "options": [
+        "Zero everywhere",
+        "$E \\propto r$",
+        "$E \\propto 1/r$",
+        "$E \\propto 1/r^2$"
+      ],
+      "ans": 1,
+      "exp": "$E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0} \\propto r$ (increases linearly from $0$ at centre to peak at $r = R$)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Quantisation & Electron Transfer (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A polythene piece rubbed with wool acquires a negative charge of $3.2 \\times 10^{-7}\\text{ C}$. Find the number of electrons transferred and direction of transfer.",
+      "ans": "[0.5M] **Number of Electrons:** $n = \\frac{q}{e} = \\frac{3.2 \\times 10^{-7}}{1.6 \\times 10^{-19}} = 2 \\times 10^{12}$ electrons.\n[0.5M] **Direction:** Electrons transfer **from wool to polythene** (mass of polythene slightly increases).",
+      "tip": "Direct NCERT Ex 1.11—always state the direction of transfer for the second 0.5M!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Why Two Field Lines Never Intersect (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Why do two electric field lines never cross each other? Why do they never form closed loops?",
+      "ans": "[0.5M] **Never Intersect:** Tangent gives the unique direction of $\\vec{E}$; intersection would imply **two directions of $\\vec{E}$ at one point**, which is impossible.\n[0.5M] **No Closed Loops:** Electrostatic field is **conservative** (lines start on $+q$ and end on $-q$).",
+      "tip": "One of the highest-frequency 1M/2M conceptual PYQs."
+    },
+    {
+      "id": "bq-3",
+      "topic": "Angle Between p and E (Axial & Equatorial)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "What is the angle between dipole moment $\\vec{p}$ and electric field $\\vec{E}$ at a far point on (i) axial line, and (ii) equatorial line?",
+      "ans": "[0.5M] **(i) Axial line:** **$0^\\circ$** ($\\vec{E}_{\\text{axial}} \\parallel \\vec{p}$).\n[0.5M] **(ii) Equatorial line:** **$180^\\circ$** ($\\vec{E}_{\\text{eq}}$ antiparallel to $\\vec{p}$).",
+      "tip": "Remember: between $-q$ and $+q$ on the axis, $\\vec{E}$ points opposite to $\\vec{p}$ ($180^\\circ$)."
+    },
+    {
+      "id": "bq-4",
+      "topic": "Gaussian Sphere Radius Doubled (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A point charge $+10\\,\\mu\\text{C}$ is enclosed inside a Gaussian sphere of radius $10\\text{ cm}$. If the radius is doubled to $20\\text{ cm}$, how does the electric flux change?",
+      "ans": "[0.5M] **Answer:** Net electric flux **remains unchanged**.\n[0.5M] **Reason:** By Gauss's law, $\\Phi_E = q_{\\text{enc}}/\\varepsilon_0$ is independent of the radius or size of the Gaussian surface.",
+      "tip": "Direct NCERT Ex 1.19 concept."
+    },
+    {
+      "id": "bq-5",
+      "topic": "Net Flux of Dipole in Closed Cube (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "An electric dipole of moment $4 \\times 10^{-9}\\text{ C m}$ is enclosed inside a hollow cube of side $5\\text{ cm}$. Find the net electric flux coming out of the cube.",
+      "ans": "[0.5M] **Enclosed Charge:** $q_{\\text{enc}} = +q + (-q) = 0$.\n[0.5M] **Net Flux:** $\\Phi_E = \\frac{q_{\\text{enc}}}{\\varepsilon_0} = \\boxed{0}$.",
+      "tip": "Even multiple dipoles inside any closed surface give strictly ZERO net flux."
+    },
+    {
+      "id": "bq-6",
+      "topic": "Flux Through Square Tilted at 60° (NCERT Ex 1.15)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A uniform electric field is $\\vec{E} = 3 \\times 10^3\\,\\hat{i}\\text{ N C}^{-1}$. Find the flux through a square of side $10\\text{ cm}$ (i) parallel to the $yz$-plane, and (ii) whose normal makes $60^\\circ$ with the $x$-axis.",
+      "ans": "[1M] **(i) Parallel to $yz$-plane ($\\theta = 0^\\circ$):** $A = (0.1)^2 = 10^{-2}\\text{ m}^2$. $\\Phi_1 = EA\\cos 0^\\circ = (3 \\times 10^3)(10^{-2}) = \\boxed{30\\text{ N m}^2\\text{ C}^{-1}}$.\n[1M] **(ii) Normal at $60^\\circ$:** $\\Phi_2 = EA\\cos 60^\\circ = 30 \\times \\frac{1}{2} = \\boxed{15\\text{ N m}^2\\text{ C}^{-1}}$.",
+      "tip": "Direct NCERT Exercise 1.15."
+    },
+    {
+      "id": "bq-7",
+      "topic": "Charge Above Square — Cube Symmetry (NCERT Ex 1.18)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A point charge $+10\\,\\mu\\text{C}$ lies $5\\text{ cm}$ directly above the centre of a square of side $10\\text{ cm}$. Find the electric flux through the square.",
+      "ans": "[1M] **Cube Symmetry:** Imagine the square as **one face of a cube** of side $10\\text{ cm}$; the charge at $5\\text{ cm}$ ($= a/2$) sits at the exact centre of the cube.\n[1M] **Flux Through 1 Face:** $$\\Phi = \\frac{q}{6\\varepsilon_0} = \\frac{10 \\times 10^{-6}}{6 \\times 8.854 \\times 10^{-12}} \\approx \\boxed{1.88 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}}$$",
+      "tip": "Direct NCERT Exercise 1.18—classic 2M board favourite!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Torque on Dipole Numerical (NCERT Ex 1.10)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "An electric dipole of moment $4 \\times 10^{-9}\\text{ C m}$ is aligned at $30^\\circ$ with a uniform electric field of $5 \\times 10^4\\text{ N C}^{-1}$. Calculate the torque acting on it.",
+      "ans": "[0.5M] **Formula:** $\\tau = pE\\sin\\theta$.\n[1.5M] **Calculation:** $$\\tau = (4 \\times 10^{-9})(5 \\times 10^4)\\sin 30^\\circ = (2 \\times 10^{-4})\\left(\\frac{1}{2}\\right) = \\boxed{10^{-4}\\text{ N m}}$$",
+      "tip": "Always write the SI unit $\\text{N m}$."
+    },
+    {
+      "id": "bq-9",
+      "topic": "Concentric Spheres S₁ & S₂ Flux Ratio (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two concentric spherical shells $S_1$ and $S_2$ enclose charges $Q$ and $2Q$ respectively ($S_2$ encloses $S_1$). (i) Find the ratio of electric flux through $S_1$ and $S_2$. (ii) How does flux through $S_1$ change if a medium of dielectric constant $K = 5$ fills $S_1$?",
+      "ans": "[1M] **(i) Flux Ratio:** $S_1$ encloses $Q$ ($\\Phi_1 = Q/\\varepsilon_0$); $S_2$ encloses $Q + 2Q = 3Q$ ($\\Phi_2 = 3Q/\\varepsilon_0$). Ratio $\\Phi_1 : \\Phi_2 = \\boxed{1 : 3}$.\n[1M] **(ii) Medium $K = 5$ Inside $S_1$:** Permittivity becomes $\\varepsilon = K\\varepsilon_0$, so flux through $S_1$ **decreases by factor 5**: $\\Phi_1' = \\frac{Q}{5\\varepsilon_0}$.",
+      "tip": "Top-5 most repeated CBSE 2M Gauss's law PYQ!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Stable vs. Unstable Dipole Equilibrium (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "Distinguish between stable and unstable equilibrium orientations of an electric dipole in a uniform electric field $\\vec{E}$.",
+      "ans": "[1M] **Stable ($\\theta = 0^\\circ$, $\\vec{p} \\parallel \\vec{E}$):** $\\tau = 0$, $U = -pE$ (min). Small displacement produces a **restoring torque** returning it to $0^\\circ$.\n[1M] **Unstable ($\\theta = 180^\\circ$, $\\vec{p}$ antiparallel to $\\vec{E}$):** $\\tau = 0$, $U = +pE$ (max). Small displacement rotates it **away** toward $0^\\circ$.",
+      "tip": "Always mention restoring vs. deflecting torque upon small angular displacement."
+    },
+    {
+      "id": "bq-11",
+      "topic": "Null Point Between Two Point Charges (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two point charges $+4\\,\\mu\\text{C}$ and $+9\\,\\mu\\text{C}$ are placed $20\\text{ cm}$ apart in air. Find the position on the line joining them where the net electric field is zero.",
+      "ans": "[1M] **Position Setup:** Both charges are positive (like charges), so null point $P$ lies **between them** at distance $x$ from $+4\\,\\mu\\text{C}$ and $(20 - x)$ from $+9\\,\\mu\\text{C}$.\n[1M] **Equate Field Magnitudes:** $$\\frac{k(4 \\times 10^{-6})}{x^2} = \\frac{k(9 \\times 10^{-6})}{(20 - x)^2} \\implies \\frac{2}{x} = \\frac{3}{20 - x}$$\n[1M] **Solve for $x$:** $3x = 40 - 2x \\implies 5x = 40 \\implies \\boxed{x = 8\\text{ cm}}$ from the $+4\\,\\mu\\text{C}$ charge.",
+      "tip": "Take square root of both sides immediately instead of expanding a quadratic!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "Infinite Line Charge Numerical (NCERT Ex 1.23 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "An infinite line charge produces an electric field of $9 \\times 10^4\\text{ N C}^{-1}$ at a distance of $2\\text{ cm}$. Calculate the linear charge density $\\lambda$.",
+      "ans": "[1M] **Formula:** $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2k\\lambda}{r}$, where $k = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.\n[1M] **Rearrange & Substitute ($r = 2 \\times 10^{-2}\\text{ m}$):** $$\\lambda = \\frac{E r}{2k} = \\frac{(9 \\times 10^4)(2 \\times 10^{-2})}{2 \\times 9 \\times 10^9}$$\n[1M] **Result:** $\\lambda = 10^{-7}\\text{ C m}^{-1} = \\boxed{0.1\\,\\mu\\text{C m}^{-1}}$.",
+      "tip": "Using $E = 2k\\lambda/r$ avoids multiplying by $2\\pi\\varepsilon_0$ and makes arithmetic instant!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Non-Uniform Field Flux Through a Cube (NCERT Ex 1.11 Solved PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "An electric field is given by $\\vec{E} = \\alpha x^{1/2}\\,\\hat{i}$ with $\\alpha = 800\\text{ N C}^{-1}\\text{ m}^{-1/2}$. A cube of side $a = 0.1\\text{ m}$ has its left face at $x = a$ and right face at $x = 2a$. Find (i) net flux through the cube, and (ii) charge enclosed inside it.",
+      "ans": "[1M] **Left & Right Face Fluxes (4 other faces have $\\vec{E} \\perp d\\vec{S} \\implies \\Phi = 0$):**\n- Left face ($x = a, \\hat{n} = -\\hat{i}$): $\\Phi_L = -\\alpha a^{1/2} a^2 = -\\alpha a^{5/2}$.\n- Right face ($x = 2a, \\hat{n} = +\\hat{i}$): $\\Phi_R = +\\alpha (2a)^{1/2} a^2 = \\sqrt{2}\\,\\alpha a^{5/2}$.\n[1M] **(i) Net Flux:** $$\\Phi_{\\text{net}} = \\alpha a^{5/2}(\\sqrt{2} - 1) = 800(0.1)^{2.5}(0.414) \\approx \\boxed{1.05\\text{ N m}^2\\text{ C}^{-1}}$$\n[1M] **(ii) Enclosed Charge:** $$q_{\\text{enc}} = \\varepsilon_0 \\Phi_{\\text{net}} = 8.854 \\times 10^{-12} \\times 1.05 \\approx \\boxed{9.27 \\times 10^{-12}\\text{ C}}$$",
+      "tip": "Classic NCERT Solved Example 1.11—one of the highest-probability 3M CBSE PYQs!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Two Parallel Plates — Regions I, II, III (NCERT Ex 1.24 PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-8",
+      "q": "Two large, thin metal plates are parallel and close to each other. On their inner faces, the plates have surface charge densities of opposite signs and magnitude $17.0 \\times 10^{-22}\\text{ C m}^{-2}$. Find $\\vec{E}$ (i) in the outer region of plate 1, (ii) in the outer region of plate 2, and (iii) between the plates.",
+      "ans": "[1M] **(i) Outer Region of Plate 1:** Fields due to $+\\sigma$ and $-\\sigma$ are equal ($\\sigma/2\\varepsilon_0$) and opposite, so $E_{\\text{I}} = \\boxed{0}$.\n[1M] **(ii) Outer Region of Plate 2:** Equal and opposite again, so $E_{\\text{III}} = \\boxed{0}$.\n[1M] **(iii) Between the Plates:** Both fields point from $+\\sigma$ to $-\\sigma$ and add up: $$E_{\\text{II}} = \\frac{\\sigma}{\\varepsilon_0} = \\frac{17.0 \\times 10^{-22}}{8.854 \\times 10^{-12}} \\approx \\boxed{1.92 \\times 10^{-10}\\text{ N C}^{-1}}$$",
+      "tip": "Direct NCERT Exercise 1.24."
+    },
+    {
+      "id": "bq-15",
+      "topic": "Equilateral Triangle Superposition Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Three point charges $+q, +q,$ and $-q$ are placed at the vertices $A, B, C$ of an equilateral triangle of side $l$. Find the magnitude of the net electrostatic force on the charge at $C$.",
+      "ans": "[1M] **Individual Force Magnitudes:** Forces on $-q$ at $C$ due to $+q$ at $A$ and $+q$ at $B$ are both attractive with equal magnitude: $F_1 = F_2 = F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q^2}{l^2}$.\n[1M] **Angle Between Vectors:** In an equilateral triangle, the angle between $\\vec{F}_1$ (along $CA$) and $\\vec{F}_2$ (along $CB$) is $\\theta = 60^\\circ$.\n[1M] **Resultant Force:** $$F_{\\text{net}} = \\sqrt{F^2 + F^2 + 2F^2\\cos 60^\\circ} = \\sqrt{3F^2} = \\boxed{\\frac{\\sqrt{3}}{4\\pi\\varepsilon_0}\\frac{q^2}{l^2}}$$ (Directed along the angle bisector of $\\angle C$.)",
+      "tip": "Remember: two equal vectors at $60^\\circ$ give $\\sqrt{3}F$; at $120^\\circ$ they give $F$!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Charged Ring Maximum Field Position (ISC/WBCHSE)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-10",
+      "q": "Write the expression for the electric field on the axis of a uniformly charged circular ring of radius $R$ and charge $Q$. Prove that the field is maximum at $x = \\pm\\frac{R}{\\sqrt{2}}$.",
+      "ans": "[1M] **Axial Field Expression:** $E(x) = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^2 + x^2)^{3/2}}$.\n[1M] **Differentiate & Set $\\frac{dE}{dx} = 0$:** $$\\frac{d}{dx}\\left[x(R^2 + x^2)^{-3/2}\\right] = (R^2 + x^2)^{-3/2} - 3x^2(R^2 + x^2)^{-5/2} = 0$$\n[1M] **Solve for $x$:** $R^2 + x^2 - 3x^2 = 0 \\implies 2x^2 = R^2 \\implies \\boxed{x = \\pm\\frac{R}{\\sqrt{2}}}$.",
+      "tip": "Classic ISC & WBCHSE calculus-based 3M proof."
+    },
+    {
+      "id": "bq-17",
+      "topic": "Case Study 1: Electrostatic Shielding & Spherical Shell",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "<b>Passage:</b> During a severe thunderstorm, staying inside a metal car is safer than standing under a tree because the metallic body acts as an electrostatic shield. Consider a thin hollow conducting spherical shell of radius $R = 10\\text{ cm}$ carrying a uniform charge $Q = +1.6 \\times 10^{-7}\\text{ C}$.\n(i) What is the electric field at a point $5\\text{ cm}$ from the centre of the shell? (1M)\n(ii) Calculate the electric field just outside the surface ($r = 10\\text{ cm}$). (1M)\n(iii) Find the electric field at a distance of $20\\text{ cm}$ from the centre. (1M)\n(iv) Why is it safer inside a metal car during lightning? (1M)",
+      "ans": "[1M] **(i) Inside ($r = 5\\text{ cm} < R$):** $q_{\\text{enc}} = 0 \\implies \\boxed{E = 0}$.\n[1M] **(ii) On Surface ($r = 0.1\\text{ m}$):** $E_s = \\frac{kQ}{R^2} = \\frac{9 \\times 10^9 \\times 1.6 \\times 10^{-7}}{(0.1)^2} = \\boxed{1.44 \\times 10^5\\text{ N C}^{-1}}$.\n[1M] **(iii) Outside ($r = 0.2\\text{ m} = 2R$):** Since $E \\propto 1/r^2$, $E = E_s/4 = \\boxed{3.6 \\times 10^4\\text{ N C}^{-1}}$.\n[1M] **(iv) Lightning Safety:** Charge resides strictly on the outer surface of the metal car, keeping the **electric field inside strictly zero** (**electrostatic shielding**).",
+      "tip": "Combines NCERT Ex 1.20 numerical with the classic electrostatic shielding application."
+    },
+    {
+      "id": "bq-18",
+      "topic": "Case Study 2: Electric Dipole in Uniform & Non-Uniform Fields",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "<b>Passage:</b> Polar molecules like $\\text{H}_2\\text{O}$ and $\\text{HCl}$ behave as permanent electric dipoles. Consider a dipole of charges $\\pm 2\\,\\mu\\text{C}$ separated by $2\\text{ mm}$ placed in a uniform electric field $E = 10^5\\text{ N C}^{-1}$.\n(i) Calculate the magnitude and direction of its electric dipole moment $\\vec{p}$. (1M)\n(ii) Find the maximum torque that the field can exert on this dipole. (1M)\n(iii) What is the net translational force on the dipole in this uniform field? (1M)\n(iv) What happens if the dipole is moved into a non-uniform electric field increasing along $\\vec{p}$? (1M)",
+      "ans": "[1M] **(i) Dipole Moment:** $p = q(2a) = (2 \\times 10^{-6})(2 \\times 10^{-3}) = \\boxed{4 \\times 10^{-9}\\text{ C m}}$, directed from **$-q$ to $+q$**.\n[1M] **(ii) Maximum Torque ($\\theta = 90^\\circ$):** $\\tau_{\\max} = pE = (4 \\times 10^{-9})(10^5) = \\boxed{4 \\times 10^{-4}\\text{ N m}}$.\n[1M] **(iii) Net Force in Uniform Field:** $+q\\vec{E} + (-q\\vec{E}) = \\boxed{0}$.\n[1M] **(iv) Non-Uniform Field Increasing Along $\\vec{p}$:** Force on $+q$ exceeds force on $-q$, so the dipole experiences a **net force in the direction of increasing field** (and torque if tilted).",
+      "tip": "Covers every 1M competency angle on dipoles in one 4M case study."
+    },
+    {
+      "id": "bq-19",
+      "topic": "Axial & Equatorial Dipole Field Derivation + Ratio (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "(a) Derive the expression for the electric field at a point on the **axial line** of a short electric dipole. (3M)\n(b) Write the equatorial field expression and find the ratio $|\\vec{E}_{\\text{axial}}| / |\\vec{E}_{\\text{eq}}|$ at equal large distance $r$. Also calculate $E_{\\text{axial}}$ at $r = 10\\text{ cm}$ for $p = 5 \\times 10^{-9}\\text{ C m}$. (2M)",
+      "ans": "[1M] **Part (a) Setup:** At axial point $P$ ($r$ from $O$), $E_{+q} = \\frac{kq}{(r-a)^2}$ along $\\hat{p}$ and $E_{-q} = \\frac{kq}{(r+a)^2}$ along $-\\hat{p}$.\n[1M] **Algebra:** $E_{\\text{axial}} = kq\\left[\\frac{1}{(r-a)^2} - \\frac{1}{(r+a)^2}\\right] = \\frac{kq(4ar)}{(r^2 - a^2)^2} = \\frac{2kpr}{(r^2 - a^2)^2}$.\n[1M] **Short Dipole ($r \\gg a$):** $\\boxed{\\vec{E}_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2\\vec{p}}{r^3}}$.\n[1M] **Part (b) Ratio:** $\\vec{E}_{\\text{eq}} = -\\frac{1}{4\\pi\\varepsilon_0}\\frac{\\vec{p}}{r^3} \\implies \\frac{|\\vec{E}_{\\text{axial}}|}{|\\vec{E}_{\\text{eq}}|} = \\boxed{2 : 1}$.\n[1M] **Numerical ($r = 0.1\\text{ m}$):** $E_{\\text{axial}} = \\frac{2(9 \\times 10^9)(5 \\times 10^{-9})}{(0.1)^3} = \\frac{90}{10^{-3}} = \\boxed{9 \\times 10^4\\text{ N C}^{-1}}$.",
+      "tip": "Top-3 most repeated 5M Electrostatics board question!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Gauss's Law + Infinite Straight Wire + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(a) State **Gauss's law** in electrostatics. Using it, derive the electric field due to an infinitely long uniformly charged straight wire of linear charge density $\\lambda$. (3M)\n(b) Plot the variation of $E$ with distance $r$ from the wire, and find the distance where $E = 3.6 \\times 10^4\\text{ N C}^{-1}$ for $\\lambda = 2 \\times 10^{-7}\\text{ C m}^{-1}$. (2M)",
+      "ans": "[1M] **Part (a) Gauss's Law & Cylinder:** $\\oint \\vec{E}\\cdot d\\vec{S} = q_{\\text{enc}}/\\varepsilon_0$. Draw coaxial Gaussian cylinder of radius $r$, length $l$ ($q_{\\text{enc}} = \\lambda l$).\n[1M] **Flux Split:** Flat caps give $0$ ($\\theta = 90^\\circ$); curved surface gives $E(2\\pi r l)$.\n[1M] **Final Formula:** $E(2\\pi r l) = \\frac{\\lambda l}{\\varepsilon_0} \\implies \\boxed{E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}}$.\n[1M] **Part (b) Graph:** Hyperbolic decay curve ($E \\propto 1/r$) approaching both axes asymptotically.\n[1M] **Numerical:** $r = \\frac{2k\\lambda}{E} = \\frac{2(9 \\times 10^9)(2 \\times 10^{-7})}{3.6 \\times 10^4} = \\frac{3600}{36000} = \\boxed{0.1\\text{ m} = 10\\text{ cm}}$.",
+      "tip": "Always label $d\\vec{S}_1, d\\vec{S}_2$ perpendicular to $\\vec{E}$ on the cylinder caps!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Gauss's Law + Thin Spherical Shell + E vs. r Graph (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "(a) Using Gauss's law, obtain the electric field due to a uniformly charged thin spherical shell of radius $R$ at points (i) outside ($r > R$), (ii) on the surface ($r = R$), and (iii) inside ($r < R$). (3.5M)\n(b) Sketch the graph of $E$ versus $r$ from $r = 0$ to $r > R$ and explain what happens to a charge placed inside the shell. (1.5M)",
+      "ans": "[1.5M] **Part (a) Outside ($r > R$):** Concentric Gaussian sphere encloses $Q$: $E(4\\pi r^2) = Q/\\varepsilon_0 \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$.\n[1M] **On Surface ($r = R$):** $\\boxed{E_s = \\frac{Q}{4\\pi\\varepsilon_0 R^2} = \\frac{\\sigma}{\\varepsilon_0}}$.\n[1M] **Inside ($r < R$):** $q_{\\text{enc}} = 0 \\implies \\boxed{E_{\\text{in}} = 0}$.\n[1.5M] **Part (b) Graph & Inside Charge:** Draw $E = 0$ for $0 \\le r < R$, vertical jump to $\\sigma/\\varepsilon_0$ at $r = R$, and $1/r^2$ decay outside. A test charge placed inside experiences **zero electrostatic force** ($F = q_0 E = 0$).",
+      "tip": "Direct match to the CBSE/ISC/WBCHSE 5M Gauss's law blueprint!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Gauss's Law + Solid Non-Conducting Sphere + Graph (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-9",
+      "q": "(a) Using Gauss's law, derive the electric field due to a uniformly charged solid non-conducting sphere of radius $R$ and volume charge density $\\rho$ at points (i) outside ($r > R$) and (ii) inside ($r < R$). (3.5M)\n(b) Plot $E$ vs. $r$ and find the ratio of fields at $r = R/2$ and $r = 2R$. (1.5M)",
+      "ans": "[1.5M] **Part (a) Outside ($r > R$):** $q_{\\text{enc}} = Q = \\frac{4}{3}\\pi R^3\\rho \\implies \\boxed{E_{\\text{out}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}}$.\n[2M] **Inside ($r < R$):** $q_{\\text{enc}} = Q\\frac{r^3}{R^3}$. Applying Gauss's law: $E(4\\pi r^2) = \\frac{Qr^3}{\\varepsilon_0 R^3} \\implies \\boxed{E_{\\text{in}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3} = \\frac{\\rho r}{3\\varepsilon_0}}$.\n[1.5M] **Part (b) Graph & Ratio:** Straight line $E \\propto r$ inside, $1/r^2$ outside. At $r = R/2$: $E_1 = \\frac{kQ}{2R^2}$. At $r = 2R$: $E_2 = \\frac{kQ}{4R^2}$. Ratio $E_1 : E_2 = \\boxed{2 : 1}$.",
+      "tip": "Flagship 5M ISC & WBCHSE solid-sphere problem!"
+    }
+  ]
+}
