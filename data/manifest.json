@@ -8,7 +8,7 @@
     { "id": "ch05-magnetism-matter", "num": "CH 5", "title": "Magnetism & Matter", "unit": "Unit III: Magnetic Effects of Current", "ready": true },
     { "id": "ch06-emi", "num": "CH 6", "title": "Electromagnetic Induction", "unit": "Unit IV: EMI & AC", "ready": true },
     { "id": "ch07-ac", "num": "CH 7", "title": "Alternating Current", "unit": "Unit IV: EMI & AC", "ready": true },
-    { "id": "ch08-em-waves", "num": "CH 8", "title": "Electromagnetic Waves", "unit": "Unit V: EM Waves", "ready": false },
+    { "id": "ch08-em-waves", "num": "CH 8", "title": "Electromagnetic Waves", "unit": "Unit V: EM Waves", "ready": true },
     { "id": "ch09-ray-optics", "num": "CH 9", "title": "Ray Optics & Optical Instruments", "unit": "Unit VI: Optics", "ready": true },
     { "id": "ch10-wave-optics", "num": "CH 10", "title": "Wave Optics", "unit": "Unit VI: Optics", "ready": true },
     { "id": "ch11-dual-nature", "num": "CH 11", "title": "Dual Nature of Radiation & Matter", "unit": "Unit VII: Dual Nature", "ready": false },
