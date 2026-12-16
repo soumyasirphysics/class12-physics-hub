@@ -1,0 +1,719 @@
+{
+  "id": "ch13-nuclei",
+  "number": 13,
+  "title": "নিউক্লিয়াস",
+  "unit": "অধ্যায় ১৩: পরমাণু ও নিউক্লিয়াস",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 4,
+    "WBCHSE": 4
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "নিউক্লিয়াসের গঠন, আইসোটোপ (সমস্থানিক), আইসোবার (সমভর) ও আইসোটোন",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "একটি নিউক্লাইড $^A_Z X$-এ থাকে **$Z$ টি প্রোটন** (পারমাণবিক সংখ্যা), **$N = A - Z$ টি নিউট্রন** এবং **$A = Z + N$ টি নিউক্লিয়ন** (ভর সংখ্যা)।\n- **আইসোটোপ (সমস্থানিক):** সমান $Z$, ভিন্ন $A$ (অভিন্ন রাসায়নিক ধর্ম; যেমন $^1_1\\text{H}, ^2_1\\text{H}, ^3_1\\text{H}$; $^{35}_{17}\\text{Cl}, ^{37}_{17}\\text{Cl}$)।\n- **আইসোবার (সমভর):** সমান $A$, ভিন্ন $Z$ (যেমন $^3_1\\text{H}$ ও $^3_2\\text{He}$; $^{14}_6\\text{C}$ ও $^{14}_7\\text{N}$)।\n- **আইসোটোন (সমনিউট্রন):** সমান নিউট্রন সংখ্যা $N = A - Z$, ভিন্ন $Z$ (যেমন $^{198}_{80}\\text{Hg}$ ও $^{197}_{79}\\text{Au}$, উভয়েরই $N = 118$)।",
+      "note": "মনে রাখার কৌশল: আইসো**টো**প $\\to$ সমান প্রো**ট**ন ($Z$); আইসো**টো**ন $\\to$ সমান নিউ**ট্র**ন ($N$); আইসো**বার** $\\to$ সমান **ভ**র সংখ্যা ($A$)!"
+    },
+    {
+      "id": "law-2",
+      "title": "নিউক্লিয়াসের আকার (R = R₀ A¹/³) ও ধ্রুবক নিউক্লীয় ঘনত্ব",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "ইলেকট্রন বিক্ষেপণ পরীক্ষায় দেখা যায় নিউক্লিয়াসের আয়তন ভর সংখ্যা $A$-এর সমানুপাতিক, ফলে **নিউক্লীয় ব্যাসার্ধ**: $$R = R_0 A^{1/3} \\qquad (R_0 \\approx 1.2 \\times 10^{-15}\\text{ m} = 1.2\\text{ fm})$$\n**নিউক্লীয় ঘনত্ব ($\\rho$):** নিউক্লিয়াসের ভর ($m A$) ও আয়তনের ($\\frac{4}{3}\\pi R_0^3 A$) অনুপাত: $$\\rho = \\frac{3m}{4\\pi R_0^3} \\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$$ নিউক্লীয় ঘনত্ব **ভর সংখ্যা $A$-এর ওপর সম্পূর্ণ অনির্ভরশীল** ($^4\\text{He}$ থেকে $^{238}\\text{U}$ পর্যন্ত সকল নিউক্লিয়াসের ঘনত্ব কার্যত সমান)।",
+      "note": "বোর্ডের ১ নম্বরের সর্বাধিক পুনরাবৃত্ত প্রশ্ন: $A_1$ ও $A_2$ ভর সংখ্যার দুটি নিউক্লিয়াসের ঘনত্বের অনুপাত সর্বদা **$1 : 1$**!"
+    },
+    {
+      "id": "law-3",
+      "title": "ভর–শক্তি তুল্যতা (E = mc²) ও পারমাণবিক ভর একক (1 u)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**আইনস্টাইনের ভর–শক্তি সম্পর্ক:** ভর ও শক্তি একই ভৌত সত্তার পরস্পর রূপান্তরযোগ্য দুটি রূপ: $$E = m c^2$$\n**পারমাণবিক ভর একক ($1\\text{ u}$):** একটি নিস্তড়িৎ কার্বন-১২ ($^{12}_6\\text{C}$) পরমাণুর ভরের $\\frac{1}{12}$ অংশ: $$1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg} \\iff \\boxed{1\\text{ u} \\equiv 931.5\\text{ MeV}}$$\n*(কণার ভর: $m_p = 1.00727\\text{ u}$, $m_n = 1.00866\\text{ u}$, $m_e = 0.00055\\text{ u}$।)*",
+      "note": "নিউক্লীয় অঙ্কে $\\text{u}$ এককের ভরত্রুটি $\\Delta m$-কে সরাসরি $931.5\\text{ MeV}$ দিয়ে গুণ করলে সময় বাঁচে ও আসন্নমানের ভুল এড়ানো যায়!"
+    },
+    {
+      "id": "law-4",
+      "title": "ভরত্রুটি (Δm), বন্ধন শক্তি ও নিউক্লিয়ন-প্রতি বন্ধন শক্তি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **ভরত্রুটি ($\\Delta m$):** কোনো নিউক্লিয়াসের উপাদান মুক্ত নিউক্লিয়নগুলির মোট ভর এবং আবদ্ধ নিউক্লিয়াসের প্রকৃত স্থির ভর $M$-এর পার্থক্য: $$\\Delta m = \\left[Z m_p + (A - Z)m_n\\right] - M$$\n২. **বন্ধন শক্তি ($E_b$):** কোনো নিউক্লিয়াসকে ভেঙে তার সমস্ত প্রোটন ও নিউট্রনকে সম্পূর্ণ মুক্ত করতে প্রয়োজনীয় ন্যূনতম শক্তি: $E_b = \\Delta m \\cdot c^2 = \\Delta m(\\text{u}) \\times 931.5\\text{ MeV}$।\n৩. **নিউক্লিয়ন-প্রতি বন্ধন শক্তি ($E_{bn} = E_b / A$):** একটি নিউক্লিয়ন অপসারণের গড় শক্তি—এটিই **নিউক্লীয় স্থায়িত্বের** প্রকৃত পরিমাপক ($^{56}_{26}\\text{Fe}$-এ সর্বোচ্চ $8.75\\text{ MeV}$)।",
+      "note": "$30 < A < 170$ পাল্লায় $E_b / A \\approx 8.0$–$8.75\\text{ MeV}$ প্রায় ধ্রুবক থাকাই নিউক্লীয় বলের **স্বল্পপাল্লা ও সম্পৃক্তি ধর্মের** প্রত্যক্ষ প্রমাণ!"
+    },
+    {
+      "id": "law-5",
+      "title": "সবল নিউক্লীয় বলের বৈশিষ্ট্যসমূহ",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **সর্বাধিক শক্তিশালী মৌলিক বল:** নিউক্লিয়াসের ভেতরে স্থিরতড়িৎ বিকর্ষণের প্রায় $100$ গুণ এবং মহাকর্ষ বলের প্রায় $10^{38}$ গুণ শক্তিশালী।\n২. **অতি স্বল্পপাল্লা ও সম্পৃক্তি ধর্ম:** কেবল $\\sim 2$–$3\\text{ fm}$ দূরত্ব পর্যন্ত ক্রিয়াশীল এবং এর বাইরে দ্রুত শূন্য হয় (প্রতিটি নিউক্লিয়ন কেবল তার নিকটতম প্রতিবেশীর সাথেই ক্রিয়া করে)।\n৩. **আধান-নিরপেক্ষতা:** $p$–$p$, $n$–$n$ এবং $n$–$p$ জোড়ের মধ্যে এর মান কার্যত অভিন্ন।\n৪. **আকর্ষণ–বিকর্ষণ প্রকৃতি:** $0.8\\text{ fm} < r < 3\\text{ fm}$ পাল্লায় প্রবল আকর্ষণধর্মী ($r_0 \\approx 0.8\\text{ fm}$-এ স্থিতিশক্তি সর্বনিম্ন $\\sim -100\\text{ MeV}$), কিন্তু **$r < 0.8\\text{ fm}$ দূরত্বে প্রবল বিকর্ষণধর্মী** (ফলে নিউক্লিয়াস চুপসে যায় না)।\n৫. **অ-কেন্দ্রীয় ও স্পিন-নির্ভর:** ব্যস্তবর্গীয় সূত্র মানে না এবং নিউক্লিয়নের স্পিন বিন্যাসের ওপর নির্ভর করে।",
+      "note": "উত্তরে **বিকর্ষণমূলক কেন্দ্র ($r < 0.8\\text{ fm}$)** এবং **আধান-নিরপেক্ষতা** অবশ্যই লিখবে—বোর্ড মার্কিং স্কিমের প্রিয় দুটি শব্দ!"
+    },
+    {
+      "id": "law-6",
+      "title": "নিউক্লীয় বিভাজন (Fission) ও নিউক্লীয় সংযোজন (Fusion)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **নিউক্লীয় বিভাজন:** মন্থর তাপীয় নিউট্রনের আঘাতে ভারী অস্থায়ী নিউক্লিয়াস (যেমন $^{235}_{92}\\text{U}$) ভেঙে দুটি মাঝারি ভরের অধিক স্থায়ী নিউক্লিয়াসে ($A \\approx 90$–$145$) পরিণত হয় এবং $2$–$3$ টি দ্রুত নিউট্রন ও **$\\sim 200\\text{ MeV}$** শক্তি মুক্ত করে: $$^1_0 n + ^{235}_{92}\\text{U} \\to ^{236}_{92}\\text{U}^* \\to ^{141}_{56}\\text{Ba} + ^{92}_{36}\\text{Kr} + 3\\,^1_0 n + Q$$\n২. **নিউক্লীয় সংযোজন:** দুটি অতি হালকা নিউক্লিয়াস ($^1\\text{H}, ^2\\text{H}$) যুক্ত হয়ে অধিক $BE/A$-যুক্ত ভারী নিউক্লিয়াস ($^4\\text{He}$) গঠন করে ও একক ভর-প্রতি বিপুল শক্তি ছাড়ে (সূর্য ও নক্ষত্রে প্রোটন–প্রোটন চক্র: $4\\,^1_1\\text{H} \\to ^4_2\\text{He} + 2e^+ + 2\\nu + 26.7\\text{ MeV}$)। কুলম্বীয় বিকর্ষণ অতিক্রমের জন্য চরম উষ্ণতা ($10^7$–$10^9\\text{ K}$, **তাপ-নিউক্লীয় বিক্রিয়া**) আবশ্যক।",
+      "note": "বিভাজন ও সংযোজন উভয় প্রক্রিয়াতেই **উৎপন্ন পদার্থের $BE/A$ বিক্রিয়কের চেয়ে বেশি** (মোট ভর কম) হওয়ায় শক্তি মুক্ত হয়!"
+    },
+    {
+      "id": "law-7",
+      "title": "তেজস্ক্রিয়তা ও সোডি–ফাজানসের সরণ সূত্র (α, β, γ ক্ষয়)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**তেজস্ক্রিয়তা:** অস্থায়ী ভারী নিউক্লিয়াসের স্বতঃস্ফূর্ত বিভাজন, যা উষ্ণতা, চাপ বা রাসায়নিক অবস্থার ওপর নির্ভর করে না।\n- **$\\alpha$-ক্ষয় ($^4_2\\text{He}$ নিঃসরণ):** $^A_Z X \\to ^{A-4}_{Z-2} Y + ^4_2\\text{He} + Q$ ($Z$ কমে $2$, $A$ কমে $4$)।\n- **$\\beta^-$-ক্ষয় ($n \\to p + e^- + \\bar{\\nu}$):** $^A_Z X \\to ^A_{Z+1} Y + e^- + \\bar{\\nu}$ ($Z$ বাড়ে $1$, $A$ অপরিবর্তিত)।\n- **$\\beta^+$-ক্ষয় ($p \\to n + e^+ + \\nu$):** $^A_Z X \\to ^A_{Z-1} Y + e^+ + \\nu$ ($Z$ কমে $1$, $A$ অপরিবর্তিত)।\n- **$\\gamma$-ক্ষয়:** উত্তেজিত নিউক্লিয়াস $^A_Z X^*$ নিম্ন শক্তিস্তরে নেমে উচ্চ-শক্তির ফোটন নিঃসরণ করে ($Z$ ও $A$ **অপরিবর্তিত**)।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম (CBSE ২০২৬–২৭ র‍্যাশনালাইজড সিলেবাস থেকে বাদ)।"
+    },
+    {
+      "id": "law-8",
+      "title": "তেজস্ক্রিয় বিঘটন সূত্র, অর্ধায়ু (T₁/₂), গড় আয়ু (τ) ও সক্রিয়তা",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**বিঘটন সূত্র:** যে-কোনো মুহূর্তে তেজস্ক্রিয় বিভাজনের হার ওই মুহূর্তে উপস্থিত অবিঘটিত পরমাণুর সংখ্যা $N$-এর সমানুপাতিক: $$\\frac{dN}{dt} = -\\lambda N \\implies N(t) = N_0 e^{-\\lambda t}$$\n- **অর্ধায়ু ($T_{1/2}$):** যে সময়ে নমুনার অর্ধেক পরমাণু বিঘটিত হয়: $T_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{\\lambda}$ ($n$ অর্ধায়ু পরে $N = N_0 / 2^n$)।\n- **গড় আয়ু ($\\tau$):** একটি তেজস্ক্রিয় পরমাণুর গড় জীবনকাল: $\\tau = \\frac{1}{\\lambda} = 1.443\\,T_{1/2}$।\n- **সক্রিয়তা ($R$ বা $A$):** বিঘটনের হার $R = \\left|\\frac{dN}{dt}\\right| = \\lambda N = R_0 e^{-\\lambda t}$ (SI একক: **বেকারেল**, $1\\text{ Bq} = 1\\text{ বিঘটন s}^{-1}$; $1\\text{ Ci} = 3.7 \\times 10^{10}\\text{ Bq}$)।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম।"
+    },
+    {
+      "id": "law-9",
+      "title": "নিউক্লীয় চুল্লি — মূল উপাদান ও নিয়ন্ত্রিত শৃঙ্খল বিক্রিয়া",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "নিউক্লীয় চুল্লি একটি **নিয়ন্ত্রিত স্বয়ংক্রিয় বিভাজন শৃঙ্খল বিক্রিয়া** (গুণন গুণাঙ্ক **$k = 1$**, সংকট অবস্থা) বজায় রাখে:\n১. **জ্বালানি:** সমৃদ্ধ $^{235}\\text{U}$ বা $^{239}\\text{Pu}$।\n২. **মডারেটর (মন্থরক):** হালকা নিউক্লিয়াস (**ভারী জল $\\text{D}_2\\text{O}$, গ্রাফাইট, সাধারণ জল**), যা স্থিতিস্থাপক সংঘর্ষে দ্রুত নিউট্রনকে ($\\sim 2\\text{ MeV}$) তাপীয় বেগে ($\\sim 0.025\\text{ eV}$) মন্থর করে।\n৩. **নিয়ন্ত্রক দণ্ড:** নিউট্রন শোষক (**ক্যাডমিয়াম / বোরন**) দণ্ড ওঠানামা করে $k = 1$ বজায় রাখা হয় (বা চুল্লি বন্ধ করা হয়)।\n৪. **শীতক (Coolant):** ভারী জল, তরল সোডিয়াম বা $\\text{CO}_2$ চুল্লির তাপ টার্বাইনে নিয়ে যায়; বাইরে পুরু **কংক্রিট ও সিসার বর্ম** থাকে।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম ($k < 1$: অবসংকট, থেমে যায়; $k = 1$: সংকট, স্থির ক্ষমতা; $k > 1$: অতিসংকট, বিস্ফোরণমুখী)।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "নিউক্লীয় ঘনত্ব ভর সংখ্যার (A) ওপর অনির্ভরশীল হওয়ার প্রমাণ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$A$ ভর সংখ্যার নিউক্লিয়াসের ভর ও আয়তন",
+          "math": "একটি নিউক্লিয়নের গড় ভর $m \\approx 1.66 \\times 10^{-27}\\text{ kg}$ হলে নিউক্লিয়াসের মোট ভর $M \\approx m A$। পরীক্ষালব্ধ ব্যাসার্ধ $R = R_0 A^{1/3}$ ($R_0 = 1.2 \\times 10^{-15}\\text{ m}$) থেকে গোলকাকার নিউক্লিয়াসের আয়তন: $$V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi (R_0 A^{1/3})^3 = \\frac{4}{3}\\pi R_0^3 A$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$A$ কেটে যাওয়া ও সাংখ্যমান",
+          "math": "ভরকে আয়তন দিয়ে ভাগ করলে $A$ সম্পূর্ণ কেটে যায়: $$\\rho = \\frac{M}{V} = \\frac{m A}{\\frac{4}{3}\\pi R_0^3 A} = \\boxed{\\frac{3 m}{4\\pi R_0^3}} = \\frac{3(1.66 \\times 10^{-27})}{4(3.1416)(1.2 \\times 10^{-15})^3} \\approx \\boxed{2.3 \\times 10^{17}\\text{ kg m}^{-3}}$$ *(ভর সংখ্যা $A$-এর ওপর সম্পূর্ণ অনির্ভরশীল!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "১ পারমাণবিক ভর এককের (1 u = 931.5 MeV) তুল্য শক্তি নির্ণয়",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "আইনস্টাইনের ভর–শক্তি সূত্র ($E = mc^2$) প্রয়োগ",
+          "math": "সংজ্ঞানুযায়ী $1\\text{ u} = \\frac{1}{12} \\times (^{12}_6\\text{C}\\text{ পরমাণুর ভর}) = 1.660539 \\times 10^{-27}\\text{ kg}$ এবং $c = 2.9979 \\times 10^8\\text{ m s}^{-1}$: $$E = mc^2 = (1.660539 \\times 10^{-27})(2.9979 \\times 10^8)^2 = 1.4924 \\times 10^{-10}\\text{ J}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "জুল থেকে মেগা-ইলেকট্রন-ভোল্টে (MeV) রূপান্তর",
+          "math": "যেহেতু $1\\text{ MeV} = 1.60218 \\times 10^{-13}\\text{ J}$: $$E = \\frac{1.4924 \\times 10^{-10}}{1.60218 \\times 10^{-13}} \\approx \\boxed{931.5\\text{ MeV}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "ভরত্রুটি (Δm), বন্ধন শক্তি (Eb) ও পারমাণবিক ভর রূপ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "নিউক্লীয় ভর ও পারমাণবিক ভর আকারে ভরত্রুটি",
+          "math": "$Z$ টি প্রোটন ও $N = A - Z$ টি নিউট্রনযুক্ত $^A_Z X$ নিউক্লিয়াসের ভরত্রুটি $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{nuc}}$। এতে $Z m_e$ যোগ ও বিয়োগ করে পাই ($m_p + m_e = m_H$ এবং $M_{\\text{nuc}} + Z m_e = M_{\\text{atom}}$): $$\\boxed{\\Delta m = Z m_H + (A - Z) m_n - M_{\\text{atom}}}$$ *(নিস্তড়িৎ পারমাণবিক ভর দেওয়া থাকলে ইলেকট্রনের ভর স্বয়ংক্রিয়ভাবে বাদ পড়ে!)*"
+        },
+        {
+          "mark": "1M",
+          "label": "বন্ধন শক্তি ও নিউক্লিয়ন-প্রতি বন্ধন শক্তি",
+          "math": "$$\\boxed{E_b = \\Delta m(\\text{u}) \\times 931.5\\text{ MeV}}, \\qquad \\boxed{E_{bn} = \\frac{E_b}{A}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "BE/A বনাম A লেখচিত্র থেকে বিভাজন ও সংযোজনে শক্তি নিঃসরণের ব্যাখ্যা",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$BE/A$ বনাম $A$ লেখচিত্রের তিনটি মূল বৈশিষ্ট্য",
+          "math": "(১) মধ্যবর্তী সমতল অঞ্চলে ($30 < A < 170$) $BE/A$ প্রায় ধ্রুবক ($\\sim 8.0$–$8.75\\text{ MeV}$), $^{56}_{26}\\text{Fe}$-এ সর্বোচ্চ ($8.75\\text{ MeV}$); (২) হালকা নিউক্লিয়াসে ($A < 30$) মান কম, তবে $^4\\text{He}, ^{12}\\text{C}, ^{16}\\text{O}$-এ তীক্ষ্ণ শীর্ষ থাকে; (৩) ভারী নিউক্লিয়াসে ($A > 170$, যেমন $^{238}\\text{U}$) মান ধীরে কমে $7.6\\text{ MeV}$ হয়।"
+        },
+        {
+          "mark": "1M",
+          "label": "নিউক্লীয় বিভাজন ($A \\approx 240 \\to$ দুটি $A \\approx 120$ খণ্ড)",
+          "math": "একটি ভারী নিউক্লিয়াস ($BE/A \\approx 7.6\\text{ MeV}$) ভেঙে দুটি মাঝারি নিউক্লিয়াস ($BE/A \\approx 8.5\\text{ MeV}$) গড়লে নিউক্লিয়ন-প্রতি বন্ধন শক্তি প্রায় $0.9\\text{ MeV}$ বাড়ে, ফলে মুক্ত শক্তি $\\Delta E \\approx 240 \\times 0.9 \\approx \\boxed{216\\text{ MeV}}$!"
+        },
+        {
+          "mark": "1M",
+          "label": "নিউক্লীয় সংযোজন (দুটি হালকা নিউক্লিয়াস $\\to$ ভারী নিউক্লিয়াস, $A \\le 10$)",
+          "math": "হালকা নিউক্লিয়াস (যেমন $^2\\text{H}, BE/A \\approx 1.1\\text{ MeV}$) যুক্ত হয়ে $^4\\text{He}$ ($BE/A \\approx 7.07\\text{ MeV}$) গঠন করলে $BE/A$-এর বিশাল উল্লম্ফন ঘটে এবং একক ভরে বিভাজনের চেয়ে অনেক বেশি শক্তি ($sim 24\\text{ MeV}$) মুক্ত হয়!"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "নিউক্লীয় বিক্রিয়ার Q-মান (ভর রূপ ও বন্ধন শক্তি রূপ)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "স্থির ভরের আকারে ($A + B \\to C + D + Q$)",
+          "math": "ভর–শক্তি সংরক্ষণ অনুযায়ী মুক্ত শক্তি ($Q$-মান) হল স্থির ভরের হ্রাস $\\times c^2$: $$\\boxed{Q = \\left[(m_A + m_B) - (m_C + m_D)\\right]c^2 = \\Delta m(\\text{u}) \\times 931.5\\text{ MeV}}$$ ($Q > 0$: **তাপমোচী**, শক্তি মুক্ত হয়; $Q < 0$: **তাপগ্রাহী**, বাইরে থেকে শক্তি দিতে হয়।)"
+        },
+        {
+          "mark": "1M",
+          "label": "মোট বন্ধন শক্তির আকারে",
+          "math": "অধিক বন্ধন শক্তি মানে কম স্থির ভর ($M = \\sum m_{\\text{নিউক্লিয়ন}} - E_b/c^2$) হওয়ায়: $$\\boxed{Q = \\left(E_{b,C} + E_{b,D}\\right) - \\left(E_{b,A} + E_{b,B}\\right) = \\sum E_{b,\\text{উৎপন্ন}} - \\sum E_{b,\\text{বিক্রিয়ক}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "সূর্যের অভ্যন্তরে প্রোটন–প্রোটন চক্র ও নাক্ষত্রিক তাপ-নিউক্লীয় সংযোজন",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ধাপে ধাপে প্রোটন–প্রোটন সংযোজন শৃঙ্খল",
+          "math": "সূর্যের কেন্দ্রে $T \\approx 1.5 \\times 10^7\\text{ K}$ উষ্ণতায়:\n১. $^1_1\\text{H} + ^1_1\\text{H} \\to ^2_1\\text{H} + e^+ + \\nu + 0.42\\text{ MeV}$ (দুবার ঘটে)\n২. $e^+ + e^- \\to 2\\gamma + 1.02\\text{ MeV}$ (যুগ্ম বিলয়, দুবার)\n৩. $^2_1\\text{H} + ^1_1\\text{H} \\to ^3_2\\text{He} + \\gamma + 5.49\\text{ MeV}$ (দুবার ঘটে)\n৪. $^3_2\\text{He} + ^3_2\\text{He} \\to ^4_2\\text{He} + 2\\,^1_1\\text{H} + 12.86\\text{ MeV}$"
+        },
+        {
+          "mark": "1M",
+          "label": "সামগ্রিক নিট বিক্রিয়া",
+          "math": "$2\\times(১) + 2\\times(২) + 2\\times(৩) + (৪)$ যোগ করে পাই: $$\\boxed{4\\,^1_1\\text{H} + 2 e^- \\to ^4_2\\text{He} + 2\\nu + 6\\gamma + 26.7\\text{ MeV}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "তেজস্ক্রিয় বিঘটন সূত্রের (N = N₀ e⁻λt) প্রমাণ",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বিঘটনের অবকল সমীকরণ",
+          "math": "রাদারফোর্ড–সোডি সূত্র অনুযায়ী যে-কোনো মুহূর্তে বিঘটনের হার $-\\frac{dN}{dt}$ ওই মুহূর্তে উপস্থিত অবিঘটিত নিউক্লিয়াসের সংখ্যা $N$-এর সমানুপাতিক: $$\\frac{dN}{dt} = -\\lambda N \\implies \\frac{dN}{N} = -\\lambda\\,dt$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$t = 0$ ($N = N_0$) থেকে $t$ ($N$) পর্যন্ত সমাকলন",
+          "math": "$$\\int_{N_0}^N \\frac{dN}{N} = -\\lambda \\int_0^t dt \\implies \\ln\\left(\\frac{N}{N_0}\\right) = -\\lambda t \\implies \\boxed{N(t) = N_0 e^{-\\lambda t}}$$ *(অনুরূপে সক্রিয়তা: $R(t) = \\lambda N(t) = \\boxed{R_0 e^{-\\lambda t}}$।)*"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "অর্ধায়ু (T₁/₂ = 0.693 / λ) ও n অর্ধায়ু পরে অবশিষ্ট ভগ্নাংশ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$t = T_{1/2}$ সময়ে $N = N_0 / 2$ বসানো",
+          "math": "$N(t) = N_0 e^{-\\lambda t}$ সমীকরণ থেকে: $$\\frac{N_0}{2} = N_0 e^{-\\lambda T_{1/2}} \\implies e^{\\lambda T_{1/2}} = 2 \\implies \\lambda T_{1/2} = \\ln 2 \\implies \\boxed{T_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{\\lambda}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$n = t / T_{1/2}$ অর্ধায়ু পরে অবিঘটিত ভগ্নাংশ",
+          "math": "$e^{-\\lambda t} = \\left(e^{-\\lambda T_{1/2}}\\right)^{t/T_{1/2}} = \\left(\\frac{1}{2}\\right)^n$ হওয়ায়: $$\\boxed{\\frac{N}{N_0} = \\left(\\frac{1}{2}\\right)^n}, \\qquad \\text{বিঘটিত ভগ্নাংশ} = 1 - \\left(\\frac{1}{2}\\right)^n$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "গড় আয়ুর (τ = 1/λ) প্রমাণ ও অর্ধায়ুর সাথে সম্পর্ক (τ = 1.44 T₁/₂)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "প্রাথমিক $N_0$ টি নিউক্লিয়াসের মোট জীবনকালের সমষ্টি",
+          "math": "$t$ সময়ে $dt$ অবকাশে বিঘটিত নিউক্লিয়াসের সংখ্যা $|dN| = \\lambda N\\,dt = \\lambda N_0 e^{-\\lambda t}\\,dt$, যাদের প্রত্যেকের আয়ু $t$। গড় আয়ু $\\tau$ হল মোট জীবনকাল $/ N_0$: $$\\tau = \\frac{1}{N_0}\\int_0^\\infty t\\,|dN| = \\lambda \\int_0^\\infty t e^{-\\lambda t}\\,dt$$"
+        },
+        {
+          "mark": "1M",
+          "label": "আংশিক সমাকলন ও $T_{1/2}$-এর সাথে সম্পর্ক",
+          "math": "$\\int_0^\\infty t e^{-\\lambda t}\\,dt = \\frac{1}{\\lambda^2}$ বসিয়ে পাই: $$\\boxed{\\tau = \\frac{1}{\\lambda}}, \\qquad \\boxed{\\tau = \\frac{T_{1/2}}{\\ln 2} = \\frac{T_{1/2}}{0.693} \\approx 1.443\\,T_{1/2}}$$ *($t = \\tau$ সময়ে $N = N_0 / e \\approx 0.368\\,N_0$: $36.8\\%$ অবিঘটিত থাকে!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "α-ক্ষয়ের Q-মান এবং α-কণা ও দুহিতা নিউক্লিয়াসের মধ্যে গতিশক্তি বণ্টন",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "স্থির জনক নিউক্লিয়াসের ক্ষয়ে ভরবেগের সংরক্ষণ ($^A_Z X \\to ^{A-4}_{Z-2} Y + ^4_2\\text{He}$)",
+          "math": "স্থির অবস্থা থেকে ক্ষয় হওয়ায় $p_\\alpha = p_Y = p$। $K = \\frac{p^2}{2m}$ ব্যবহার করে মোট মুক্ত শক্তি $Q = K_\\alpha + K_Y = \\frac{p^2}{2 m_\\alpha} + \\frac{p^2}{2 m_Y} = K_\\alpha\\left(1 + \\frac{m_\\alpha}{m_Y}\\right)$।"
+        },
+        {
+          "mark": "1M",
+          "label": "$\\alpha$-কণার প্রাপ্ত গতিশক্তি ($K_\\alpha$)",
+          "math": "$m_\\alpha \\approx 4\\text{ u}$ এবং $m_Y \\approx (A - 4)\\text{ u}$ বসিয়ে পাই: $$\\boxed{K_\\alpha = \\left(\\frac{A - 4}{A}\\right) Q}, \\qquad K_Y = \\left(\\frac{4}{A}\\right) Q$$ *(ভারী মৌলের $\\alpha$-ক্ষয়ে হালকা $\\alpha$-কণাই $Q$-এর $98\\%$-এর বেশি শক্তি নিয়ে যায়!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "β⁻ / β⁺ ক্ষয়ের সমীকরণ ও পাউলির নিউট্রিনো প্রকল্প",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "নিউক্লিয়াসের অভ্যন্তরে মূল নিউক্লিয়ন রূপান্তর",
+          "math": "নিউক্লিয়াসের ভেতরে আগে থেকে ইলেকট্রন থাকে না—ক্ষয়ের মুহূর্তে দুর্বল নিউক্লীয় বলের প্রভাবে এগুলি সৃষ্টি হয়:\n- **$\\beta^-$-ক্ষয়:** $n \\to p + e^- + \\bar{\\nu}$ (যেমন $^{32}_{15}\\text{P} \\to ^{32}_{16}\\text{S} + e^- + \\bar{\\nu}$)।\n- **$\\beta^+$-ক্ষয়:** $p \\to n + e^+ + \\nu$ (যেমন $^{22}_{11}\\text{Na} \\to ^{22}_{10}\\text{Ne} + e^+ + \\nu$)।"
+        },
+        {
+          "mark": "1M",
+          "label": "পাউলি কেন নিউট্রিনো ($\\nu / \\bar{\\nu}$) কল্পনা করেছিলেন",
+          "math": "নির্গত $\\beta$-কণার শক্তি নির্দিষ্ট না হয়ে **$0$ থেকে $Q$ পর্যন্ত নিরবচ্ছিন্ন বর্ণালি** দেখায়। তড়িৎ-নিরপেক্ষ, প্রায় ভরশূন্য ও $\\frac{1}{2}$-স্পিনযুক্ত **নিউট্রিনো/অ্যান্টিনিউট্রিনো** কল্পনা করলে $\\beta$-কণার সাথে শক্তি বণ্টনের মাধ্যমে **শক্তি, রৈখিক ভরবেগ ও স্পিন কৌণিক ভরবেগের** সংরক্ষণ একসাথে বজায় থাকে!"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "D–D সংযোজনে কুলম্বীয় বিভব প্রাচীর ও তাপ-নিউক্লীয় প্রজ্বলন উষ্ণতা",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-bar' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><line x1='50' y1='110' x2='390' y2='110' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-bar)'/><line x1='56' y1='178' x2='56' y2='16' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-bar)'/><path d='M 66,162 L 138,162 L 146,38 C 176,74 236,96 376,106' fill='none' stroke='#dc2626' stroke-width='2.7'/><line x1='56' y1='38' x2='146' y2='38' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='146' y1='110' x2='146' y2='38' stroke='#15803d' stroke-width='1.4' stroke-dasharray='4,3'/><circle cx='146' cy='38' r='3.8' fill='#dc2626'/><text x='64' y='26' font-size='11' font-weight='bold' fill='#0f172a'>U(r)</text><text x='366' y='126' font-size='11' font-weight='bold' fill='#0f172a'>r (fm)</text><text x='128' y='126' font-size='10' font-weight='bold' fill='#15803d'>r = 2R</text><text x='158' y='42' font-size='10' font-weight='bold' fill='#dc2626'>Barrier Uc = e² / (8πε₀R)</text><text x='198' y='64' font-size='10' font-weight='bold' fill='#1e3a8a'>Coulomb Repulsion (∝ 1/r)</text><text x='62' y='152' font-size='10' font-weight='bold' fill='#15803d'>Nuclear Well</text><text x='198' y='154' font-size='10' font-weight='bold' fill='#0f172a'>Head-on D–D: Uc ≈ 360 keV, T ~ 10⁹ K</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "কুলম্বীয় বিকর্ষণ বিভব প্রাচীরের উচ্চতা ($U_C$)",
+          "math": "দুটি অভিন্ন ডয়টেরন ($q = +e$, ব্যাসার্ধ $R \\approx 2.0\\text{ fm}$) মুখোমুখি এগিয়ে ঠিক স্পর্শ করলে ($r = 2R = 4.0\\text{ fm}$) সর্বোচ্চ স্থিরতড়িৎ বিকর্ষণ স্থিতিশক্তি: $$\\boxed{U_C = \\frac{1}{4\\pi\\varepsilon_0}\\frac{e^2}{2R}} = \\frac{(9.0 \\times 10^9)(1.6 \\times 10^{-19})^2}{4.0 \\times 10^{-15}} = 5.76 \\times 10^{-14}\\text{ J} = \\boxed{360\\text{ keV}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "তাপ-নিউক্লীয় প্রজ্বলন উষ্ণতা ($T$)",
+          "math": "প্রতিসম মুখোমুখি সংঘর্ষে প্রতিটি ডয়টেরন অর্ধেক প্রাচীর-শক্তি জোগায় ($K_{\\text{প্রতিটি}} = \\frac{3}{2}k_B T = \\frac{U_C}{2} \\implies 3 k_B T = U_C$): $$\\boxed{T = \\frac{U_C}{3 k_B}} = \\frac{5.76 \\times 10^{-14}}{3(1.38 \\times 10^{-23})} \\approx \\boxed{1.39 \\times 10^9\\text{ K}}$$ *(প্রমাণ করে নিউক্লীয় সংযোজনের জন্য নক্ষত্রের কেন্দ্রতুল্য উষ্ণতা কেন আবশ্যক!)*"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "নিউক্লিয়ন-প্রতি বন্ধন শক্তি (BE/A) বনাম ভর সংখ্যা (A) লেখচিত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: ⁴He (7.07 MeV), ¹²C, ¹⁶O-এ তীক্ষ্ণ শীর্ষ; 30 < A < 170 সমতল মালভূমিতে ⁵⁶Fe-এ সর্বোচ্চ (8.75 MeV); ²³⁸U-তে 7.6 MeV; সংযোজন (বামে) ও বিভাজন (ডানে) অঞ্চল চিহ্নিত।",
+      "svg": "<svg viewBox='0 0 430 200' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='200' fill='#ffffff'/><line x1='48' y1='162' x2='404' y2='162' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-d1)'/><line x1='48' y1='162' x2='48' y2='18' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-d1)'/><path d='M 54,148 L 62,64 L 68,86 L 76,54 L 84,60 L 92,48 Q 112,42 138,34 Q 210,36 286,44 Q 344,52 382,60' fill='none' stroke='#dc2626' stroke-width='2.6'/><circle cx='62' cy='64' r='3' fill='#1e3a8a'/><circle cx='138' cy='34' r='3.8' fill='#15803d'/><circle cx='382' cy='60' r='3.5' fill='#1e3a8a'/><line x1='138' y1='162' x2='138' y2='34' stroke='#15803d' stroke-width='1.3' stroke-dasharray='4,3'/><text x='54' y='26' font-size='10' font-weight='bold' fill='#0f172a'>BE/A (MeV)</text><text x='366' y='180' font-size='10' font-weight='bold' fill='#0f172a'>A (Mass No.)</text><text x='128' y='178' font-size='10' font-weight='bold' fill='#15803d'>56</text><text x='274' y='178' font-size='10' fill='#475569'>170</text><text x='368' y='178' font-size='10' fill='#475569'>238</text><text x='116' y='26' font-size='10' font-weight='bold' fill='#15803d'>⁵⁶Fe (8.75 MeV)</text><text x='56' y='56' font-size='9' font-weight='bold' fill='#1e3a8a'>⁴He</text><text x='344' y='50' font-size='10' font-weight='bold' fill='#1e3a8a'>²³⁸U (7.6)</text><text x='64' y='124' font-size='10' font-weight='bold' fill='#1e3a8a'>Fusion →</text><text x='294' y='96' font-size='10' font-weight='bold' fill='#dc2626'>← Fission</text><text x='164' y='66' font-size='10' font-weight='bold' fill='#15803d'>Flat Plateau (30 &lt; A &lt; 170)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "দুটি নিউক্লিয়নের মধ্যবর্তী স্থিতিশক্তি V(r) বনাম দূরত্ব (r) লেখচিত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: r₀ ≈ 0.8 fm দূরত্বে গভীর ন্যূনতম (-100 MeV); r < 0.8 fm-এ খাড়া বিকর্ষণমূলক অঞ্চল; r > 0.8 fm-এ আকর্ষণমূলক অঞ্চল যা 3 fm-এর পরে দ্রুত 0 হয়।",
+      "svg": "<svg viewBox='0 0 410 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='190' fill='#ffffff'/><line x1='52' y1='86' x2='380' y2='86' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-d2)'/><line x1='58' y1='176' x2='58' y2='16' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-d2)'/><path d='M 84,22 C 92,102 104,158 134,158 C 166,158 196,108 268,90 C 312,87 346,87 368,86' fill='none' stroke='#1e3a8a' stroke-width='2.8'/><line x1='134' y1='86' x2='134' y2='158' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='134' cy='158' r='4' fill='#dc2626'/><text x='66' y='26' font-size='11' font-weight='bold' fill='#0f172a'>V(r) (MeV)</text><text x='352' y='104' font-size='11' font-weight='bold' fill='#0f172a'>r (fm)</text><text x='116' y='78' font-size='10' font-weight='bold' fill='#dc2626'>r₀ ≈ 0.8 fm</text><text x='144' y='162' font-size='10' font-weight='bold' fill='#dc2626'>Min (-100 MeV)</text><text x='100' y='44' font-size='10' font-weight='bold' fill='#dc2626'>Repulsive (r &lt; r₀)</text><text x='212' y='134' font-size='10' font-weight='bold' fill='#15803d'>Attractive (r &gt; r₀)</text><text x='278' y='74' font-size='10' fill='#475569'>V → 0 (r &gt; 3 fm)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "মন্থর তাপীয় নিউট্রনের আঘাতে ইউরেনিয়াম-২৩৫-এর নিউক্লীয় বিভাজন",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: মন্থর নিউট্রন ¹₀n + ²³⁵U → অস্থায়ী যৌগিক নিউক্লিয়াস ²³⁶U* → ¹⁴¹Ba + ⁹²Kr + ৩টি দ্রুত নিউট্রন + ~200 MeV শক্তি।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><circle cx='34' cy='92' r='8' fill='#15803d'/><line x1='44' y1='92' x2='78' y2='92' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch13-d3)'/><circle cx='106' cy='92' r='22' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2.2'/><text x='91' y='96' font-size='11' font-weight='bold' fill='#1e3a8a'>²³⁵U</text><line x1='132' y1='92' x2='160' y2='92' stroke='#0f172a' stroke-width='2' marker-end='url(#arr-ch13-d3)'/><ellipse cx='192' cy='92' rx='26' ry='18' fill='#fee2e2' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,2'/><text x='174' y='96' font-size='11' font-weight='bold' fill='#dc2626'>²³⁶U*</text><line x1='222' y1='80' x2='276' y2='44' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch13-d3)'/><line x1='222' y1='104' x2='276' y2='140' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch13-d3)'/><line x1='222' y1='92' x2='332' y2='92' stroke='#15803d' stroke-width='1.8' stroke-dasharray='4,2' marker-end='url(#arr-ch13-d3)'/><circle cx='302' cy='40' r='18' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='287' y='44' font-size='10' font-weight='bold' fill='#b45309'>¹⁴¹Ba</text><circle cx='302' cy='144' r='16' fill='#f3e8ff' stroke='#7e22ce' stroke-width='2'/><text x='290' y='148' font-size='10' font-weight='bold' fill='#7e22ce'>⁹²Kr</text><circle cx='350' cy='76' r='6' fill='#15803d'/><circle cx='356' cy='92' r='6' fill='#15803d'/><circle cx='350' cy='108' r='6' fill='#15803d'/><text x='16' y='74' font-size='10' font-weight='bold' fill='#15803d'>Slow n</text><text x='366' y='96' font-size='10' font-weight='bold' fill='#15803d'>3 fast n</text><text x='254' y='176' font-size='11' font-weight='bold' fill='#dc2626'>+ Energy (~200 MeV)</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "হালকা নিউক্লিয়াসের তাপ-নিউক্লীয় সংযোজন (ডয়টেরিয়াম + ট্রিটিয়াম → ⁴He + n + 17.6 MeV)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: উচ্চ উষ্ণতায় (10⁸ K) ²₁H ও ³₁H কুলম্ব প্রাচীর অতিক্রম করে ⁴₂He + ¹₀n + 17.6 MeV উৎপন্ন করে।",
+      "svg": "<svg viewBox='0 0 420 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='420' height='180' fill='#ffffff'/><circle cx='58' cy='56' r='17' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='46' y='60' font-size='11' font-weight='bold' fill='#1e3a8a'>²₁H</text><circle cx='58' cy='124' r='17' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='46' y='128' font-size='11' font-weight='bold' fill='#15803d'>³₁H</text><line x1='78' y1='64' x2='158' y2='86' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch13-d4)'/><line x1='78' y1='116' x2='158' y2='94' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch13-d4)'/><circle cx='186' cy='90' r='22' fill='#fee2e2' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='4,2'/><text x='166' y='94' font-size='10' font-weight='bold' fill='#dc2626'>T ~ 10⁸ K</text><line x1='212' y1='84' x2='284' y2='58' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch13-d4)'/><line x1='212' y1='96' x2='284' y2='124' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch13-d4)'/><circle cx='314' cy='54' r='20' fill='#fef3c7' stroke='#b45309' stroke-width='2.2'/><text x='298' y='58' font-size='11' font-weight='bold' fill='#b45309'>⁴₂He</text><circle cx='314' cy='126' r='10' fill='#15803d'/><text x='330' y='130' font-size='11' font-weight='bold' fill='#15803d'>¹₀n</text><text x='236' y='166' font-size='11' font-weight='bold' fill='#dc2626'>+ Energy (17.6 MeV)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "তেজস্ক্রিয় সূচকীয় ক্ষয় লেখচিত্র (N = N₀ e⁻λt ও অর্ধায়ু বিন্দুসমূহ)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (0, N₀) থেকে শুরু করে (T₁/₂, N₀/2), (2T₁/₂, N₀/4), (3T₁/₂, N₀/8) বিন্দুগামী সূচকীয় হ্রাসমান বক্ররেখা।",
+      "svg": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='185' fill='#ffffff'/><line x1='54' y1='150' x2='376' y2='150' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-d5)'/><line x1='54' y1='150' x2='54' y2='18' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch13-d5)'/><path d='M 54,30 C 90,62 110,78 134,90 C 170,108 190,115 214,120 C 254,129 274,132 294,135 C 324,140 348,143 366,145' fill='none' stroke='#dc2626' stroke-width='2.8'/><line x1='54' y1='90' x2='134' y2='90' stroke='#1e3a8a' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='134' y1='150' x2='134' y2='90' stroke='#1e3a8a' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='54' y1='120' x2='214' y2='120' stroke='#15803d' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='214' y1='150' x2='214' y2='120' stroke='#15803d' stroke-width='1.3' stroke-dasharray='4,3'/><circle cx='134' cy='90' r='3.5' fill='#1e3a8a'/><circle cx='214' cy='120' r='3.5' fill='#15803d'/><circle cx='294' cy='135' r='3.5' fill='#dc2626'/><text x='32' y='34' font-size='10' font-weight='bold' fill='#0f172a'>N₀</text><text x='24' y='94' font-size='10' font-weight='bold' fill='#1e3a8a'>N₀/2</text><text x='24' y='124' font-size='10' font-weight='bold' fill='#15803d'>N₀/4</text><text x='122' y='166' font-size='10' font-weight='bold' fill='#1e3a8a'>T₁/₂</text><text x='200' y='166' font-size='10' font-weight='bold' fill='#15803d'>2T₁/₂</text><text x='280' y='166' font-size='10' font-weight='bold' fill='#dc2626'>3T₁/₂</text><text x='362' y='166' font-size='11' font-weight='bold' fill='#0f172a'>t</text><text x='194' y='52' font-size='12' font-weight='bold' fill='#dc2626'>N(t) = N₀ e⁻λᵗ</text><text x='194' y='72' font-size='10' font-weight='bold' fill='#1e3a8a'>T₁/₂ = 0.693 / λ</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "সুষম তড়িৎক্ষেত্রে α, β⁻ এবং γ বিকিরণের বিচ্যুতি",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: সিসার ব্লক উৎস; γ সোজা যায় (নিস্তড়িৎ); হালকা β⁻ ধনাত্মক (+) পাতের দিকে বেশি বাঁকে; ভারী α ঋণাত্মক (-) পাতের দিকে কম বাঁকে।",
+      "svg": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d6r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch13-d6b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch13-d6g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='410' height='185' fill='#ffffff'/><rect x='176' y='136' width='58' height='36' fill='#cbd5e1' stroke='#0f172a' stroke-width='2'/><rect x='198' y='136' width='14' height='18' fill='#ffffff'/><rect x='76' y='28' width='14' height='100' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='320' y='28' width='14' height='100' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='79' y='22' font-size='13' font-weight='bold' fill='#dc2626'>+</text><text x='323' y='22' font-size='14' font-weight='bold' fill='#1e3a8a'>-</text><line x1='205' y1='138' x2='205' y2='24' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch13-d6g)'/><path d='M 205,138 Q 202,68 104,34' fill='none' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch13-d6r)'/><path d='M 205,138 Q 214,82 284,36' fill='none' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch13-d6b)'/><text x='116' y='34' font-size='12' font-weight='bold' fill='#dc2626'>β⁻ (light)</text><text x='212' y='30' font-size='12' font-weight='bold' fill='#15803d'>γ (neutral)</text><text x='262' y='34' font-size='12' font-weight='bold' fill='#1e3a8a'>α (heavy)</text><text x='180' y='162' font-size='10' font-weight='bold' fill='#0f172a'>Pb Source</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "নিয়ন্ত্রিত নিউক্লীয় বিভাজন চুল্লির (Nuclear Reactor) রেখাচিত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: পুরু কংক্রিট বর্ম, ইউরেনিয়াম জ্বালানি দণ্ড, মডারেটর (D₂O/গ্রাফাইট), চলমান ক্যাডমিয়াম নিয়ন্ত্রক দণ্ড এবং হিট এক্সচেঞ্জার/টার্বাইন লুপ।",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch13-d7' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><rect x='30' y='28' width='188' height='136' fill='#e2e8f0' stroke='#475569' stroke-width='2.4'/><rect x='46' y='44' width='156' height='104' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><rect x='66' y='64' width='12' height='74' fill='#dc2626'/><rect x='116' y='64' width='12' height='74' fill='#dc2626'/><rect x='166' y='64' width='12' height='74' fill='#dc2626'/><rect x='92' y='20' width='8' height='82' fill='#0f172a'/><rect x='142' y='20' width='8' height='82' fill='#0f172a'/><polyline points='202,64 280,64 280,128 202,128' fill='none' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch13-d7)'/><rect x='262' y='52' width='134' height='88' rx='6' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='272' y='88' font-size='11' font-weight='bold' fill='#b45309'>Heat Exchanger</text><text x='278' y='108' font-size='10' font-weight='bold' fill='#dc2626'>Steam → Turbine</text><text x='74' y='16' font-size='10' font-weight='bold' fill='#0f172a'>Cd Control Rods</text><text x='56' y='142' font-size='9' font-weight='bold' fill='#1e3a8a'>Moderator (D₂O)</text><text x='40' y='178' font-size='10' font-weight='bold' fill='#475569'>Concrete Shield + U-235 Fuel Rods</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "নিউক্লীয় ব্যাসার্ধ ও ধ্রুবক নিউক্লীয় ঘনত্ব",
+      "expr": "$$R = R_0 A^{1/3} \\;\\left(R_0 = 1.2 \\times 10^{-15}\\text{ m}\\right), \\qquad \\rho = \\frac{3m}{4\\pi R_0^3} \\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$$",
+      "units": "$\\frac{R_1}{R_2} = \\left(\\frac{A_1}{A_2}\\right)^{1/3}$; $\\rho_1 : \\rho_2 = 1 : 1$ ($A$-নিরপেক্ষ)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "আইনস্টাইনের ভর–শক্তি সম্পর্ক ও 1 u তুল্য শক্তি",
+      "expr": "$$E = \\Delta m\\,c^2, \\qquad 1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg} \\equiv 931.5\\text{ MeV}$$",
+      "units": "$1\\text{ MeV} = 1.6 \\times 10^{-13}\\text{ J}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "ভরত্রুটি (নিউক্লীয় ও পারমাণবিক ভর রূপ)",
+      "expr": "$$\\Delta m = \\left[Z m_p + (A - Z)m_n\\right] - M_{\\text{nuc}} = \\left[Z m_H + (A - Z)m_n\\right] - M_{\\text{atom}}$$",
+      "units": "নিস্তড়িৎ পারমাণবিক ভর $M_{\\text{atom}}$ দেওয়া থাকলে $m_H = 1.007825\\text{ u}$ বসাবে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "বন্ধন শক্তি ও নিউক্লিয়ন-প্রতি বন্ধন শক্তি",
+      "expr": "$$E_b = \\Delta m(\\text{u}) \\times 931.5\\text{ MeV}, \\qquad E_{bn} = \\frac{E_b}{A}$$",
+      "units": "সর্বোচ্চ স্থায়িত্ব $^{56}_{26}\\text{Fe}$-এ ($E_b/A = 8.75\\text{ MeV}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "যেকোনো নিউক্লীয় বিক্রিয়ার Q-মান (ভর ও বন্ধন শক্তি রূপ)",
+      "expr": "$$Q = \\left(\\sum m_{\\text{বিক্রিয়ক}} - \\sum m_{\\text{উৎপন্ন}}\\right) \\times 931.5\\text{ MeV}$$\n$$Q = \\sum E_{b,\\text{উৎপন্ন}} - \\sum E_{b,\\text{বিক্রিয়ক}}$$",
+      "units": "$Q > 0$: তাপমোচী; $Q < 0$: তাপগ্রাহী",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "বিভাজন বিদ্যুৎকেন্দ্রে শক্তি উৎপাদন ও জ্বালানি ব্যয়ের হার",
+      "expr": "$$P = \\frac{N E_{\\text{বিভাজন}}}{t}, \\qquad \\text{নিউক্লিয়াস সংখ্যা } N = \\frac{m}{M} N_A$$",
+      "units": "একটি $^{235}\\text{U}$ বিভাজনে $\\approx 200\\text{ MeV} = 3.2 \\times 10^{-11}\\text{ J}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "তেজস্ক্রিয় বিঘটন সূত্র (নিউক্লিয়াস সংখ্যা ও সক্রিয়তা)",
+      "expr": "$$N(t) = N_0 e^{-\\lambda t}, \\qquad R(t) = \\lambda N(t) = R_0 e^{-\\lambda t}$$",
+      "units": "সক্রিয়তার SI একক: $1\\text{ Bq} = 1\\text{ বিঘটন s}^{-1}$; $1\\text{ Ci} = 3.7 \\times 10^{10}\\text{ Bq}$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "অর্ধায়ু, গড় আয়ু ও বিঘটন ধ্রুবকের সম্পর্ক",
+      "expr": "$$T_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{\\lambda}, \\qquad \\tau = \\frac{1}{\\lambda} = 1.443\\,T_{1/2}$$",
+      "units": "Bq নির্ণয়ের সময় $\\lambda$ অবশ্যই $\\text{s}^{-1}$ এককে নেবে!",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "n অর্ধায়ু পরে অবশিষ্ট ও বিঘটিত ভগ্নাংশ",
+      "expr": "$$\\frac{N}{N_0} = \\frac{R}{R_0} = \\left(\\frac{1}{2}\\right)^n \\quad \\left(n = \\frac{t}{T_{1/2}}\\right)$$",
+      "units": "বিঘটিত ভগ্নাংশ $= 1 - \\left(\\frac{1}{2}\\right)^n$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "সোডি–ফাজানস ক্ষয় শৃঙ্খলে α ও β⁻ কণার সংখ্যা গণনা",
+      "expr": "$$n_\\alpha = \\frac{A_i - A_f}{4}, \\qquad n_{\\beta^-} = 2 n_\\alpha - (Z_i - Z_f)$$",
+      "units": "তেজস্ক্রিয় শৃঙ্খলে $\\alpha$ ও $\\beta^-$ কণা গণনার দ্রুত শর্টকাট!",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "α-ক্ষয়ে নির্গত α-কণার গতিশক্তি",
+      "expr": "$$K_\\alpha = \\left(\\frac{A - 4}{A}\\right) Q, \\qquad K_{\\text{দুহিতা}} = \\left(\\frac{4}{A}\\right) Q$$",
+      "units": "ভরবেগের সংরক্ষণ সূত্র ($p_\\alpha = p_Y$) থেকে প্রাপ্ত",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "সমান্তরাল (যুগপৎ) তেজস্ক্রিয় ক্ষয়ে কার্যকর বিঘটন ধ্রুবক ও অর্ধায়ু",
+      "expr": "$$\\lambda_{\\text{eff}} = \\lambda_1 + \\lambda_2 \\implies \\frac{1}{T_{\\text{eff}}} = \\frac{1}{T_1} + \\frac{1}{T_2}$$",
+      "units": "WBCHSE ও ISC; দুটি স্বাধীন পথে যুগপৎ ক্ষয়ের ক্ষেত্রে প্রযোজ্য",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "সংযোজন কুলম্ব প্রাচীর, প্রজ্বলন উষ্ণতা ও যুগ্ম উৎপাদন সূচনা শক্তি",
+      "expr": "$$U_C = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Z_1 Z_2 e^2}{R_1 + R_2}, \\qquad T_{\\text{প্রজ্বলন}} = \\frac{U_C}{3 k_B}$$\n$$\\text{যুগ্ম উৎপাদন } (\\gamma \\to e^- + e^+): \\quad E_{\\min} = 2 m_e c^2 = 1.022\\text{ MeV}$$",
+      "units": "মুখোমুখি D–D সংযোজনে ($R = 2\\text{ fm}$): $U_C = 360\\text{ keV}$, $T \\approx 1.39 \\times 10^9\\text{ K}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "ভারী নিউক্লিয়াসের ঘনত্ব বেশি হয় ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ভর সংখ্যা $A$ বেশি হওয়ায় $^{238}\\text{U}$-এর নিউক্লীয় ঘনত্ব $^{16}\\text{O}$-এর চেয়ে বেশি লেখা।",
+      "fix": "আয়তন $V = \\frac{4}{3}\\pi R_0^3 A$ এবং ভর $M = mA$ উভয়ই $A$-এর সমানুপাতিক হওয়ায় $A$ কেটে যায়! **সকল নিউক্লিয়াসের ঘনত্ব সমান ($\\rho \\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$, অনুপাত $1 : 1$)!**"
+    },
+    {
+      "id": "trp-2",
+      "title": "ভরত্রুটিতে নিস্তড়িৎ পারমাণবিক ভরের সাথে মুক্ত প্রোটনের ভর মেশানো",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "প্রশ্নে নিস্তড়িৎ পরমাণুর ভর $M(^A_Z X)$ দেওয়া থাকলেও $m_p = 1.00727\\text{ u}$ বসানো।",
+      "fix": "নিস্তড়িৎ পরমাণুর ভরে $Z$ টি ইলেকট্রনের ভরও থাকে! তাই পারমাণবিক ভর দেওয়া থাকলে সর্বদা **হাইড্রোজেন পরমাণুর ভর $m_H = 1.007825\\text{ u}$** বসাবে ($m_p$ নয়), যাতে $Z$ টি ইলেকট্রনের ভর কাটাকাটি হয়ে যায়!"
+    },
+    {
+      "id": "trp-3",
+      "title": "BE/A-এর বদলে মোট বন্ধন শক্তি দেখে নিউক্লীয় স্থায়িত্ব বিচার করা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$^{238}\\text{U}$-এর মোট বন্ধন শক্তি ($\\approx 1800\\text{ MeV}$) $^{56}\\text{Fe}$-এর ($\\approx 492\\text{ MeV}$) চেয়ে বেশি হওয়ায় $^{238}\\text{U}$ বেশি স্থায়ী লেখা।",
+      "fix": "নিউক্লীয় স্থায়িত্ব নির্ধারিত হয় কেবল **নিউক্লিয়ন-প্রতি বন্ধন শক্তি ($BE/A$)** দ্বারা, মোট $E_b$ দ্বারা নয়! $^{56}\\text{Fe}$ ($8.75\\text{ MeV/নিউক্লিয়ন}$) $^{238}\\text{U}$ ($7.6\\text{ MeV/নিউক্লিয়ন}$)-এর চেয়ে অনেক বেশি স্থায়ী!"
+    },
+    {
+      "id": "trp-4",
+      "title": "বন্ধন শক্তি থেকে Q-মান বের করতে বিয়োগের ক্রম উল্টে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ভরের সূত্রের মতো $Q = \\sum BE_{\\text{বিক্রিয়ক}} - \\sum BE_{\\text{উৎপন্ন}}$ লেখা।",
+      "fix": "ভর ও বন্ধন শক্তির চিহ্ন **বিপরীত**! ভরের জন্য: $Q = \\mathbf{M_i - M_f}$। আর বন্ধন শক্তির জন্য: $Q = \\mathbf{BE_{\\text{উৎপন্ন}} - BE_{\\text{বিক্রিয়ক}}}$!"
+    },
+    {
+      "id": "trp-5",
+      "title": "নিউক্লীয় বল সব দূরত্বেই কেবল আকর্ষণধর্মী লেখা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "নিউক্লিয়নগুলি যতই কাছে আসুক না কেন নিউক্লীয় বল কেবল আকর্ষণ করে বলা।",
+      "fix": "**$r_0 \\approx 0.8\\text{ fm}$**-এর চেয়ে কম দূরত্বে নিউক্লীয় বল **প্রবল বিকর্ষণধর্মী** হয়ে ওঠে—এটিই নিউক্লিয়াসকে চুপসে যাওয়া থেকে রক্ষা করে!"
+    },
+    {
+      "id": "trp-6",
+      "title": "দুটি অর্ধায়ুতে (2T₁/₂) তেজস্ক্রিয় নমুনা সম্পূর্ণ শেষ হয়ে যায় ভাবা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$T_{1/2}$ সময়ে $50\\%$ ক্ষয় হয়, তাই $2T_{1/2}$ সময়ে $100\\%$ ক্ষয় হয়ে যাবে বলা।",
+      "fix": "তেজস্ক্রিয় ক্ষয় **সূচকীয়**, রৈখিক নয়! $2T_{1/2}$ সময়ে $\\left(\\frac{1}{2}\\right)^2 = \\mathbf{25\\%}$ অবিঘটিত থাকে ($75\\%$ ক্ষয় হয়); সম্পূর্ণ $100\\%$ ক্ষয় হতে তাত্ত্বিকভাবে অসীম সময় লাগে!"
+    },
+    {
+      "id": "trp-7",
+      "title": "β⁻ ইলেকট্রন আগে থেকেই নিউক্লিয়াসের ভেতরে থাকে ভাবা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "নিউক্লিয়াসের ভেতর সঞ্চিত ইলেকট্রন বেরিয়ে এসে $\\beta^-$-ক্ষয় ঘটায় লেখা।",
+      "fix": "নিউক্লিয়াসের ভেতরে ইলেকট্রন থাকতে পারে না! একটি নিউট্রন প্রোটনে রূপান্তরিত হওয়ার মুহূর্তে তাৎক্ষণিকভাবে $\\beta^-$ ইলেকট্রন সৃষ্টি হয়: **$n \\to p + e^- + \\bar{\\nu}$**!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Bq এককে সক্রিয়তা বের করার সময় অর্ধায়ুকে সেকেন্ডে নিতে ভুলে যাওয়া",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "বছর বা দিন এককে থাকা $T_{1/2}$ সরাসরি $R = \\frac{0.693}{T_{1/2}} N$ সূত্রে বসিয়ে একক Bq লেখা।",
+      "fix": "$1\\text{ Bq} = 1\\text{ বিঘটন/সেকেন্ড}$! তাই Bq বা Ci এককে সক্রিয়তা বের করার আগে $T_{1/2}$-কে অবশ্যই **সেকেন্ডে** ($1\\text{ বছর} = 3.156 \\times 10^7\\text{ s}$) রূপান্তর করবে!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
