@@ -1,0 +1,1593 @@
+{
+  "id": "ch14-semiconductors",
+  "number": 14,
+  "title": "Semiconductor Electronics",
+  "unit": "Unit IX: Electronic Devices",
+  "weightage": {
+    "CBSE": 7,
+    "ISC": 7,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Energy Bands in Solids: Conductors, Semiconductors & Insulators",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "In a crystal, closely spaced atomic energy levels split into continuous **energy bands**: the highest occupied **Valence Band (VB)** and the lowest empty **Conduction Band (CB)**, separated by the **Forbidden Energy Gap ($E_g$)**.\n1. **Conductors (Metals):** VB and CB **overlap** ($E_g \\approx 0$), giving abundant free electrons at all temperatures.\n2. **Insulators:** Large band gap (**$E_g > 3\\text{ eV}$**; diamond $5.4\\text{ eV}$), so thermal energy cannot excite electrons to CB.\n3. **Semiconductors:** Small band gap (**$E_g < 3\\text{ eV}$**; Si: $1.1\\text{ eV}$, Ge: $0.7\\text{ eV}$); act as insulators at **$0\\text{ K}$**, but conduct at room temperature as thermal energy generates electron–hole pairs.",
+      "note": "Resistance of semiconductors **decreases** with rising temperature (negative temperature coefficient $\\alpha < 0$), opposite to metals!"
+    },
+    {
+      "id": "law-2",
+      "title": "Intrinsic Semiconductors & Mass-Action Law",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A chemically pure semiconductor (pure Si or Ge, tetravalent Group-14 crystal with 4 covalent bonds per atom) is called an **intrinsic semiconductor**.\nAt $T > 0\\text{ K}$, breaking a covalent bond creates one free **electron** in CB and one vacancy (**hole**, effective charge $+e$) in VB: $$n_e = n_h = n_i$$\n**Mass-Action Law:** At thermal equilibrium (for both intrinsic AND extrinsic semiconductors): $$\\boxed{n_e n_h = n_i^2}$$ Total current is the sum of electron and hole drift currents: $I = I_e + I_h$.",
+      "note": "A **hole** is NOT a physical particle—it is an apparent positive charge carrier representing the motion of bound valence electrons filling vacancies!"
+    },
+    {
+      "id": "law-3",
+      "title": "Extrinsic Semiconductors: n-Type (Donors) & p-Type (Acceptors)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Doping** adds controlled trace impurities ($\\sim 1$ ppm) to sharply boost conductivity:\n1. **$n$-Type Semiconductor:** Doped with **pentavalent (Group-15) donor** atoms (P, As, Sb). Four valence electrons form covalent bonds; the 5th loosely bound electron sits at a **donor level ($E_D$)** just below CB ($\\sim 0.01$–$0.05\\text{ eV}$). **Majority carriers:** electrons; **minority:** holes ($n_e \\gg n_h$).\n2. **$p$-Type Semiconductor:** Doped with **trivalent (Group-13) acceptor** atoms (B, Al, In). One bond lacks an electron, creating a hole at an **acceptor level ($E_A$)** just above VB ($\\sim 0.01$–$0.05\\text{ eV}$). **Majority carriers:** holes; **minority:** electrons ($n_h \\gg n_e$).",
+      "note": "CRITICAL FACT: Both $n$-type and $p$-type semiconductors are **electrically NEUTRAL** as a whole—every dopant atom is neutral!"
+    },
+    {
+      "id": "law-4",
+      "title": "Formation of a p-n Junction: Diffusion, Drift, Depletion Layer & Barrier Potential",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "When $p$-type and $n$-type regions are formed on a single semiconductor crystal, two opposing processes establish equilibrium:\n1. **Diffusion:** Due to concentration gradient, holes diffuse from $p \\to n$ and electrons from $n \\to p$, recombining near the junction and leaving behind **immobile charged ions** (negative acceptor ions on $p$-side, positive donor ions on $n$-side).\n2. **Depletion Region & Barrier Potential ($V_B$):** This mobile-carrier-free zone ($\\sim 10^{-6}\\text{ m}$) sets up an internal electric field ($n \\to p$) creating a **barrier potential** ($V_B \\approx 0.7\\text{ V}$ for Si, $0.3\\text{ V}$ for Ge) that drives a **drift current** ($n \\to p$) of minority carriers until at equilibrium **$I_{\\text{diffusion}} = I_{\\text{drift}}$** (net current $= 0$).",
+      "note": "Never forget the polarity of the depletion layer: **$n$-side is POSITIVE** (donor ions) and **$p$-side is NEGATIVE** (acceptor ions)!"
+    },
+    {
+      "id": "law-5",
+      "title": "Forward & Reverse Biasing of a p-n Junction Diode & Dynamic Resistance",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Forward Bias ($p$ to $+$, $n$ to $-$):** Applied voltage $V$ opposes barrier $V_B$, **reducing barrier height to $(V_B - V)$** and **shrinking depletion width**. Above the **knee/cut-in voltage** ($0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge), large **majority-carrier diffusion current** ($\\text{mA}$) flows.\n2. **Reverse Bias ($p$ to $-$, $n$ to $+$):** Applied voltage aids $V_B$, **raising barrier to $(V_B + V)$** and **widening depletion region**. Majority flow stops; only tiny temperature-dependent **minority-carrier drift current** ($\\mu\\text{A}$) flows until abrupt **breakdown ($V_{br}$)**.\n3. **Dynamic Resistance:** $r_d = \\frac{\\Delta V}{\\Delta I}$ (very low in forward bias, $\\sim 10$–$50\\,\\Omega$; very high in reverse bias, $\\sim \\text{M}\\Omega$).",
+      "note": "Ideal diode approximation: **Short circuit ($R = 0$)** in forward bias and **open circuit ($R = \\infty$)** in reverse bias!"
+    },
+    {
+      "id": "law-6",
+      "title": "p-n Junction Diode as Half-Wave & Full-Wave Rectifier",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Rectification** converts alternating current (AC) into unidirectional pulsating direct current (DC) using the unidirectional conduction of a $p$-$n$ junction diode.\n- **Half-Wave Rectifier (1 diode):** Conducts only during the positive half-cycle (blocks negative half); output ripple frequency equals input frequency ($f_{\\text{out}} = f_{\\text{in}}$).\n- **Full-Wave Rectifier (2 diodes + centre-tapped transformer):** $D_1$ conducts during positive half-cycle and $D_2$ conducts during negative half-cycle, pushing current in the **same direction** through load $R_L$ in both halves; output ripple frequency **doubles** ($f_{\\text{out}} = 2 f_{\\text{in}}$).\n- **Capacitor Filter:** Connected in **parallel** with $R_L$ to smooth pulsating DC into nearly steady DC.",
+      "note": "A $50\\text{ Hz}$ AC input produces **$50\\text{ Hz}$** ripple in a half-wave rectifier and **$100\\text{ Hz}$** ripple in a full-wave rectifier!"
+    },
+    {
+      "id": "law-7",
+      "title": "Special-Purpose Diodes: Zener Diode, Photodiode, LED & Solar Cell",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Zener Diode (Heavily doped, Reverse-biased):** Operates safely in the sharp **Zener breakdown** region maintaining constant voltage $V_Z$ across loads (**DC voltage regulator**).\n2. **Photodiode (Reverse-biased):** Light ($h\\nu > E_g$) creates electron–hole pairs in the depletion zone; **reverse photocurrent increases linearly with light intensity** (used in optical detectors).\n3. **LED (Heavily doped, Forward-biased):** Electron–hole recombination emits photons of energy $h\\nu \\approx E_g$ (uses direct band-gap semiconductors like GaAsP, NOT Si/Ge).\n4. **Solar Cell (Unbiased, 4th-quadrant $I$–$V$):** Converts solar energy directly into electrical power ($V_{oc}, I_{sc}$); requires $E_g \\approx 1.0$–$1.8\\text{ eV}$ (Si, GaAs).",
+      "note": "ISC & WBCHSE syllabus (deleted from CBSE 2026–27). Memorise exact biasing: Zener = **Reverse**, Photodiode = **Reverse**, LED = **Forward**, Solar Cell = **Unbiased**!"
+    },
+    {
+      "id": "law-8",
+      "title": "Digital Logic Gates (OR, AND, NOT, NAND, NOR) & Universal Gates",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Digital circuits operate on two binary voltage levels ($0 =$ LOW, $1 =$ HIGH):\n- **OR:** $Y = A + B$ (HIGH if any input is HIGH).\n- **AND:** $Y = A \\cdot B$ (HIGH only if ALL inputs are HIGH).\n- **NOT (Inverter):** $Y = \\bar{A}$ (inverts input).\n- **NAND:** $Y = \\overline{A \\cdot B}$ (AND + NOT) and **NOR:** $Y = \\overline{A + B}$ (OR + NOT).\n**Universal Gates:** **NAND** and **NOR** are called universal gates because ANY basic gate (NOT, AND, OR) or complex digital logic circuit can be built using exclusively NAND gates or exclusively NOR gates.",
+      "note": "ISC & WBCHSE syllabus. De Morgan's Laws: $\\overline{A + B} = \\bar{A}\\cdot\\bar{B}$ and $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$ (\"break the bar, change the sign\")!"
+    },
+    {
+      "id": "law-9",
+      "title": "Bipolar Junction Transistor (n-p-n / p-n-p) & Current Gains (α, β)",
+      "marks": "2M-3M",
+      "boards": [
+        "WBCHSE"
+      ],
+      "statement": "A **BJT** is a three-terminal ($E, B, C$) semiconductor device with a **heavily doped Emitter**, a **very thin lightly doped Base**, and a **moderately doped large-area Collector**. In active mode, the Emitter–Base junction is **forward-biased** and Collector–Base junction is **reverse-biased**: $$I_E = I_B + I_C \\qquad (I_B \\ll I_C \\approx I_E)$$\n- **Common-Base Current Gain ($\\alpha$):** $\\alpha = \\frac{I_C}{I_E}$ ($\\approx 0.95$–$0.99 < 1$).\n- **Common-Emitter Current Gain ($\\beta$):** $\\beta = \\frac{I_C}{I_B}$ ($\\approx 20$–$200 \\gg 1$); $\\beta = \\frac{\\alpha}{1 - \\alpha}$.",
+      "note": "WBCHSE syllabus (deleted from CBSE & ISC)."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Electrical Conductivity (σ) of Intrinsic & Extrinsic Semiconductors",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Total Current Density Due to Both Electrons & Holes",
+          "math": "Under an applied electric field $E$, free electrons (concentration $n_e$, mobility $\\mu_e$) drift opposite to $\\vec{E}$ and holes (concentration $n_h$, mobility $\\mu_h$) drift along $\\vec{E}$. Both produce current in the **same** direction: $$J = J_e + J_h = n_e e v_{de} + n_h e v_{dh} = e\\left(n_e \\mu_e + n_h \\mu_h\\right)E$$"
+        },
+        {
+          "mark": "1M",
+          "label": "General, Intrinsic & Extrinsic Conductivity Formulas",
+          "math": "Comparing with $J = \\sigma E$ yields: $$\\boxed{\\sigma = e\\left(n_e\\mu_e + n_h\\mu_h\\right)}, \\qquad \\rho = \\frac{1}{\\sigma}$$"
+        },
+        {
+          "mark": "- **Intrinsic ($n_e = n_h = n_i$):** $\\sigma_i = e n_i(\\mu_e + \\mu_h)$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- **$n$-type ($n_e \\gg n_h$):** $\\sigma_n \\approx e n_e \\mu_e$; **$p$-type ($n_h \\gg n_e$):** $\\sigma_p \\approx e n_h \\mu_h$.",
+          "label": "Step",
+          "math": ""
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Mechanism of Depletion Region & Barrier Potential Formation in a p-n Junction",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Step 1: Majority Carrier Diffusion Across Junction",
+          "math": "Immediately on forming a $p$-$n$ junction, higher hole density on the $p$-side drives holes into the $n$-side, while higher electron density on the $n$-side drives electrons into the $p$-side, generating a **diffusion current** from $p \\to n$."
+        },
+        {
+          "mark": "1M",
+          "label": "Step 2: Uncovered Immobile Ions & Internal Barrier Field",
+          "math": "Recombination leaves a space-charge region depleted of free carriers (**depletion layer**, width $d \\sim 10^{-6}\\text{ m}$) containing immobile negative acceptor ions on the $p$-side and positive donor ions on the $n$-side, creating an internal electric field $E_B = \\frac{V_B}{d}$ directed from $n \\to p$."
+        },
+        {
+          "mark": "1M",
+          "label": "Step 3: Dynamic Equilibrium ($I_{\\text{diffusion}} = I_{\\text{drift}}$)",
+          "math": "The internal field opposes further majority diffusion and sweeps minority carriers across the junction as a **drift current** ($n \\to p$). Equilibrium is reached when $I_{\\text{diffusion}} = I_{\\text{drift}}$, locking in barrier potential $V_B$ ($\\approx 0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge)."
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Effect of Forward & Reverse Bias on Barrier Height, Depletion Width & Current",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Forward Bias ($p \\to +,\\; n \\to -$): Barrier Drops, Width Shrinks",
+          "math": "External voltage $V$ sets up a field opposite to internal barrier field $E_B$. Effective barrier height drops to **$(V_B - V)$** and depletion width **narrows**. Once $V > V_{\\text{knee}}$ ($0.7\\text{ V}$ Si), majority diffusion current surges exponentially ($\\text{mA}$ range)."
+        },
+        {
+          "mark": "1M",
+          "label": "Reverse Bias ($p \\to -,\\; n \\to +$): Barrier Rises, Width Expands",
+          "math": "External voltage $V$ aids internal field $E_B$. Effective barrier height increases to **$(V_B + V)$** and depletion width **widens**. Majority diffusion stops completely; only a tiny, nearly voltage-independent **minority drift current** ($\\mu\\text{A}$ range) flows until reverse breakdown $V_{br}$."
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Principle, Circuit & Waveforms of a Half-Wave Rectifier",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Circuit Construction",
+          "math": "Consists of a step-down transformer whose secondary coil $AB$ is connected in series with a **single $p$-$n$ junction diode $D$** and a load resistor $R_L$."
+        },
+        {
+          "mark": "1M",
+          "label": "Working During Both AC Half-Cycles",
+          "math": "- **Positive half-cycle ($A$ positive, $B$ negative):** Diode $D$ is **forward-biased** (low resistance), conducting current through $R_L$ and producing a positive output voltage pulse."
+        },
+        {
+          "mark": "- **Negative half-cycle ($A$ negative, $B$ positive):** Diode $D$ is **reverse-biased** (blocks current), giving **zero** output across $R_L$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Output Waveform & Frequency",
+          "math": "Output consists of intermittent unidirectional positive half-pulses with ripple frequency **$\\boxed{f_{\\text{out}} = f_{\\text{in}}}$** ($50\\text{ Hz}$ for $50\\text{ Hz}$ AC mains)."
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Principle, Circuit & Waveforms of a Centre-Tapped Full-Wave Rectifier",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Circuit Construction",
+          "math": "Uses a **centre-tapped step-down transformer** (secondary ends $A, B$, centre-tap $C$) with **two identical diodes $D_1, D_2$** connected to $A$ and $B$, whose $n$-sides join to feed load resistor $R_L$ connected back to centre-tap $C$."
+        },
+        {
+          "mark": "1M",
+          "label": "Working During Both AC Half-Cycles",
+          "math": "- **Positive half-cycle ($A$ positive, $B$ negative w.r.t. $C$):** $D_1$ is **forward-biased** (conducts) and $D_2$ is **reverse-biased** (OFF); current flows through $R_L$ from $X \\to Y$."
+        },
+        {
+          "mark": "- **Negative half-cycle ($A$ negative, $B$ positive w.r.t. $C$):** $D_1$ is **reverse-biased** (OFF) and $D_2$ is **forward-biased** (conducts); current flows through $R_L$ in the **exact same direction ($X \\to Y$)**!",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Output Waveform & Ripple Frequency",
+          "math": "Both half-cycles produce continuous unidirectional pulses across $R_L$ with **double** the ripple frequency: **$\\boxed{f_{\\text{out}} = 2 f_{\\text{in}}}$** ($100\\text{ Hz}$ for $50\\text{ Hz}$ mains)."
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Filtering of Pulsating DC Using a Shunt Capacitor Filter",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Charging During Rising Rectifier Pulse",
+          "math": "A large electrolytic capacitor $C$ is connected in **parallel (shunt)** across load resistor $R_L$. As the pulsating rectifier voltage rises toward its peak $V_m$, the diode conducts and rapidly charges $C$ to $V_m$."
+        },
+        {
+          "mark": "1M",
+          "label": "Slow Discharging Through $R_L$ ($\\tau = R_L C \\gg T$)",
+          "math": "As the rectifier pulse falls below $V_m$, the diode becomes reverse-biased and $C$ discharges **very slowly** through $R_L$ (time constant $\\tau = R_L C$ is kept much larger than the AC period), keeping output voltage close to $V_m$ as smooth steady DC!"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Zener Diode as a DC Voltage Regulator (Line & Load Regulation)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Circuit Setup & Series Dropping Resistor ($R_S$)",
+          "math": "Unregulated DC input $V_{\\text{in}}$ ($> V_Z$) feeds a series dropping resistor $R_S$ followed by a **reverse-biased Zener diode** connected strictly in **parallel** with load resistor $R_L$: $$I_S = I_Z + I_L, \\qquad V_{\\text{out}} = V_{\\text{in}} - I_S R_S = V_Z$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Line Regulation (Input Voltage Fluctuates)",
+          "math": "If $V_{\\text{in}}$ rises, $I_S$ and Zener current $I_Z$ rise sharply while Zener voltage $V_Z$ stays practically constant—the extra voltage drops completely across $R_S$ ($\\Delta V_{\\text{in}} = \\Delta I_S R_S$), keeping $V_{\\text{out}} = V_Z$ steady!"
+        },
+        {
+          "mark": "1M",
+          "label": "Load Regulation (Load Current Fluctuates)",
+          "math": "If $R_L$ decreases (drawing more load current $I_L$), $I_Z$ drops by an equal amount so total current $I_S = I_Z + I_L$ and drop $I_S R_S$ remain unchanged, holding $V_{\\text{out}} = V_Z$ constant!"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Working Principle & I–V Curves of Photodiode, LED & Solar Cell",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Photodiode (Reverse-Biased Optical Detector)",
+          "math": "Operated under reverse bias so tiny fractional changes in minority current are easily measured. Photons ($h\\nu > E_g$) generate electron–hole pairs in the depletion region; the barrier field sweeps them apart, making reverse current increase linearly with light intensity."
+        },
+        {
+          "mark": "1M",
+          "label": "Light Emitting Diode / LED (Forward-Biased)",
+          "math": "Heavily doped direct-band-gap diode (e.g., GaAsP). Under forward bias, injected minority carriers recombine near the junction, releasing energy directly as photons ($h\\nu \\approx E_g, \\lambda = hc/E_g$)."
+        },
+        {
+          "mark": "1M",
+          "label": "Solar Cell (Unbiased 4th-Quadrant Generator)",
+          "math": "No external bias is applied. Sunlight creates $e^-$–$h^+$ pairs swept to $n$- and $p$-sides respectively, developing **open-circuit voltage $V_{oc}$** and **short-circuit current $I_{sc}$** in the **4th quadrant** (delivers power rather than consuming it)."
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Realising NOT, AND & OR Gates Using Exclusively Universal NAND Gates",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "1. NOT Gate (1 NAND) & 2. AND Gate (2 NANDs)",
+          "math": "- **NOT:** Tie both inputs of a NAND gate together: $Y = \\overline{A \\cdot A} = \\boxed{\\bar{A}}$."
+        },
+        {
+          "mark": "- **AND:** Feed a NAND output into a NAND-inverter (NOT): $Y = \\overline{\\overline{A \\cdot B}} = \\boxed{A \\cdot B}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "3. OR Gate (3 NANDs Using De Morgan's Theorem)",
+          "math": "Invert inputs $A$ and $B$ separately using two NAND-NOTs ($\\bar{A}, \\bar{B}$) and feed them into a third NAND gate: $$Y = \\overline{\\bar{A} \\cdot \\bar{B}} = \\overline{\\bar{A}} + \\overline{\\bar{B}} = \\boxed{A + B}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "Realising NOT, OR & AND Gates Using Universal NOR Gates & De Morgan's Laws",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "1. NOT Gate (1 NOR) & 2. OR Gate (2 NORs)",
+          "math": "- **NOT:** Tie both inputs of a NOR gate together: $Y = \\overline{A + A} = \\boxed{\\bar{A}}$."
+        },
+        {
+          "mark": "- **OR:** Feed a NOR output into a NOR-inverter (NOT): $Y = \\overline{\\overline{A + B}} = \\boxed{A + B}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "3. AND Gate (3 NORs Using De Morgan's Theorem)",
+          "math": "Invert inputs $A$ and $B$ separately using two NOR-NOTs ($\\bar{A}, \\bar{B}$) and feed them into a third NOR gate: $$Y = \\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\bar{B}} = \\boxed{A \\cdot B}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Relation Between Transistor Current Gains (α & β) & CE Amplifier Voltage Gain",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Linking $\\alpha = I_C / I_E$ and $\\beta = I_C / I_B$",
+          "math": "Starting from the fundamental transistor current law $I_E = I_B + I_C$, divide every term by $I_C$: $$\\frac{I_E}{I_C} = \\frac{I_B}{I_C} + 1 \\implies \\frac{1}{\\alpha} = \\frac{1}{\\beta} + 1 \\implies \\boxed{\\beta = \\frac{\\alpha}{1 - \\alpha}}, \\qquad \\boxed{\\alpha = \\frac{\\beta}{1 + \\beta}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Common-Emitter (CE) Amplifier Voltage & Power Gain",
+          "math": "For AC input $\\Delta V_i = \\Delta I_B R_i$ and output across collector load $R_L$ ($\\Delta V_o = -\\Delta I_C R_L$, **$180^\\circ$ phase reversal**): $$\\boxed{A_v = -\\beta_{\\text{ac}}\\frac{R_L}{R_i}}, \\qquad \\boxed{A_p = \\beta_{\\text{ac}} | A_v | = \\beta_{\\text{ac}}^2 \\frac{R_L}{R_i}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Extrinsic Energy Band Diagrams (n-Type ED vs. p-Type EA) & Terminal-Potential Biasing Rule",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-exg' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch14-exp' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#7e22ce'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><rect x='28' y='24' width='156' height='34' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='28' y='118' width='156' height='34' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='28' y1='74' x2='184' y2='74' stroke='#15803d' stroke-width='2.2' stroke-dasharray='5,3'/><line x1='106' y1='74' x2='106' y2='58' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch14-exg)'/><circle cx='78' cy='74' r='3.2' fill='#15803d'/><circle cx='134' cy='74' r='3.2' fill='#15803d'/><text x='92' y='45' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='92' y='139' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='114' y='69' font-size='9' font-weight='bold' fill='#15803d'>~0.05 eV</text><text x='32' y='92' font-size='10' font-weight='bold' fill='#15803d'>Donor Level (ED)</text><text x='44' y='174' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) n-Type (ne &gt;&gt; nh)</text><rect x='244' y='24' width='156' height='34' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='244' y='118' width='156' height='34' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='244' y1='102' x2='400' y2='102' stroke='#7e22ce' stroke-width='2.2' stroke-dasharray='5,3'/><line x1='322' y1='118' x2='322' y2='102' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch14-exp)'/><circle cx='294' cy='102' r='3.2' fill='#ffffff' stroke='#7e22ce' stroke-width='1.8'/><circle cx='350' cy='102' r='3.2' fill='#ffffff' stroke='#7e22ce' stroke-width='1.8'/><text x='308' y='45' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='308' y='139' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='330' y='114' font-size='9' font-weight='bold' fill='#7e22ce'>~0.05 eV</text><text x='248' y='92' font-size='10' font-weight='bold' fill='#7e22ce'>Acceptor Level (EA)</text><text x='262' y='174' font-size='11' font-weight='bold' fill='#dc2626'>(b) p-Type (nh &gt;&gt; ne)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Extrinsic Energy Band Diagrams ($T > 0\\text{ K}$)",
+          "math": "- **$n$-Type:** Pentavalent donors introduce a discrete **donor level ($E_D$)** just **$0.01$–$0.05\\text{ eV}$ below CB**; room-temperature thermal energy easily ionises donors, flooding CB with free electrons ($n_e \\gg n_h$)."
+        },
+        {
+          "mark": "- **$p$-Type:** Trivalent acceptors introduce a discrete **acceptor level ($E_A$)** just **$0.01$–$0.05\\text{ eV}$ above VB**; valence electrons readily jump into $E_A$, leaving abundant mobile holes in VB ($n_h \\gg n_e$).",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Foolproof Algebraic Biasing Criterion ($V_p - V_n$)",
+          "math": "Never judge diode bias by the sign of one terminal alone—ALWAYS compute **$V_{pn} = V_p - V_n$**:"
+        },
+        {
+          "mark": "- **Forward Bias:** $\\boxed{V_p > V_n}$ (i.e., $V_p - V_n > 0$; conducts when $V_p - V_n > V_k$).",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- **Reverse Bias:** $\\boxed{V_p < V_n}$ (i.e., $V_p - V_n < 0$; blocks current). *(Example: $V_p = -5\\text{ V}, V_n = -10\\text{ V} \\implies V_p - V_n = +5\\text{ V} > 0 \\implies$ **Forward-Biased**!)*",
+          "label": "Step",
+          "math": ""
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Energy Band Diagrams: (a) Conductor, (b) Semiconductor (Eg < 3 eV) & (c) Insulator (Eg > 3 eV)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Overlapping VB & CB (Eg = 0); (b) Small band gap Eg < 3 eV (Si 1.1 eV, Ge 0.7 eV); (c) Wide band gap Eg > 3 eV (empty CB, filled VB).",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='190' fill='#ffffff'/><rect x='26' y='34' width='86' height='56' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='26' y='72' width='86' height='64' fill='rgba(220,38,38,0.16)' stroke='#dc2626' stroke-width='1.8'/><text x='54' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='42' y='84' font-size='9' font-weight='bold' fill='#7e22ce'>Overlap</text><text x='54' y='114' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='24' y='158' font-size='11' font-weight='bold' fill='#0f172a'>(a) Metal</text><text x='42' y='174' font-size='10' fill='#475569'>(Eg = 0)</text><rect x='170' y='28' width='88' height='46' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='170' y='98' width='88' height='46' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='214' y1='74' x2='214' y2='98' stroke='#15803d' stroke-width='2'/><text x='204' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='204' y='126' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='220' y='90' font-size='10' font-weight='bold' fill='#15803d'>Eg &lt; 3eV</text><text x='158' y='162' font-size='11' font-weight='bold' fill='#15803d'>(b) Semiconductor</text><text x='176' y='178' font-size='10' fill='#475569'>(Si: 1.1 eV)</text><rect x='316' y='20' width='88' height='36' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='316' y='112' width='88' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='360' y1='56' x2='360' y2='112' stroke='#dc2626' stroke-width='2'/><text x='350' y='42' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='350' y='135' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='366' y='88' font-size='10' font-weight='bold' fill='#dc2626'>Eg &gt; 3eV</text><text x='324' y='166' font-size='11' font-weight='bold' fill='#dc2626'>(c) Insulator</text><text x='324' y='182' font-size='10' fill='#475569'>(Diamond 5.4eV)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "p-n Junction Formation: Depletion Layer, Immobile Ions & Barrier Potential (VB)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: p-region (majority holes) left, n-region (majority electrons) right; central depletion zone with (-) immobile acceptor ions on p-side, (+) donor ions on n-side, internal field E from n → p.",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-d2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><rect x='30' y='26' width='134' height='84' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='164' y='26' width='92' height='84' fill='#f1f5f9' stroke='#0f172a' stroke-width='2' stroke-dasharray='4,3'/><rect x='256' y='26' width='134' height='84' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='210' y1='26' x2='210' y2='110' stroke='#0f172a' stroke-width='1.5'/><text x='62' y='62' font-size='12' font-weight='bold' fill='#dc2626'>p-region</text><text x='56' y='82' font-size='10' fill='#475569'>(Holes maj.)</text><text x='288' y='62' font-size='12' font-weight='bold' fill='#1e3a8a'>n-region</text><text x='278' y='82' font-size='10' fill='#475569'>(Electrons maj.)</text><text x='176' y='52' font-size='14' font-weight='bold' fill='#dc2626'>⊖ ⊖</text><text x='176' y='86' font-size='14' font-weight='bold' fill='#dc2626'>⊖ ⊖</text><text x='218' y='52' font-size='14' font-weight='bold' fill='#1e3a8a'>⊕ ⊕</text><text x='218' y='86' font-size='14' font-weight='bold' fill='#1e3a8a'>⊕ ⊕</text><line x1='246' y1='126' x2='174' y2='126' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch14-d2)'/><text x='174' y='144' font-size='10' font-weight='bold' fill='#15803d'>← Barrier Field EB</text><path d='M 44,174 L 164,174 L 256,154 L 376,154' fill='none' stroke='#1e3a8a' stroke-width='2.4'/><text x='158' y='184' font-size='10' font-weight='bold' fill='#0f172a'>Depletion Layer (VB ≈ 0.7 V Si)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "V–I Characteristic Curve of a Silicon p-n Junction Diode (Forward & Reverse Bias)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: 1st quadrant (Forward, mA scale): sharp current surge past knee voltage Vk ≈ 0.7 V; 3rd quadrant (Reverse, μA scale): tiny flat saturation current until abrupt breakdown at -Vbr.",
+      "svg": "<svg viewBox='0 0 410 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='195' fill='#ffffff'/><line x1='28' y1='102' x2='384' y2='102' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch14-d3)'/><line x1='204' y1='182' x2='204' y2='16' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch14-d3)'/><path d='M 204,102 L 258,100 Q 282,96 296,64 Q 306,40 314,22' fill='none' stroke='#dc2626' stroke-width='2.8'/><path d='M 204,102 L 104,108 Q 92,110 88,138 L 84,174' fill='none' stroke='#1e3a8a' stroke-width='2.8'/><line x1='272' y1='102' x2='272' y2='86' stroke='#15803d' stroke-width='1.4' stroke-dasharray='3,2'/><line x1='92' y1='102' x2='92' y2='122' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='3,2'/><text x='212' y='26' font-size='11' font-weight='bold' fill='#dc2626'>If (mA)</text><text x='212' y='182' font-size='11' font-weight='bold' fill='#1e3a8a'>Ir (μA)</text><text x='352' y='118' font-size='11' font-weight='bold' fill='#0f172a'>+Vf (V)</text><text x='30' y='94' font-size='11' font-weight='bold' fill='#0f172a'>-Vr (V)</text><text x='254' y='118' font-size='10' font-weight='bold' fill='#15803d'>Vk ≈ 0.7V</text><text x='72' y='94' font-size='10' font-weight='bold' fill='#1e3a8a'>-Vbr</text><text x='314' y='52' font-size='10' font-weight='bold' fill='#dc2626'>Forward</text><text x='98' y='152' font-size='10' font-weight='bold' fill='#1e3a8a'>Breakdown</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Half-Wave Rectifier: Circuit Diagram & Input/Output Voltage Waveforms",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Step-down transformer, single diode D in series with load RL; output retains only positive half-cycles (blocks negative halves); ripple frequency = f.",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='190' fill='#ffffff'/><circle cx='34' cy='96' r='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><text x='24' y='100' font-size='11' font-weight='bold' fill='#1e3a8a'>AC</text><line x1='50' y1='84' x2='76' y2='84' stroke='#0f172a' stroke-width='1.8'/><line x1='50' y1='108' x2='76' y2='108' stroke='#0f172a' stroke-width='1.8'/><rect x='76' y='56' width='14' height='80' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.6'/><line x1='96' y1='56' x2='96' y2='136' stroke='#0f172a' stroke-width='2'/><line x1='102' y1='56' x2='102' y2='136' stroke='#0f172a' stroke-width='2'/><rect x='108' y='56' width='14' height='80' fill='#fee2e2' stroke='#dc2626' stroke-width='1.6'/><line x1='122' y1='64' x2='156' y2='64' stroke='#0f172a' stroke-width='2'/><polygon points='156,52 156,76 176,64' fill='#dc2626'/><line x1='176' y1='52' x2='176' y2='76' stroke='#dc2626' stroke-width='2.6'/><polyline points='176,64 210,64 210,82' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='202' y='82' width='16' height='34' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><polyline points='210,116 210,130 122,130' fill='none' stroke='#0f172a' stroke-width='2'/><text x='158' y='44' font-size='10' font-weight='bold' fill='#dc2626'>D</text><text x='222' y='104' font-size='10' font-weight='bold' fill='#b45309'>RL</text><line x1='260' y1='60' x2='414' y2='60' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,60 Q 282,22 300,60 Q 318,98 336,60 Q 354,22 372,60 Q 390,98 408,60' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><text x='262' y='24' font-size='10' font-weight='bold' fill='#1e3a8a'>Input AC (f)</text><line x1='260' y1='144' x2='414' y2='144' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,144 Q 282,106 300,144 L 336,144 Q 354,106 372,144 L 408,144' fill='rgba(220,38,38,0.12)' stroke='#dc2626' stroke-width='2.4'/><text x='262' y='108' font-size='10' font-weight='bold' fill='#dc2626'>Half-Wave DC (f)</text><text x='46' y='174' font-size='11' font-weight='bold' fill='#0f172a'>Half-Wave Rectifier (1 Diode)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Centre-Tapped Full-Wave Rectifier: Circuit & Continuous Pulsating DC Waveform",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Centre-tapped secondary (A, C, B), two diodes D₁ & D₂ feeding common load RL back to C; both half-cycles appear as positive pulses (ripple frequency = 2f).",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='195' fill='#ffffff'/><rect x='26' y='44' width='14' height='96' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.6'/><line x1='46' y1='44' x2='46' y2='140' stroke='#0f172a' stroke-width='2'/><line x1='52' y1='44' x2='52' y2='140' stroke='#0f172a' stroke-width='2'/><rect x='58' y='44' width='14' height='96' fill='#fee2e2' stroke='#dc2626' stroke-width='1.6'/><line x1='72' y1='52' x2='116' y2='52' stroke='#0f172a' stroke-width='2'/><polygon points='116,42 116,62 134,52' fill='#dc2626'/><line x1='134' y1='42' x2='134' y2='62' stroke='#dc2626' stroke-width='2.4'/><line x1='72' y1='132' x2='116' y2='132' stroke='#0f172a' stroke-width='2'/><polygon points='116,122 116,142 134,132' fill='#1e3a8a'/><line x1='134' y1='122' x2='134' y2='142' stroke='#1e3a8a' stroke-width='2.4'/><polyline points='134,52 164,52 164,132 134,132' fill='none' stroke='#0f172a' stroke-width='2'/><line x1='72' y1='92' x2='186' y2='92' stroke='#15803d' stroke-width='2'/><line x1='164' y1='92' x2='186' y2='92' stroke='#0f172a' stroke-width='2'/><rect x='186' y='82' width='36' height='20' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><polyline points='222,92 232,92 232,154 72,154 72,92' fill='none' stroke='#15803d' stroke-width='1.6' stroke-dasharray='4,2'/><text x='116' y='36' font-size='10' font-weight='bold' fill='#dc2626'>D₁</text><text x='116' y='156' font-size='10' font-weight='bold' fill='#1e3a8a'>D₂</text><text x='194' y='76' font-size='10' font-weight='bold' fill='#b45309'>RL</text><text x='76' y='88' font-size='9' font-weight='bold' fill='#15803d'>C (Tap)</text><line x1='260' y1='60' x2='414' y2='60' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,60 Q 282,22 300,60 Q 318,98 336,60 Q 354,22 372,60 Q 390,98 408,60' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><text x='262' y='24' font-size='10' font-weight='bold' fill='#1e3a8a'>Input AC (f)</text><line x1='260' y1='148' x2='414' y2='148' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,148 Q 282,110 300,148 Q 318,110 336,148 Q 354,110 372,148 Q 390,110 408,148' fill='rgba(220,38,38,0.12)' stroke='#dc2626' stroke-width='2.4'/><text x='260' y='110' font-size='10' font-weight='bold' fill='#dc2626'>Full-Wave DC (2f)</text><text x='22' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Full-Wave Rectifier (D₁ + D₂ + Centre Tap)</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Special Diodes: (a) Zener Voltage Regulator & (b) Solar Cell 4th-Quadrant I–V Curve",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Series resistor Rs, reverse-biased Zener diode in parallel with load RL; (b) Solar cell I–V curve strictly in 4th quadrant marking Voc (+V axis) and Isc (-I axis).",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-d6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><text x='14' y='58' font-size='10' font-weight='bold' fill='#1e3a8a'>+Vin</text><line x1='40' y1='54' x2='62' y2='54' stroke='#0f172a' stroke-width='2'/><rect x='62' y='46' width='38' height='16' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='72' y='38' font-size='10' font-weight='bold' fill='#b45309'>Rs</text><line x1='100' y1='54' x2='184' y2='54' stroke='#0f172a' stroke-width='2'/><line x1='128' y1='54' x2='128' y2='134' stroke='#0f172a' stroke-width='2'/><polygon points='118,104 138,104 128,84' fill='#dc2626'/><polyline points='116,80 120,84 136,84 140,88' fill='none' stroke='#dc2626' stroke-width='2.4'/><line x1='184' y1='54' x2='184' y2='76' stroke='#0f172a' stroke-width='2'/><rect x='176' y='76' width='16' height='36' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><polyline points='184,112 184,134 40,134' fill='none' stroke='#0f172a' stroke-width='2'/><text x='100' y='98' font-size='10' font-weight='bold' fill='#dc2626'>VZ</text><text x='196' y='98' font-size='10' font-weight='bold' fill='#1e3a8a'>RL</text><text x='28' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(a) Zener Regulator</text><line x1='256' y1='54' x2='408' y2='54' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch14-d6)'/><line x1='276' y1='26' x2='276' y2='156' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch14-d6)'/><path d='M 276,132 Q 354,130 374,54' fill='rgba(21,128,61,0.1)' stroke='#15803d' stroke-width='2.8'/><circle cx='374' cy='54' r='3.6' fill='#dc2626'/><circle cx='276' cy='132' r='3.6' fill='#1e3a8a'/><text x='362' y='44' font-size='10' font-weight='bold' fill='#dc2626'>Voc</text><text x='246' y='136' font-size='10' font-weight='bold' fill='#1e3a8a'>-Isc</text><text x='392' y='48' font-size='10' font-weight='bold' fill='#0f172a'>+V</text><text x='286' y='154' font-size='10' font-weight='bold' fill='#0f172a'>-I</text><text x='286' y='94' font-size='10' font-weight='bold' fill='#15803d'>4th Quadrant</text><text x='254' y='172' font-size='11' font-weight='bold' fill='#15803d'>(b) Solar Cell I–V</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Standard Logic Gate Symbols & Boolean Expressions (OR, AND, NOT, NAND, NOR)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Exact IEEE symbols: curved-input OR, flat-input D-shaped AND, triangle+bubble NOT, AND+bubble NAND, OR+bubble NOR.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><path d='M 32,26 Q 48,48 32,70 Q 64,70 80,48 Q 64,26 32,26 Z' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='24' y='88' font-size='10' font-weight='bold' fill='#1e3a8a'>OR (A+B)</text><path d='M 134,26 L 160,26 A 22,22 0 0,1 160,70 L 134,70 Z' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='128' y='88' font-size='10' font-weight='bold' fill='#15803d'>AND (A·B)</text><polygon points='236,26 236,70 272,48' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><circle cx='277' cy='48' r='5' fill='#ffffff' stroke='#b45309' stroke-width='2'/><text x='234' y='88' font-size='10' font-weight='bold' fill='#b45309'>NOT (Ā)</text><path d='M 76,112 L 102,112 A 22,22 0 0,1 102,156 L 76,156 Z' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='129' cy='134' r='5' fill='#ffffff' stroke='#dc2626' stroke-width='2'/><text x='64' y='174' font-size='10' font-weight='bold' fill='#dc2626'>NAND (Universal)</text><path d='M 234,112 Q 250,134 234,156 Q 266,156 282,134 Q 266,112 234,112 Z' fill='#f3e8ff' stroke='#7e22ce' stroke-width='2'/><circle cx='287' cy='134' r='5' fill='#ffffff' stroke='#7e22ce' stroke-width='2'/><text x='228' y='174' font-size='10' font-weight='bold' fill='#7e22ce'>NOR (Universal)</text><text x='324' y='60' font-size='10' font-weight='bold' fill='#0f172a'>De Morgan's:</text><text x='324' y='86' font-size='10' font-weight='bold' fill='#dc2626'>(A+B)̄ = Ā · B̄</text><text x='324' y='112' font-size='10' font-weight='bold' fill='#1e3a8a'>(A·B)̄ = Ā + B̄</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Energy Band Gap Benchmarks & Optical Absorption Cutoff",
+      "expr": "$$E_g(\\text{Si}) = 1.1\\text{ eV}, \\quad E_g(\\text{Ge}) = 0.7\\text{ eV}, \\quad E_g(\\text{Diamond}) = 5.4\\text{ eV}$$\n$$\\lambda_{\\max} = \\frac{hc}{E_g} = \\frac{1240}{E_g\\text{ (eV)}}\\text{ nm}$$",
+      "units": "Photons with $\\lambda \\le \\lambda_{\\max}$ create electron–hole pairs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Mass-Action Law & Charge Neutrality",
+      "expr": "$$\\text{Intrinsic: } n_e = n_h = n_i; \\qquad \\text{All Equilibrium: } n_e n_h = n_i^2$$",
+      "units": "$n$-type: $n_e \\approx N_D, \\; n_h = n_i^2/N_D$; $p$-type: $n_h \\approx N_A, \\; n_e = n_i^2/N_A$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Electrical Conductivity & Resistivity of Semiconductors",
+      "expr": "$$\\sigma = e\\left(n_e\\mu_e + n_h\\mu_h\\right), \\qquad \\rho = \\frac{1}{\\sigma}$$",
+      "units": "SI unit of $\\sigma$: $\\text{S m}^{-1}$ (or $\\Omega^{-1}\\text{ m}^{-1}$); $\\mu_e > \\mu_h$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Barrier Electric Field & Dynamic Resistance of a Diode",
+      "expr": "$$E_B = \\frac{V_B}{d}, \\qquad r_d = \\frac{\\Delta V}{\\Delta I}$$",
+      "units": "Silicon: $V_B \\approx 0.7\\text{ V}$; Germanium: $V_B \\approx 0.3\\text{ V}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Forward-Biased Diode Series Circuit Current",
+      "expr": "$$I = \\frac{V_{\\text{supply}} - V_{\\text{knee}}}{R_{\\text{series}} + r_d}$$",
+      "units": "For ideal diode ($V_{\\text{knee}} = 0, r_d = 0$): $I = V / R$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Half-Wave vs. Full-Wave Rectifier Output Frequency",
+      "expr": "$$\\text{Half-Wave: } f_{\\text{ripple}} = f_{\\text{in}}; \\qquad \\text{Full-Wave: } f_{\\text{ripple}} = 2 f_{\\text{in}}$$",
+      "units": "At $50\\text{ Hz}$ mains: HWR $= 50\\text{ Hz}$, FWR $= 100\\text{ Hz}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Zener Diode Voltage Regulator Equations",
+      "expr": "$$I_S = I_Z + I_L, \\qquad I_L = \\frac{V_Z}{R_L}, \\qquad R_S = \\frac{V_{\\text{in}} - V_Z}{I_S}, \\qquad P_Z = V_Z I_Z$$",
+      "units": "ISC & WBCHSE; Zener always connected in **reverse bias** parallel to $R_L$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "LED Emitted Wavelength from Band Gap",
+      "expr": "$$\\lambda_{\\text{LED}} = \\frac{hc}{E_g} = \\frac{1240}{E_g\\text{ (eV)}}\\text{ nm}$$",
+      "units": "ISC & WBCHSE; visible LEDs require $E_g \\approx 1.8$–$3.1\\text{ eV}$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Solar Cell Open-Circuit Voltage, Short-Circuit Current & Fill Factor",
+      "expr": "$$P_{\\max} = V_m I_m, \\qquad \\text{Fill Factor (FF)} = \\frac{V_m I_m}{V_{oc} I_{sc}}$$",
+      "units": "ISC & WBCHSE; operates in **4th quadrant** with zero external bias",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Boolean Algebra Identities & De Morgan's Theorems",
+      "expr": "$$\\overline{A + B} = \\bar{A} \\cdot \\bar{B}, \\qquad \\overline{A \\cdot B} = \\bar{A} + \\bar{B}, \\qquad \\overline{\\bar{A}} = A$$\n$$A + 1 = 1, \\quad A \\cdot 0 = 0, \\quad A + \\bar{A} = 1, \\quad A \\cdot \\bar{A} = 0$$",
+      "units": "ISC & WBCHSE digital logic essentials",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Universal Gate Counts (Realising Basic Gates)",
+      "expr": "$$\\text{From NAND: NOT (1), AND (2), OR (3)}$$\n$$\\text{From NOR: NOT (1), OR (2), AND (3)}$$",
+      "units": "ISC & WBCHSE; minimum gate count benchmarks",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Transistor Current Law, Gains (α, β) & CE Amplifier",
+      "expr": "$$I_E = I_B + I_C, \\qquad \\alpha = \\frac{I_C}{I_E}, \\qquad \\beta = \\frac{I_C}{I_B} = \\frac{\\alpha}{1 - \\alpha}$$\n$$A_v = -\\beta_{\\text{ac}}\\frac{R_L}{R_i}, \\qquad A_p = \\beta_{\\text{ac}}^2\\frac{R_L}{R_i}$$",
+      "units": "WBCHSE; CE amplifier produces a **$180^\\circ$ phase inversion**",
+      "boards": [
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "Compensated Doping, Diode Bias Rule & Rectifier Efficiency / Ripple",
+      "expr": "$$\\text{Compensated: } n_e - n_h = N_D - N_A, \\qquad \\text{Forward Bias: } V_p - V_n > V_k$$\n$$\\text{HWR: } I_{dc} = \\frac{I_0}{\\pi}, \\; I_{\\text{rms}} = \\frac{I_0}{2}, \\; \\eta = 40.6\\%, \\; \\gamma = 1.21$$\n$$\\text{FWR: } I_{dc} = \\frac{2I_0}{\\pi}, \\; I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}, \\; \\eta = 81.2\\%, \\; \\gamma = 0.48$$",
+      "units": "Rectifier $\\eta$ & ripple factor $\\gamma$ formulas are ISC & WBCHSE scope",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Thinking n-Type Semiconductors Are Negatively Charged and p-Type Positively Charged",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying an $n$-type crystal has a net negative charge because electrons are majority carriers.",
+      "fix": "**TOP BOARD TRAP!** Both $n$-type and $p$-type crystals are **strictly electrically NEUTRAL**! Every pentavalent donor or trivalent acceptor atom added is neutral (protons $=$ electrons); the terms $n$ and $p$ refer ONLY to the sign of the **majority mobile charge carriers**!"
+    },
+    {
+      "id": "trp-2",
+      "title": "Reversing Depletion Width Behaviour Under Forward vs. Reverse Bias",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying forward bias widens the depletion region and increases barrier height.",
+      "fix": "**Forward bias** opposes the internal field $\\implies$ barrier drops to $(V_B - V)$ and depletion width **SHRINKS**. **Reverse bias** aids the internal field $\\implies$ barrier rises to $(V_B + V)$ and depletion width **WIDENS**!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Writing the Same Output Ripple Frequency for Half-Wave & Full-Wave Rectifiers",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying a $50\\text{ Hz}$ full-wave rectifier has a $50\\text{ Hz}$ output ripple frequency.",
+      "fix": "In a full-wave rectifier, two positive pulses appear per AC cycle, so ripple frequency **DOUBLES** to **$2f = 100\\text{ Hz}$** (whereas a half-wave rectifier keeps $f = 50\\text{ Hz}$)!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Confusing Silicon & Germanium Band Gaps and Knee Voltages",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $0.7\\text{ V}$ for Germanium or $0.3\\text{ V}$ for Silicon.",
+      "fix": "Lock in the exact pairs: **Silicon (Si)** $\\to E_g = 1.1\\text{ eV},\\; V_{\\text{knee}} \\approx \\mathbf{0.7\\text{ V}}$; **Germanium (Ge)** $\\to E_g = 0.7\\text{ eV},\\; V_{\\text{knee}} \\approx \\mathbf{0.3\\text{ V}}$!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Saying Semiconductor Resistance Increases with Temperature Like Metals",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming heating a silicon chip raises its electrical resistance.",
+      "fix": "In semiconductors, heating exponentially generates far more electron–hole pairs ($n_i$ surges), overwhelming collision scattering—so **resistivity DECREASES** (conductivity increases) with temperature!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Mixing Up the Biasing Mode of Special-Purpose Diodes",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Connecting a Zener regulator or photodiode in forward bias, or an LED in reverse bias.",
+      "fix": "Remember the exact biasing table: **LED = Forward bias**; **Zener regulator = Reverse bias**; **Photodiode = Reverse bias**; **Solar cell = Unbiased (4th quadrant)**!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Forgetting to Flip the Operator in De Morgan's Theorems",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $\\overline{A + B} = \\bar{A} + \\bar{B}$ instead of $\\bar{A} \\cdot \\bar{B}$.",
+      "fix": "Apply the golden rhyme: **\"Break the bar, change the sign!\"** $\\overline{A + B} = \\bar{A} \\cdot \\bar{B}$ and $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Saying Silicon or Germanium Can Make Visible-Light LEDs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming red/green LEDs are built from pure silicon $p$-$n$ junctions.",
+      "fix": "Si ($1.1\\text{ eV}$) and Ge ($0.7\\text{ eV}$) are **indirect** band-gap semiconductors whose energy lies in the infrared and dissipates mostly as heat! Visible LEDs require **direct band-gap** compound semiconductors like **GaAsP** ($E_g \\approx 1.8$–$3.1\\text{ eV}$)!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "At absolute zero temperature ($T = 0\\text{ K}$), a pure silicon semiconductor behaves as:",
+      "options": [
+        "A superconductor",
+        "A perfect metallic conductor",
+        "A perfect insulator",
+        "An $n$-type semiconductor"
+      ],
+      "ans": 2,
+      "exp": "At $0\\text{ K}$, all valence electrons remain locked in covalent bonds and the conduction band is completely empty, making pure Si a perfect insulator."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "To convert pure silicon into a **$p$-type** extrinsic semiconductor, it is doped with a trace amount of:",
+      "options": [
+        "Phosphorus (pentavalent)",
+        "Arsenic (pentavalent)",
+        "Indium (trivalent)",
+        "Antimony (pentavalent)"
+      ],
+      "ans": 2,
+      "exp": "Trivalent (Group-13) impurities like Boron, Aluminium, or Indium create electron vacancies (holes), forming a $p$-type semiconductor."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The net electric charge on an **$n$-type** semiconductor crystal is:",
+      "options": [
+        "Negative",
+        "Positive",
+        "Zero (electrically neutral)",
+        "Depends on temperature"
+      ],
+      "ans": 2,
+      "exp": "Every pentavalent donor atom is electrically neutral, so the overall $n$-type crystal remains strictly **electrically neutral**!"
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "When a $p$-$n$ junction diode is **forward-biased**, the width of its depletion layer and the height of its potential barrier respectively:",
+      "options": [
+        "Increase and increase",
+        "Decrease and decrease",
+        "Increase and decrease",
+        "Remain unchanged"
+      ],
+      "ans": 1,
+      "exp": "Forward bias opposes the internal barrier field, shrinking both depletion width and effective barrier height ($V_B - V$)."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In a $p$-$n$ junction under equilibrium (no external bias), the internal barrier electric field inside the depletion region points:",
+      "options": [
+        "From $p$-side to $n$-side",
+        "From $n$-side to $p$-side",
+        "Parallel to the junction plane",
+        "Zero everywhere"
+      ],
+      "ans": 1,
+      "exp": "Uncovered positive donor ions reside on the $n$-side and negative acceptor ions on the $p$-side, so the internal electric field points from **$n \\to p$**."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An AC input signal of frequency **$50\\text{ Hz}$** is fed into a **full-wave rectifier**. The fundamental ripple frequency of the pulsating DC output is:",
+      "options": [
+        "$25\\text{ Hz}$",
+        "$50\\text{ Hz}$",
+        "$100\\text{ Hz}$",
+        "$200\\text{ Hz}$"
+      ],
+      "ans": 2,
+      "exp": "A full-wave rectifier produces two positive output pulses per input AC cycle, doubling ripple frequency to $2f = 100\\text{ Hz}$."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If the temperature of an intrinsic semiconductor is **increased**, its electrical conductivity $\\sigma$ and resistivity $\\rho$ respectively:",
+      "options": [
+        "Decrease and increase",
+        "Increase and decrease",
+        "Both increase",
+        "Both remain constant"
+      ],
+      "ans": 1,
+      "exp": "Heating breaks covalent bonds, exponentially boosting carrier concentration $n_i$, so conductivity increases and resistivity decreases."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The approximate knee (cut-in) voltage for a forward-biased **silicon** $p$-$n$ junction diode is:",
+      "options": [
+        "$0.2\\text{ V}$",
+        "$0.3\\text{ V}$",
+        "$0.7\\text{ V}$",
+        "$1.5\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "Silicon diodes begin strong forward conduction at $V_{\\text{knee}} \\approx 0.7\\text{ V}$ (Germanium: $\\approx 0.3\\text{ V}$)."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An intrinsic semiconductor has $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. When doped with phosphorus to give $n_e = 4.5 \\times 10^{22}\\text{ m}^{-3}$, the hole concentration $n_h$ is:",
+      "options": [
+        "$5.0 \\times 10^9\\text{ m}^{-3}$",
+        "$3.0 \\times 10^{16}\\text{ m}^{-3}$",
+        "$4.5 \\times 10^{22}\\text{ m}^{-3}$",
+        "$1.5 \\times 10^{10}\\text{ m}^{-3}$"
+      ],
+      "ans": 0,
+      "exp": "By mass-action law $n_e n_h = n_i^2 \\implies n_h = \\frac{(1.5 \\times 10^{16})^2}{4.5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}} = 5.0 \\times 10^9\\text{ m}^{-3}$."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In a **reverse-biased** $p$-$n$ junction diode (below breakdown), the small reverse saturation current is caused predominantly by:",
+      "options": [
+        "Diffusion of majority carriers",
+        "Drift of minority carriers across the junction",
+        "Breakdown of all covalent bonds",
+        "External metallic wire resistance"
+      ],
+      "ans": 1,
+      "exp": "Reverse bias blocks majority diffusion completely; only thermally generated minority carriers are swept across by the barrier field."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> The forbidden energy gap of Silicon ($1.1\\text{ eV}$) is much smaller than that of Diamond ($5.4\\text{ eV}$). <b>Reason (R):</b> At room temperature, thermal energy can excite a noticeable fraction of valence electrons into the conduction band in Silicon, making it a semiconductor, whereas Diamond remains an insulator.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "A narrow band gap ($< 3\\text{ eV}$) allows thermal excitation at room temperature; a wide band gap ($> 3\\text{ eV}$) prevents it."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> In a half-wave rectifier, a capacitor filter is connected in parallel across the load resistor $R_L$. <b>Reason (R):</b> The capacitor charges rapidly to peak voltage during conduction and discharges slowly through $R_L$ during the non-conducting half-cycle, smoothing the DC output.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "With $R_L C \\gg T$, slow capacitor discharge bridges the dead intervals between rectified pulses."
+    },
+    {
+      "id": "drl-13",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "To function as a **DC voltage regulator**, a heavily doped **Zener diode** must be operated in:",
+      "options": [
+        "Forward bias below knee voltage",
+        "Reverse bias in the breakdown region",
+        "Unbiased open-circuit mode",
+        "Forward bias above knee voltage"
+      ],
+      "ans": 1,
+      "exp": "In the reverse breakdown region, the Zener diode maintains a nearly constant voltage $V_Z$ despite large current variations."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A **photodiode** is preferentially operated under **reverse bias** because:",
+      "options": [
+        "Reverse current is larger than forward current",
+        "Fractional change in minority reverse current due to light is much easier to detect than in large forward current",
+        "It emits light only in reverse bias",
+        "Depletion region vanishes in reverse bias"
+      ],
+      "ans": 1,
+      "exp": "Direct NCERT explanation: $\\Delta I / I_{\\text{dark}}$ is orders of magnitude larger and cleaner in reverse bias!"
+    },
+    {
+      "id": "drl-15",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If the two inputs of a **NAND gate** are tied together to form a single input $A$, the resulting gate behaves as a:",
+      "options": [
+        "AND gate",
+        "OR gate",
+        "NOT gate",
+        "NOR gate"
+      ],
+      "ans": 2,
+      "exp": "For tied inputs, $Y = \\overline{A \\cdot A} = \\bar{A}$, which is a **NOT (inverter)** gate!"
+    },
+    {
+      "id": "drl-16",
+      "type": "1M MCQ (WBCHSE)",
+      "boards": [
+        "WBCHSE"
+      ],
+      "q": "For a transistor having common-base current gain $\\alpha = 0.98$, its common-emitter current gain $\\beta$ is:",
+      "options": [
+        "$49$",
+        "$50$",
+        "$98$",
+        "$0.49$"
+      ],
+      "ans": 0,
+      "exp": "$\\beta = \\frac{\\alpha}{1 - \\alpha} = \\frac{0.98}{1 - 0.98} = \\frac{0.98}{0.02} = 49$."
+    },
+    {
+      "id": "drl-17",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The $p$-side of a $p$-$n$ junction diode is connected to **$-5\\text{ V}$** and its $n$-side is connected to **$-10\\text{ V}$**. The diode is:",
+      "options": [
+        "Reverse-biased",
+        "Forward-biased",
+        "Unbiased",
+        "In reverse breakdown"
+      ],
+      "ans": 1,
+      "exp": "$V_p - V_n = (-5) - (-10) = +5\\text{ V} > 0$, so the $p$-side is at a higher potential than the $n$-side (**forward-biased**)!"
+    },
+    {
+      "id": "drl-18",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The maximum theoretical rectification efficiency of a **full-wave rectifier** (using ideal diodes) is approximately:",
+      "options": [
+        "$40.6\\%$",
+        "$50.0\\%$",
+        "$81.2\\%$",
+        "$100\\%$"
+      ],
+      "ans": 2,
+      "exp": "$\\eta_{\\text{FWR}} = \\frac{P_{dc}}{P_{ac}} = \\frac{(2I_0/\\pi)^2}{(I_0/\\sqrt{2})^2} = \\frac{8}{\\pi^2} \\approx 81.2\\%$ (twice the $40.6\\%$ of a half-wave rectifier)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Why Pure Silicon Acts as an Insulator at 0 K & Temperature Effect (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Why does an intrinsic semiconductor behave as a **perfect insulator at $T = 0\\text{ K}$**, and how does its resistivity change when heated?",
+      "ans": "[0.5M] **At $0\\text{ K}$:** All valence electrons are tightly locked in covalent bonds; the valence band is completely full and the conduction band is completely empty ($n_e = n_h = 0$), so no conduction is possible.\n[0.5M] **On Heating:** Thermal energy breaks covalent bonds, exponentially generating electron–hole pairs, so **resistivity decreases** (negative temperature coefficient).",
+      "tip": "Contrast with metals: heating **increases** metallic resistivity but **decreases** semiconductor resistivity!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Why n-Type & p-Type Semiconductors Are Electrically Neutral (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Are **$n$-type** and **$p$-type** extrinsic semiconductors negatively and positively charged respectively? Justify.",
+      "ans": "[0.5M] **Answer:** **No**—both $n$-type and $p$-type semiconductor crystals are **strictly electrically neutral** as a whole.\n[0.5M] **Reason:** Every pentavalent donor or trivalent acceptor impurity atom added is electrically neutral (total protons $=$ total electrons); the extra free electron in $n$-type (or hole in $p$-type) is exactly balanced by the fixed positive donor ion (or negative acceptor ion).",
+      "tip": "Top-1 CBSE 1M conceptual trap—always highlight **neutral dopant atoms**!"
+    },
+    {
+      "id": "bq-3",
+      "topic": "Effect of Forward & Reverse Bias on Depletion Width & Barrier Height (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "State how the **width of the depletion layer** and **potential barrier height** of a $p$-$n$ junction change when it is (i) **forward-biased**, and (ii) **reverse-biased**.",
+      "ans": "[0.5M] **(i) Forward Bias ($p \\to +,\\; n \\to -$):** Applied voltage opposes the internal field $\\implies$ barrier height **decreases to $(V_B - V)$** and depletion width **narrows (shrinks)**.\n[0.5M] **(ii) Reverse Bias ($p \\to -,\\; n \\to +$):** Applied voltage aids the internal field $\\implies$ barrier height **increases to $(V_B + V)$** and depletion width **widens**.",
+      "tip": "Mention BOTH **barrier height** and **depletion width** for full 1M!"
+    },
+    {
+      "id": "bq-4",
+      "topic": "Output Ripple Frequency of 50 Hz AC in Half-Wave vs. Full-Wave Rectifier (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "An AC supply of frequency **$50\\text{ Hz}$** is rectified using (i) a **half-wave rectifier**, and (ii) a **full-wave rectifier**. State the fundamental output ripple frequency in each case.",
+      "ans": "[0.5M] **(i) Half-Wave Rectifier:** Conducts once per AC cycle $\\implies f_{\\text{out}} = f_{\\text{in}} = \\boxed{50\\text{ Hz}}$.\n[0.5M] **(ii) Full-Wave Rectifier:** Produces two unidirectional pulses per AC cycle $\\implies f_{\\text{out}} = 2 f_{\\text{in}} = \\boxed{100\\text{ Hz}}$.",
+      "tip": "Guaranteed 1M CBSE/ISC/WBCHSE MCQ or VSA!"
+    },
+    {
+      "id": "bq-5",
+      "topic": "Donor (ED) & Acceptor (EA) Energy Levels in Extrinsic Band Diagrams (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Where do the **donor energy level ($E_D$)** in an $n$-type semiconductor and the **acceptor energy level ($E_A$)** in a $p$-type semiconductor lie in the energy band diagram?",
+      "ans": "[0.5M] **Donor Level ($E_D$, $n$-type):** Lies inside the forbidden gap **just below the bottom of the conduction band** ($\\sim 0.01$–$0.05\\text{ eV}$ below CB).\n[0.5M] **Acceptor Level ($E_A$, $p$-type):** Lies inside the forbidden gap **just above the top of the valence band** ($\\sim 0.01$–$0.05\\text{ eV}$ above VB).",
+      "tip": "Very small ionisation energy ($\\sim 0.01\\text{ eV}$ Ge, $0.05\\text{ eV}$ Si) ensures almost all dopants ionise at room temperature!"
+    },
+    {
+      "id": "bq-6",
+      "topic": "Why a Photodiode Is Always Operated in Reverse Bias (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "Why is a **photodiode** preferentially operated under **reverse bias** rather than forward bias for detecting light intensity?",
+      "ans": "[0.5M] **Fractional Current Change:** Under reverse bias, dark saturation current (minority carriers, $\\mu\\text{A}$) is tiny compared to large forward majority current ($\\text{mA}$).\n[0.5M] **High Sensitivity:** Photo-generated carriers cause a **much larger fractional change ($\\Delta I / I$)** in reverse current, making light intensity easy and accurate to measure.",
+      "tip": "Direct NCERT/ISC/WBCHSE 1M reasoning—highlight **fractional change in minority carrier current**!"
+    },
+    {
+      "id": "bq-7",
+      "topic": "Why NAND and NOR Are Called Universal Logic Gates (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Why are **NAND** and **NOR** gates called **universal logic gates**? Write the Boolean expression for each.",
+      "ans": "[0.5M] **Universal Gates:** Any basic logic gate (**NOT, AND, OR**) or complex digital circuit can be constructed using **exclusively NAND gates** or **exclusively NOR gates**.\n[0.5M] **Boolean Expressions:** $\\text{NAND: } Y = \\overline{A \\cdot B}$; $\\text{NOR: } Y = \\overline{A + B}$.",
+      "tip": "ISC & WBCHSE staple—always include the Boolean bar over the full operation!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Four Key Differences Between Intrinsic & Extrinsic Semiconductors (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Distinguish between **intrinsic** and **extrinsic** semiconductors on any **four** bases.",
+      "ans": "[1M] **(1) Purity:** Intrinsic is chemically pure (pure Si/Ge); extrinsic is doped with trace pentavalent or trivalent impurities ($\\sim 1\\text{ ppm}$).\n**(2) Carrier Concentration:** Intrinsic has strictly equal electrons and holes ($n_e = n_h = n_i$); extrinsic has unequal concentrations ($n_e \\gg n_h$ or $n_h \\gg n_e$).\n[1M] **(3) Conductivity:** Intrinsic has low room-temperature conductivity; extrinsic has dramatically higher conductivity controlled by doping.\n**(4) Temperature Dependence:** Intrinsic conductivity depends solely on temperature; extrinsic conductivity depends mainly on dopant concentration.",
+      "tip": "Four crisp parallel comparison points guarantee full 2/2 marks!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Four Key Differences Between n-Type & p-Type Semiconductors (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Distinguish between **$n$-type** and **$p$-type** extrinsic semiconductors on **four** key points.",
+      "ans": "[1M] **(1) Dopant Impurity:** $n$-type uses **pentavalent (Group-15) donors** (P, As, Sb); $p$-type uses **trivalent (Group-13) acceptors** (B, Al, In).\n**(2) Majority & Minority Carriers:** $n$-type has **electrons** as majority ($n_e \\gg n_h$); $p$-type has **holes** as majority ($n_h \\gg n_e$).\n[1M] **(3) Impurity Energy Level:** Donor level $E_D$ lies **just below CB** in $n$-type; acceptor level $E_A$ lies **just above VB** in $p$-type.\n**(4) Immobile Ions:** $n$-type contains fixed **positive** donor ions; $p$-type contains fixed **negative** acceptor ions (both crystals remain electrically neutral).",
+      "tip": "Always name at least two specific dopant elements (e.g., P/As vs. B/Al/In)!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Mass-Action Law Numerical: Minority Hole Concentration in Doped Silicon (NCERT Ex 14.1/14.2)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Pure silicon at $300\\text{ K}$ has intrinsic carrier concentration $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. When doped with phosphorus atoms, the free electron concentration rises to $n_e = 5.0 \\times 10^{22}\\text{ m}^{-3}$.\n(i) Identify whether the resulting crystal is $n$-type or $p$-type.\n(ii) Calculate the new **minority hole concentration ($n_h$)**.",
+      "ans": "[0.5M] **(i) Semiconductor Type:** Phosphorus is a **pentavalent donor** ($n_e \\gg n_i$), so the doped silicon is an **$n$-type semiconductor**.\n[1.5M] **(ii) Minority Hole Concentration (Mass-Action Law $n_e n_h = n_i^2$):** $$n_h = \\frac{n_i^2}{n_e} = \\frac{(1.5 \\times 10^{16})^2}{5.0 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{5.0 \\times 10^{22}} = \\boxed{4.5 \\times 10^9\\text{ m}^{-3}}$$",
+      "tip": "Notice doping boosts $n_e$ by $10^6\\times$ and suppresses $n_h$ by the exact same factor due to recombination!"
+    },
+    {
+      "id": "bq-11",
+      "topic": "Series Silicon Diode Circuit: Forward vs. Reverse Bias Current (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A silicon $p$-$n$ junction diode (knee voltage $V_k = 0.7\\text{ V}$, negligible forward resistance) is connected in series with a $430\\,\\Omega$ resistor across a $5.0\\text{ V}$ DC battery.\nCalculate the circuit current and voltage drop across the resistor when the diode is (i) **forward-biased**, and (ii) **reverse-biased**.",
+      "ans": "[1M] **(i) Forward-Biased:** Net voltage across the series resistor is $V_R = V - V_k = 5.0 - 0.7 = \\boxed{4.3\\text{ V}}$. $$I = \\frac{V - V_k}{R} = \\frac{4.3}{430} = 0.010\\text{ A} = \\boxed{10\\text{ mA}}$$\n[1M] **(ii) Reverse-Biased:** The diode blocks current (acts as an open switch), so **$I \\approx \\boxed{0\\text{ A}}$** and voltage drop across the resistor is **$V_R = IR = \\boxed{0\\text{ V}}$** (entire $5.0\\text{ V}$ drops across the reverse-biased diode).",
+      "tip": "Always subtract $V_k = 0.7\\text{ V}$ (Si) or $0.3\\text{ V}$ (Ge) when practical diode knee voltage is specified!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "Dynamic Resistance of a Silicon Diode from V–I Curve (NCERT Solved Ex 14.4)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "From the $V$–$I$ characteristic of a silicon diode, the forward current rises from $10\\text{ mA}$ at $V = 0.70\\text{ V}$ to $20\\text{ mA}$ at $V = 0.80\\text{ V}$, while in reverse bias at $V = -10\\text{ V}$ the saturation current is $-1.0\\,\\mu\\text{A}$. Calculate the diode resistance in (i) **forward bias (dynamic resistance $r_d$)**, and (ii) **reverse bias**.",
+      "ans": "[1M] **(i) Forward Dynamic Resistance ($r_d = \\Delta V / \\Delta I$):** $$r_d = \\frac{0.80 - 0.70}{(20 - 10) \\times 10^{-3}} = \\frac{0.10}{10 \\times 10^{-3}} = \\boxed{10\\,\\Omega}$$\n[1M] **(ii) Reverse Bias Static Resistance ($R_r = V / I$):** $$R_r = \\frac{10\\text{ V}}{1.0 \\times 10^{-6}\\text{ A}} = \\boxed{1.0 \\times 10^7\\,\\Omega = 10\\text{ M}\\Omega}$$",
+      "tip": "Direct NCERT Solved Example 14.4—highlights the $10^6:1$ resistance ratio that enables rectification!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Optical Wavelength Detection Limit of a Semiconductor Band Gap (NCERT Ex 14.6)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "A semiconductor material has a forbidden energy band gap of **$E_g = 2.8\\text{ eV}$** ($hc = 1240\\text{ eV nm}$).\n(i) Calculate the **maximum wavelength ($\\lambda_{\\max}$)** of light it can detect.\n(ii) Can this semiconductor detect infrared light of wavelength **$6000\\text{ nm}$** or violet light of wavelength **$400\\text{ nm}$**?",
+      "ans": "[1M] **(i) Maximum Detectable Wavelength ($\\lambda_{\\max} = hc / E_g$):** $$\\lambda_{\\max} = \\frac{1240\\text{ eV nm}}{2.8\\text{ eV}} \\approx \\boxed{443\\text{ nm}}$$\n[1M] **(ii) Detection Check ($E = hc/\\lambda$ must satisfy $E \\ge E_g$):**\n- **$6000\\text{ nm}$:** $E = \\frac{1240}{6000} \\approx 0.207\\text{ eV} < 2.8\\text{ eV} \\implies$ **Cannot detect**.\n- **$400\\text{ nm}$:** $E = \\frac{1240}{400} = 3.10\\text{ eV} > 2.8\\text{ eV} \\implies$ **Can detect**.",
+      "tip": "Direct NCERT Exercise 14.6—photons must have $h\\nu \\ge E_g$ (i.e., $\\lambda \\le \\lambda_{\\max}$) to excite electrons across the band gap!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Why Silicon & GaAs Are Preferred for Solar Cells + 4th-Quadrant I–V Curve (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(i) Why are **Silicon ($E_g = 1.1\\text{ eV}$)** and **Gallium Arsenide ($E_g = 1.43\\text{ eV}$)** preferred materials for fabricating solar cells? (1M)\n(ii) Sketch the $I$–$V$ characteristic of a solar cell and explain why it lies in the **fourth quadrant**. (1M)",
+      "ans": "[1M] **(i) Ideal Band Gap ($1.0$–$1.8\\text{ eV}$):** Solar irradiance peaks around photon energy $\\sim 1.5\\text{ eV}$. Si ($1.1\\text{ eV}$) and GaAs ($1.43\\text{ eV}$) have band gaps close to this peak, giving high optical absorption ($h\\nu > E_g$) and high conversion efficiency.\n[1M] **(ii) Fourth-Quadrant $I$–$V$ Curve:** Sketch the curve from $+V_{oc}$ on the $+V$ axis to $-I_{sc}$ on the $-I$ axis. Because a solar cell **supplies electrical power** to a load (current flows *out* of the positive terminal, opposite to external supply current), its $I$–$V$ curve lies strictly in the **fourth quadrant**.",
+      "tip": "ISC & WBCHSE favourite—mention the **$1.5\\text{ eV}$ solar spectrum peak** explicitly!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Identifying Logic Gate Equivalent & Truth Table from Gate Combination (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "The output of a two-input **NOR gate** (inputs $A, B$) is connected to the tied inputs of a second **NOR gate**.\n(i) Write the Boolean expression for the final output $Y$ and identify the equivalent single logic gate.\n(ii) Construct its complete **truth table**.",
+      "ans": "[1M] **(i) Boolean Expression & Gate Identification:**\nFirst NOR gate outputs $X = \\overline{A + B}$. The second NOR gate with tied inputs acts as a **NOT inverter**, giving:\n$$Y = \\overline{X} = \\overline{\\overline{A + B}} = \\boxed{A + B}$$\nHence the combination behaves strictly as an **OR gate**.\n[1M] **(ii) Truth Table:**\n- $A = 0, B = 0 \\implies X = 1 \\implies Y = 0$\n- $A = 0, B = 1 \\implies X = 0 \\implies Y = 1$\n- $A = 1, B = 0 \\implies X = 0 \\implies Y = 1$\n- $A = 1, B = 1 \\implies X = 0 \\implies Y = 1$",
+      "tip": "Double negation ($\\overline{\\overline{X}} = X$) cancels cleanly—always list all 4 input rows $(00, 01, 10, 11)$!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Energy Band Classification of Solids + Why Diamond Is Insulator While Si & Ge Are Semiconductors (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(a) Distinguish between **metals (conductors)**, **semiconductors**, and **insulators** on the basis of their **energy band diagrams** (valence band, conduction band, and forbidden energy gap $E_g$). (2M)\n(b) Carbon (diamond), Silicon, and Germanium all belong to Group 14 with 4 valence electrons each—yet Carbon is an **insulator** while Si and Ge are **semiconductors**. Explain why. (1M)",
+      "ans": "[2M] **(a) Energy Band Classification (with Diagram):**\n1. **Metals / Conductors ($E_g \\approx 0$):** Valence band (VB) and conduction band (CB) **overlap** (or CB is partially filled). Vast numbers of free electrons are available for conduction even at very low temperatures.\n2. **Semiconductors ($E_g < 3\\text{ eV}$):** VB and CB are separated by a **narrow forbidden gap** (Si: $1.1\\text{ eV}$, Ge: $0.7\\text{ eV}$). At $0\\text{ K}$ they are insulators, but at room temperature thermal energy excites electrons from VB to CB, leaving behind mobile holes.\n3. **Insulators ($E_g > 3\\text{ eV}$):** VB is full and CB is empty, separated by a **wide forbidden gap** (diamond: $5.4\\text{ eV}$). Room-temperature thermal energy cannot bridge $E_g$, so conduction is negligible.\n[1M] **(b) Why Diamond Is an Insulator While Si & Ge Are Semiconductors (NCERT Ex 14.3):**\nAs atomic number increases down Group 14 ($\\text{C} \\to \\text{Si} \\to \\text{Ge}$), the 4 valence electrons occupy progressively **outer shells** ($2\\text{nd} \\to 3\\text{rd} \\to 4\\text{th}$ shell), becoming less tightly bound to the nucleus. Consequently, the energy required to break covalent bonds (**band gap $E_g$**) drops sharply from **$5.4\\text{ eV}$ in Diamond** (insulator) to **$1.1\\text{ eV}$ in Si** and **$0.7\\text{ eV}$ in Ge** (semiconductors).",
+      "tip": "Direct NCERT Exercise 14.3—always include the exact band-gap numbers ($5.4\\text{ eV}, 1.1\\text{ eV}, 0.7\\text{ eV}$)!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "Formation of p-n Junction (Diffusion, Drift, Depletion Layer) + Barrier Field Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "(a) Explain the two key processes—**diffusion** and **drift**—involved in the formation of a **$p$-$n$ junction**, defining **depletion region** and **barrier potential ($V_B$)**. (2M)\n(b) A $p$-$n$ junction has a barrier potential $V_B = 0.50\\text{ V}$ across a depletion layer width $d = 5.0 \\times 10^{-7}\\text{ m}$. Calculate (i) the internal barrier electric field $E_B$ (stating its direction), and (ii) the minimum kinetic energy (in eV) a majority electron needs to cross the junction. (1M)",
+      "ans": "[2M] **(a) Diffusion, Drift, Depletion Layer & Barrier Potential:**\n1. **Diffusion:** Because hole concentration is much higher on the $p$-side and electron concentration on the $n$-side, holes diffuse from $p \\to n$ and electrons diffuse from $n \\to p$, creating a **diffusion current** ($p \\to n$).\n2. **Depletion Region:** Near the junction, diffusing electrons and holes recombine, uncovering **immobile space charges**—negative acceptor ions on the $p$-side and positive donor ions on the $n$-side. This carrier-free zone ($\\sim 10^{-6}\\text{ m}$) is the **depletion layer**.\n3. **Barrier Potential ($V_B$) & Drift Equilibrium:** The uncovered ions build an internal electric field ($n \\to p$) and a **barrier potential $V_B$** ($0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge) that opposes further majority diffusion while sweeping minority carriers across as **drift current** ($n \\to p$). At equilibrium, **$I_{\\text{diffusion}} = I_{\\text{drift}}$** (zero net current).\n[1M] **(b) Numerical ($V_B = 0.50\\text{ V},\\; d = 5.0 \\times 10^{-7}\\text{ m}$):**\n- **(i) Internal Barrier Electric Field ($E_B = V_B / d$):**\n$$E_B = \\frac{0.50}{5.0 \\times 10^{-7}} = \\boxed{1.0 \\times 10^6\\text{ V m}^{-1}} \\quad (\\text{directed from } n\\text{-side to } p\\text{-side})$$\n- **(ii) Minimum Kinetic Energy to Cross Barrier:** $K_{\\min} = e V_B = \\boxed{0.50\\text{ eV}}$.",
+      "tip": "Guaranteed 3M CBSE question—state clearly that the barrier electric field points from **$n \\to p$**!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "V–I Characteristic Curve of a Silicon Diode (Forward & Reverse Bias) + Dynamic Resistance (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "(a) Sketch neatly the complete **$V$–$I$ characteristic curve** of a silicon $p$-$n$ junction diode in both **forward bias** and **reverse bias**, marking the **knee voltage ($V_k$)** and **breakdown voltage ($V_{br}$)**. Explain why different current scales ($\\text{mA}$ vs. $\\mu\\text{A}$) are used. (2M)\n(b) From a forward-bias experiment on a silicon diode, $I = 15\\text{ mA}$ at $V = 0.72\\text{ V}$ and $I = 35\\text{ mA}$ at $V = 0.82\\text{ V}$. Calculate its **dynamic resistance ($r_d$)**. (1M)",
+      "ans": "[2M] **(a) $V$–$I$ Characteristics & Dual Current Scales:**\n- **Forward Bias (1st Quadrant, $\\text{mA}$ scale):** Below knee voltage ($V_k \\approx 0.7\\text{ V}$ for Si), current stays tiny because applied voltage has not yet overcome barrier potential $V_B$. Above $0.7\\text{ V}$, depletion width collapses and majority-carrier diffusion current surges exponentially in **milliamperes ($\\text{mA}$)**.\n- **Reverse Bias (3rd Quadrant, $\\mu\\text{A}$ scale):** Majority diffusion is completely blocked; only a very small, nearly voltage-independent **minority-carrier drift current** flows in **microamperes ($\\mu\\text{A}$)** until reverse voltage reaches **breakdown ($-V_{br}$)**, where current shoots up sharply.\n- **Reason for Different Scales:** Forward majority current ($\\text{mA}$) is roughly **$10^3$ times larger** than reverse minority current ($\\mu\\text{A}$), so plotting both clearly on one graph requires different vertical scales.\n[1M] **(b) Dynamic Resistance ($r_d = \\Delta V / \\Delta I$):**\n$$\\Delta V = 0.82 - 0.72 = 0.10\\text{ V}, \\qquad \\Delta I = (35 - 15)\\text{ mA} = 20 \\times 10^{-3}\\text{ A}$$\n$$r_d = \\frac{\\Delta V}{\\Delta I} = \\frac{0.10}{20 \\times 10^{-3}} = \\boxed{5.0\\,\\Omega}$$",
+      "tip": "Always label the vertical axes **mA** (upward) and **μA** (downward) on your $V$–$I$ curve!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Conductivity & Resistivity of Pure vs. Phosphorus-Doped Silicon (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Pure silicon at $300\\text{ K}$ has intrinsic carrier concentration $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$, electron mobility $\\mu_e = 0.135\\text{ m}^2\\text{ V}^{-1}\\text{ s}^{-1}$, and hole mobility $\\mu_h = 0.048\\text{ m}^2\\text{ V}^{-1}\\text{ s}^{-1}$.\n(i) Calculate the **conductivity ($\\sigma_i$)** and **resistivity ($\\rho_i$)** of pure (intrinsic) silicon.\n(ii) Now the silicon is doped with phosphorus to produce $n_e = 1.0 \\times 10^{22}\\text{ m}^{-3}$. Calculate the new minority hole concentration ($n_h$).\n(iii) Calculate the new **conductivity ($\\sigma_n$)** and **resistivity ($\\rho_n$)** of the doped $n$-type silicon.",
+      "ans": "[1M] **(i) Intrinsic Conductivity ($\\sigma_i$) & Resistivity ($\\rho_i$):**\nUsing $\\sigma_i = e n_i (\\mu_e + \\mu_h)$ with $e = 1.6 \\times 10^{-19}\\text{ C}$ and $\\mu_e + \\mu_h = 0.135 + 0.048 = 0.183\\text{ m}^2\\text{ V}^{-1}\\text{ s}^{-1}$:\n$$\\sigma_i = (1.6 \\times 10^{-19})(1.5 \\times 10^{16})(0.183) = (2.4 \\times 10^{-3})(0.183) \\approx \\boxed{4.39 \\times 10^{-4}\\text{ S m}^{-1}}$$\n$$\\rho_i = \\frac{1}{\\sigma_i} = \\frac{1}{4.392 \\times 10^{-4}} \\approx \\boxed{2277\\,\\Omega\\text{ m}}$$\n[0.75M] **(ii) Minority Hole Concentration After Doping ($n_e n_h = n_i^2$):**\n$$n_h = \\frac{n_i^2}{n_e} = \\frac{(1.5 \\times 10^{16})^2}{1.0 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{1.0 \\times 10^{22}} = \\boxed{2.25 \\times 10^{10}\\text{ m}^{-3}}$$\n[1.25M] **(iii) Doped $n$-Type Conductivity ($\\sigma_n$) & Resistivity ($\\rho_n$):**\nSince $n_e = 10^{22} \\gg n_h = 2.25 \\times 10^{10}$, hole contribution is negligible ($\\sigma_n \\approx e n_e \\mu_e$):\n$$\\sigma_n = (1.6 \\times 10^{-19})(1.0 \\times 10^{22})(0.135) = (1.6 \\times 10^3)(0.135) = \\boxed{216\\text{ S m}^{-1}}$$\n$$\\rho_n = \\frac{1}{\\sigma_n} = \\frac{1}{216} \\approx \\boxed{4.63 \\times 10^{-3}\\,\\Omega\\text{ m}}$$\n*(Trace doping boosted silicon conductivity by nearly **$5 \\times 10^5$ times**!)*",
+      "tip": "Top-3 3M semiconductor numerical—clearly show why $n_h\\mu_h$ is dropped in the doped case!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Half-Wave Rectifier — Circuit, Working, Waveforms & Capacitor Filter (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Draw a neat labelled circuit diagram of a **$p$-$n$ junction diode as a half-wave rectifier** and explain its working during both half-cycles of the AC input. (2M)\n(b) Sketch the input AC and output pulsating DC waveforms, and explain briefly how a **capacitor filter** connected across $R_L$ produces nearly steady DC. (1M)",
+      "ans": "[1.5M] **(a) Circuit Diagram & Working Principle:**\nConnect the secondary $AB$ of a step-down transformer in series with a **single junction diode $D$** and load resistor $R_L$.\n- **Positive half-cycle ($A$ positive, $B$ negative):** Diode $D$ is **forward-biased** (very low resistance), allowing current to flow through $R_L$ and producing a positive half-sinusoid output pulse.\n- **Negative half-cycle ($A$ negative, $B$ positive):** Diode $D$ is **reverse-biased** (blocks current), so output voltage across $R_L$ drops to **zero**.\n[0.5M] **Input & Output Waveforms:**\nDraw continuous AC sine input (frequency $f$) and unidirectional positive half-wave pulses separated by zero gaps (output ripple frequency **$= f$**).\n[1M] **(b) Action of Shunt Capacitor Filter:**\nA large capacitor $C$ connected in **parallel** with $R_L$ charges rapidly to peak voltage $V_m$ during the conducting half-cycle, and then discharges **very slowly** through $R_L$ (with time constant $R_L C \\gg T$) during the blocked negative half-cycle, smoothing the pulsating output into nearly steady DC.",
+      "tip": "Never draw the filter capacitor in series with $R_L$—it is ALWAYS in **parallel (shunt)** across $R_L$!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Ideal & Practical Diode Network Analysis — Branch Currents & Polarity Reversal (CBSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A $12\\text{ V}$ DC battery is connected in series with a resistor $R_3 = 2.0\\,\\Omega$ and a parallel combination of two branches: **Branch 1** contains diode $D_1$ in series with $R_1 = 4.0\\,\\Omega$, and **Branch 2** contains diode $D_2$ (connected in the **opposite** direction to $D_1$) in series with $R_2 = 6.0\\,\\Omega$. Assuming initially both diodes are **ideal** ($V_k = 0, r_d = 0$):\n(i) Calculate the currents $I_1, I_2,$ and voltage drop across $R_3$ when $D_1$ is forward-biased and $D_2$ is reverse-biased.\n(ii) Calculate the new branch currents $I_1', I_2',$ and drop across $R_3$ when the **battery terminals are reversed**.\n(iii) Recalculate $I_1$ in Case (i) if $D_1$ is a **practical silicon diode** ($V_k = 0.7\\text{ V}$).",
+      "ans": "[1M] **(i) Initial Polarity ($D_1$ Forward-Biased ON, $D_2$ Reverse-Biased OFF):**\nIdeal forward diode $D_1$ acts as a short circuit ($0\\,\\Omega$); reverse diode $D_2$ acts as an open circuit ($\\infty \\implies \\boxed{I_2 = 0\\text{ A}}$).\nTotal active circuit resistance: $R_{\\text{eq},1} = R_1 + R_3 = 4.0 + 2.0 = 6.0\\,\\Omega$.\n$$I_1 = \\frac{12\\text{ V}}{6.0\\,\\Omega} = \\boxed{2.0\\text{ A}}, \\qquad V_{R_3} = I_1 R_3 = (2.0)(2.0) = \\boxed{4.0\\text{ V}}$$\n[1M] **(ii) Battery Polarity Reversed ($D_1$ Reverse-Biased OFF, $D_2$ Forward-Biased ON):**\nNow $D_1$ blocks current ($\\boxed{I_1' = 0\\text{ A}}$) while $D_2$ conducts freely ($0\\,\\Omega$). Total active resistance: $R_{\\text{eq},2} = R_2 + R_3 = 6.0 + 2.0 = 8.0\\,\\Omega$.\n$$I_2' = \\frac{12\\text{ V}}{8.0\\,\\Omega} = \\boxed{1.5\\text{ A}}, \\qquad V_{R_3}' = I_2' R_3 = (1.5)(2.0) = \\boxed{3.0\\text{ V}}$$\n[1M] **(iii) Practical Silicon Diode $D_1$ ($V_k = 0.7\\text{ V}$) in Case (i):**\nNet EMF driving current around the conducting loop is $12.0 - 0.7 = 11.3\\text{ V}$:\n$$I_1 = \\frac{12.0 - 0.7}{4.0 + 2.0} = \\frac{11.3}{6.0} \\approx \\boxed{1.88\\text{ A}}$$",
+      "tip": "Classic CBSE Section C competency circuit—always check which diodes are ON ($0\\,\\Omega$) vs. OFF (open) BEFORE combining resistors!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Zener Diode DC Voltage Regulator Numerical — Line Regulation Check (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "A Zener diode of breakdown voltage **$V_Z = 10\\text{ V}$** is used as a DC voltage regulator across a load resistor **$R_L = 1000\\,\\Omega$** with a series dropping resistor **$R_S = 250\\,\\Omega$**. The unregulated DC input voltage is **$V_{\\text{in}} = 15\\text{ V}$**.\n(i) Calculate the load current ($I_L$), total series current ($I_S$), and Zener current ($I_Z$).\n(ii) Calculate the **power dissipated ($P_Z$)** in the Zener diode.\n(iii) If the unregulated input voltage rises from $15\\text{ V}$ to **$17\\text{ V}$**, calculate the new currents $I_S', I_L',$ and $I_Z'$, explaining how output voltage remains regulated.",
+      "ans": "[1M] **(i) Currents at $V_{\\text{in}} = 15\\text{ V}$ (Regulated Output $V_{\\text{out}} = V_Z = 10\\text{ V}$):**\n- **Load current:** $I_L = \\frac{V_Z}{R_L} = \\frac{10}{1000} = 0.010\\text{ A} = \\boxed{10\\text{ mA}}$.\n- **Total current through $R_S$:** $I_S = \\frac{V_{\\text{in}} - V_Z}{R_S} = \\frac{15 - 10}{250} = \\frac{5}{250} = 0.020\\text{ A} = \\boxed{20\\text{ mA}}$.\n- **Zener current ($I_S = I_Z + I_L$):** $I_Z = I_S - I_L = 20 - 10 = \\boxed{10\\text{ mA}}$.\n[0.75M] **(ii) Power Dissipated in the Zener Diode ($P_Z = V_Z I_Z$):**\n$$P_Z = (10\\text{ V})(10 \\times 10^{-3}\\text{ A}) = \\boxed{0.10\\text{ W} = 100\\text{ mW}}$$\n[1.25M] **(iii) Input Rises to $V_{\\text{in}}' = 17\\text{ V}$ (Line Regulation):**\nSince the Zener diode clamps output voltage constant at $V_Z = 10\\text{ V}$, load current remains unchanged at **$\\boxed{I_L' = 10\\text{ mA}}$**.\n- New series current: $I_S' = \\frac{17 - 10}{250} = \\frac{7}{250} = 0.028\\text{ A} = \\boxed{28\\text{ mA}}$.\n- New Zener current: $I_Z' = I_S' - I_L' = 28 - 10 = \\boxed{18\\text{ mA}}$.\nThe entire $+2.0\\text{ V}$ rise drops across $R_S$ ($\\Delta I_S R_S = 8\\text{ mA} \\times 250\\,\\Omega = 2.0\\text{ V}$), keeping $V_{\\text{out}} = 10\\text{ V}$ strictly steady!",
+      "tip": "Top ISC & WBCHSE 3M Zener numerical—verify regulation cleanly by checking $\\Delta V_{\\text{in}} = \\Delta I_Z R_S$!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Realising NOT, AND & OR Gates Using Only Universal NAND Gates + Truth Tables (ISC/WBCHSE)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Show with neat circuit diagrams, Boolean algebra (using **De Morgan's theorem**), and truth tables how to construct all three basic logic gates—(i) **NOT**, (ii) **AND**, and (iii) **OR**—using **only NAND gates**.",
+      "ans": "[1M] **(i) NOT Gate (Using 1 NAND Gate):**\nTie both inputs of a single NAND gate together to input $A$:\n$$Y = \\overline{A \\cdot A} = \\boxed{\\bar{A}}$$\nTruth table: $A = 0 \\to Y = 1$; $A = 1 \\to Y = 0$.\n[1M] **(ii) AND Gate (Using 2 NAND Gates):**\nConnect output $X = \\overline{A \\cdot B}$ of the first NAND gate into a second NAND-NOT inverter:\n$$Y = \\overline{X} = \\overline{\\overline{A \\cdot B}} = \\boxed{A \\cdot B}$$\nTruth table: $(0,0)\\to 0;\\; (0,1)\\to 0;\\; (1,0)\\to 0;\\; (1,1)\\to 1$.\n[1M] **(iii) OR Gate (Using 3 NAND Gates via De Morgan's Law):**\nInvert $A$ and $B$ separately using two NAND-NOT gates to get $\\bar{A}$ and $\\bar{B}$, then feed both into a third NAND gate:\n$$Y = \\overline{\\bar{A} \\cdot \\bar{B}} = \\overline{\\bar{A}} + \\overline{\\bar{B}} = \\boxed{A + B}$$\nTruth table: $(0,0)\\to 0;\\; (0,1)\\to 1;\\; (1,0)\\to 1;\\; (1,1)\\to 1$.",
+      "tip": "ISC & WBCHSE guaranteed 3M digital logic question—memorise the count **1–2–3** (NOT: 1, AND: 2, OR: 3)!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Transistor Current Gains (α, β) & Common-Emitter (CE) Amplifier Numerical (WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "In a common-emitter (CE) $n$-$p$-$n$ transistor amplifier, the emitter current is $I_E = 10.0\\text{ mA}$ and the base current is $I_B = 0.20\\text{ mA}$. The input resistance is $R_i = 1.0\\text{ k}\\Omega$ and the collector load resistance is $R_L = 5.0\\text{ k}\\Omega$.\n(i) Calculate the collector current ($I_C$), common-base current gain ($\\alpha$), and common-emitter current gain ($\\beta$).\n(ii) Verify the identity $\\beta = \\frac{\\alpha}{1 - \\alpha}$.\n(iii) Calculate the AC **voltage gain ($A_v$)** (stating the phase relation) and **power gain ($A_p$)** assuming $\\beta_{\\text{ac}} = \\beta$.",
+      "ans": "[1M] **(i) Collector Current ($I_C$) & Current Gains ($\\alpha, \\beta$):**\nFrom $I_E = I_B + I_C$:\n$$I_C = I_E - I_B = 10.0 - 0.20 = \\boxed{9.80\\text{ mA}}$$\n$$\\alpha = \\frac{I_C}{I_E} = \\frac{9.80}{10.0} = \\boxed{0.98}, \\qquad \\beta = \\frac{I_C}{I_B} = \\frac{9.80}{0.20} = \\boxed{49}$$\n[0.5M] **(ii) Identity Verification:**\n$$\\frac{\\alpha}{1 - \\alpha} = \\frac{0.98}{1 - 0.98} = \\frac{0.98}{0.02} = \\boxed{49 = \\beta} \\quad (\\text{Verified!})$$\n[1.5M] **(iii) Voltage Gain ($A_v$) & Power Gain ($A_p$):**\n$$A_v = -\\beta_{\\text{ac}}\\frac{R_L}{R_i} = -49 \\times \\frac{5.0\\text{ k}\\Omega}{1.0\\text{ k}\\Omega} = \\boxed{-245}$$\n*(The negative sign signifies a **$180^\\circ$ phase reversal** between input and output AC voltages.)*\n$$A_p = \\beta_{\\text{ac}} |A_v| = 49 \\times 245 = \\boxed{12{,}005}$$",
+      "tip": "WBCHSE transistor favourite—never drop the negative sign ($180^\\circ$ phase inversion) in CE voltage gain!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Case Study 1: Doping, p-n Junction Barrier & Rectification in Mobile Chargers",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "<b>Passage:</b> Every mobile phone charger steps down $220\\text{ V}, 50\\text{ Hz}$ AC mains to low-voltage AC and uses silicon $p$-$n$ junction diodes inside a **full-wave rectifier** followed by a shunt **capacitor filter** to supply smooth $5\\text{ V}$ DC to the phone battery.\n(i) Which type of dopant (pentavalent or trivalent) is added to pure silicon to fabricate the **$p$-side** of each diode? Give one example. (1M)\n(ii) What happens to the depletion layer width of the conducting diode during each forward half-cycle? (1M)\n(iii) What is the fundamental ripple frequency of the pulsating DC emerging from the full-wave rectifier before filtering? (1M)\n(iv) Why must the filter capacitor be connected in **parallel** (not series) with the load resistance? (1M)",
+      "ans": "[1M] **(i)** **Trivalent (Group-13) acceptor** impurity—e.g., **Boron (B)**, **Aluminium (Al)**, or **Indium (In)**.\n[1M] **(ii)** During forward bias, applied voltage opposes the barrier field, so the **depletion layer width narrows (shrinks)** significantly.\n[1M] **(iii)** Output ripple frequency doubles: $f_{\\text{out}} = 2 \\times 50 = \\boxed{100\\text{ Hz}}$.\n[1M] **(iv)** A capacitor blocks DC (infinite capacitive reactance $X_C = \\infty$ at $f = 0$) while offering low reactance to AC ripple; connected in **parallel**, it bypasses AC ripple to ground and discharges slowly across the load to hold DC voltage steady.",
+      "tip": "Direct CBSE Section D competency case study connecting energy bands, biasing, and rectification!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Case Study 2: Optoelectronic Diodes — LEDs, Photodiodes & Solar Cells",
+      "marks": "4M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "<b>Passage:</b> Modern green technology relies on three optoelectronic $p$-$n$ junction devices: **LEDs** for ultra-efficient lighting, **photodiodes** in high-speed fibre-optic receivers, and **solar cells** on rooftop arrays.\n(i) State the required **biasing mode** (forward, reverse, or unbiased) for each of the three devices: LED, photodiode, and solar cell. (1.5M)\n(ii) Why can **silicon ($E_g = 1.1\\text{ eV}$)** be used to make efficient solar cells, yet **cannot** be used to make visible-light LEDs? (1M)\n(iii) Calculate the wavelength (in nm) of light emitted by a red LED fabricated from a GaAsP semiconductor of band gap $E_g = 1.90\\text{ eV}$ ($hc = 1240\\text{ eV nm}$). (1.5M)",
+      "ans": "[1.5M] **(i) Biasing Modes (0.5M each):** **LED:** Forward-biased; **Photodiode:** Reverse-biased; **Solar Cell:** Unbiased (operates in 4th quadrant).\n[1M] **(ii) Silicon in Solar Cells vs. LEDs:** Silicon's $1.1\\text{ eV}$ band gap lies close to the $1.5\\text{ eV}$ solar peak, absorbing sunlight efficiently. However, Si is an **indirect band-gap** material whose $1.1\\text{ eV}$ recombination energy falls in the infrared and dissipates mainly as heat rather than visible photons (visible LEDs need direct-gap semiconductors with $E_g \\approx 1.8$–$3.1\\text{ eV}$).\n[1.5M] **(iii) Emitted LED Wavelength:** $$\\lambda = \\frac{hc}{E_g} = \\frac{1240\\text{ eV nm}}{1.90\\text{ eV}} \\approx \\boxed{653\\text{ nm}} \\quad (\\text{Visible red})$$",
+      "tip": "ISC & WBCHSE optoelectronic synthesis—keep biasing modes and band-gap numbers razor-sharp!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Centre-Tapped Full-Wave Rectifier: Circuit, Working, Waveforms, Filter & Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) With a neat labelled circuit diagram, explain the working of a **centre-tapped full-wave rectifier** using two $p$-$n$ junction diodes. Sketch the input AC and output pulsating DC waveforms, and show how a **shunt capacitor filter** smooths the output. (3.5M)\n(b) A $50\\text{ Hz}$ AC mains supply feeds a centre-tapped full-wave rectifier whose each half-secondary winding provides an RMS voltage of $12.0\\text{ V}$ across a load resistor $R_L = 100\\,\\Omega$. Calculate (i) the peak output voltage and peak load current assuming ideal diodes, (ii) the output ripple frequency, and (iii) the peak output voltage if practical silicon diodes ($V_k = 0.7\\text{ V}$) are used. (1.5M)",
+      "ans": "[1.5M] **(a) Circuit & Working During Both Half-Cycles:**\nConnect two identical junction diodes $D_1$ and $D_2$ to opposite ends $A$ and $B$ of a **centre-tapped step-down transformer** (centre-tap $C$). Join the $n$-sides of $D_1$ and $D_2$ together to one end $X$ of load resistor $R_L$, with the other end $Y$ returned to centre-tap $C$.\n- **Positive half-cycle ($A$ positive, $B$ negative w.r.t. $C$):** $D_1$ is **forward-biased** (conducts) and $D_2$ is **reverse-biased** (OFF); current flows through $R_L$ from **$X \\to Y$**.\n- **Negative half-cycle ($A$ negative, $B$ positive w.r.t. $C$):** $D_1$ is **reverse-biased** (OFF) and $D_2$ is **forward-biased** (conducts); current flows through $R_L$ in the **exact same direction ($X \\to Y$)**.\n[2M] **Waveforms & Shunt Capacitor Filter:**\n- Sketch sinusoidal AC input (frequency $f$) and continuous positive half-cycle output pulses (ripple frequency **$2f$**).\n- Connecting a large capacitor $C$ in **parallel** with $R_L$ charges $C$ to peak $V_m$ on each pulse and discharges slowly ($R_L C \\gg T$) between peaks, producing nearly flat steady DC.\n[1.5M] **(b) Numerical ($f = 50\\text{ Hz},\\; V_{\\text{rms}} = 12.0\\text{ V},\\; R_L = 100\\,\\Omega$):**\n- **(i) Peak Voltage & Current (Ideal Diodes):**\n$$V_0 = \\sqrt{2}\\,V_{\\text{rms}} = 1.4142 \\times 12.0 \\approx \\boxed{16.97\\text{ V}}, \\qquad I_0 = \\frac{V_0}{R_L} = \\frac{16.97}{100} \\approx \\boxed{170\\text{ mA}}$$\n- **(ii) Output Ripple Frequency:** $f_{\\text{ripple}} = 2 f = 2 \\times 50 = \\boxed{100\\text{ Hz}}$.\n- **(iii) Practical Silicon Diodes ($V_k = 0.7\\text{ V}$, only 1 diode conducts at a time):**\n$$V_{0,\\text{out}} = V_0 - V_k = 16.97 - 0.70 = \\boxed{16.27\\text{ V}}$$",
+      "tip": "THE #1 most repeated 5M question in Chapter 14 across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "p-n Junction Formation + Biasing V–I Characteristics + Doping & Barrier Field Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "(a) Explain the formation of the **depletion layer** and **barrier potential** in an unbiased $p$-$n$ junction using diffusion and drift currents. Sketch the complete **$V$–$I$ characteristic** under forward and reverse bias, explaining how biasing alters depletion width. (3.5M)\n(b) Pure silicon ($n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$) is doped with Indium atoms to give hole concentration $n_h = 5.0 \\times 10^{21}\\text{ m}^{-3}$. (i) Identify the semiconductor type and calculate the new free electron concentration $n_e$. (ii) If a silicon $p$-$n$ junction has barrier potential $V_B = 0.70\\text{ V}$ and depletion width $d = 0.50\\,\\mu\\text{m}$, calculate the internal barrier electric field $E_B$. (1.5M)",
+      "ans": "[2M] **(a) Unbiased $p$-$n$ Junction Formation:**\n1. Concentration gradients cause holes to diffuse $p \\to n$ and electrons $n \\to p$ (**diffusion current** $p \\to n$).\n2. Near the boundary, recombination leaves immobile negative acceptor ions on the $p$-side and positive donor ions on the $n$-side, forming the carrier-free **depletion layer**.\n3. These fixed ions generate an internal electric field ($n \\to p$) and **barrier potential $V_B$** ($0.7\\text{ V}$ Si) that drives minority **drift current** ($n \\to p$) until **$I_{\\text{diffusion}} = I_{\\text{drift}}$** at equilibrium.\n[1.5M] **Forward/Reverse Biasing & $V$–$I$ Curve:**\n- **Forward bias ($p \\to +,\\; n \\to -$):** Opposes internal field $\\implies$ barrier drops to $(V_B - V)$, depletion width **shrinks**, and majority diffusion current rises sharply in **mA** above knee voltage $V_k \\approx 0.7\\text{ V}$.\n- **Reverse bias ($p \\to -,\\; n \\to +$):** Aids internal field $\\implies$ barrier rises to $(V_B + V)$, depletion width **widens**, and only tiny minority drift current (**$\\mu\\text{A}$**) flows until breakdown $-V_{br}$.\n[1.5M] **(b) Numericals:**\n- **(i) Doped Semiconductor ($n_i = 1.5 \\times 10^{16}\\text{ m}^{-3},\\; n_h = 5.0 \\times 10^{21}\\text{ m}^{-3}$):**\n  Indium is trivalent (acceptor), forming a **$p$-type semiconductor**.\n  $$n_e = \\frac{n_i^2}{n_h} = \\frac{(1.5 \\times 10^{16})^2}{5.0 \\times 10^{21}} = \\frac{2.25 \\times 10^{32}}{5.0 \\times 10^{21}} = \\boxed{4.5 \\times 10^{10}\\text{ m}^{-3}}$$\n- **(ii) Internal Barrier Electric Field ($V_B = 0.70\\text{ V},\\; d = 5.0 \\times 10^{-7}\\text{ m}$):**\n  $$E_B = \\frac{V_B}{d} = \\frac{0.70}{5.0 \\times 10^{-7}} = \\boxed{1.4 \\times 10^6\\text{ V m}^{-1}} \\quad (n \\to p)$$",
+      "tip": "Complete 5M CBSE/ISC/WBCHSE script combining junction physics, V–I curve, mass-action law, and barrier field!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Zener Diode Voltage Regulator + LED, Photodiode & Solar Cell + Design Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(a) With a neat circuit diagram, explain how a **Zener diode** works as a **DC voltage regulator** against fluctuations in both input voltage and load resistance. Briefly state the working principle and biasing mode of an **LED** and a **Solar Cell**. (3.5M)\n(b) In a Zener regulator circuit, $V_{\\text{in}} = 12.0\\text{ V}$, $V_Z = 6.0\\text{ V}$, series resistor $R_S = 100\\,\\Omega$, and load resistor $R_L = 200\\,\\Omega$. Calculate (i) series current $I_S$, (ii) load current $I_L$, (iii) Zener current $I_Z$, and (iv) power dissipated in the Zener diode ($P_Z$). (1.5M)",
+      "ans": "[2M] **(a) Zener Voltage Regulator Working:**\nConnect unregulated DC input $V_{\\text{in}} (> V_Z)$ through a series resistor $R_S$ to a **reverse-biased heavily doped Zener diode** placed in **parallel** with load $R_L$ ($I_S = I_Z + I_L$, $V_{\\text{out}} = V_{\\text{in}} - I_S R_S = V_Z$).\n- **Input Fluctuation (Line Regulation):** If $V_{\\text{in}}$ rises, $I_S$ and $I_Z$ rise sharply while $V_Z$ stays practically unchanged—the entire extra voltage drops across $R_S$, holding $V_{\\text{out}} = V_Z$ steady.\n- **Load Fluctuation (Load Regulation):** If $R_L$ decreases (increasing $I_L$), $I_Z$ drops by an equal amount keeping $I_S$ and $I_S R_S$ constant, maintaining $V_{\\text{out}} = V_Z$.\n[1.5M] **LED & Solar Cell Principles:**\n- **LED (Forward-biased):** Heavily doped direct-band-gap diode (GaAsP) where injected electrons and holes recombine radiatively, emitting photons of energy $h\\nu \\approx E_g$.\n- **Solar Cell (Unbiased, 4th quadrant):** Incident sunlight ($h\\nu > E_g$) creates electron–hole pairs swept apart by the depletion field to generate open-circuit voltage $V_{oc}$ and deliver power directly to an external load.\n[1.5M] **(b) Numerical ($V_{\\text{in}} = 12.0\\text{ V},\\; V_Z = 6.0\\text{ V},\\; R_S = 100\\,\\Omega,\\; R_L = 200\\,\\Omega$):**\n- **(i) Series Current:** $I_S = \\frac{V_{\\text{in}} - V_Z}{R_S} = \\frac{12.0 - 6.0}{100} = 0.060\\text{ A} = \\boxed{60\\text{ mA}}$.\n- **(ii) Load Current:** $I_L = \\frac{V_Z}{R_L} = \\frac{6.0}{200} = 0.030\\text{ A} = \\boxed{30\\text{ mA}}$.\n- **(iii) Zener Current:** $I_Z = I_S - I_L = 60 - 30 = \\boxed{30\\text{ mA}}$.\n- **(iv) Zener Power Dissipation:** $P_Z = V_Z I_Z = (6.0)(0.030) = \\boxed{0.18\\text{ W} = 180\\text{ mW}}$.",
+      "tip": "Flagship 5M ISC & WBCHSE optoelectronic and regulator answer!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "All 5 Logic Gates + Universal NOR Realisation + Multi-Gate Circuit Truth Table (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "(a) Draw the standard logic symbols, Boolean expressions, and truth tables for **OR, AND, NOT, NAND, and NOR** gates. Show using **De Morgan's theorem** how to realise **NOT, OR, and AND** gates using **only NOR gates**. (3.5M)\n(b) Two binary inputs $A$ and $B$ are fed simultaneously to an **OR gate** (output $X$) and an **AND gate** (output $Z$). Output $Z$ passes through a **NOT gate** (output $\\bar{Z}$), and finally $X$ and $\\bar{Z}$ feed an **AND gate** producing final output $Y$. Write the Boolean expression for $Y$, construct the complete truth table, and identify the equivalent logic gate. (1.5M)",
+      "ans": "[2M] **(a) Five Logic Gates — Symbols & Boolean Expressions:**\n1. **OR:** $Y = A + B$ (HIGH if any input is $1$).\n2. **AND:** $Y = A \\cdot B$ (HIGH only if $A = 1$ AND $B = 1$).\n3. **NOT:** $Y = \\bar{A}$ (inverts input).\n4. **NAND:** $Y = \\overline{A \\cdot B}$ (LOW only when both inputs are $1$).\n5. **NOR:** $Y = \\overline{A + B}$ (HIGH only when both inputs are $0$).\n[1.5M] **Realising Basic Gates Using Only Universal NOR Gates:**\n- **NOT (1 NOR):** Tie inputs together $\\implies Y = \\overline{A + A} = \\boxed{\\bar{A}}$.\n- **OR (2 NORs):** Feed NOR output into NOR-NOT $\\implies Y = \\overline{\\overline{A + B}} = \\boxed{A + B}$.\n- **AND (3 NORs via De Morgan):** Feed $\\bar{A}$ and $\\bar{B}$ (from two NOR-NOTs) into a third NOR gate: $Y = \\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\bar{B}} = \\boxed{A \\cdot B}$.\n[1.5M] **(b) Multi-Gate Circuit Analysis ($X = A + B,\\; Z = A \\cdot B,\\; \\bar{Z} = \\overline{A \\cdot B}$):**\n- **Boolean Expression:** $$\\boxed{Y = X \\cdot \\bar{Z} = (A + B) \\cdot \\overline{(A \\cdot B)}}$$\n- **Complete Truth Table:**\n  - $A = 0, B = 0 \\implies X = 0, \\bar{Z} = 1 \\implies Y = \\mathbf{0}$\n  - $A = 0, B = 1 \\implies X = 1, \\bar{Z} = 1 \\implies Y = \\mathbf{1}$\n  - $A = 1, B = 0 \\implies X = 1, \\bar{Z} = 1 \\implies Y = \\mathbf{1}$\n  - $A = 1, B = 1 \\implies X = 1, \\bar{Z} = 0 \\implies Y = \\mathbf{0}$\n- **Identification:** Output is HIGH strictly when $A$ and $B$ differ—this is an **XOR (Exclusive-OR) gate** ($Y = A \\oplus B$)!",
+      "tip": "ISC & WBCHSE complete 5M digital electronics mastery script!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Identifying Forward vs. Reverse Bias from Terminal Potentials (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-12",
+      "q": "State with mathematical justification whether each of the following four ideal $p$-$n$ junction diodes is **forward-biased** or **reverse-biased**:\n(i) $p$-side at $-5\\text{ V}$, $n$-side at $-10\\text{ V}$\n(ii) $p$-side at $-10\\text{ V}$, $n$-side at $-5\\text{ V}$\n(iii) $p$-side at $0\\text{ V}$ (earthed), $n$-side at $-3\\text{ V}$\n(iv) $p$-side at $+2\\text{ V}$, $n$-side at $+5\\text{ V}$",
+      "ans": "[1M] **Rule ($V_{pn} = V_p - V_n$):** Diode is **forward-biased** if $V_p > V_n$ ($V_{pn} > 0$) and **reverse-biased** if $V_p < V_n$ ($V_{pn} < 0$).\n- **(i)** $V_p - V_n = (-5) - (-10) = +5\\text{ V} > 0 \\implies$ **Forward-biased**.\n- **(ii)** $V_p - V_n = (-10) - (-5) = -5\\text{ V} < 0 \\implies$ **Reverse-biased**.\n[1M] **Cases (iii) & (iv):**\n- **(iii)** $V_p - V_n = 0 - (-3) = +3\\text{ V} > 0 \\implies$ **Forward-biased**.\n- **(iv)** $V_p - V_n = (+2) - (+5) = -3\\text{ V} < 0 \\implies$ **Reverse-biased**.",
+      "tip": "Top-1 CBSE 2M biasing trap—always compute $(V_p - V_n)$ instead of staring at minus signs!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Extrinsic Energy Band Diagrams (n-Type & p-Type) & Low Dopant Ionisation Energy (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-12",
+      "q": "(i) Draw neat labelled **energy band diagrams** at $T > 0\\text{ K}$ for both **$n$-type** and **$p$-type** extrinsic semiconductors, marking the donor level ($E_D$) and acceptor level ($E_A$). (1M)\n(ii) Why does even a very small thermal energy ($\\sim 0.01$–$0.05\\text{ eV}$) ionise almost all donor/acceptor atoms at room temperature? (1M)",
+      "ans": "[1M] **(i) Energy Band Diagrams:**\n- **$n$-Type:** Show CB above VB with a dashed **donor level $E_D$** placed just below the bottom of CB ($\\sim 0.01\\text{ eV}$ Ge, $0.05\\text{ eV}$ Si) and electrons promoted into CB.\n- **$p$-Type:** Show CB above VB with a dashed **acceptor level $E_A$** placed just above the top of VB ($\\sim 0.01$–$0.05\\text{ eV}$) and holes left behind in VB.\n[1M] **(ii) Low Ionisation Energy:** The fifth electron of a pentavalent donor (or hole of a trivalent acceptor) moves inside the crystal lattice of high dielectric constant ($\\varepsilon_r \\approx 12$ for Si), which weakens Coulomb attraction by $\\varepsilon_r^2$—reducing ionisation energy from $13.6\\text{ eV}$ down to $\\sim 0.05\\text{ eV}$, easily supplied by room-temperature thermal energy ($k_B T \\approx 0.026\\text{ eV}$).",
+      "tip": "Directly covers NCERT Fig. 14.9—always keep $E_D$ right under CB and $E_A$ right above VB!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Zener Breakdown vs. Avalanche Breakdown in Reverse-Biased Diodes (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "Distinguish clearly between **Zener breakdown** and **Avalanche breakdown** in reverse-biased $p$-$n$ junction diodes on **four** bases (doping, depletion width, physical mechanism, and breakdown voltage).",
+      "ans": "[1M] **(1) Doping & Depletion Width:** Zener breakdown occurs in **heavily doped** junctions with an **extremely narrow** depletion layer ($< 10^{-7}\\text{ m}$); Avalanche breakdown occurs in **lightly/moderately doped** junctions with a **wide** depletion layer.\n**(2) Physical Mechanism:** Zener breakdown is caused by **direct field ionisation (quantum tunnelling)** of covalent bonds under intense electric field ($\\sim 10^8\\text{ V m}^{-1}$); Avalanche breakdown is caused by **impact ionisation** (accelerated minority carriers colliding with lattice atoms in a chain multiplication).\n[1M] **(3) Breakdown Voltage:** Zener dominates at **low reverse voltages ($V_Z < 6\\text{ V}$)**; Avalanche dominates at **higher reverse voltages ($V_{br} > 6\\text{ V}$)**.\n**(4) Temperature Coefficient:** Zener breakdown voltage decreases slightly with temperature (negative temp. coefficient); Avalanche breakdown voltage increases with temperature (positive temp. coefficient).",
+      "tip": "Classic ISC & WBCHSE 2M comparison—memorise **tunnelling ($< 6\\text{ V}$, heavy doping)** vs. **impact ionisation ($> 6\\text{ V}$, light doping)**!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Compensated Silicon Semiconductor Doped with Arsenic & Indium (NCERT Ex 14.4)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "The number of silicon atoms per cubic metre is $5.0 \\times 10^{28}\\text{ m}^{-3}$. This crystal is doped simultaneously with **$5 \\times 10^{22}\\text{ m}^{-3}$** atoms of **Arsenic** (pentavalent) and **$5 \\times 10^{20}\\text{ m}^{-3}$** atoms of **Indium** (trivalent). Given intrinsic carrier concentration $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$:\n(i) Identify whether the resulting compensated semiconductor is **$n$-type** or **$p$-type** and justify.\n(ii) Calculate the free **electron concentration ($n_e$)**.\n(iii) Calculate the **hole concentration ($n_h$)** using the mass-action law.",
+      "ans": "[0.75M] **(i) Type of Semiconductor ($N_D$ vs. $N_A$):**\n- Pentavalent donor concentration (Arsenic): $N_D = 5.0 \\times 10^{22}\\text{ m}^{-3}$.\n- Trivalent acceptor concentration (Indium): $N_A = 5.0 \\times 10^{20}\\text{ m}^{-3}$.\nSince **$N_D > N_A$** (donors outnumber acceptors by $100\\times$), excess free electrons dominate, making the crystal an **$n$-type semiconductor**.\n[1M] **(ii) Free Electron Concentration ($n_e$):**\nBy electrical neutrality ($n_e - n_h = N_D - N_A$) and $n_e \\gg n_h$:\n$$n_e \\approx N_D - N_A = (5.0 \\times 10^{22}) - (5.0 \\times 10^{20}) = (5.00 - 0.05) \\times 10^{22} = \\boxed{4.95 \\times 10^{22}\\text{ m}^{-3}}$$\n[1.25M] **(iii) Minority Hole Concentration ($n_h$, Mass-Action Law $n_e n_h = n_i^2$):**\n$$n_h = \\frac{n_i^2}{n_e} = \\frac{(1.5 \\times 10^{16})^2}{4.95 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.95 \\times 10^{22}} \\approx \\boxed{4.55 \\times 10^9\\text{ m}^{-3}}$$\n*(Notice $n_e = 4.95 \\times 10^{22} \\gg n_h = 4.55 \\times 10^9$, confirming our approximation and $n$-type nature!)*",
+      "tip": "Direct retained NCERT Exercise 14.4—do NOT forget to subtract $N_A$ from $N_D$ before applying $n_e n_h = n_i^2$!"
+    },
+    {
+      "id": "bq-35",
+      "topic": "AC Half-Wave Diode–Resistor Circuit: Ideal vs. Practical Silicon Diode & Anti-Parallel Test (CBSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "An AC source $V(t) = 10\\sin(100\\pi t)\\text{ V}$ is connected in series with a junction diode $D_1$ and a load resistor $R_L = 500\\,\\Omega$.\n(i) Assuming $D_1$ is **ideal**, calculate the input frequency, the **peak load current ($I_0$)**, and the **peak inverse voltage (PIV)** across $D_1$ during the negative half-cycle.\n(ii) If $D_1$ is replaced by a **practical silicon diode** (knee voltage $V_k = 0.7\\text{ V}$, forward dynamic resistance $r_d = 10\\,\\Omega$), calculate the new peak load current ($I_0'$) and peak output voltage across $R_L$.\n(iii) What happens to the output waveform across $R_L$ if a second identical ideal diode $D_2$ is connected in **parallel with $D_1$ but with opposite polarity**?",
+      "ans": "[1M] **(i) Ideal Diode Analysis ($V_0 = 10\\text{ V},\\; \\omega = 100\\pi\\text{ rad s}^{-1}$):**\n- Input frequency: $f = \\frac{\\omega}{2\\pi} = \\frac{100\\pi}{2\\pi} = \\boxed{50\\text{ Hz}}$.\n- Peak load current (positive half-cycle, $D_1$ ON): $I_0 = \\frac{V_0}{R_L} = \\frac{10}{500} = 0.020\\text{ A} = \\boxed{20\\text{ mA}}$.\n- Peak Inverse Voltage (negative half-cycle, $D_1$ OFF, $I = 0$): Entire supply peak drops across the open diode $\\implies \\boxed{\\text{PIV} = 10\\text{ V}}$.\n[1.25M] **(ii) Practical Silicon Diode ($V_k = 0.7\\text{ V},\\; r_d = 10\\,\\Omega$):**\nNet peak driving voltage $= V_0 - V_k = 10.0 - 0.7 = 9.3\\text{ V}$; total loop resistance $= R_L + r_d = 500 + 10 = 510\\,\\Omega$:\n$$I_0' = \\frac{V_0 - V_k}{R_L + r_d} = \\frac{9.3}{510} \\approx 0.01824\\text{ A} = \\boxed{18.2\\text{ mA}}$$\nPeak output voltage across $R_L$:\n$$V_{0,\\text{out}} = I_0' R_L = (0.01824)(500) \\approx \\boxed{9.12\\text{ V}}$$\n[0.75M] **(iii) Adding Anti-Parallel Ideal Diode $D_2$:**\nDuring the positive half-cycle $D_1$ conducts ($D_2$ OFF), and during the negative half-cycle **$D_2$ conducts in the reverse direction** ($D_1$ OFF). Consequently, **full bidirectional AC flows through $R_L$** and rectification is **completely lost**!",
+      "tip": "Classic CBSE competency circuit—Part (iii) tests whether you truly understand unidirectional rectification!"
+    },
+    {
+      "id": "bq-36",
+      "topic": "Quantitative Full-Wave vs. Half-Wave Rectifier Comparison & 20 V Numerical (ISC/WBCHSE)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) State the quantitative formulas comparing a **half-wave rectifier (HWR)** and a **centre-tapped full-wave rectifier (FWR)** for: (i) average DC current ($I_{dc}$), (ii) RMS current ($I_{\\text{rms}}$), (iii) maximum rectification efficiency ($\\eta$), and (iv) ripple factor ($\\gamma$). (1.5M)\n(b) A centre-tapped full-wave rectifier uses two ideal diodes feeding a load $R_L = 100\\,\\Omega$, with each half-secondary supplying a peak AC voltage of **$V_0 = 20\\text{ V}$**. Calculate (i) peak load current $I_0$, (ii) average DC load current $I_{dc}$ and DC voltage $V_{dc}$, and (iii) RMS load current $I_{\\text{rms}}$ and rectification efficiency $\\eta$. (1.5M)",
+      "ans": "[1.5M] **(a) Quantitative HWR vs. FWR Comparison:**\n- **Half-Wave Rectifier:** $I_{dc} = \\frac{I_0}{\\pi}$; $I_{\\text{rms}} = \\frac{I_0}{2}$; $\\eta_{\\max} = \\frac{4}{\\pi^2} \\approx \\mathbf{40.6\\%}$; ripple factor $\\gamma = \\mathbf{1.21}$.\n- **Full-Wave Rectifier:** $I_{dc} = \\frac{2I_0}{\\pi}$; $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}$; $\\eta_{\\max} = \\frac{8}{\\pi^2} \\approx \\mathbf{81.1\\%}$ (textbook $\\mathbf{81.2\\%}$); ripple factor $\\gamma = \\mathbf{0.48}$.\n[1.5M] **(b) Numerical ($V_0 = 20\\text{ V},\\; R_L = 100\\,\\Omega$, Ideal Diodes):**\n- **(i) Peak Load Current:** $I_0 = \\frac{V_0}{R_L} = \\frac{20}{100} = 0.20\\text{ A} = \\boxed{200\\text{ mA}}$.\n- **(ii) Average DC Current & DC Voltage:**\n$$I_{dc} = \\frac{2 I_0}{\\pi} = \\frac{2(200\\text{ mA})}{3.1416} \\approx \\boxed{127.3\\text{ mA}}, \\qquad V_{dc} = I_{dc} R_L = (0.1273)(100) = \\boxed{12.73\\text{ V}}$$\n- **(iii) RMS Current & Efficiency:**\n$$I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} = \\frac{200\\text{ mA}}{1.4142} \\approx \\boxed{141.4\\text{ mA}}$$\n$$\\eta = \\frac{P_{dc}}{P_{ac}} = \\frac{I_{dc}^2 R_L}{I_{\\text{rms}}^2 R_L} = \\left(\\frac{127.3}{141.4}\\right)^2 \\times 100\\% \\approx \\boxed{81.1\\%}$$",
+      "tip": "ISC & WBCHSE (Chhaya/Santra) staple—notice FWR delivers **double** the DC output and **double** the efficiency of HWR!"
+    }
+  ]
+}
