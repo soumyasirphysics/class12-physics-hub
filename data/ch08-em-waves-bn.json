@@ -1,0 +1,681 @@
+{
+  "id": "ch08-em-waves",
+  "number": 8,
+  "title": "তড়িৎচুম্বকীয় তরঙ্গ",
+  "unit": "অধ্যায় ৮: তড়িৎচুম্বকীয় তরঙ্গ",
+  "weightage": {
+    "CBSE": 3,
+    "ISC": 3,
+    "WBCHSE": 3
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "সরণ প্রবাহ (Displacement Current) ও অ্যাম্পিয়ার–ম্যাক্সওয়েল সূত্র",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**সরণ প্রবাহ ($I_d$):** কোনো অঞ্চলে (যেমন আহিতকরণ বা অনাহিতকরণ অবস্থায় ধারকের দুই পাতের মধ্যবর্তী ফাঁকা স্থানে) কেবল **সময়-পরিবর্তনশীল তড়িৎক্ষেত্র (বা তড়িৎ ফ্লাক্সের পরিবর্তনের)** ফলে যে তুল্য তড়িৎপ্রবাহ সৃষ্টি হয়: $$I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$$ **অ্যাম্পিয়ার–ম্যাক্সওয়েল সূত্র:** অ্যাম্পিয়ারের বদ্ধপথ সূত্রে সরণ প্রবাহ যুক্ত করে ধারকের পাতের মধ্য দিয়ে প্রবাহের ধারাবাহিকতা বজায় রাখা হয়: $$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + I_d) = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)$$",
+      "note": "সংযোগকারী তারে পরিবহণ প্রবাহ $I_c$ চলে ($I_d = 0$) এবং পাতের ফাঁকে সরণ প্রবাহ $I_d$ থাকে ($I_c = 0$), তবে প্রতিটি মুহূর্তে $I_c = I_d$!"
+    },
+    {
+      "id": "law-2",
+      "title": "তড়িৎচুম্বকত্বের ম্যাক্সওয়েলের চারটি সমীকরণ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "ম্যাক্সওয়েল তড়িৎ, চুম্বকত্ব ও আলোকবিজ্ঞানকে শূন্যস্থানে চারটি মৌলিক সমীকরণে একত্রিত করেন:\n১. **স্থিরতড়িতে গাউসের সূত্র:** $\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q}{\\varepsilon_0}$\n২. **চুম্বকত্বে গাউসের সূত্র:** $\\oint \\vec{B}\\cdot d\\vec{A} = 0$\n৩. **ফ্যারাডের আবেশ সূত্র:** $\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$\n৪. **অ্যাম্পিয়ার–ম্যাক্সওয়েল সূত্র:** $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_c + \\mu_0\\varepsilon_0\\frac{d\\Phi_E}{dt}$",
+      "note": "(৩) ও (৪) সমীকরণ দেখায় যে পরিবর্তনশীল $\\vec{B}$ সৃষ্টি করে $\\vec{E}$ এবং পরিবর্তনশীল $\\vec{E}$ সৃষ্টি করে $\\vec{B}$—যার ফলে স্বয়ংক্রিয় তড়িৎচুম্বকীয় তরঙ্গ অগ্রসর হয়!"
+    },
+    {
+      "id": "law-3",
+      "title": "তড়িৎচুম্বকীয় তরঙ্গের উৎস ও উৎপাদন",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "তড়িৎচুম্বকীয় তরঙ্গ কেবলমাত্র একটি **ত্বরিত (বা কম্পমান / দোলায়মান) তড়িৎ আধান** দ্বারাই উৎপন্ন হয়।\n- **স্থির আধান** কেবল স্থিরতড়িৎ ক্ষেত্র $\\vec{E}$ সৃষ্টি করে।\n- **সমবেগে গতিশীল আধান** স্থির (সময়-নিরপেক্ষ) $\\vec{E}$ ও $\\vec{B}$ ক্ষেত্র সৃষ্টি করে (কোনো বিকিরণ হয় না)।\n- $f$ কম্পাঙ্কে **দোলায়মান আধান** ঠিক সেই **একই $f$ কম্পাঙ্কের** তড়িৎচুম্বকীয় তরঙ্গ বিকিরণ করে (যেমন $f = \\frac{1}{2\\pi\\sqrt{LC}}$ কম্পাঙ্কের LC দোলক)।",
+      "note": "বোর্ড পরীক্ষার ১ নম্বরের সর্বাধিক পুনরাবৃত্ত প্রশ্ন: তড়িৎচুম্বকীয় তরঙ্গের উৎস কী? উত্তর: **ত্বরিত বা দোলায়মান আধান**!"
+    },
+    {
+      "id": "law-4",
+      "title": "তড়িৎচুম্বকীয় তরঙ্গের বৈশিষ্ট্য ও তির্যক প্রকৃতি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **তির্যক প্রকৃতি:** $\\vec{E}$, $\\vec{B}$ এবং তরঙ্গ গতির অভিমুখ $\\hat{k}$ পরস্পর **লম্ব** ($\\hat{E} \\times \\hat{B} = \\hat{k}$)।\n২. **শূন্য দশা পার্থক্য:** $\\vec{E}$ এবং $\\vec{B}$ সম্পূর্ণ **সমদশায়** ($\\phi = 0^\\circ$) কম্পিত হয়—উভয়ই একসাথে শীর্ষমান ও শূন্যে পৌঁছায়।\n৩. **শূন্যস্থানে বেগ:** $c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} \\approx 3 \\times 10^8\\text{ m s}^{-1}$ (কোনো জড় মাধ্যমের প্রয়োজন নেই)।\n৪. **ক্ষেত্র বিস্তারের অনুপাত:** $\\frac{E_0}{B_0} = \\frac{E_{\\text{rms}}}{B_{\\text{rms}}} = c$।\n৫. **তড়িৎ-নিরপেক্ষ:** বাহ্যিক তড়িৎ বা চুম্বকক্ষেত্রে বিচ্যুত হয় না; প্রতিফলন, প্রতিসরণ, ব্যতিচার, অপবর্তন ও **সমবর্তন** (তির্যক প্রকৃতির প্রমাণ) দেখায়।",
+      "note": "কখনোই বলবে না $\\vec{E}$ ও $\\vec{B}$-এর দশা পার্থক্য $90^\\circ$—তারা **স্থানে $90^\\circ$ লম্ব**, কিন্তু **দশায় $0^\\circ$**!"
+    },
+    {
+      "id": "law-5",
+      "title": "শক্তি ঘনত্ব, তীব্রতা ও ভরবেগ (বিকিরণ চাপ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "তড়িৎচুম্বকীয় তরঙ্গ **শক্তি** ও **রৈখিক ভরবেগ** উভয়ই বহন করে:\n- **শক্তির সমবণ্টন:** গড় তড়িৎ ও চুম্বকীয় শক্তি ঘনত্ব সর্বদা সমান: $$u_E = \\frac{1}{4}\\varepsilon_0 E_0^2 = u_B = \\frac{B_0^2}{4\\mu_0} \\implies u_{\\text{avg}} = \\frac{1}{2}\\varepsilon_0 E_0^2 = \\frac{B_0^2}{2\\mu_0} = \\varepsilon_0 E_{\\text{rms}}^2$$\n- **তীব্রতা ($I$):** একক লম্ব ক্ষেত্রফলের মধ্য দিয়ে প্রতি সেকেন্ডে অতিক্রান্ত শক্তি: $I = u_{\\text{avg}} c = \\frac{1}{2}\\varepsilon_0 c E_0^2$।\n- **হস্তান্তরিত ভরবেগ ($p$):** লম্বভাবে আপতিত মোট শক্তি $U$-এর জন্য: $p = \\frac{U}{c}$ (সম্পূর্ণ শোষণ) এবং $p = \\frac{2U}{c}$ (সম্পূর্ণ প্রতিফলন)।",
+      "note": "বিকিরণ চাপ $P_{\\text{rad}} = I/c$ (শোষণে) ও $2I/c$ (প্রতিফলনে)—এর কারণেই ধূমকেতুর লেজ সর্বদা সূর্যের বিপরীত দিকে থাকে!"
+    },
+    {
+      "id": "law-6",
+      "title": "তড়িৎচুম্বকীয় বর্ণালি (পর্ব ১): বেতার তরঙ্গ, মাইক্রোওয়েভ ও অবলোহিত রশ্মি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **বেতার তরঙ্গ ($\\lambda > 0.1\\text{ m}$, $f < 3\\text{ GHz}$):** পরিবাহী অ্যান্টেনা/LC দোলকে ত্বরিত ইলেকট্রন দ্বারা উৎপন্ন; গ্রাহক এরিয়াল দ্বারা শনাক্ত। **ব্যবহার:** AM/FM বেতার, টিভি সম্প্রচার, মোবাইল যোগাযোগ।\n২. **মাইক্রোওয়েভ / অণুতরঙ্গ ($0.1\\text{ m}$ থেকে $1\\text{ mm}$):** **ক্লাইস্ট্রন, ম্যাগনেট্রন, গান ডায়োড** দ্বারা উৎপন্ন; পয়েন্ট-কন্টাক্ট ডায়োডে শনাক্ত। **ব্যবহার:** বিমানের **রাডার**, স্পিড গান, কৃত্রিম উপগ্রহ যোগাযোগ, **মাইক্রোওয়েভ ওভেন** (জলের অণুর অনুনাদী শোষণ)।\n৩. **অবলোহিত রশ্মি ($1\\text{ mm}$ থেকে $700\\text{ nm}$, \"তাপ তরঙ্গ\"):** উত্তপ্ত পরমাণু/অণুর কম্পনে উৎপন্ন; **থার্মোপাইল, বোলোমিটার, IR ফটোগ্রাফিক ফিল্মে** শনাক্ত। **ব্যবহার:** ফিজিওথেরাপি, টিভি রিমোট, নাইট-ভিশন ক্যামেরা, পৃথিবীর উষ্ণতা রক্ষায় **গ্রিনহাউস প্রভাব**।",
+      "note": "মাইক্রোওয়েভ ওভেনের কম্পাঙ্ক ($\\sim 2.45\\text{ GHz}$) জলের অণুর স্বাভাবিক ঘূর্ণন কম্পাঙ্কের সমান হওয়ায় খাবার সমভাবে গরম হয়!"
+    },
+    {
+      "id": "law-7",
+      "title": "তড়িৎচুম্বকীয় বর্ণালি (পর্ব ২): দৃশ্যমান আলো, অতিবেগুনি, এক্স-রশ্মি ও গামা রশ্মি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "৪. **দৃশ্যমান আলো ($700\\text{ nm}$ থেকে $400\\text{ nm}$):** যোজ্যতা ইলেকট্রনের সংক্রমণে উৎপন্ন; চোখ/ফটোকোষে শনাক্ত। **ব্যবহার:** দর্শন, ফটোগ্রাফি, অপটিক্যাল ফাইবার।\n৫. **অতিবেগুনি / UV রশ্মি ($400\\text{ nm}$ থেকে $1\\text{ nm}$):** অন্তঃস্থ কক্ষের ইলেকট্রন সংক্রমণ, সূর্য, ওয়েল্ডিং আর্ক; ফটোকোষ/UV ফিল্মে শনাক্ত। **ব্যবহার:** **ল্যাসিক (LASIK) চক্ষু অস্ত্রোপচার**, জল বিশুদ্ধকরণ (জীবাণুনাশ), জাল নোট পরীক্ষা; স্ট্র্যাটোস্ফিয়ারের **ওজোন ($\\text{O}_3$) স্তর** দ্বারা শোষিত।\n৬. **এক্স-রশ্মি ($1\\text{ nm}$ থেকে $10^{-3}\\text{ nm}$):** দ্রুতগামী ইলেকট্রন ভারী ধাতব লক্ষ্যবস্তুতে আঘাত করলে (কুলিজ নল); ফটোগ্রাফিক ফিল্ম/গাইগার নলে শনাক্ত। **ব্যবহার:** হাড় ভাঙা নির্ণয় (রেডিওগ্রাফি), ক্যান্সার চিকিৎসা, কেলাসের গঠন নির্ণয়।\n৭. **গামা রশ্মি ($\\lambda < 10^{-3}\\text{ nm}$):** **তেজস্ক্রিয় নিউক্লিয়াসের ক্ষয়** থেকে উৎপন্ন; গাইগার–মুলার/সিন্টিলেশন কাউন্টারে শনাক্ত। **ব্যবহার:** ক্যান্সার কোষ ধ্বংস (রেডিওথেরাপি), শল্যচিকিৎসার যন্ত্র জীবাণুমুক্তকরণ।",
+      "note": "প্রতিটি তরঙ্গের **উৎপত্তি** ও **২টি নির্দিষ্ট ব্যবহার** মুখস্থ রাখলেই ২–৩ নম্বর নিশ্চিত!"
+    },
+    {
+      "id": "law-8",
+      "title": "পয়েন্টিং ভেক্টর ও জড় মাধ্যমে তড়িৎচুম্বকীয় তরঙ্গের বেগ",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **পয়েন্টিং ভেক্টর ($\\vec{S}$):** তরঙ্গের গতি অভিমুখে একক ক্ষেত্রফলের মধ্য দিয়ে প্রতি সেকেন্ডে তাৎক্ষণিক তড়িৎচুম্বকীয় শক্তি প্রবাহের হার: $$\\vec{S} = \\frac{1}{\\mu_0}(\\vec{E} \\times \\vec{B}) \\quad (\\text{SI একক: W m}^{-2})$$ এর সময়-গড় মান তরঙ্গের তীব্রতার সমান: $I = S_{\\text{avg}} = \\frac{E_0 B_0}{2\\mu_0}$।\n২. **অপরিবাহী মাধ্যমে ($\\mu, \\varepsilon$) বেগ:** $$v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}} \\implies \\text{প্রতিসরাঙ্ক } n = \\frac{c}{v} = \\sqrt{\\mu_r\\varepsilon_r}$$",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম। অ-চুম্বকীয় পরাবৈদ্যুতিক মাধ্যমে ($\\mu_r \\approx 1$), $n = \\sqrt{\\varepsilon_r} = \\sqrt{K}$ (ম্যাক্সওয়েলের সম্পর্ক)!"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "অ্যাম্পিয়ারের সূত্রের অসংগতি ও সরণ প্রবাহের (Id) রাশিমালা প্রতিষ্ঠা",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সমতল $S_1$ ও পাত্রাকৃতি তল $S_2$-এর মধ্যে বৈপরীত্য",
+          "math": "$I_c$ প্রবাহে আহিতকরণরত সমান্তরাল পাত ধারকের তারের চারপাশে বৃত্তাকার অ্যাম্পিয়ারীয় লুপ $C$ কল্পনা করি।\n- $C$ দ্বারা আবদ্ধ সমতল $S_1$-কে তারটি ভেদ করায় অ্যাম্পিয়ারের সূত্র দেয়: $\\oint_C \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_c$।\n- **একই লুপ $C$** দ্বারা আবদ্ধ পাত্রাকৃতি তল $S_2$ ধারকের বায়ু-ফাঁকের মধ্য দিয়ে যাওয়ায় কোনো পরিবাহী তার একে ভেদ করে না, ফলে $\\oint_C \\vec{B}\\cdot d\\vec{l} = 0$ — যা একটি স্পষ্ট **গাণিতিক অসংগতি**!"
+        },
+        {
+          "mark": "1M",
+          "label": "ধারকের ফাঁকে $S_2$ তলের মধ্য দিয়ে তড়িৎ ফ্লাক্স",
+          "math": "$t$ মুহূর্তে পাতের আধান $q$ (ক্ষেত্রফল $A$) হলে ফাঁকে সুষম তড়িৎক্ষেত্র $E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{q}{\\varepsilon_0 A}$। তল $S_2$-এর মধ্য দিয়ে মোট তড়িৎ ফ্লাক্স: $$\\Phi_E = E A = \\left(\\frac{q}{\\varepsilon_0 A}\\right)A = \\frac{q}{\\varepsilon_0}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "সময়ের সাপেক্ষে অবকলন ও অ্যাম্পিয়ার–ম্যাক্সওয়েল সূত্র",
+          "math": "$$\\frac{d\\Phi_E}{dt} = \\frac{1}{\\varepsilon_0}\\frac{dq}{dt} = \\frac{I_c}{\\varepsilon_0} \\implies \\boxed{I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}}$$ এই সরণ প্রবাহ যুক্ত করলে উভয় তলে অভিন্ন ফল পাওয়া যায়: $\\boxed{\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "পরিবহণ প্রবাহ ও সরণ প্রবাহের ধারাবাহিকতার প্রমাণ (Ic = Id)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বাইরের সংযোগকারী তারে পরিবহণ প্রবাহ ($I_c$)",
+          "math": "$C = \\frac{\\varepsilon_0 A}{d}$ ধারকত্বের ধারকে সময়-পরিবর্তনশীল বিভব $V(t)$ যুক্ত থাকলে আধান $q(t) = CV(t)$ এবং তারে পরিবহণ প্রবাহ: $$I_c = \\frac{dq}{dt} = C\\frac{dV}{dt} = \\frac{\\varepsilon_0 A}{d}\\frac{dV}{dt}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "পাতের মধ্যবর্তী ফাঁকে সরণ প্রবাহ ($I_d$)",
+          "math": "পাতের মাঝে তড়িৎক্ষেত্র $E = \\frac{V}{d}$ হওয়ায় তড়িৎ ফ্লাক্স $\\Phi_E = EA = \\frac{VA}{d}$। অতএব: $$I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt} = \\varepsilon_0\\frac{A}{d}\\frac{dV}{dt} = \\boxed{I_c}$$ সুতরাং সমগ্র বদ্ধ বর্তনী জুড়ে মোট প্রবাহ $(I_c + I_d)$ **সম্পূর্ণ নিরবচ্ছিন্ন**!"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "শূন্যস্থান ও জড় মাধ্যমে তড়িৎচুম্বকীয় তরঙ্গের বেগ (মাত্রীয় ও গাণিতিক প্রমাণ)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$1/\\sqrt{\\mu_0\\varepsilon_0}$-এর মাত্রা ও সাংখ্যমান যাচাই",
+          "math": "$\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$ এবং $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ N A}^{-2}$ থেকে: $$\\frac{1}{\\mu_0\\varepsilon_0} = \\frac{1/(4\\pi\\varepsilon_0)}{\\mu_0/(4\\pi)} = \\frac{9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}}{10^{-7}\\text{ N s}^2\\text{ C}^{-2}} = 9 \\times 10^{16}\\text{ m}^2\\text{ s}^{-2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "শূন্যস্থানে বেগ ($c$) ও পরাবৈদ্যুতিক মাধ্যমে বেগ ($v$)",
+          "math": "বর্গমূল নিয়ে পাই: $$\\boxed{c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} = 3 \\times 10^8\\text{ m s}^{-1}}$$ $\\mu = \\mu_0\\mu_r$ ও $\\varepsilon = \\varepsilon_0\\varepsilon_r$ যুক্ত মাধ্যমে: $$\\boxed{v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}}, \\qquad n = \\frac{c}{v} = \\sqrt{\\mu_r\\varepsilon_r}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "সমতল তড়িৎচুম্বকীয় তরঙ্গের সমীকরণ ও ক্ষেত্র অনুপাত (E₀ / B₀ = c)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$+x$ বরাবর অগ্রগামী সাইনধর্মী তরঙ্গ সমীকরণ",
+          "math": "$+y$ বরাবর $\\vec{E}$ এবং $+z$ বরাবর $\\vec{B}$ নিয়ে $+x$ অক্ষ বরাবর সমদশায় অগ্রগামী সমতল তরঙ্গ: $$E_y = E_0\\sin(kx - \\omega t), \\qquad B_z = B_0\\sin(kx - \\omega t)$$ যেখানে $k = \\frac{2\\pi}{\\lambda}$, $\\omega = 2\\pi f$ এবং তরঙ্গ বেগ $c = \\frac{\\omega}{k} = f\\lambda$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিস্তারদ্বয়ের সম্পর্ক ($E_0$ ও $B_0$)",
+          "math": "ফ্যারাডের সূত্র ($\\frac{\\partial E_y}{\\partial x} = -\\frac{\\partial B_z}{\\partial t}$) প্রয়োগ করে পাই $k E_0\\cos(kx - \\omega t) = \\omega B_0\\cos(kx - \\omega t)$: $$\\frac{E_0}{B_0} = \\frac{\\omega}{k} = c \\implies \\boxed{E_0 = c B_0}, \\qquad \\boxed{E_{\\text{rms}} = c B_{\\text{rms}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "গড় তড়িৎ ও চুম্বকীয় শক্তি ঘনত্ব সমান হওয়ার প্রমাণ (uE = uB)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "গড় তড়িৎ শক্তি ঘনত্ব ($u_E$)",
+          "math": "তাৎক্ষণিক তড়িৎ শক্তি ঘনত্ব $\\frac{1}{2}\\varepsilon_0 E^2 = \\frac{1}{2}\\varepsilon_0 E_0^2\\sin^2(kx - \\omega t)$। পূর্ণ চক্রে $\\langle\\sin^2\\theta\\rangle = \\frac{1}{2}$ হওয়ায়: $$u_E = \\frac{1}{4}\\varepsilon_0 E_0^2 = \\frac{1}{2}\\varepsilon_0 E_{\\text{rms}}^2$$"
+        },
+        {
+          "mark": "1M",
+          "label": "গড় চুম্বকীয় শক্তি ঘনত্ব ($u_B$) ও সমতা",
+          "math": "অনুরূপে $u_B = \\frac{B_0^2}{4\\mu_0}$। এতে $B_0 = \\frac{E_0}{c}$ এবং $c^2 = \\frac{1}{\\mu_0\\varepsilon_0}$ বসিয়ে পাই: $$u_B = \\frac{E_0^2}{4\\mu_0 c^2} = \\frac{E_0^2}{4\\mu_0 (1/\\mu_0\\varepsilon_0)} = \\frac{1}{4}\\varepsilon_0 E_0^2 = \\boxed{u_E}$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "মোট গড় শক্তি ঘনত্ব ($u_{\\text{avg}}$)",
+          "math": "$$\\boxed{u_{\\text{avg}} = u_E + u_B = \\frac{1}{2}\\varepsilon_0 E_0^2 = \\frac{B_0^2}{2\\mu_0} = \\varepsilon_0 E_{\\text{rms}}^2}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "তড়িৎচুম্বকীয় তরঙ্গের তীব্রতা ও বিন্দু উৎসের RMS তড়িৎক্ষেত্র",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$\\Delta t$ সময়ে $A$ প্রস্থচ্ছেদ অতিক্রমকারী শক্তি",
+          "math": "তরঙ্গ গতির অভিমুখে $A$ প্রস্থচ্ছেদ ও $c\\,\\Delta t$ দৈর্ঘ্যের চোঙের ভেতর সঞ্চিত মোট শক্তি $\\Delta t$ সময়ে $A$ তল অতিক্রম করে: $$\\Delta U = u_{\\text{avg}}(A c\\,\\Delta t)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "তীব্রতা ($I$) ও বিন্দু উৎসের ক্ষেত্র প্রাবল্য",
+          "math": "তীব্রতা $I = \\frac{\\Delta U}{A\\,\\Delta t} = u_{\\text{avg}} c$: $$\\boxed{I = \\frac{1}{2}\\varepsilon_0 c E_0^2 = \\varepsilon_0 c E_{\\text{rms}}^2 = \\frac{c B_0^2}{2\\mu_0}}$$ $P$ বিকিরণ ক্ষমতার সমদিক বিন্দু উৎস থেকে $r$ দূরত্বে: $I = \\frac{P}{4\\pi r^2} \\implies \\boxed{E_{\\text{rms}} = \\sqrt{\\frac{P}{4\\pi r^2 \\varepsilon_0 c}}}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "আহিতকরণরত বৃত্তাকার সমান্তরাল পাত ধারকের ভেতরে ও বাইরে চুম্বকক্ষেত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ধারকের পাতের ভেতরে ($r < R$)",
+          "math": "$I$ প্রবাহে আহিতকরণরত $R$ ব্যাসার্ধের বৃত্তাকার পাতের মধ্যে সুষম সরণ প্রবাহ ঘনত্ব $J_d = \\frac{I}{\\pi R^2}$। $r < R$ ব্যাসার্ধের সমকেন্দ্রিক অ্যাম্পিয়ারীয় লুপে আবদ্ধ সরণ প্রবাহ $I_{d,\\text{enc}} = J_d(\\pi r^2) = I\\frac{r^2}{R^2}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "অ্যাম্পিয়ার–ম্যাক্সওয়েল সূত্র প্রয়োগ ($r < R$)",
+          "math": "$$B(2\\pi r) = \\mu_0\\left(I\\frac{r^2}{R^2}\\right) \\implies \\boxed{B_{\\text{in}} = \\frac{\\mu_0 I r}{2\\pi R^2}} \\quad (B \\propto r, \\text{ অক্ষে } r = 0\\text{-এ শূন্য})$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ধারকের পাতের বাইরে ($r \\ge R$)",
+          "math": "$r \\ge R$ অবস্থানে সম্পূর্ণ সরণ প্রবাহ $I$ আবদ্ধ থাকে: $$B(2\\pi r) = \\mu_0 I \\implies \\boxed{B_{\\text{out}} = \\frac{\\mu_0 I}{2\\pi r}} \\quad \\left(\\text{প্রান্তে } r = R\\text{-এ } B_{\\max} = \\frac{\\mu_0 I}{2\\pi R}\\right)$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "তড়িৎচুম্বকীয় তরঙ্গের ভরবেগ ও বিকিরণ চাপ (শোষণ বনাম প্রতিফলন)",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$A$ ক্ষেত্রফলে সম্পূর্ণ শোষণ",
+          "math": "$I$ তীব্রতার তরঙ্গ $\\Delta t$ সময়ে $\\Delta U = I A\\,\\Delta t$ শক্তি ও $\\Delta p = \\frac{\\Delta U}{c} = \\frac{IA\\,\\Delta t}{c}$ ভরবেগ অর্পণ করে। প্রযুক্ত বল $F = \\frac{\\Delta p}{\\Delta t} = \\frac{IA}{c}$, ফলে **বিকিরণ চাপ**: $$\\boxed{P_{\\text{শোষণ}} = \\frac{F}{A} = \\frac{I}{c}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$A$ ক্ষেত্রফলে সম্পূর্ণ লম্ব প্রতিফলন",
+          "math": "লম্ব প্রতিফলনে ভরবেগ $+\\frac{\\Delta U}{c}$ থেকে $-\\frac{\\Delta U}{c}$-এ উল্টে যাওয়ায় মোট ভরবেগ পরিবর্তন দ্বিগুণ হয় ($\\Delta p = \\frac{2\\Delta U}{c}$): $$\\boxed{P_{\\text{প্রতিফলন}} = \\frac{2I}{c}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "পয়েন্টিং ভেক্টর ও গড় তীব্রতার সম্পর্ক",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "তাৎক্ষণিক পয়েন্টিং ভেক্টর ($\\vec{S}$)",
+          "math": "$\\vec{E} = E_0\\sin(kx - \\omega t)\\hat{j}$ এবং $\\vec{B} = B_0\\sin(kx - \\omega t)\\hat{k}$ সমতল তরঙ্গের জন্য: $$\\vec{S} = \\frac{1}{\\mu_0}(\\vec{E} \\times \\vec{B}) = \\frac{E_0 B_0}{\\mu_0}\\sin^2(kx - \\omega t)\\,\\hat{i}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "সময়-গড় শক্তি প্রবাহ (তীব্রতা $I$)",
+          "math": "$\\langle\\sin^2(kx - \\omega t)\\rangle = \\frac{1}{2}$ এবং $B_0 = E_0/c = E_0\\sqrt{\\mu_0\\varepsilon_0}$ বসিয়ে পাই: $$\\boxed{I = S_{\\text{avg}} = \\frac{E_0 B_0}{2\\mu_0} = \\frac{1}{2}\\varepsilon_0 c E_0^2}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "সম্পূর্ণ তড়িৎচুম্বকীয় বর্ণালির ক্রম (তরঙ্গদৈর্ঘ্য, কম্পাঙ্ক ও ফোটন শক্তি)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ক্রমহ্রাসমান তরঙ্গদৈর্ঘ্য ও ক্রমবর্ধমান কম্পাঙ্কের ক্রম",
+          "math": "শূন্যস্থানে ৭টি শ্রেণিই $c = f\\lambda = 3 \\times 10^8\\text{ m s}^{-1}$ বেগে চলে। **সর্বোচ্চ $\\lambda$ (সর্বনিম্ন $f$)** থেকে **সর্বনিম্ন $\\lambda$ (সর্বোচ্চ $f, E = hf$)** ক্রমে: $$\\text{বেতার} \\to \\text{মাইক্রোওয়েভ} \\to \\text{অবলোহিত} \\to \\text{দৃশ্যমান} \\to \\text{অতিবেগুনি} \\to \\text{এক্স-রশ্মি} \\to \\text{গামা রশ্মি}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "দ্রুত মনে রাখার তরঙ্গদৈর্ঘ্য সীমা",
+          "math": "বেতার ($> 0.1\\text{ m}$) | মাইক্রোওয়েভ ($0.1\\text{ m}$–$1\\text{ mm}$) | অবলোহিত ($1\\text{ mm}$–$700\\text{ nm}$) | দৃশ্যমান ($700$–$400\\text{ nm}$) | অতিবেগুনি ($400$–$1\\text{ nm}$) | এক্স-রশ্মি ($1$–$10^{-3}\\text{ nm}$) | গামা ($< 10^{-3}\\text{ nm}$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "গাউসের সূত্রের সাহায্যে তড়িৎচুম্বকীয় তরঙ্গের তির্যক প্রকৃতির প্রমাণ",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-tr1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch8-tr2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='410' height='185' fill='#ffffff'/><polygon points='76,58 176,58 176,138 76,138' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><polygon points='76,58 110,32 210,32 176,58' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><polygon points='176,58 210,32 210,112 176,138' fill='#bfdbfe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='76' y1='98' x2='24' y2='98' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch8-tr1)'/><line x1='193' y1='86' x2='244' y2='86' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch8-tr1)'/><text x='18' y='88' font-size='11' font-weight='bold' fill='#dc2626'>Ex(x₁)</text><text x='214' y='74' font-size='11' font-weight='bold' fill='#dc2626'>Ex(x₂)</text><text x='110' y='156' font-size='11' font-weight='bold' fill='#1e3a8a'>Gaussian Box (q = 0)</text><text x='254' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Wave along +x:</text><text x='254' y='76' font-size='11' font-weight='bold' fill='#1e3a8a'>∮ E·dA = 0</text><text x='254' y='100' font-size='11' font-weight='bold' fill='#dc2626'>⇒ Ex(x₂) = Ex(x₁)</text><text x='254' y='124' font-size='11' font-weight='bold' fill='#15803d'>⇒ Ex = 0,  Bx = 0</text><text x='254' y='148' font-size='10' font-weight='bold' fill='#475569'>Strictly Transverse!</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$+x$ বরাবর অগ্রগামী তরঙ্গের জন্য আয়তাকার গাউসীয় বাক্স",
+          "math": "আধানমুক্ত শূন্যস্থানে ($q_{\\text{enc}} = 0$) $+x$ বরাবর অগ্রগামী সমতল তরঙ্গের $\\vec{E}$ ও $\\vec{B}$ কেবল $x$ ও $t$-এর অপেক্ষক (যেকোনো $yz$-তলে সুষম)। $x_1$ ও $x_2$ তল এবং $A$ প্রস্থচ্ছেদের একটি আয়তাকার গাউসীয় বাক্স কল্পনা করি।"
+        },
+        {
+          "mark": "1M",
+          "label": "তড়িৎ ও চুম্বকত্বে গাউসের সূত্র প্রয়োগ",
+          "math": "$\\vec{E}$ ক্ষেত্র $y$ ও $z$-নিরপেক্ষ হওয়ায় চারটি পার্শ্বতলের ফ্লাক্স জোড়ায় জোড়ায় নাকচ হয়। অবশিষ্ট $x_1$ ও $x_2$ তলের মোট ফ্লাক্স শূন্য হতে হবে: $$\\oint \\vec{E}\\cdot d\\vec{A} = \\left[E_x(x_2) - E_x(x_1)\\right]A = 0 \\implies E_x(x_2) = E_x(x_1)$$ অর্থাৎ $E_x$ স্থির (অ-তরঙ্গীয়), তাই **$\\boxed{E_x = 0}$**। অনুরূপে $\\oint \\vec{B}\\cdot d\\vec{A} = 0$ থেকে **$\\boxed{B_x = 0}$**—প্রমাণিত যে তরঙ্গটি সম্পূর্ণ **তির্যক**!"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "আহিতকরণরত সমান্তরাল পাত ধারক: পরিবহণ প্রবাহ (Ic), সরণ প্রবাহ (Id) ও তল S₁, S₂",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: তারে পরিবহণ প্রবাহ Ic, পাতের ফাঁকে E(t) ও সরণ প্রবাহ Id = ε₀(dΦE/dt), সাধারণ লুপ C দ্বারা আবদ্ধ সমতল S₁ ও পাত্রাকৃতি তল S₂।",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-d1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch8-d1b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><line x1='24' y1='96' x2='176' y2='96' stroke='#1e3a8a' stroke-width='2.6'/><line x1='264' y1='96' x2='396' y2='96' stroke='#1e3a8a' stroke-width='2.6'/><line x1='52' y1='96' x2='96' y2='96' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch8-d1r)'/><line x1='310' y1='96' x2='354' y2='96' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch8-d1r)'/><rect x='176' y='44' width='8' height='104' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='256' y='44' width='8' height='104' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='190' y1='64' x2='248' y2='64' stroke='#15803d' stroke-width='1.8' marker-end='url(#arr-ch8-d1b)'/><line x1='190' y1='96' x2='248' y2='96' stroke='#15803d' stroke-width='1.8' marker-end='url(#arr-ch8-d1b)'/><line x1='190' y1='128' x2='248' y2='128' stroke='#15803d' stroke-width='1.8' marker-end='url(#arr-ch8-d1b)'/><ellipse cx='124' cy='96' rx='18' ry='44' fill='rgba(30,58,138,0.08)' stroke='#1e3a8a' stroke-width='2'/><path d='M 124,52 C 185,20 226,20 226,96 C 226,172 185,172 124,140' fill='none' stroke='#dc2626' stroke-width='2' stroke-dasharray='5,3'/><text x='64' y='84' font-size='11' font-weight='bold' fill='#dc2626'>Ic →</text><text x='320' y='84' font-size='11' font-weight='bold' fill='#dc2626'>Ic →</text><text x='114' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>S₁ (Loop C)</text><text x='194' y='24' font-size='11' font-weight='bold' fill='#dc2626'>Surface S₂</text><text x='198' y='114' font-size='10' font-weight='bold' fill='#15803d'>E(t), Id</text><text x='164' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Id = ε₀(dΦE/dt) = Ic</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "+x অক্ষ বরাবর অগ্রগামী সমতল তির্যক তড়িৎচুম্বকীয় তরঙ্গ (E ⊥ B ⊥ x, সমদশা)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: পরস্পর লম্ব x (গতি), y (E-ক্ষেত্র) ও z (B-ক্ষেত্র) অক্ষ; E ও B সমদশায় (শীর্ষ ও নিস্পন্দ বিন্দু একই স্থানে); একটি পূর্ণ তরঙ্গদৈর্ঘ্য λ চিহ্নিত।",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-d2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='195' fill='#ffffff'/><line x1='52' y1='102' x2='404' y2='102' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch8-d2)'/><line x1='52' y1='174' x2='52' y2='18' stroke='#dc2626' stroke-width='1.7' marker-end='url(#arr-ch8-d2)'/><line x1='52' y1='102' x2='16' y2='144' stroke='#1e3a8a' stroke-width='1.7' marker-end='url(#arr-ch8-d2)'/><path d='M 52,102 Q 92,16 132,102 T 212,102 T 292,102 T 372,102' fill='rgba(220,38,38,0.08)' stroke='#dc2626' stroke-width='2.6'/><path d='M 52,102 Q 78,136 132,102 Q 186,68 212,102 Q 238,136 292,102 Q 346,68 372,102' fill='rgba(30,58,138,0.1)' stroke='#1e3a8a' stroke-width='2.3' stroke-dasharray='5,2'/><line x1='92' y1='102' x2='92' y2='59' stroke='#dc2626' stroke-width='1.6'/><line x1='172' y1='102' x2='172' y2='145' stroke='#dc2626' stroke-width='1.6'/><line x1='252' y1='102' x2='252' y2='59' stroke='#dc2626' stroke-width='1.6'/><line x1='92' y1='42' x2='252' y2='42' stroke='#15803d' stroke-width='1.7'/><text x='60' y='28' font-size='11' font-weight='bold' fill='#dc2626'>y (E-field)</text><text x='10' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>z (B-field)</text><text x='362' y='120' font-size='11' font-weight='bold' fill='#0f172a'>x (c →)</text><text x='164' y='36' font-size='12' font-weight='bold' fill='#15803d'>λ</text><text x='92' y='184' font-size='11' font-weight='bold' fill='#0f172a'>Ey = E₀ sin(kx - ωt),   Bz = B₀ sin(kx - ωt)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "সম্পূর্ণ তড়িৎচুম্বকীয় বর্ণালি (তরঙ্গদৈর্ঘ্য λ ও কম্পাঙ্ক f-এর ক্রম)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: সঠিক ক্রম বেতার → মাইক্রোওয়েভ → অবলোহিত → দৃশ্যমান → অতিবেগুনি → এক্স-রশ্মি → গামা; বাম থেকে ডানে λ কমে ও f, hf বাড়ে।",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-d3r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch8-d3b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='180' fill='#ffffff'/><line x1='380' y1='32' x2='48' y2='32' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-ch8-d3b)'/><text x='144' y='22' font-size='11' font-weight='bold' fill='#1e3a8a'>← Increasing Wavelength (λ)</text><rect x='14' y='52' width='58' height='58' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.5'/><rect x='72' y='52' width='60' height='58' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.5'/><rect x='132' y='52' width='58' height='58' fill='#fee2e2' stroke='#dc2626' stroke-width='1.5'/><rect x='190' y='52' width='52' height='58' fill='#fef3c7' stroke='#b45309' stroke-width='1.5'/><rect x='242' y='52' width='56' height='58' fill='#f3e8ff' stroke='#7e22ce' stroke-width='1.5'/><rect x='298' y='52' width='58' height='58' fill='#e0e7ff' stroke='#4338ca' stroke-width='1.5'/><rect x='356' y='52' width='60' height='58' fill='#dcfce7' stroke='#15803d' stroke-width='1.5'/><text x='26' y='80' font-size='10' font-weight='bold' fill='#1e3a8a'>Radio</text><text x='20' y='96' font-size='9' fill='#475569'>&gt;0.1 m</text><text x='77' y='80' font-size='10' font-weight='bold' fill='#1e3a8a'>Micro</text><text x='76' y='96' font-size='9' fill='#475569'>0.1m-1mm</text><text x='140' y='80' font-size='10' font-weight='bold' fill='#dc2626'>Infrared</text><text x='136' y='96' font-size='9' fill='#475569'>1mm-700nm</text><text x='197' y='80' font-size='10' font-weight='bold' fill='#b45309'>Visible</text><text x='194' y='96' font-size='9' fill='#475569'>700-400nm</text><text x='260' y='80' font-size='10' font-weight='bold' fill='#7e22ce'>UV</text><text x='247' y='96' font-size='9' fill='#475569'>400-1nm</text><text x='308' y='80' font-size='10' font-weight='bold' fill='#4338ca'>X-rays</text><text x='302' y='96' font-size='9' fill='#475569'>1-10⁻³nm</text><text x='364' y='80' font-size='10' font-weight='bold' fill='#15803d'>Gamma</text><text x='360' y='96' font-size='9' fill='#475569'>&lt;10⁻³nm</text><line x1='48' y1='138' x2='380' y2='138' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch8-d3r)'/><text x='110' y='158' font-size='11' font-weight='bold' fill='#dc2626'>Increasing Frequency (f) &amp; Energy (hf) →</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "আহিতকরণরত বৃত্তাকার ধারকের ভেতরে ও বাইরে চুম্বকক্ষেত্র (B) বনাম দূরত্ব (r) লেখচিত্র",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: অক্ষে (r = 0) শূন্য; r < R-এ সরলরৈখিক বৃদ্ধি (B ∝ r); প্রান্তে r = R-এ সর্বোচ্চ Bmax = μ₀I/(2πR); বাইরে r > R-এ 1/r হ্রাস।",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-d4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='52' y1='148' x2='366' y2='148' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch8-d4)'/><line x1='52' y1='148' x2='52' y2='22' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch8-d4)'/><line x1='52' y1='148' x2='156' y2='46' stroke='#1e3a8a' stroke-width='2.6'/><path d='M 156,46 C 188,96 242,126 350,137' fill='none' stroke='#dc2626' stroke-width='2.6'/><line x1='156' y1='148' x2='156' y2='46' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><circle cx='156' cy='46' r='3.8' fill='#dc2626'/><text x='62' y='32' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='354' y='166' font-size='12' font-weight='bold' fill='#0f172a'>r</text><text x='144' y='166' font-size='11' font-weight='bold' fill='#dc2626'>r = R</text><text x='76' y='110' font-size='11' font-weight='bold' fill='#1e3a8a'>B ∝ r (r &lt; R)</text><text x='232' y='96' font-size='11' font-weight='bold' fill='#dc2626'>B ∝ 1/r (r &gt; R)</text><text x='166' y='44' font-size='10' font-weight='bold' fill='#dc2626'>Bmax = μ₀I / (2πR)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "তড়িৎচুম্বকীয় তরঙ্গের গতি অভিমুখের দক্ষিণহস্ত ক্রস-গুণফল নিয়ম (E × B ∥ c)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: পরস্পর লম্ব ত্রয়ী (Ê × B̂ = ĉ); পয়েন্টিং ভেক্টর S = (1/μ₀)(E × B) তরঙ্গ গতির অভিমুখে।",
+      "svg": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-d5r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch8-d5b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch8-d5g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><line x1='112' y1='116' x2='112' y2='28' stroke='#dc2626' stroke-width='2.8' marker-end='url(#arr-ch8-d5r)'/><line x1='112' y1='116' x2='52' y2='156' stroke='#1e3a8a' stroke-width='2.8' marker-end='url(#arr-ch8-d5b)'/><line x1='112' y1='116' x2='214' y2='116' stroke='#15803d' stroke-width='3' marker-end='url(#arr-ch8-d5g)'/><text x='122' y='38' font-size='12' font-weight='bold' fill='#dc2626'>E (ŷ)</text><text x='32' y='168' font-size='12' font-weight='bold' fill='#1e3a8a'>B (ẑ)</text><text x='184' y='104' font-size='12' font-weight='bold' fill='#15803d'>c, S (x̂)</text><text x='236' y='54' font-size='11' font-weight='bold' fill='#0f172a'>Propagation Rule:</text><text x='236' y='78' font-size='12' font-weight='bold' fill='#15803d'>Ê × B̂ = ĉ</text><text x='236' y='106' font-size='11' font-weight='bold' fill='#1e3a8a'>S = (1/μ₀)(E × B)</text><text x='236' y='134' font-size='10' fill='#475569'>Example: ŷ × ẑ = +x̂</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "তড়িৎচুম্বকীয় তরঙ্গের বিকিরণ চাপ: (a) সম্পূর্ণ শোষণ বনাম (b) সম্পূর্ণ প্রতিফলন",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) শোষক তলে Δp = U/c ও চাপ I/c; (b) দর্পণ প্রতিফলক তলে ভরবেগ উল্টে গিয়ে Δp = 2U/c ও চাপ 2I/c।",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch8-d6r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch8-d6b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='180' fill='#ffffff'/><rect x='146' y='32' width='14' height='100' fill='#1e293b' stroke='#0f172a' stroke-width='1.8'/><line x1='38' y1='64' x2='138' y2='64' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch8-d6r)'/><line x1='38' y1='100' x2='138' y2='100' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch8-d6r)'/><text x='46' y='52' font-size='11' font-weight='bold' fill='#dc2626'>Intensity I →</text><text x='26' y='152' font-size='11' font-weight='bold' fill='#0f172a'>(a) Absorber: Prad = I / c</text><text x='56' y='170' font-size='10' font-weight='bold' fill='#475569'>(Δp = U / c)</text><rect x='358' y='32' width='14' height='100' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><line x1='244' y1='60' x2='348' y2='60' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch8-d6r)'/><line x1='348' y1='102' x2='244' y2='102' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ch8-d6b)'/><text x='254' y='50' font-size='11' font-weight='bold' fill='#dc2626'>Incident I →</text><text x='250' y='120' font-size='11' font-weight='bold' fill='#1e3a8a'>← Reflected I</text><text x='236' y='152' font-size='11' font-weight='bold' fill='#1e3a8a'>(b) Reflector: Prad = 2I / c</text><text x='268' y='170' font-size='10' font-weight='bold' fill='#475569'>(Δp = 2U / c)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "সরণ প্রবাহ ও অ্যাম্পিয়ার–ম্যাক্সওয়েল সূত্র",
+      "expr": "$$I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt} = C\\frac{dV}{dt}$$\n$$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)$$",
+      "units": "$\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$; ধারকের ফাঁকে $I_d = I_c$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "শূন্যস্থান ও পরাবৈদ্যুতিক মাধ্যমে EM তরঙ্গের বেগ",
+      "expr": "$$c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} \\approx 3 \\times 10^8\\text{ m s}^{-1}$$\n$$v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}, \\qquad n = \\sqrt{\\mu_r\\varepsilon_r}$$",
+      "units": "অ-চুম্বকীয় পরাবৈদ্যুতিক মাধ্যমে ($\\mu_r \\approx 1$): $n = \\sqrt{K}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "সমতল EM তরঙ্গের সমীকরণ ও তরঙ্গ রাশিমালা",
+      "expr": "$$E_y = E_0\\sin(kx - \\omega t), \\qquad B_z = B_0\\sin(kx - \\omega t)$$\n$$k = \\frac{2\\pi}{\\lambda}, \\quad \\omega = 2\\pi f = \\frac{2\\pi}{T}, \\quad c = \\frac{\\omega}{k} = f\\lambda$$",
+      "units": "$k$-এর একক $\\text{rad m}^{-1}$, $\\omega$-এর একক $\\text{rad s}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "তড়িৎ ও চুম্বকক্ষেত্রের অনুপাত এবং অভিমুখ নিয়ম",
+      "expr": "$$\\frac{E_0}{B_0} = \\frac{E_{\\text{rms}}}{B_{\\text{rms}}} = c, \\qquad \\hat{E} \\times \\hat{B} = \\hat{k}$$",
+      "units": "$E_0$-এর একক $\\text{V m}^{-1}$ (বা $\\text{N C}^{-1}$), $B_0$-এর একক $\\text{T}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "গড় তড়িৎ, চুম্বকীয় ও মোট শক্তি ঘনত্ব",
+      "expr": "$$u_E = \\frac{1}{4}\\varepsilon_0 E_0^2 = u_B = \\frac{B_0^2}{4\\mu_0}$$\n$$u_{\\text{avg}} = u_E + u_B = \\frac{1}{2}\\varepsilon_0 E_0^2 = \\frac{B_0^2}{2\\mu_0} = \\varepsilon_0 E_{\\text{rms}}^2 = \\frac{B_{\\text{rms}}^2}{\\mu_0}$$",
+      "units": "SI একক: $\\text{J m}^{-3}$; তড়িৎ ও চুম্বকীয় অংশ $50\\%$ করে সমান",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "তরঙ্গ তীব্রতা ও বিন্দু উৎসের ক্ষেত্র প্রাবল্য",
+      "expr": "$$I = u_{\\text{avg}} c = \\frac{1}{2}\\varepsilon_0 c E_0^2 = \\varepsilon_0 c E_{\\text{rms}}^2 = \\frac{c B_0^2}{2\\mu_0}$$\n$$I = \\frac{P}{4\\pi r^2} \\;(\\text{সমদিক বিন্দু উৎস})$$",
+      "units": "$I$-এর SI একক: $\\text{W m}^{-2}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "ভরবেগ হস্তান্তর ও বিকিরণ চাপ",
+      "expr": "$$p_{\\text{শোষণ}} = \\frac{U}{c}, \\quad p_{\\text{প্রতিফলন}} = \\frac{2U}{c}$$\n$$P_{\\text{rad (শোষণ)}} = \\frac{I}{c}, \\quad P_{\\text{rad (প্রতিফলন)}} = \\frac{2I}{c}$$",
+      "units": "$A$ ক্ষেত্রফলে বিকিরণ বল: $F = P_{\\text{rad}} A$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "আহিতকরণরত বৃত্তাকার ধারকের ভেতরে ও বাইরে চুম্বকক্ষেত্র",
+      "expr": "$$B_{\\text{in}} = \\frac{\\mu_0 I r}{2\\pi R^2} \\;(r < R), \\qquad B_{\\text{out}} = \\frac{\\mu_0 I}{2\\pi r} \\;(r \\ge R)$$",
+      "units": "পাতের কিনারে ($r = R$) সর্বোচ্চ; অক্ষে ($r = 0$) শূন্য",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "তড়িৎচুম্বকীয় বর্ণালির তরঙ্গদৈর্ঘ্য সীমা (বৃহত্তম থেকে ক্ষুদ্রতম)",
+      "expr": "$$\\text{বেতার } (>0.1\\text{ m}) > \\text{মাইক্রো } (0.1\\text{ m–}1\\text{ mm}) > \\text{অবলোহিত } (1\\text{ mm–}700\\text{ nm})$$\n$$> \\text{দৃশ্যমান } (700\\text{–}400\\text{ nm}) > \\text{অতিবেগুনি } (400\\text{–}1\\text{ nm}) > \\text{এক্স } (1\\text{–}10^{-3}\\text{ nm}) > \\gamma \\;(<10^{-3}\\text{ nm})$$",
+      "units": "শূন্যস্থানে সকলের বেগ সমান ($c = 3 \\times 10^8\\text{ m s}^{-1}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "পয়েন্টিং ভেক্টর (তাৎক্ষণিক ও গড় শক্তি প্রবাহ)",
+      "expr": "$$\\vec{S} = \\frac{1}{\\mu_0}(\\vec{E} \\times \\vec{B}), \\qquad I = S_{\\text{avg}} = \\frac{E_0 B_0}{2\\mu_0}$$",
+      "units": "WBCHSE ও ISC; একক: $\\text{W m}^{-2}$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "ম্যাক্সওয়েলের চারটি সমীকরণ (শূন্যস্থানে সমাকল রূপ)",
+      "expr": "$$\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q}{\\varepsilon_0}, \\qquad \\oint \\vec{B}\\cdot d\\vec{A} = 0$$\n$$\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}, \\qquad \\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_c + \\mu_0\\varepsilon_0\\frac{d\\Phi_E}{dt}$$",
+      "units": "WBCHSE ও ISC সমন্বিত তালিকা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "AC সরণ প্রবাহ, দোলায়মান আধান ও মাধ্যমে ক্ষেত্র অনুপাত",
+      "expr": "$$I_d(t) = C\\frac{dV}{dt} = \\omega C V_0\\cos(\\omega t), \\qquad I_{d0} = \\omega C V_0$$\n$$f_{\\text{EM}} = f_{\\text{আধান}} = \\frac{1}{2\\pi\\sqrt{LC}}, \\qquad \\frac{E_0}{B_0} = v = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}$$",
+      "units": "AC ধারকে পরাবৈদ্যুতিক $K$ ঢোকালে $C$ ও $I_d$ $K$ গুণ হয়; মাধ্যমে $u_{\\text{avg}} = \\frac{1}{2}\\varepsilon E_0^2$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "সরণ প্রবাহ মানে ইলেকট্রনের প্রকৃত প্রবাহ এই ভুল ধারণা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "আহিতকরণরত ধারকের বায়ু-ফাঁকের মধ্য দিয়ে ইলেকট্রন লাফিয়ে গিয়ে সরণ প্রবাহ $I_d$ তৈরি করে লেখা।",
+      "fix": "পাতের ফাঁকের মধ্য দিয়ে কোনো বাস্তব আধান যায় না! সরণ প্রবাহ $I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$ কেবল **সময়-পরিবর্তনশীল তড়িৎক্ষেত্র** থেকে সৃষ্টি হয়, তবে এটি পরিবহণ প্রবাহের মতোই চুম্বকক্ষেত্র উৎপন্ন করে!"
+    },
+    {
+      "id": "trp-2",
+      "title": "EM তরঙ্গে E ও B-এর মধ্যে 90° দশা পার্থক্য আছে লেখা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "\"স্থানে পরস্পর লম্ব\" কথাটিকে \"$\\pi/2$ দশা পার্থক্য\" ভেবে দশা পার্থক্য $90^\\circ$ লেখা।",
+      "fix": "**বোর্ডের ১ নম্বর ট্র্যাপ!** $\\vec{E}$ ও $\\vec{B}$ **অভিমুখে $90^\\circ$ লম্ব**, কিন্তু এদের **দশা পার্থক্য শূন্য ($0^\\circ$)**—উভয়ই ঠিক একই বিন্দু ও একই মুহূর্তে সর্বোচ্চ ও শূন্য হয়!"
+    },
+    {
+      "id": "trp-3",
+      "title": "তরঙ্গ গতির অভিমুখ বের করতে ক্রস-গুণফল উল্টে ফেলা (B × E)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "তরঙ্গের গতি অভিমুখ নির্ণয়ে $\\vec{B} \\times \\vec{E}$ ব্যবহার করা।",
+      "fix": "সর্বদা বর্ণানুক্রমিক ক্রম **$\\hat{E} \\times \\hat{B} = \\hat{k}$** ($\u000bec{E}$ আগে, $\u000bec{B}$ পরে) ব্যবহার করবে! যেমন $\\vec{E}$ যদি $+\\hat{j}$ এবং $\\vec{B}$ যদি $+\\hat{k}$ হয়, তবে গতি $\\hat{j} \\times \\hat{k} = +\\hat{i}$।"
+    },
+    {
+      "id": "trp-4",
+      "title": "সমবেগে গতিশীল আধান EM তরঙ্গ বিকিরণ করে ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "যেকোনো গতিশীল আধানই তড়িৎচুম্বকীয় তরঙ্গ সৃষ্টি করে লেখা।",
+      "fix": "**সমবেগে গতিশীল** আধান স্থির $\\vec{E}$ ও $\\vec{B}$ ক্ষেত্র তৈরি করে—কোনো বিকিরণ ঘটায় না! কেবলমাত্র **ত্বরিত (বা দোলায়মান)** আধানই EM তরঙ্গ বিকিরণ করে!"
+    },
+    {
+      "id": "trp-5",
+      "title": "শক্তি ঘনত্ব ও তীব্রতার সূত্রে E₀ ও Erms গুলিয়ে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$u_{\\text{avg}} = \\frac{1}{2}\\varepsilon_0 E_{\\text{rms}}^2$ (২-এর গুণক বাদ দেওয়া) অথবা $u_{\\text{avg}} = \\varepsilon_0 E_0^2$ লেখা।",
+      "fix": "$E_0 = \\sqrt{2}\\,E_{\\text{rms}}$ এবং মোট শক্তি ঘনত্ব $= u_E + u_B = 2 u_E$ হওয়ায় সঠিক সূত্র: **$\\boxed{u_{\\text{avg}} = \\frac{1}{2}\\varepsilon_0 E_0^2 = \\varepsilon_0 E_{\\text{rms}}^2}$**! প্রশ্নে শীর্ষ না RMS দেওয়া আছে ভালোভাবে দেখে নেবে!"
+    },
+    {
+      "id": "trp-6",
+      "title": "শূন্যস্থানে গামা রশ্মির বেগ বেতার তরঙ্গের চেয়ে বেশি ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "উচ্চ-কম্পাঙ্কের গামা রশ্মি শূন্যস্থানে বেতার তরঙ্গের চেয়ে দ্রুত চলে লেখা।",
+      "fix": "**শূন্যস্থানে** বেতার থেকে গামা পর্যন্ত সমস্ত EM তরঙ্গ **ঠিক একই বেগে ($c = 3 \\times 10^8\\text{ m s}^{-1}$)** চলে! পার্থক্য কেবল তরঙ্গদৈর্ঘ্য $\\lambda$ ও কম্পাঙ্ক $f$-এ ($f\\lambda = c$)।"
+    },
+    {
+      "id": "trp-7",
+      "title": "অবলোহিত (\"তাপ তরঙ্গ\"), মাইক্রোওয়েভ ও UV-এর ব্যবহার গুলিয়ে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "গ্রিনহাউস প্রভাবে UV রশ্মি বা রাডারে অবলোহিত রশ্মি ব্যবহৃত হয় লেখা।",
+      "fix": "**অবলোহিত** = গ্রিনহাউস প্রভাব, টিভি রিমোট, ফিজিওথেরাপি। **মাইক্রোওয়েভ** = রাডার, উপগ্রহ যোগাযোগ, ওভেন। **অতিবেগুনি (UV)** = ল্যাসিক চক্ষু অস্ত্রোপচার, জীবাণুনাশ, ওজোন দ্বারা শোষিত!"
+    },
+    {
+      "id": "trp-8",
+      "title": "প্রতিফলিত বিকিরণ চাপে ২ গুণক ভুলে যাওয়া",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "আদর্শ **প্রতিফলক** দর্পণের জন্যও $p = U/c$ ও $P_{\\text{rad}} = I/c$ বসানো।",
+      "fix": "প্রতিফলনে ভরবেগ $+U/c$ থেকে $-U/c$-এ উল্টে যায়, তাই ভরবেগ পরিবর্তন ও বিকিরণ চাপ **দ্বিগুণ** হয়: $p_{\\text{প্রতিফলন}} = \\mathbf{2U/c}$ এবং $P_{\\text{প্রতিফলন}} = \\mathbf{2I/c}$!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
