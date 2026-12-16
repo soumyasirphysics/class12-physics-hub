@@ -135,7 +135,6 @@
       "marks": "2M-3M",
       "priority": "Tier 1",
       "boards": [
-        "CBSE",
         "ISC",
         "WBCHSE"
       ],
@@ -545,6 +544,35 @@
           "math": "Its power factor is $\\cos\\phi = \\frac{R}{\\sqrt{R^2 + \\omega^2 L^2}} \\approx 0$, so average power wasted is $P = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi \\approx \\boxed{0}$ (unlike a series resistor, which wastes large $I^2 R$ heat!)."
         }
       ]
+    },
+    {
+      "id": "der-16",
+      "title": "Variation of Impedance (Z) & Phase Angle (φ) with Frequency (f) in a Series LCR Circuit",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch7-zf' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='190' fill='#ffffff'/><line x1='48' y1='150' x2='378' y2='150' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch7-zf)'/><line x1='48' y1='150' x2='48' y2='20' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch7-zf)'/><path d='M 66,30 Q 112,118 176,118 Q 252,118 358,34' fill='none' stroke='#dc2626' stroke-width='2.6'/><line x1='48' y1='118' x2='358' y2='118' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='176' y1='150' x2='176' y2='118' stroke='#15803d' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='176' cy='118' r='4.2' fill='#15803d'/><text x='54' y='30' font-size='11' font-weight='bold' fill='#0f172a'>Z (Ω)</text><text x='366' y='166' font-size='11' font-weight='bold' fill='#0f172a'>f</text><text x='168' y='168' font-size='11' font-weight='bold' fill='#15803d'>f₀</text><text x='14' y='122' font-size='10' font-weight='bold' fill='#1e3a8a'>Zmin=R</text><text x='64' y='74' font-size='10' font-weight='bold' fill='#1e3a8a'>Capacitive</text><text x='64' y='88' font-size='10' fill='#475569'>(XC &gt; XL, I leads)</text><text x='250' y='74' font-size='10' font-weight='bold' fill='#dc2626'>Inductive</text><text x='250' y='88' font-size='10' fill='#475569'>(XL &gt; XC, V leads)</text><text x='136' y='108' font-size='10' font-weight='bold' fill='#15803d'>Resonance (φ = 0°)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Low-Frequency Region ($f < f_0$): Capacitive Dominance",
+          "math": "As $f \\to 0$, $X_C = \\frac{1}{2\\pi f C} \\to \\infty$ dominates over $X_L = 2\\pi f L$. Impedance $Z = \\sqrt{R^2 + (X_L - X_C)^2}$ is very large, $\\tan\\phi = \\frac{X_L - X_C}{R} < 0$, and **current leads voltage**."
+        },
+        {
+          "mark": "1M",
+          "label": "Resonance ($f = f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$)",
+          "math": "$X_L = X_C$ cancels reactive opposition completely, dropping impedance to its sharp minimum **$\\boxed{Z_{\\min} = R}$** with $\\phi = 0^\\circ$ (purely resistive)."
+        },
+        {
+          "mark": "1M",
+          "label": "High-Frequency Region ($f > f_0$): Inductive Dominance",
+          "math": "As $f$ rises above $f_0$, $X_L = 2\\pi f L$ dominates over $X_C$, impedance $Z$ rises nearly linearly with $f$, $\\tan\\phi > 0$, and **voltage leads current**."
+        }
+      ]
     }
   ],
   "diagrams": [
@@ -793,6 +821,17 @@
       "expr": "$$Z = \\sqrt{R^2 + \\omega^2 L^2}, \\qquad P = \\frac{V_{\\text{rms}}^2 R}{R^2 + \\omega^2 L^2} \\approx 0$$",
       "units": "ISC & WBCHSE; thick copper wire + laminated iron core ($\\omega L \\gg R$)",
       "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-14",
+      "name": "AC Rise-Time Shortcuts & DC + AC Practical Coil Formulas",
+      "expr": "$$\\text{Zero to } \\frac{I_0}{2}: t = \\frac{T}{12}; \\quad \\text{to } I_{\\text{rms}}: t = \\frac{T}{8}; \\quad \\text{to } I_0: t = \\frac{T}{4}$$\n$$\\text{Practical Coil: } R = \\frac{V_{\\text{DC}}}{I_{\\text{DC}}}, \\quad Z = \\frac{V_{\\text{AC}}}{I_{\\text{AC}}}, \\quad L = \\frac{\\sqrt{Z^2 - R^2}}{2\\pi f}$$",
+      "units": "At $50\\text{ Hz}$ ($T = 20\\text{ ms}$): $I_0/2 \\to 1.67\\text{ ms}$, $I_{\\text{rms}} \\to 2.5\\text{ ms}$, $I_0 \\to 5.0\\text{ ms}$",
+      "boards": [
+        "CBSE",
         "ISC",
         "WBCHSE"
       ]
@@ -1172,6 +1211,42 @@
       ],
       "ans": 1,
       "exp": "Electric energy completely converts into magnetic energy after one quarter-period ($t = T/4$)."
+    },
+    {
+      "id": "drl-17",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "For a $50\\text{ Hz}$ sinusoidal alternating current $I = I_0\\sin(\\omega t)$, the minimum time taken to rise from zero to **half its peak value ($I_0/2$)** is:",
+      "options": [
+        "$\\frac{1}{200}\\text{ s}$",
+        "$\\frac{1}{400}\\text{ s}$",
+        "$\\frac{1}{600}\\text{ s}$",
+        "$\\frac{1}{300}\\text{ s}$"
+      ],
+      "ans": 2,
+      "exp": "$\\sin(100\\pi t) = \\frac{1}{2} \\implies 100\\pi t = \\frac{\\pi}{6} \\implies t = \\frac{1}{600}\\text{ s} \\approx 1.67\\text{ ms}$."
+    },
+    {
+      "id": "drl-18",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "At an operating frequency **below** the resonant frequency ($f < f_0$), a series LCR circuit behaves predominantly as:",
+      "options": [
+        "Purely resistive",
+        "Inductive (voltage leads current)",
+        "Capacitive (current leads voltage)",
+        "Open circuit with zero capacitance"
+      ],
+      "ans": 2,
+      "exp": "For $f < f_0$, $X_C = \\frac{1}{2\\pi f C} > X_L = 2\\pi f L$, so the circuit is capacitive and current leads voltage."
     }
   ],
   "questions": [
@@ -1643,6 +1718,90 @@
       "q": "(a) Show mathematically that an ideal $L$-$C$ circuit executes **undamped simple harmonic oscillations** of charge and current with natural frequency $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$, and prove that total electromagnetic energy remains conserved. State its mechanical spring-mass analogy. (3.5M)\n(b) A $50\\,\\mu\\text{F}$ capacitor charged to $20\\text{ V}$ is connected across an ideal $20\\text{ mH}$ inductor. Calculate (i) oscillation frequency $f_0$, (ii) maximum current $I_0$, and (iii) total energy stored. (1.5M)",
       "ans": "[1.5M] **(a) Differential Equation & Natural Frequency:**\nConnect capacitor $C$ (initial charge $q_0$) across ideal inductor $L$ ($R = 0$). As capacitor discharges, $I = -\\frac{dq}{dt}$. By Kirchhoff's loop rule:\n$$\\frac{q}{C} - L\\frac{dI}{dt} = 0 \\implies L\\frac{d^2 q}{dt^2} + \\frac{q}{C} = 0 \\implies \\frac{d^2 q}{dt^2} + \\left(\\frac{1}{LC}\\right)q = 0$$\nComparing with SHM ($\\frac{d^2 q}{dt^2} + \\omega_0^2 q = 0$) gives $q(t) = q_0\\cos(\\omega_0 t)$ and $I(t) = \\omega_0 q_0\\sin(\\omega_0 t) = I_0\\sin(\\omega_0 t)$ with:\n$$\\boxed{\\omega_0 = \\frac{1}{\\sqrt{LC}}}, \\qquad \\boxed{f_0 = \\frac{1}{2\\pi\\sqrt{LC}}}$$\n[1.5M] **Energy Conservation Proof:**\n$$U_{\\text{total}} = U_E + U_B = \\frac{q^2}{2C} + \\frac{1}{2}LI^2 = \\frac{q_0^2}{2C}\\cos^2(\\omega_0 t) + \\frac{1}{2}L\\left(\\frac{q_0^2}{LC}\\right)\\sin^2(\\omega_0 t) = \\boxed{\\frac{q_0^2}{2C} = \\text{const}}$$\n[0.5M] **Mechanical Analogy:** $q \\leftrightarrow x$, $I \\leftrightarrow v$, inductance $L \\leftrightarrow m$ (inertia), reciprocal capacitance $1/C \\leftrightarrow k$ (spring constant).\n[1.5M] **(b) Numerical ($C = 50 \\times 10^{-6}\\text{ F},\\; V_0 = 20\\text{ V},\\; L = 20 \\times 10^{-3}\\text{ H}$):**\nInitial charge $q_0 = C V_0 = (50 \\times 10^{-6})(20) = 1.0 \\times 10^{-3}\\text{ C}$.\n- **(i) Frequency:** $\\omega_0 = \\frac{1}{\\sqrt{(20 \\times 10^{-3})(50 \\times 10^{-6})}} = \\frac{1}{10^{-3}} = 1000\\text{ rad s}^{-1} \\implies f_0 = \\frac{1000}{2\\pi} \\approx \\boxed{159.2\\text{ Hz}}$.\n- **(ii) Maximum Current:** $I_0 = \\omega_0 q_0 = (1000)(1.0 \\times 10^{-3}) = \\boxed{1.0\\text{ A}}$.\n- **(iii) Total Energy:** $U = \\frac{1}{2}C V_0^2 = \\frac{1}{2}(50 \\times 10^{-6})(20)^2 = \\boxed{0.010\\text{ J} = 10\\text{ mJ}}$.",
       "tip": "Complete 5M ISC & WBCHSE LC Oscillations script—cross-check $\\frac{1}{2}LI_0^2 = \\frac{1}{2}(0.02)(1)^2 = 10\\text{ mJ}$!"
+    },
+    {
+      "id": "bq-35",
+      "topic": "Minimum Time for 50 Hz AC to Reach Peak, RMS & Half-Peak Value (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "An alternating current of frequency $50\\text{ Hz}$ is given by $I = I_0\\sin(\\omega t)$. Calculate the minimum time taken by the current to rise from zero to (i) its **peak value ($I_0$)**, (ii) its **RMS value ($I_0/\\sqrt{2}$)**, and (iii) **half its peak value ($I_0/2$)**.",
+      "ans": "[0.5M] **Angular Frequency & Period:** $f = 50\\text{ Hz} \\implies \\omega = 2\\pi f = 100\\pi\\text{ rad s}^{-1}$ and $T = \\frac{1}{50} = 20\\text{ ms}$.\n[1.5M] **Three Rise Times (0.5M each):**\n- **(i) Peak ($I_0$):** $\\sin(100\\pi t) = 1 \\implies 100\\pi t = \\frac{\\pi}{2} \\implies t = \\frac{1}{200}\\text{ s} = \\boxed{5.0\\text{ ms}}$ ($T/4$).\n- **(ii) RMS ($I_0/\\sqrt{2}$):** $\\sin(100\\pi t) = \\frac{1}{\\sqrt{2}} \\implies 100\\pi t = \\frac{\\pi}{4} \\implies t = \\frac{1}{400}\\text{ s} = \\boxed{2.5\\text{ ms}}$ ($T/8$).\n- **(iii) Half-Peak ($I_0/2$):** $\\sin(100\\pi t) = \\frac{1}{2} \\implies 100\\pi t = \\frac{\\pi}{6} \\implies t = \\frac{1}{600}\\text{ s} \\approx \\boxed{1.67\\text{ ms}}$ ($T/12$).",
+      "tip": "Notice $I_0/2$ takes $T/12$ (NOT $T/8$!) because a sine wave rises fastest near zero!"
+    },
+    {
+      "id": "bq-36",
+      "topic": "Effect of Doubling AC Frequency on Bulb Brightness in Series with R, L & C (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "An electric lamp is connected across a variable-frequency AC source of constant RMS voltage in series with: (i) a **resistor ($R$)**, (ii) an **inductor ($L$)**, and (iii) a **capacitor ($C$)** separately. State with reason how the brightness of the lamp changes in each case if the supply frequency $f$ is **doubled**.",
+      "ans": "[0.5M] **(i) Series Resistor ($R$):** **Unchanged**—ohmic resistance $R$ is independent of frequency, so current $I = V/(R_{\\text{lamp}} + R)$ stays constant.\n[0.75M] **(ii) Series Inductor ($L$):** **Decreases (dimmer)**—inductive reactance $X_L = 2\\pi f L$ doubles, increasing total impedance $Z = \\sqrt{R_{\\text{lamp}}^2 + X_L^2}$ and reducing current.\n[0.75M] **(iii) Series Capacitor ($C$):** **Increases (brighter)**—capacitive reactance $X_C = \\frac{1}{2\\pi f C}$ halves, decreasing total impedance $Z = \\sqrt{R_{\\text{lamp}}^2 + X_C^2}$ and increasing current.",
+      "tip": "Frequent 2M CBSE competency question—state the reactance formula for each element!"
+    },
+    {
+      "id": "bq-37",
+      "topic": "No-Load Primary Current & Self-Regulation of a Transformer Under Load (NCERT Concept)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "(i) Why does the primary coil of an ideal transformer draw almost **zero current** when the secondary circuit is kept **open (no load)**? (1M)\n(ii) How does the primary current **automatically increase** as soon as an electrical appliance (load) is switched ON across the secondary? (1M)",
+      "ans": "[1M] **(i) Open Secondary (No Load):** With secondary open ($I_s = 0$), the primary acts as a pure high-inductance choke coil whose self-induced **back EMF $\\mathcal{E}_p$ nearly equals applied voltage $V_p$** ($V_p - \\mathcal{E}_p \\approx 0$), keeping primary current negligible (and $90^\\circ$ wattless).\n[1M] **(ii) Under Secondary Load:** Closing the secondary draws current $I_s$. By **Lenz's law**, secondary magnetic flux opposes the core flux, slightly lowering primary back EMF $\\mathcal{E}_p$. Consequently, $(V_p - \\mathcal{E}_p)$ rises and the AC mains automatically pushes a larger primary current $I_p$ to supply the extra load power.",
+      "tip": "High-value NCERT conceptual gem explaining how transformers conserve energy dynamically!"
+    },
+    {
+      "id": "bq-38",
+      "topic": "Finding R, L, Power Factor & Power of a Practical Coil Using DC & AC Supply (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "An inductive coil draws a steady current of $10\\text{ A}$ when connected across a **$100\\text{ V}$ DC** supply, and draws an RMS current of $5.0\\text{ A}$ when connected across a **$100\\text{ V}, 50\\text{ Hz}$ AC** supply. Calculate:\n(i) the ohmic resistance $R$ and AC impedance $Z$ of the coil,\n(ii) the self-inductance $L$ of the coil, and\n(iii) its power factor $\\cos\\phi$ and average power consumed on the AC supply.",
+      "ans": "[0.5M] **Given (in SI Units):**\nDC test: $V_{\\text{DC}} = 100\\text{ V},\\; I_{\\text{DC}} = 10\\text{ A}$. AC test: $V_{\\text{AC}} = 100\\text{ V},\\; I_{\\text{AC}} = 5.0\\text{ A},\\; f = 50\\text{ Hz}$.\n[0.75M] **(i) Ohmic Resistance ($R$) & AC Impedance ($Z$):**\nFor steady DC ($f = 0$), inductive reactance $X_L = 0$, so the coil offers **pure resistance $R$**:\n$$R = \\frac{V_{\\text{DC}}}{I_{\\text{DC}}} = \\frac{100}{10} = \\boxed{10\\,\\Omega}$$\nFor $50\\text{ Hz}$ AC, the coil offers total impedance $Z = \\sqrt{R^2 + X_L^2}$:\n$$Z = \\frac{V_{\\text{AC}}}{I_{\\text{AC}}} = \\frac{100}{5.0} = \\boxed{20\\,\\Omega}$$\n[1M] **(ii) Self-Inductance ($L$) of the Coil:**\n$$X_L = \\sqrt{Z^2 - R^2} = \\sqrt{(20)^2 - (10)^2} = \\sqrt{300} = 10\\sqrt{3} \\approx 17.32\\,\\Omega$$\nSince $X_L = 2\\pi f L$:\n$$L = \\frac{X_L}{2\\pi f} = \\frac{17.32}{2 \\times 3.1416 \\times 50} = \\frac{17.32}{314.16} \\approx 0.0551\\text{ H} = \\boxed{55.1\\text{ mH}}$$\n[0.75M] **(iii) Power Factor ($\\cos\\phi$) & Average Power ($P_{\\text{avg}}$) on AC:**\n$$\\cos\\phi = \\frac{R}{Z} = \\frac{10}{20} = \\boxed{0.50} \\quad (\\phi = 60^\\circ)$$\n$$P_{\\text{avg}} = V_{\\text{AC}} I_{\\text{AC}} \\cos\\phi = (100)(5.0)(0.50) = \\boxed{250\\text{ W}}$$\n*(Cross-check: $P_{\\text{avg}} = I_{\\text{AC}}^2 R = (5.0)^2(10) = 250\\text{ W}$!)*",
+      "tip": "One of the top-3 most repeated 3M AC numericals across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-39",
+      "topic": "Radio Tuning Variable Capacitance Range (NCERT Ex 7.10) & Z vs. f Graph",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-16",
+      "q": "A radio receiver tunes over the medium-wave (MW) broadcast frequency band from $800\\text{ kHz}$ to $1200\\text{ kHz}$. If its series LC tuning circuit has an effective inductance of $L = 200\\,\\mu\\text{H}$:\n(i) Calculate the required **minimum** and **maximum** capacitance range of its variable capacitor ($\\pi^2 = 9.87$).\n(ii) Sketch the variation of series LCR impedance $Z$ with frequency $f$, marking the capacitive and inductive regions.",
+      "ans": "[0.5M] **Given & Resonance Formula:**\nInductance $L = 200\\,\\mu\\text{H} = 2.0 \\times 10^{-4}\\text{ H}$; frequency range $f_1 = 800\\text{ kHz} = 8.0 \\times 10^5\\text{ Hz}$ to $f_2 = 1200\\text{ kHz} = 1.2 \\times 10^6\\text{ Hz}$.\nAt resonance, $f_0 = \\frac{1}{2\\pi\\sqrt{LC}} \\implies C = \\frac{1}{4\\pi^2 f_0^2 L}$.\n[1M] **(i)(a) Maximum Capacitance ($C_1$, corresponding to lowest frequency $f_1 = 800\\text{ kHz}$):**\n$$C_1 = \\frac{1}{4(9.87)(8.0 \\times 10^5)^2(2.0 \\times 10^{-4})} = \\frac{1}{(39.48)(6.4 \\times 10^{11})(2.0 \\times 10^{-4})} = \\frac{1}{5.053 \\times 10^9} \\approx 1.98 \\times 10^{-10}\\text{ F} = \\boxed{198\\text{ pF}}$$\n[1M] **(i)(b) Minimum Capacitance ($C_2$, corresponding to highest frequency $f_2 = 1200\\text{ kHz}$):**\n$$C_2 = \\frac{1}{4(9.87)(1.2 \\times 10^6)^2(2.0 \\times 10^{-4})} = \\frac{1}{(39.48)(1.44 \\times 10^{12})(2.0 \\times 10^{-4})} = \\frac{1}{1.137 \\times 10^{10}} \\approx 8.80 \\times 10^{-11}\\text{ F} = \\boxed{88\\text{ pF}}$$\nThus, the variable capacitor must span **$88\\text{ pF}$ to $198\\text{ pF}$**.\n[0.5M] **(ii) $Z$ vs. $f$ Graph:**\nSketch a V-shaped curve dipping to its minimum $Z_{\\min} = R$ at $f_0$: label $f < f_0$ as **capacitive ($X_C > X_L$)** and $f > f_0$ as **inductive ($X_L > X_C$)**.",
+      "tip": "Direct NCERT Exercise 7.10—remember lowest frequency needs **maximum** capacitance ($C \\propto 1/f_0^2$)!"
+    },
+    {
+      "id": "bq-40",
+      "topic": "Two-Element Black-Box Identification (X & Y) from Phase Angle + Numerical (CBSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "An unknown circuit element $X$ connected across a $200\\text{ V}, 50\\text{ Hz}$ AC supply draws an RMS current of $4.0\\text{ A}$ strictly **in phase** with the applied voltage. When a second element $Y$ is connected in **series** with $X$ across the same supply, the current **leads** the applied voltage by **$45^\\circ$**.\n(i) Identify elements $X$ and $Y$ with clear physical reasoning.\n(ii) Calculate the value of resistance / capacitance of $X$ and $Y$.\n(iii) Calculate the new series impedance $Z$, RMS current $I_2$, and average power dissipated.",
+      "ans": "[1M] **(i) Identification of Elements $X$ and $Y$:**\n- **Element $X$:** Current is strictly in phase ($\\phi = 0^\\circ$) with applied AC voltage $\\implies X$ is a **pure resistor ($R$)**.\n- **Element $Y$:** Adding $Y$ in series makes current **lead** voltage by $45^\\circ$ (a capacitive phase shift) $\\implies Y$ is a **pure capacitor ($C$)**.\n[1M] **(ii) Values of $R$ and $C$:**\n- From the first measurement: $$R = \\frac{V_{\\text{rms}}}{I_1} = \\frac{200}{4.0} = \\boxed{50\\,\\Omega}$$\n- For the series $R$-$C$ circuit with phase lead $\\phi = 45^\\circ$: $$\\tan 45^\\circ = \\frac{X_C}{R} \\implies 1 = \\frac{X_C}{50} \\implies X_C = 50\\,\\Omega$$\nUsing $X_C = \\frac{1}{2\\pi f C}$ ($f = 50\\text{ Hz}$):\n$$C = \\frac{1}{2\\pi(50)(50)} = \\frac{1}{5000\\pi} = \\frac{1}{15708} \\approx 6.37 \\times 10^{-5}\\text{ F} = \\boxed{63.7\\,\\mu\\text{F}}$$\n[1M] **(iii) Series Impedance ($Z$), Current ($I_2$) & Average Power ($P_{\\text{avg}}$):**\n$$Z = \\sqrt{R^2 + X_C^2} = \\sqrt{50^2 + 50^2} = 50\\sqrt{2} \\approx \\boxed{70.7\\,\\Omega}$$\n$$I_2 = \\frac{V_{\\text{rms}}}{Z} = \\frac{200}{50\\sqrt{2}} = 2\\sqrt{2} \\approx \\boxed{2.83\\text{ A}}$$\n$$P_{\\text{avg}} = I_2^2 R = (2\\sqrt{2})^2(50) = 8 \\times 50 = \\boxed{400\\text{ W}}$$",
+      "tip": "Signature CBSE 2025/2026/2027 competency question—always verify power via both $I^2 R$ and $VI\\cos 45^\\circ$!"
     }
   ]
 }
