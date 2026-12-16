@@ -14,6 +14,6 @@
     { "id": "ch11-dual-nature", "num": "CH 11", "title": "Dual Nature of Radiation & Matter", "unit": "Unit VII: Dual Nature", "ready": true },
     { "id": "ch12-atoms", "num": "CH 12", "title": "Atoms", "unit": "Unit VIII: Atoms & Nuclei", "ready": true },
     { "id": "ch13-nuclei", "num": "CH 13", "title": "Nuclei", "unit": "Unit VIII: Atoms & Nuclei", "ready": true },
-    { "id": "ch14-semiconductors", "num": "CH 14", "title": "Semiconductor Electronics", "unit": "Unit IX: Electronic Devices", "ready": false }
+    { "id": "ch14-semiconductors", "num": "CH 14", "title": "Semiconductor Electronics", "unit": "Unit IX: Electronic Devices", "ready": true }
   ]
 }
