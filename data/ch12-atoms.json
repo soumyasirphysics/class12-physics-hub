@@ -1,0 +1,1611 @@
+{
+  "id": "ch12-atoms",
+  "number": 12,
+  "title": "Atoms",
+  "unit": "Unit VIII: Atoms & Nuclei",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 4,
+    "WBCHSE": 4
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Geiger–Marsden α-Particle Scattering Experiment & Observations",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A narrow beam of $5.5\\text{ MeV}$ $\\alpha$-particles ($^4_2\\text{He}^{2+}$) from a $^{214}_{83}\\text{Bi}$ source struck a thin gold foil ($2.1 \\times 10^{-7}\\text{ m}$).\n**3 Key Observations:** (1) Over $99.86\\%$ passed straight through with $\\theta < 1^\\circ$ (**most of the atom is empty space**); (2) About $0.14\\%$ scattered through $\\theta > 1^\\circ$; (3) Roughly $1$ in $8000$ deflected by $\\theta > 90^\\circ$ (a few recoiled straight back at $180^\\circ$), proving all positive charge and almost the entire atomic mass reside in a tiny, dense **nucleus** ($\\sim 10^{-15}$–$10^{-14}\\text{ m}$).",
+      "note": "Number of scattered $\\alpha$-particles obeys Rutherford's scattering law: $N(\\theta) \\propto \\frac{1}{\\sin^4(\\theta/2)}$!"
+    },
+    {
+      "id": "law-2",
+      "title": "Distance of Closest Approach (r₀) & Impact Parameter (b)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Distance of Closest Approach ($r_0$):** The minimum distance from the centre of the nucleus at which a head-on approaching $\\alpha$-particle momentarily comes to rest ($K = U$): $$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{4Ze^2}{m v^2}$$ Gives an **upper limit** for nuclear radius.\n2. **Impact Parameter ($b$):** The perpendicular distance of the initial velocity vector of the $\\alpha$-particle from the centre of the nucleus: $$b = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2\\cot(\\theta/2)}{K}$$",
+      "note": "Head-on collision ($\\theta = 180^\\circ$) $\\implies \\cot 90^\\circ = 0 \\implies b = 0$! Large $b$ $\\implies$ tiny deflection ($\\theta \\to 0^\\circ$)."
+    },
+    {
+      "id": "law-3",
+      "title": "Rutherford's Nuclear Model & Its Two Major Limitations",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Nuclear Model (1911):** Positive charge and $> 99.9\\%$ mass are concentrated in a central nucleus ($\\sim 10^{-15}\\text{ m}$), while electrons revolve around it in circular orbits ($\\sim 10^{-10}\\text{ m}$) held by electrostatic attraction.\n**Two Fatal Limitations:**\n1. **Atomic Instability:** By classical electromagnetic theory, an accelerating orbiting electron must continuously radiate EM waves, lose energy, and spiral into the nucleus within $\\sim 10^{-8}\\text{ s}$—yet atoms are stable.\n2. **Continuous vs. Line Spectrum:** A spiralling electron would emit a **continuous spectrum** of all frequencies, contradicting the observed sharp **discrete line spectra** of gases.",
+      "note": "These two failures directly motivated Niels Bohr's quantum model in 1913!"
+    },
+    {
+      "id": "law-4",
+      "title": "Bohr's Three Postulates of the Hydrogen Atom (1913)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Stationary Orbits:** An electron can revolve around the nucleus only in certain discrete, stable circular orbits without radiating energy; Coulomb attraction supplies centripetal force ($\\frac{mv^2}{r} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{r^2}$).\n2. **Quantisation of Angular Momentum:** Only those orbits are allowed for which orbital angular momentum is an integral multiple of $\\frac{h}{2\\pi}$: $$L = m v r = \\frac{nh}{2\\pi} \\qquad (n = 1, 2, 3, \\dots)$$\n3. **Frequency (Transition) Condition:** Radiation is emitted or absorbed **only** when an electron jumps between two stationary orbits of energies $E_i$ and $E_f$: $$h\\nu = |E_i - E_f|$$",
+      "note": "Always write ALL THREE postulates clearly when asked for Bohr's postulates—each carries $1\\text{ M}$!"
+    },
+    {
+      "id": "law-5",
+      "title": "Bohr's Quantised Radius, Velocity & Total Energy of Hydrogen",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "For an electron in the $n^{\\text{th}}$ stationary orbit of Hydrogen ($Z = 1$):\n- **Orbit Radius:** $r_n = n^2 a_0 = 0.529\\,n^2\\text{ Å}$ ($r_n \\propto n^2$).\n- **Orbital Speed:** $v_n = \\frac{c}{137\\,n} \\approx \\frac{2.18 \\times 10^6}{n}\\text{ m s}^{-1}$ ($v_n \\propto 1/n$).\n- **Total Energy:** $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ ($K_n = +\\frac{13.6}{n^2}\\text{ eV}$, $U_n = -\\frac{27.2}{n^2}\\text{ eV}$).\n- **Key Energy Ratio:** $K_n = -E_n$ and $U_n = 2E_n$ ($K_n : U_n : E_n = +1 : -2 : -1$).",
+      "note": "Negative total energy signifies that the electron is **gravitationally/electrostatically bound** to the nucleus!"
+    },
+    {
+      "id": "law-6",
+      "title": "Excitation Energy, Ionisation Energy & Energy Levels of Hydrogen",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "- **Ground State ($n = 1$):** Lowest energy state ($E_1 = -13.6\\text{ eV}$); excited states: $E_2 = -3.40\\text{ eV}$, $E_3 = -1.51\\text{ eV}$, $E_4 = -0.85\\text{ eV}$, $E_\\infty = 0$.\n- **Excitation Energy / Potential:** Energy needed to lift an electron from ground state ($n = 1$) to a higher bound state (e.g., **first excitation energy** $1 \\to 2$ is $10.2\\text{ eV}$; first excitation potential $= 10.2\\text{ V}$).\n- **Ionisation Energy / Potential:** Minimum energy needed to remove the electron completely from $n = 1$ to $n = \\infty$ (**$13.6\\text{ eV}$**; ionisation potential $= 13.6\\text{ V}$).",
+      "note": "Binding energy of an electron in the $n^{\\text{th}}$ state is $|E_n| = +13.6/n^2\\text{ eV}$!"
+    },
+    {
+      "id": "law-7",
+      "title": "Hydrogen Spectral Series (Lyman to Pfund)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Transitions from higher orbits $n_2$ to a fixed lower orbit $n_1$ produce five characteristic spectral series ($\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, $R = 1.097 \\times 10^7\\text{ m}^{-1}$):\n1. **Lyman ($n_1 = 1, n_2 = 2,3,\\dots$):** **Ultraviolet (UV)** region ($912$–$1216\\text{ Å}$).\n2. **Balmer ($n_1 = 2, n_2 = 3,4,\\dots$):** **Visible** region ($3646$–$6563\\text{ Å}$; $H_\\alpha = 6563\\text{ Å}$).\n3. **Paschen ($n_1 = 3, n_2 = 4,5,\\dots$):** **Near Infrared**.\n4. **Brackett ($n_1 = 4, n_2 = 5,6,\\dots$):** **Infrared**.\n5. **Pfund ($n_1 = 5, n_2 = 6,7,\\dots$):** **Far Infrared**.",
+      "note": "Shortest $\\lambda$ (series limit): $n_2 = \\infty \\to n_1$. Longest $\\lambda$ (first line): $n_2 = n_1 + 1 \\to n_1$!"
+    },
+    {
+      "id": "law-8",
+      "title": "de Broglie's Explanation of Bohr's Second Postulate & Limitations of Bohr Model",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**de Broglie's Standing-Wave Condition (1924):** For an electron wave in a circular orbit of radius $r_n$ not to cancel itself by destructive interference, the orbit circumference must equal an **integral number of de Broglie wavelengths**: $$2\\pi r_n = n\\lambda = n\\left(\\frac{h}{mv_n}\\right) \\implies m v_n r_n = \\frac{nh}{2\\pi}$$\n**Limitations of Bohr's Model:** (1) Applicable **only to single-electron atoms/ions** ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$)—fails for multi-electron atoms; (2) Cannot explain **relative intensities** of spectral lines; (3) Cannot explain **fine structure** (doublets) or **Zeeman/Stark splitting**.",
+      "note": "One of the highest-probability 2M proofs in CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "law-9",
+      "title": "Hydrogen-Like Ions (Z > 1) & Bohr Magneton (μB)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Hydrogen-Like Single-Electron Ions ($\\text{He}^+, \\text{Li}^{2+}$):** Scaling with atomic number $Z$: $$r_n = 0.529\\frac{n^2}{Z}\\text{ Å}, \\qquad v_n = \\frac{c Z}{137\\,n}, \\qquad E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$$\n2. **Orbital Magnetic Moment & Bohr Magneton:** An electron orbiting in the $n^{\\text{th}}$ Bohr orbit produces magnetic dipole moment $\\mu_n = n\\left(\\frac{eh}{4\\pi m_e}\\right) = n\\mu_B$, where **Bohr magneton** $\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2$.",
+      "note": "ISC & WBCHSE syllabus."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Distance of Closest Approach (r₀) of an α-Particle in Head-On Scattering",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Energy Conservation at Momentary Rest ($r = r_0$)",
+          "math": "Consider an $\\alpha$-particle (charge $q_1 = +2e$, mass $m$, initial kinetic energy $K = \\frac{1}{2}mv^2$) heading straight toward a heavy stationary nucleus (charge $q_2 = +Ze$). As it approaches, kinetic energy converts into electrostatic potential energy until $v = 0$ at $r = r_0$: $$K = U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r_0}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Solving for $r_0$",
+          "math": "$$\\boxed{r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{4Ze^2}{mv^2}}$$ *(Since the $\\alpha$-particle turns back before touching the nuclear surface, nuclear radius $R < r_0$.)*"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Radius (rₙ) of the nth Bohr Orbit of Hydrogen & Bohr Radius (a₀)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Centripetal Force from Electrostatic Attraction",
+          "math": "For an electron ($m, -e$) revolving in a circular orbit of radius $r_n$ at speed $v_n$ around a nucleus ($+Ze$): $$\\frac{m v_n^2}{r_n} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{r_n^2} \\implies m v_n^2 r_n = \\frac{Ze^2}{4\\pi\\varepsilon_0} \\quad \\text{--- (1)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Bohr's Angular Momentum Quantisation",
+          "math": "From Bohr's second postulate, $m v_n r_n = \\frac{nh}{2\\pi} \\implies v_n = \\frac{nh}{2\\pi m r_n}$ --- (2)."
+        },
+        {
+          "mark": "1M",
+          "label": "Eliminating $v_n$ to Find $r_n$",
+          "math": "Substituting (2) into (1): $m\\left(\\frac{n^2 h^2}{4\\pi^2 m^2 r_n^2}\\right)r_n = \\frac{Ze^2}{4\\pi\\varepsilon_0}$, giving: $$\\boxed{r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2} = a_0\\frac{n^2}{Z}}$$ For Hydrogen ($Z = 1, n = 1$), **Bohr radius** $a_0 = \\frac{\\varepsilon_0 h^2}{\\pi m e^2} = \\boxed{0.529\\text{ Å}}$ ($r_n \\propto n^2$)."
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Velocity (vₙ), Orbital Frequency (fₙ) & Time Period (Tₙ) in the nth Bohr Orbit",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Orbital Speed ($v_n$)",
+          "math": "Substituting $r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2}$ into $v_n = \\frac{nh}{2\\pi m r_n}$: $$\\boxed{v_n = \\frac{Z e^2}{2\\varepsilon_0 h n} = \\frac{c}{137}\\frac{Z}{n}} \\quad \\left(\\alpha = \\frac{e^2}{2\\varepsilon_0 h c} \\approx \\frac{1}{137}\\right)$$ For H ($n = 1$): $v_1 \\approx 2.18 \\times 10^6\\text{ m s}^{-1}$ ($v_n \\propto 1/n$)."
+        },
+        {
+          "mark": "1M",
+          "label": "Time Period ($T_n$) & Orbital Frequency ($f_n$)",
+          "math": "Since $r_n \\propto n^2/Z$ and $v_n \\propto Z/n$: $$T_n = \\frac{2\\pi r_n}{v_n} \\propto \\boxed{\\frac{n^3}{Z^2}}, \\qquad f_n = \\frac{1}{T_n} = \\frac{v_n}{2\\pi r_n} \\propto \\boxed{\\frac{Z^2}{n^3}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Total Energy (Eₙ), Kinetic Energy (Kₙ) & Potential Energy (Uₙ) in the nth Bohr Orbit",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Kinetic Energy ($K_n$) & Electrostatic Potential Energy ($U_n$)",
+          "math": "From $\\frac{mv_n^2}{r_n} = \\frac{Ze^2}{4\\pi\\varepsilon_0 r_n^2}$:"
+        },
+        {
+          "mark": "- Kinetic energy: $K_n = \\frac{1}{2}m v_n^2 = \\boxed{+\\frac{Ze^2}{8\\pi\\varepsilon_0 r_n}}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- Potential energy: $U_n = \\boxed{-\\frac{Ze^2}{4\\pi\\varepsilon_0 r_n}}$ (note $U_n = -2 K_n$).",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Total Energy ($E_n = K_n + U_n$)",
+          "math": "$$E_n = \\frac{Ze^2}{8\\pi\\varepsilon_0 r_n} - \\frac{Ze^2}{4\\pi\\varepsilon_0 r_n} = -\\frac{Ze^2}{8\\pi\\varepsilon_0 r_n} \\quad (\\text{hence } K_n = -E_n, \\; U_n = 2E_n)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substituting $r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2}$",
+          "math": "$$\\boxed{E_n = -\\frac{m Z^2 e^4}{8\\varepsilon_0^2 h^2 n^2} = -13.6\\frac{Z^2}{n^2}\\text{ eV}}$$ For Hydrogen ($Z = 1$): $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ ($E_1 = -13.6\\text{ eV}, E_2 = -3.40\\text{ eV}, E_3 = -1.51\\text{ eV}$)."
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Rydberg Formula & Expression for Rydberg Constant (R) for Hydrogen Spectra",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Photon Energy from Bohr's Third Postulate",
+          "math": "When an electron jumps from higher orbit $n_2$ to lower orbit $n_1$ ($n_2 > n_1$), emitted photon frequency $\\nu$ satisfies: $$h\\nu = \\frac{hc}{\\lambda} = E_{n_2} - E_{n_1} = \\left(-\\frac{m Z^2 e^4}{8\\varepsilon_0^2 h^2 n_2^2}\\right) - \\left(-\\frac{m Z^2 e^4}{8\\varepsilon_0^2 h^2 n_1^2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Wave Number ($\\bar{\\nu} = 1/\\lambda$) & Rydberg Constant ($R$)",
+          "math": "Dividing both sides by $hc$: $$\\boxed{\\frac{1}{\\lambda} = R Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)}, \\qquad \\boxed{R = \\frac{m e^4}{8\\varepsilon_0^2 h^3 c} \\approx 1.097 \\times 10^7\\text{ m}^{-1}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Series Limits & First Lines (Hydrogen, $Z = 1$)",
+          "math": "Setting $n_1 = 1, 2, 3, 4, 5$ yields the **Lyman, Balmer, Paschen, Brackett, and Pfund** series. Shortest $\\lambda$ (series limit): $n_2 = \\infty \\implies \\lambda_{\\min} = \\frac{n_1^2}{R}$."
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "de Broglie's Explanation of Bohr's Second Postulate (Quantisation of Angular Momentum)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Stationary Standing-Wave Condition Around a Circular Orbit",
+          "math": "Treating an orbiting electron as a de Broglie matter wave of wavelength $\\lambda = \\frac{h}{mv_n}$, a **stationary (non-radiating) orbit** can persist ONLY if the wave interferes constructively with itself after each revolution—requiring the circumference to hold an integral number of wavelengths: $$\\boxed{2\\pi r_n = n\\lambda} \\qquad (n = 1, 2, 3, \\dots)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Recovering Bohr's Quantisation Rule",
+          "math": "Substituting $\\lambda = \\frac{h}{m v_n}$: $$2\\pi r_n = n\\left(\\frac{h}{m v_n}\\right) \\implies \\boxed{L_n = m v_n r_n = \\frac{nh}{2\\pi}}$$ *(Thus Bohr's quantisation postulate arises naturally from the standing-wave nature of electrons!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Shortest & Longest Wavelengths of Lyman and Balmer Series",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Lyman Series ($n_1 = 1$, UV Region, $1/R = 911.6\\text{ Å}$)",
+          "math": "- **Shortest $\\lambda$ ($\\infty \\to 1$):** $\\frac{1}{\\lambda_{\\min}} = R\\left(1 - 0\\right) \\implies \\lambda_{\\min} = \\frac{1}{R} \\approx \\boxed{912\\text{ Å}}$ ($91.2\\text{ nm}$)."
+        },
+        {
+          "mark": "- **Longest $\\lambda$ ($2 \\to 1$):** $\\frac{1}{\\lambda_{\\max}} = R\\left(1 - \\frac{1}{4}\\right) = \\frac{3R}{4} \\implies \\lambda_{\\max} = \\frac{4}{3R} \\approx \\boxed{1216\\text{ Å}}$ ($121.6\\text{ nm}$).",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Balmer Series ($n_1 = 2$, Visible Region)",
+          "math": "- **Shortest $\\lambda$ ($\\infty \\to 2$):** $\\frac{1}{\\lambda_{\\min}} = \\frac{R}{4} \\implies \\lambda_{\\min} = \\frac{4}{R} \\approx \\boxed{3646\\text{ Å}}$ ($364.6\\text{ nm}$)."
+        },
+        {
+          "mark": "- **Longest $\\lambda$ ($H_\\alpha, 3 \\to 2$):** $\\frac{1}{\\lambda_{\\max}} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36} \\implies \\lambda_{\\max} = \\frac{36}{5R} \\approx \\boxed{6563\\text{ Å}}$ ($656.3\\text{ nm}$).",
+          "label": "Step",
+          "math": ""
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Maximum Number of Emission Spectral Lines from Excited Level n",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Counting All Distinct Downward Transitions",
+          "math": "A large sample of Hydrogen atoms excited to level $n$ can de-excite to the ground state ($n = 1$) via every possible pair of levels $(n_2, n_1)$ with $1 \\le n_1 < n_2 \\le n$."
+        },
+        {
+          "mark": "1M",
+          "label": "Combinatorial Formula",
+          "math": "Total number of distinct emission lines equals $^nC_2$: $$\\boxed{N = \\frac{n(n - 1)}{2}}$$ *(For $n = 4 \\to 1$: $N = \\frac{4 \\times 3}{2} = 6$ lines: 3 Lyman, 2 Balmer, 1 Paschen!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Classical Instability of Rutherford's Atom (Qualitative Energy Balance)",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Centripetal Acceleration & Classical Radiation",
+          "math": "In Rutherford's planetary model, an orbiting electron undergoes continuous centripetal acceleration $a = v^2/r$. By Maxwell's classical electrodynamics, every accelerating charge must continuously radiate electromagnetic energy."
+        },
+        {
+          "mark": "1M",
+          "label": "Orbital Collapse & Continuous Spectrum",
+          "math": "Continuous energy loss decreases orbit radius $r$ and increases orbital frequency smoothly until the electron spirals into the nucleus in $\\sim 10^{-8}\\text{ s}$, emitting a **continuous spectrum**—contradicting both atomic stability and sharp line spectra."
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "de Broglie Wavelength of an Electron in the nth Bohr Orbit",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Relating $\\lambda_n$ Directly to Bohr Radius $a_0$",
+          "math": "From de Broglie's standing-wave condition $2\\pi r_n = n\\lambda_n$ and Bohr's radius $r_n = n^2 a_0 / Z$: $$\\lambda_n = \\frac{2\\pi r_n}{n} = \\frac{2\\pi (n^2 a_0 / Z)}{n} = \\boxed{\\frac{2\\pi a_0 n}{Z}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Hydrogen Numerical Values ($Z = 1, a_0 = 0.529\\text{ Å}$)",
+          "math": "$$\\lambda_1 = 2\\pi a_0 \\approx \\boxed{3.32\\text{ Å}}, \\qquad \\lambda_n = 3.32\\,n\\text{ Å} \\quad (\\lambda_n \\propto n)$$ *(Note: As $n$ increases, electron speed $v_n \\propto 1/n$ decreases, so its de Broglie wavelength $\\lambda_n$ increases linearly with $n$!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Orbital Magnetic Dipole Moment & Bohr Magneton (μB)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Equivalent Current & Magnetic Moment of Orbiting Electron",
+          "math": "An electron ($e$) orbiting at speed $v$ in radius $r$ completes $f = v/(2\\pi r)$ revolutions/s, forming circular current $I = ef = \\frac{ev}{2\\pi r}$. Its magnetic dipole moment is: $$\\mu_l = I A = \\left(\\frac{ev}{2\\pi r}\\right)(\\pi r^2) = \\frac{evr}{2} = \\frac{e}{2m_e}(m_e v r) = \\boxed{\\frac{e}{2m_e} L}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Quantisation & Bohr Magneton ($\\mu_B$)",
+          "math": "Substituting Bohr's quantised angular momentum $L_n = \\frac{nh}{2\\pi}$: $$\\mu_n = n\\left(\\frac{eh}{4\\pi m_e}\\right) = \\boxed{n\\mu_B}, \\qquad \\mu_B = \\frac{eh}{4\\pi m_e} = \\boxed{9.27 \\times 10^{-24}\\text{ A m}^2}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Recoil Speed of a Hydrogen Atom Emitting a Spectral Photon",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Conservation of Linear Momentum During Photon Emission",
+          "math": "When a stationary Hydrogen atom (mass $M_H$) emits a photon of energy $\\Delta E$ (momentum $p_{\\text{ph}} = \\frac{\\Delta E}{c}$), the atom recoils in the opposite direction with speed $v_{\\text{recoil}}$ such that $M_H v_{\\text{recoil}} = p_{\\text{ph}}$:"
+        },
+        {
+          "mark": "1M",
+          "label": "Recoil Speed Formula",
+          "math": "$$\\boxed{v_{\\text{recoil}} = \\frac{\\Delta E}{M_H c} = \\frac{h}{M_H \\lambda}}$$ *(For $n = 2 \\to 1$, $\\Delta E = 10.2\\text{ eV}$: $v_{\\text{recoil}} \\approx 3.26\\text{ m s}^{-1}$ — tiny compared to thermal speeds!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "Photon vs. Electron-Beam Excitation of Hydrogen & Absorption vs. Emission Spectra",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-exr' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-exg' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='24' y1='40' x2='184' y2='40' stroke='#0f172a' stroke-width='1.8'/><line x1='24' y1='86' x2='184' y2='86' stroke='#0f172a' stroke-width='1.8'/><line x1='24' y1='148' x2='184' y2='148' stroke='#0f172a' stroke-width='2.2'/><text x='18' y='34' font-size='9' font-weight='bold' fill='#475569'>n=3 (-1.51 eV)</text><text x='18' y='80' font-size='9' font-weight='bold' fill='#475569'>n=2 (-3.40 eV)</text><text x='18' y='162' font-size='9' font-weight='bold' fill='#475569'>n=1 (-13.6 eV)</text><line x1='104' y1='146' x2='104' y2='22' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='4,3' marker-end='url(#arr-ch12-exr)'/><text x='112' y='118' font-size='10' font-weight='bold' fill='#dc2626'>12.5 eV Photon</text><text x='112' y='132' font-size='9' font-weight='bold' fill='#dc2626'>NOT absorbed!</text><text x='32' y='178' font-size='10' font-weight='bold' fill='#dc2626'>(a) Needs EXACT ΔE</text><line x1='244' y1='40' x2='404' y2='40' stroke='#0f172a' stroke-width='1.8'/><line x1='244' y1='86' x2='404' y2='86' stroke='#0f172a' stroke-width='1.8'/><line x1='244' y1='148' x2='404' y2='148' stroke='#0f172a' stroke-width='2.2'/><line x1='304' y1='146' x2='304' y2='44' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch12-exg)'/><text x='314' y='108' font-size='10' font-weight='bold' fill='#15803d'>12.5 eV e⁻ Beam</text><text x='314' y='122' font-size='9' font-weight='bold' fill='#15803d'>Excites 1 → 3</text><text x='314' y='136' font-size='9' fill='#475569'>(0.41 eV left on e⁻)</text><text x='246' y='178' font-size='10' font-weight='bold' fill='#15803d'>(b) Partial transfer OK</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Photon Excitation Rule (All-or-Nothing Absorption)",
+          "math": "A bound hydrogen atom can absorb an incident photon ONLY if its energy $E_{\\text{ph}} = h\\nu$ **exactly matches** an allowed energy gap $\\Delta E = E_n - E_1$ ($10.2\\text{ eV}, 12.09\\text{ eV}, 12.75\\text{ eV}, \\dots$) OR exceeds the ionisation energy ($\\ge 13.6\\text{ eV}$). A $12.5\\text{ eV}$ photon matches no gap and passes straight through **unabsorbed**!"
+        },
+        {
+          "mark": "1M",
+          "label": "Electron-Beam Excitation Rule (Partial Transfer Allowed)",
+          "math": "An incident kinetic electron can transfer **any exact fraction** of its kinetic energy to the atom in an inelastic collision and fly away with the leftover kinetic energy. Thus a $12.5\\text{ eV}$ electron transfers $12.09\\text{ eV}$ (exciting H to $n = 3$) and leaves with $0.41\\text{ eV}$!"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Absorption vs. Emission Spectra",
+          "math": "Cool room-temperature hydrogen atoms reside in $n = 1$, so **absorption** shows only **Lyman** dark lines; excited gas cascades through all lower levels, so **emission** shows Lyman, Balmer, and Paschen bright lines."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Rutherford α-Particle Scattering Trajectories (Impact Parameter b & Closest Approach r₀)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Heavy positive nucleus (+Ze) at centre; head-on α-particle (b = 0) stops at distance r₀ and recoils 180°; larger b gives smaller scattering angle θ.",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-d1b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><line x1='24' y1='106' x2='392' y2='106' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='5,3'/><circle cx='302' cy='106' r='16' fill='#fee2e2' stroke='#dc2626' stroke-width='2.2'/><text x='289' y='110' font-size='11' font-weight='bold' fill='#dc2626'>+Ze</text><line x1='36' y1='106' x2='240' y2='106' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch12-d1r)'/><path d='M 244,106 Q 252,114 236,118 L 154,118' fill='none' stroke='#dc2626' stroke-width='1.8' stroke-dasharray='4,2' marker-end='url(#arr-ch12-d1r)'/><path d='M 36,68 L 234,68 Q 288,68 358,24' fill='none' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ch12-d1b)'/><path d='M 36,144 L 234,144 Q 288,144 358,184' fill='none' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch12-d1b)'/><path d='M 36,36 L 382,36' fill='none' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch12-d1b)'/><line x1='224' y1='68' x2='224' y2='106' stroke='#15803d' stroke-width='1.8'/><line x1='244' y1='96' x2='244' y2='116' stroke='#dc2626' stroke-width='1.6'/><text x='206' y='92' font-size='12' font-weight='bold' fill='#15803d'>b</text><text x='254' y='96' font-size='11' font-weight='bold' fill='#dc2626'>← r₀ →</text><text x='362' y='28' font-size='11' font-weight='bold' fill='#1e3a8a'>θ</text><text x='42' y='28' font-size='10' font-weight='bold' fill='#15803d'>Large b (θ ≈ 0°)</text><text x='42' y='132' font-size='10' font-weight='bold' fill='#dc2626'>b = 0 (180° recoil)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Rutherford Scattering Graph: Number of Scattered α-Particles N(θ) vs. Angle θ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: N(θ) ∝ 1/sin⁴(θ/2); huge count at small angles (θ → 0°), falling steeply by many orders of magnitude toward θ = 180°.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='54' y1='146' x2='370' y2='146' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d2)'/><line x1='54' y1='146' x2='54' y2='20' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d2)'/><path d='M 70,26 C 84,84 126,120 206,132 C 266,139 314,141 352,142' fill='none' stroke='#dc2626' stroke-width='2.8'/><text x='64' y='32' font-size='11' font-weight='bold' fill='#0f172a'>N(θ) (log scale)</text><text x='324' y='164' font-size='11' font-weight='bold' fill='#0f172a'>180° (θ)</text><text x='194' y='164' font-size='10' font-weight='bold' fill='#475569'>90°</text><text x='50' y='164' font-size='10' font-weight='bold' fill='#475569'>0°</text><text x='154' y='74' font-size='12' font-weight='bold' fill='#dc2626'>N(θ) ∝ 1 / sin⁴(θ/2)</text><text x='154' y='96' font-size='10' font-weight='bold' fill='#1e3a8a'>Matches point-like nucleus!</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Bohr's Stationary Orbits (rₙ = n²a₀) & Photon Emission During Quantum Jump",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Nucleus (+e) at centre; concentric circular orbits n = 1 (a₀), n = 2 (4a₀), n = 3 (9a₀); electron jumping n = 3 → n = 2 emitting photon hν = E₃ - E₂.",
+      "svg": "<svg viewBox='0 0 410 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='410' height='190' fill='#ffffff'/><circle cx='120' cy='95' r='78' fill='none' stroke='#93c5fd' stroke-width='2'/><circle cx='120' cy='95' r='52' fill='none' stroke='#3b82f6' stroke-width='2'/><circle cx='120' cy='95' r='26' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='120' cy='95' r='7' fill='#dc2626'/><circle cx='198' cy='95' r='4.5' fill='#15803d'/><line x1='192' y1='95' x2='176' y2='95' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch12-d3)'/><path d='M 188,78 Q 198,68 208,78 T 228,78 T 248,78' fill='none' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch12-d3)'/><text x='106' y='64' font-size='10' font-weight='bold' fill='#1e3a8a'>n=1</text><text x='106' y='38' font-size='10' font-weight='bold' fill='#3b82f6'>n=2</text><text x='106' y='13' font-size='10' font-weight='bold' fill='#1e3a8a'>n=3</text><text x='232' y='50' font-size='11' font-weight='bold' fill='#dc2626'>Emitted Photon:</text><text x='232' y='68' font-size='11' font-weight='bold' fill='#dc2626'>hν = Ei - Ef</text><text x='232' y='106' font-size='11' font-weight='bold' fill='#0f172a'>Quantised Orbits:</text><text x='232' y='126' font-size='11' font-weight='bold' fill='#1e3a8a'>rn = 0.529 n² Å</text><text x='232' y='148' font-size='11' font-weight='bold' fill='#15803d'>L = n(h / 2π)</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Hydrogen Atom Energy Level Diagram Showing Lyman, Balmer & Paschen Series",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Horizontal energy levels n = 1 (-13.6 eV), n = 2 (-3.4 eV), n = 3 (-1.51 eV), n = 4 (-0.85 eV), n = ∞ (0 eV); downward arrows to n = 1 (Lyman UV), n = 2 (Balmer Visible), n = 3 (Paschen IR).",
+      "svg": "<svg viewBox='0 0 430 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d4r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-d4b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch12-d4g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='205' fill='#ffffff'/><line x1='74' y1='20' x2='370' y2='20' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='74' y1='42' x2='370' y2='42' stroke='#0f172a' stroke-width='1.6'/><line x1='74' y1='64' x2='370' y2='64' stroke='#0f172a' stroke-width='1.8'/><line x1='74' y1='102' x2='370' y2='102' stroke='#0f172a' stroke-width='2'/><line x1='74' y1='176' x2='370' y2='176' stroke='#0f172a' stroke-width='2.4'/><text x='14' y='24' font-size='10' font-weight='bold' fill='#475569'>n=∞  0 eV</text><text x='14' y='46' font-size='10' font-weight='bold' fill='#0f172a'>n=4 -0.85</text><text x='14' y='68' font-size='10' font-weight='bold' fill='#0f172a'>n=3 -1.51</text><text x='14' y='106' font-size='10' font-weight='bold' fill='#0f172a'>n=2 -3.40</text><text x='14' y='180' font-size='10' font-weight='bold' fill='#dc2626'>n=1 -13.6</text><line x1='108' y1='102' x2='108' y2='172' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch12-d4b)'/><line x1='128' y1='64' x2='128' y2='172' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch12-d4b)'/><line x1='148' y1='42' x2='148' y2='172' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch12-d4b)'/><line x1='216' y1='64' x2='216' y2='98' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch12-d4r)'/><line x1='236' y1='42' x2='236' y2='98' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch12-d4r)'/><line x1='256' y1='20' x2='256' y2='98' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch12-d4r)'/><line x1='326' y1='42' x2='326' y2='60' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch12-d4g)'/><line x1='346' y1='20' x2='346' y2='60' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch12-d4g)'/><text x='98' y='194' font-size='10' font-weight='bold' fill='#7e22ce'>Lyman (UV)</text><text x='194' y='122' font-size='10' font-weight='bold' fill='#dc2626'>Balmer (Visible)</text><text x='304' y='82' font-size='10' font-weight='bold' fill='#15803d'>Paschen (IR)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "de Broglie Standing Electron Wave in Bohr Orbit n = 4 (2πr₄ = 4λ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Circular reference orbit of radius r₄; closed standing wave with 4 complete wavelengths fitting seamlessly around circumference (constructive interference).",
+      "svg": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><rect width='410' height='185' fill='#ffffff'/><circle cx='120' cy='92' r='56' fill='none' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='120' cy='92' r='6' fill='#dc2626'/><path d='M 120,24 C 146,24 148,54 160,52 C 172,50 188,66 188,92 C 188,118 160,120 160,132 C 160,144 146,160 120,160 C 94,160 92,130 80,132 C 68,134 52,118 52,92 C 52,66 80,64 80,52 C 80,40 94,24 120,24 Z' fill='rgba(30,58,138,0.06)' stroke='#1e3a8a' stroke-width='2.4'/><text x='216' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Standing Wave (n = 4):</text><text x='216' y='78' font-size='12' font-weight='bold' fill='#1e3a8a'>2π rₙ = n λ</text><text x='216' y='106' font-size='11' font-weight='bold' fill='#dc2626'>Since λ = h / (mvₙ):</text><text x='216' y='134' font-size='12' font-weight='bold' fill='#15803d'>m vₙ rₙ = n (h / 2π)</text><text x='72' y='176' font-size='10' font-weight='bold' fill='#475569'>4 full waves = stable orbit</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Variation of Kinetic (Kₙ), Potential (Uₙ) & Total Energy (Eₙ) with Orbit Number n",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Kₙ = +13.6/n² (positive curve falling to 0); Eₙ = -13.6/n² (negative curve rising to 0); Uₙ = -27.2/n² = 2Eₙ (lowest negative curve rising to 0).",
+      "svg": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='185' fill='#ffffff'/><line x1='52' y1='86' x2='378' y2='86' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d6)'/><line x1='58' y1='174' x2='58' y2='14' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d6)'/><path d='M 84,30 C 122,68 184,78 354,83' fill='none' stroke='#15803d' stroke-width='2.6'/><path d='M 84,132 C 122,102 184,93 354,89' fill='none' stroke='#1e3a8a' stroke-width='2.6'/><path d='M 84,168 C 122,120 184,102 354,92' fill='none' stroke='#dc2626' stroke-width='2.4' stroke-dasharray='5,3'/><text x='66' y='24' font-size='11' font-weight='bold' fill='#0f172a'>Energy (eV)</text><text x='366' y='100' font-size='11' font-weight='bold' fill='#0f172a'>n</text><text x='150' y='44' font-size='11' font-weight='bold' fill='#15803d'>Kₙ = +13.6/n² (&gt; 0)</text><text x='184' y='118' font-size='11' font-weight='bold' fill='#1e3a8a'>Eₙ = -13.6/n²</text><text x='150' y='158' font-size='11' font-weight='bold' fill='#dc2626'>Uₙ = -27.2/n² = 2Eₙ</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Orbital Magnetic Dipole Moment (μₗ) & Angular Momentum (L) of an Orbiting Electron",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Electron (-e) revolving anti-clockwise creates clockwise conventional current I; orbital angular momentum L points UP, magnetic dipole moment μₗ points DOWN (opposite to L).",
+      "svg": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d7r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-d7b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><ellipse cx='120' cy='92' rx='72' ry='24' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='120' cy='92' r='6' fill='#dc2626'/><circle cx='192' cy='92' r='5' fill='#15803d'/><line x1='120' y1='92' x2='120' y2='22' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch12-d7b)'/><line x1='120' y1='92' x2='120' y2='162' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch12-d7r)'/><text x='128' y='34' font-size='12' font-weight='bold' fill='#1e3a8a'>L (up)</text><text x='128' y='162' font-size='12' font-weight='bold' fill='#dc2626'>μₗ (down)</text><text x='198' y='88' font-size='11' font-weight='bold' fill='#15803d'>e⁻</text><text x='224' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Orbital Dipole Moment:</text><text x='224' y='78' font-size='11' font-weight='bold' fill='#1e3a8a'>μₗ = -(e / 2mₑ) L</text><text x='224' y='106' font-size='11' font-weight='bold' fill='#dc2626'>μₙ = n μB  (n = 1, 2...)</text><text x='224' y='134' font-size='10' font-weight='bold' fill='#15803d'>μB = 9.27 × 10⁻²⁴ A m²</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Distance of Closest Approach & Impact Parameter",
+      "expr": "$$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K}, \\qquad b = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2\\cot(\\theta/2)}{K}$$",
+      "units": "$K$ = initial kinetic energy of $\\alpha$-particle (in joules); $b = 0 \\iff \\theta = 180^\\circ$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Rutherford Scattering Law",
+      "expr": "$$N(\\theta) \\propto \\frac{Z^2}{K^2 \\sin^4(\\theta/2)}$$",
+      "units": "Valid for thin metal foils & non-nuclear-contact scattering",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Bohr's Postulates (Force, Quantisation & Photon Jump)",
+      "expr": "$$\\frac{mv^2}{r} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{r^2}, \\qquad L = mvr = \\frac{nh}{2\\pi}, \\qquad h\\nu = |E_i - E_f|$$",
+      "units": "$\\hbar = \\frac{h}{2\\pi} = 1.055 \\times 10^{-34}\\text{ J s}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Radius of the nth Bohr Orbit",
+      "expr": "$$r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2} = 0.529\\frac{n^2}{Z}\\text{ Å}$$",
+      "units": "Bohr radius ($Z=1, n=1$): $a_0 = 0.529\\text{ Å} = 5.29 \\times 10^{-11}\\text{ m}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Velocity, Time Period & Frequency in the nth Orbit",
+      "expr": "$$v_n = \\frac{Z e^2}{2\\varepsilon_0 h n} = \\frac{c}{137}\\frac{Z}{n} \\approx 2.18 \\times 10^6\\frac{Z}{n}\\text{ m s}^{-1}$$\n$$T_n \\propto \\frac{n^3}{Z^2}, \\qquad f_n \\propto \\frac{Z^2}{n^3}$$",
+      "units": "Fine-structure constant $\\alpha = \\frac{v_1}{c} \\approx \\frac{1}{137}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Kinetic, Potential & Total Energy of the nth Bohr Orbit",
+      "expr": "$$E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}, \\qquad K_n = -E_n, \\qquad U_n = 2E_n$$",
+      "units": "Ratio $K_n : U_n : E_n = +1 : -2 : -1$; for H: $E_1 = -13.6\\text{ eV}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Hydrogen Energy Levels & Key Transition Energies",
+      "expr": "$$E_1 = -13.6\\text{ eV}, \\; E_2 = -3.40\\text{ eV}, \\; E_3 = -1.51\\text{ eV}, \\; E_4 = -0.85\\text{ eV}$$\n$$2\\to 1: 10.2\\text{ eV}; \\quad 3\\to 1: 12.09\\text{ eV}; \\quad 3\\to 2\\,(H_\\alpha): 1.89\\text{ eV}$$",
+      "units": "Quick wavelength: $\\lambda\\text{ (Å)} = \\frac{12400}{\\Delta E\\text{ (eV)}}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Rydberg Formula & Rydberg Constant (R)",
+      "expr": "$$\\frac{1}{\\lambda} = R Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right), \\qquad R = \\frac{me^4}{8\\varepsilon_0^2 h^3 c} = 1.097 \\times 10^7\\text{ m}^{-1}$$",
+      "units": "$\\frac{1}{R} = 911.6\\text{ Å} = 91.16\\text{ nm}$ (Lyman series limit)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Spectral Series Regions & Shortest/Longest Wavelengths (H)",
+      "expr": "$$\\text{Lyman }(n_1=1, \\text{UV}): 912\\text{–}1216\\text{ Å}; \\quad \\text{Balmer }(n_1=2, \\text{Vis}): 3646\\text{–}6563\\text{ Å}$$\n$$\\text{Paschen }(n_1=3), \\; \\text{Brackett }(n_1=4), \\; \\text{Pfund }(n_1=5): \\text{Infrared}$$",
+      "units": "Shortest $\\lambda$: $n_2 = \\infty$; Longest $\\lambda$: $n_2 = n_1 + 1$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Maximum Number of Emission Spectral Lines",
+      "expr": "$$N_{\\text{max}} = \\frac{n(n - 1)}{2} \\quad (\\text{from level } n \\text{ to } 1); \\qquad N_{n_2 \\to n_1} = \\frac{(n_2 - n_1)(n_2 - n_1 + 1)}{2}$$",
+      "units": "For $n = 3$: $3$ lines; $n = 4$: $6$ lines; $n = 5$: $10$ lines",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "de Broglie Standing Wave & Electron Wavelength in nth Orbit",
+      "expr": "$$2\\pi r_n = n\\lambda_n \\implies \\lambda_n = \\frac{2\\pi a_0 n}{Z} = 3.32\\frac{n}{Z}\\text{ Å}$$",
+      "units": "Orbit number $n$ equals the exact number of full de Broglie waves!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Orbital Magnetic Moment, Bohr Magneton & Recoil Speed",
+      "expr": "$$\\mu_n = n\\mu_B, \\qquad \\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2, \\qquad v_{\\text{recoil}} = \\frac{\\Delta E}{M_H c}$$",
+      "units": "ISC & WBCHSE; gyromagnetic ratio $\\mu_l / L = e / (2m_e)$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "Scattering Ratio, Nuclear Magnetic Field & Macroscopic Quantum Number",
+      "expr": "$$\\frac{N(\\theta_2)}{N(\\theta_1)} = \\frac{\\sin^4(\\theta_1 / 2)}{\\sin^4(\\theta_2 / 2)}, \\qquad n_{\\text{macro}} = \\frac{2\\pi M v r}{h}$$\n$$I_n = \\frac{e v_n}{2\\pi r_n} \\propto \\frac{Z^2}{n^3}, \\qquad B_{\\text{nucleus}} = \\frac{\\mu_0 I_n}{2 r_n} \\propto \\frac{Z^3}{n^5}$$",
+      "units": "In H ($n = 1$): $I_1 = 1.05\\text{ mA}$, $B_1 \\approx 12.5\\text{ T}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Thinking Total Energy Decreases When Electron Moves to a Higher Orbit",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying $E_2 = -3.4\\text{ eV}$ is smaller than $E_1 = -13.6\\text{ eV}$ because $3.4 < 13.6$.",
+      "fix": "Mind the **minus sign**! $-3.4 > -13.6$: as $n$ increases, **total energy $E_n$ and potential energy $U_n$ INCREASE** (become less negative toward $0$), while **kinetic energy $K_n$ DECREASES**!"
+    },
+    {
+      "id": "trp-2",
+      "title": "Confusing Kinetic Energy, Potential Energy & Total Energy Signs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $U_n = -13.6\\text{ eV}$ and $K_n = +6.8\\text{ eV}$ for ground-state hydrogen.",
+      "fix": "Lock in the golden Virial rule: **$K_n = -E_n$** and **$U_n = 2E_n$**! For $E_1 = -13.6\\text{ eV}$: **$K_1 = +13.6\\text{ eV}$** and **$U_1 = -27.2\\text{ eV}$** ($+13.6 - 27.2 = -13.6\\text{ eV}$)!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Swapping Shortest Wavelength & Longest Wavelength Transitions",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $n_2 = 2 \\to n_1 = 1$ for the *shortest* wavelength of the Lyman series.",
+      "fix": "Because $\\lambda = hc/\\Delta E$ is **inversely** proportional to energy jump $\\Delta E$: **Shortest $\\lambda$ (series limit)** = **largest energy jump ($\\infty \\to n_1$)**; **Longest $\\lambda$ (first line)** = **smallest jump ($n_1 + 1 \\to n_1$)**!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Confusing Distance of Closest Approach (r₀) with Exact Nuclear Radius",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Stating that $r_0$ measured in Rutherford scattering equals the exact radius of the gold nucleus.",
+      "fix": "$r_0$ is ONLY an **upper limit** for nuclear radius ($R < r_0$), because Coulomb repulsion turns the $5.5\\text{ MeV}$ $\\alpha$-particle back *before* it reaches the nuclear surface!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Forgetting the Factor of 2 (α-Particle Charge = 2e) in r₀ & b",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{K}$ instead of $\\frac{2Ze^2}{K}$.",
+      "fix": "An $\\alpha$-particle ($^4_2\\text{He}^{2+}$) carries charge **$q_1 = +2e$**, so $q_1 q_2 = 2Ze^2$! (For a **proton** projectile, $q_1 = +e$, so $r_0$ is half as large!)"
+    },
+    {
+      "id": "trp-6",
+      "title": "Thinking Excitation Energy Equals the Energy of the Excited Level",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying the first excitation energy of Hydrogen is $3.4\\text{ eV}$ (just reading $|E_2|$).",
+      "fix": "Excitation energy is the **difference** $\\Delta E = E_n - E_1$! For $n = 2$: $E_2 - E_1 = -3.4 - (-13.6) = \\mathbf{10.2\\text{ eV}}$ (NOT $3.4\\text{ eV}$)!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Forgetting Z² in Energy & 1/Z in Radius for He⁺ / Li²⁺ Ions",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $E_1 = -13.6\\text{ eV}$ for singly ionised helium ($\\text{He}^+$).",
+      "fix": "For hydrogen-like ions with atomic number $Z$: **$E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$** and **$r_n = 0.529\\frac{n^2}{Z}\\text{ Å}$**! For $\\text{He}^+$ ($Z = 2$), ground energy is $-13.6 \\times 4 = \\mathbf{-54.4\\text{ eV}}$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Saying Only 3 Spectral Lines Are Emitted When Excited to n = 4",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Counting only $4\\to 3, 3\\to 2, 2\\to 1$ ($= 3$ lines) for a gas sample excited to $n = 4$.",
+      "fix": "A gas sample contains billions of atoms taking ALL possible paths ($4\\to 3, 4\\to 2, 4\\to 1, 3\\to 2, 3\\to 1, 2\\to 1$), giving $N = \\frac{n(n-1)}{2} = \\mathbf{6}$ lines! (Only a *single* isolated atom emits at most $n - 1 = 3$ photons!)"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In Rutherford's $\\alpha$-particle scattering experiment, if the initial kinetic energy $K$ of the $\\alpha$-particle is **doubled**, the distance of closest approach $r_0$ becomes:",
+      "options": [
+        "$2 r_0$",
+        "$r_0 / 2$",
+        "$r_0 / 4$",
+        "$r_0 / \\sqrt{2}$"
+      ],
+      "ans": 1,
+      "exp": "$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} \\propto \\frac{1}{K}$, so doubling $K$ halves $r_0$."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "For a head-on collision in Rutherford's scattering experiment (scattering angle $\\theta = 180^\\circ$), the impact parameter $b$ is equal to:",
+      "options": [
+        "$0$",
+        "$r_0$",
+        "$r_0 / 2$",
+        "$\\infty$"
+      ],
+      "ans": 0,
+      "exp": "$b = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2\\cot(\\theta/2)}{K}$; at $\\theta = 180^\\circ$, $\\cot 90^\\circ = 0 \\implies b = 0$."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "According to Bohr's model of the hydrogen atom, the ratio of the radii of the first three stationary orbits ($r_1 : r_2 : r_3$) is:",
+      "options": [
+        "$1 : 2 : 3$",
+        "$1 : \\sqrt{2} : \\sqrt{3}$",
+        "$1 : 4 : 9$",
+        "$1 : 8 : 27$"
+      ],
+      "ans": 2,
+      "exp": "Since $r_n = n^2 a_0 \\propto n^2$, $r_1 : r_2 : r_3 = 1^2 : 2^2 : 3^2 = 1 : 4 : 9$."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The total energy of an electron in the ground state of a hydrogen atom is $-13.6\\text{ eV}$. Its **kinetic energy ($K_1$)** and **potential energy ($U_1$)** are respectively:",
+      "options": [
+        "$-13.6\\text{ eV}$ and $+27.2\\text{ eV}$",
+        "$+13.6\\text{ eV}$ and $-27.2\\text{ eV}$",
+        "$+6.8\\text{ eV}$ and $-20.4\\text{ eV}$",
+        "$+27.2\\text{ eV}$ and $-13.6\\text{ eV}$"
+      ],
+      "ans": 1,
+      "exp": "$K_1 = -E_1 = +13.6\\text{ eV}$ and $U_1 = 2E_1 = -27.2\\text{ eV}$."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In Bohr's model of hydrogen, the orbital speed $v_n$ of an electron in the $n^{\\text{th}}$ orbit varies with principal quantum number $n$ as:",
+      "options": [
+        "$v_n \\propto n$",
+        "$v_n \\propto 1/n$",
+        "$v_n \\propto 1/n^2$",
+        "$v_n \\propto n^2$"
+      ],
+      "ans": 1,
+      "exp": "$v_n = \\frac{e^2}{2\\varepsilon_0 h n} \\propto 1/n$ (outer orbits move more slowly)."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which spectral series of the hydrogen atom lies in the **visible** region of the electromagnetic spectrum?",
+      "options": [
+        "Lyman series",
+        "Balmer series",
+        "Paschen series",
+        "Brackett series"
+      ],
+      "ans": 1,
+      "exp": "Transitions ending at $n_1 = 2$ (**Balmer series**, $3646$–$6563\\text{ Å}$) fall in the visible spectrum."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which spectral series of the hydrogen atom lies entirely in the **ultraviolet (UV)** region?",
+      "options": [
+        "Lyman series",
+        "Balmer series",
+        "Paschen series",
+        "Pfund series"
+      ],
+      "ans": 0,
+      "exp": "Lyman series ($n_1 = 1$, $912$–$1216\\text{ Å}$) has the highest photon energies ($10.2$–$13.6\\text{ eV}$) and lies in the UV region."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The minimum energy required to excite a hydrogen atom from its ground state ($n = 1$) to its first excited state ($n = 2$) is:",
+      "options": [
+        "$3.40\\text{ eV}$",
+        "$13.6\\text{ eV}$",
+        "$10.2\\text{ eV}$",
+        "$1.89\\text{ eV}$"
+      ],
+      "ans": 2,
+      "exp": "$\\Delta E = E_2 - E_1 = -3.40 - (-13.6) = 10.2\\text{ eV}$."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "According to Bohr's second postulate, the orbital angular momentum of an electron in the **third ($n = 3$)** orbit of a hydrogen atom is:",
+      "options": [
+        "$\\frac{h}{2\\pi}$",
+        "$\\frac{h}{\\pi}$",
+        "$\\frac{3h}{2\\pi}$",
+        "$\\frac{9h}{2\\pi}$"
+      ],
+      "ans": 2,
+      "exp": "$L_n = \\frac{nh}{2\\pi}$; for $n = 3$, $L_3 = \\frac{3h}{2\\pi}$."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A large sample of hydrogen atoms is excited to the $n = 4$ energy level. The **maximum number of distinct emission spectral lines** observed as they return to the ground state is:",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$10$"
+      ],
+      "ans": 2,
+      "exp": "$N = \\frac{n(n-1)}{2} = \\frac{4 \\times 3}{2} = 6$ distinct spectral lines."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "According to de Broglie's standing-wave interpretation, the de Broglie wavelength $\\lambda_n$ of an electron revolving in the $n^{\\text{th}}$ Bohr orbit of radius $r_n$ is:",
+      "options": [
+        "$2\\pi n r_n$",
+        "$\\frac{2\\pi r_n}{n}$",
+        "$\\frac{\\pi r_n}{n}$",
+        "$\\frac{r_n}{2\\pi n}$"
+      ],
+      "ans": 1,
+      "exp": "Standing-wave condition $2\\pi r_n = n\\lambda_n \\implies \\lambda_n = \\frac{2\\pi r_n}{n}$."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> The total energy of an electron in any stationary orbit of a hydrogen atom is negative. <b>Reason (R):</b> Negative total energy indicates that the electron is electrostatically bound to the nucleus and external work must be supplied to free it.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Bound systems have negative total energy ($E_n = -13.6/n^2\\text{ eV} < 0$); $+13.6/n^2\\text{ eV}$ is required to ionise the electron to $E_\\infty = 0$."
+    },
+    {
+      "id": "drl-13",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> In the Geiger–Marsden experiment, more than $99.8\\%$ of the incident $\\alpha$-particles passed through the gold foil almost undeflected. <b>Reason (R):</b> Most of the space inside an atom is empty, with the positive charge concentrated in an exceedingly tiny central nucleus.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Nuclear radius ($\\sim 10^{-15}\\text{ m}$) is $10^5$ times smaller than atomic radius ($\\sim 10^{-10}\\text{ m}$), leaving almost the entire atom empty."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The **longest wavelength** line in the **Lyman series** of the hydrogen spectrum corresponds to the electronic transition:",
+      "options": [
+        "$n = 2 \\to n = 1$",
+        "$n = \\infty \\to n = 1$",
+        "$n = 3 \\to n = 2$",
+        "$n = 3 \\to n = 1$"
+      ],
+      "ans": 0,
+      "exp": "Longest wavelength means smallest energy jump in the series ($n_1 = 1$), which is $n = 2 \\to n = 1$ ($1216\\text{ Å}$)."
+    },
+    {
+      "id": "drl-15",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Using Bohr's model, the ground-state ($n = 1$) total energy of a singly ionised helium ion ($\\text{He}^+, Z = 2$) is:",
+      "options": [
+        "$-6.8\\text{ eV}$",
+        "$-13.6\\text{ eV}$",
+        "$-27.2\\text{ eV}$",
+        "$-54.4\\text{ eV}$"
+      ],
+      "ans": 3,
+      "exp": "$E_1(\\text{He}^+) = -13.6 \\times \\frac{Z^2}{1^2} = -13.6 \\times 4 = -54.4\\text{ eV}$."
+    },
+    {
+      "id": "drl-16",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The orbital magnetic dipole moment of an electron in the first ($n = 1$) Bohr orbit of a hydrogen atom is equal to:",
+      "options": [
+        "$\\frac{eh}{2\\pi m_e}$",
+        "$\\frac{eh}{4\\pi m_e}$ (1 Bohr magneton)",
+        "$\\frac{eh}{8\\pi m_e}$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "$\\mu_1 = \\frac{e}{2m_e} L_1 = \\frac{e}{2m_e}\\left(\\frac{h}{2\\pi}\\right) = \\frac{eh}{4\\pi m_e} = \\mu_B = 9.27 \\times 10^{-24}\\text{ A m}^2$."
+    },
+    {
+      "id": "drl-17",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A photon of energy **$12.5\\text{ eV}$** is incident on a hydrogen atom in its ground state ($E_1 = -13.6\\text{ eV}$). What happens to the atom?",
+      "options": [
+        "It is excited to the $n = 2$ state",
+        "It is excited to the $n = 3$ state",
+        "It gets completely ionised",
+        "The photon is NOT absorbed and the atom stays in $n = 1$"
+      ],
+      "ans": 3,
+      "exp": "Allowed excitation energies from $n = 1$ are $10.2\\text{ eV}, 12.09\\text{ eV}, 12.75\\text{ eV}, \\dots$; since $12.5\\text{ eV}$ matches no exact gap, the photon passes unabsorbed!"
+    },
+    {
+      "id": "drl-18",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In Rutherford's $\\alpha$-particle scattering experiment, if $N$ particles per minute are scattered at an angle of **$60^\\circ$**, the number scattered per minute at **$90^\\circ$** will be:",
+      "options": [
+        "$N / 2$",
+        "$N / 4$",
+        "$N / 8$",
+        "$N / 16$"
+      ],
+      "ans": 1,
+      "exp": "$\\frac{N(90^\\circ)}{N(60^\\circ)} = \\frac{\\sin^4 30^\\circ}{\\sin^4 45^\\circ} = \\frac{(1/2)^4}{(1/\\sqrt{2})^4} = \\frac{1/16}{1/4} = \\frac{1}{4}$."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Why Very Thin Gold Foil Was Used in Geiger–Marsden Experiment (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Why did Geiger and Marsden use an **extremely thin gold foil** ($\\sim 2.1 \\times 10^{-7}\\text{ m}$) in Rutherford's $\\alpha$-particle scattering experiment?",
+      "ans": "[0.5M] **Single Scattering:** Ultra-thin foil ensures each $\\alpha$-particle undergoes at most a **single nuclear scattering** event without being absorbed or multiply scattered.\n[0.5M] **Heavy Nucleus ($Z = 79$):** Gold is highly malleable (beaten into thin sheets) and has a massive nucleus ($A = 197$) that remains practically stationary during collision, allowing large-angle recoil.",
+      "tip": "Mention BOTH **single scattering (thinness)** and **heavy stationary nucleus ($Z = 79$)** for full 1M!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Impact Parameter for 180° Scattering & Significance of r₀ (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "What is the value of the **impact parameter ($b$)** for a head-on collision ($\\theta = 180^\\circ$) in Rutherford scattering? What physical estimate does the distance of closest approach ($r_0$) provide?",
+      "ans": "[0.5M] **Impact Parameter:** $b = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2\\cot(\\theta/2)}{K}$; at $\\theta = 180^\\circ$, $\\cot 90^\\circ = 0 \\implies \\boxed{b = 0}$.\n[0.5M] **Significance of $r_0$:** Provides an **upper limit** for the radius of the target nucleus ($R < r_0$), since Coulomb repulsion stops the $\\alpha$-particle before nuclear contact.",
+      "tip": "Never say $r_0$ equals the *exact* nuclear radius—strictly write **upper limit**!"
+    },
+    {
+      "id": "bq-3",
+      "topic": "Physical Significance of Negative Total Energy of an Orbiting Electron (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "What is the physical significance of the **negative sign** in the total energy expression $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ of an electron in a hydrogen atom?",
+      "ans": "[0.5M] **Bound System:** The negative total energy signifies that the electron is **electrostatically bound** to the positively charged nucleus and cannot escape on its own.\n[0.5M] **Ionisation Requirement:** External energy equal to $+|E_n|$ ($+13.6\\text{ eV}$ in the ground state) must be supplied to free the electron to $E_\\infty = 0$.",
+      "tip": "Core keyword: **electrostatically bound to the nucleus**!"
+    },
+    {
+      "id": "bq-4",
+      "topic": "Kinetic & Potential Energy from Excited-State Total Energy (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "The total energy of an electron in the first excited state ($n = 2$) of a hydrogen atom is $-3.40\\text{ eV}$. Find its (i) **kinetic energy ($K_2$)** and (ii) **potential energy ($U_2$)** in this state.",
+      "ans": "[0.5M] **(i) Kinetic Energy ($K_n = -E_n$):** $K_2 = -(-3.40) = \\boxed{+3.40\\text{ eV}}$.\n[0.5M] **(ii) Potential Energy ($U_n = 2E_n$):** $U_2 = 2(-3.40) = \\boxed{-6.80\\text{ eV}}$.",
+      "tip": "Golden check: $K_2 + U_2 = +3.40 - 6.80 = -3.40\\text{ eV} = E_2$!"
+    },
+    {
+      "id": "bq-5",
+      "topic": "Shortest & Longest Wavelength Transitions in Lyman and Balmer Series (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "Write the electronic transitions ($n_2 \\to n_1$) corresponding to the (i) **longest wavelength** line of the **Lyman series**, and (ii) **shortest wavelength** (series limit) of the **Balmer series**.",
+      "ans": "[0.5M] **(i) Longest $\\lambda$ of Lyman Series:** Smallest energy jump to $n_1 = 1 \\implies \\boxed{n = 2 \\to n = 1}$ ($1216\\text{ Å}$, UV).\n[0.5M] **(ii) Shortest $\\lambda$ of Balmer Series:** Largest energy jump to $n_1 = 2 \\implies \\boxed{n = \\infty \\to n = 2}$ ($3646\\text{ Å}$, UV/violet edge).",
+      "tip": "Inverse rule: shortest $\\lambda \\iff$ largest jump ($\\infty \\to n_1$); longest $\\lambda \\iff$ smallest jump ($n_1 + 1 \\to n_1$)!"
+    },
+    {
+      "id": "bq-6",
+      "topic": "Two Major Limitations of Bohr's Atomic Model (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "State any **two** major limitations of Bohr's model of the atom.",
+      "ans": "[0.5M] **(1) Single-Electron Restriction:** Applies **only to hydrogenic (one-electron) atoms/ions** ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$) and fails to explain spectra of multi-electron atoms (like neutral $\\text{He}$).\n[0.5M] **(2) Spectral Intensities & Fine Structure:** Cannot explain the **relative intensities** of spectral lines, **fine-structure doublets**, or splitting in magnetic/electric fields (**Zeeman/Stark effects**).",
+      "tip": "Two crisp, specific limitations secure full 1M!"
+    },
+    {
+      "id": "bq-7",
+      "topic": "Orbital Magnetic Dipole Moment & Bohr Magneton (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Define **Bohr magneton ($\\mu_B$)** and write its expression and numerical value in SI units.",
+      "ans": "[0.5M] **Definition:** The orbital magnetic dipole moment of an electron revolving in the **first ($n = 1$) Bohr orbit** of a hydrogen atom.\n[0.5M] **Formula & Value:** $$\\mu_B = \\frac{eh}{4\\pi m_e} = \\boxed{9.27 \\times 10^{-24}\\text{ A m}^2 \\text{ (or J T}^{-1}\\text{)}}$$",
+      "tip": "ISC & WBCHSE classic 1M definition—note $\\vec{\\mu}_l$ points **opposite** to $\\vec{L}$ due to the electron's negative charge!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Distance of Closest Approach of 7.7 MeV α-Particle to Gold Nucleus (NCERT Solved Ex 12.2)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "In a Geiger–Marsden experiment, what is the **distance of closest approach ($r_0$)** to a gold nucleus ($Z = 79$) of a $7.7\\text{ MeV}$ $\\alpha$-particle before it comes momentarily to rest and reverses its direction?",
+      "ans": "[0.5M] **Given (in SI Units):** $Z = 79$; $K = 7.7\\text{ MeV} = 7.7 \\times 10^6 \\times 1.6 \\times 10^{-19} = 1.232 \\times 10^{-12}\\text{ J}$; $\\frac{1}{4\\pi\\varepsilon_0} = 9.0 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.\n[1.5M] **Distance of Closest Approach ($K = U$):** $$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} = \\frac{(9.0 \\times 10^9)(2)(79)(1.6 \\times 10^{-19})^2}{1.232 \\times 10^{-12}} = \\frac{3.640 \\times 10^{-26}}{1.232 \\times 10^{-12}} \\approx \\boxed{2.95 \\times 10^{-14}\\text{ m} \\approx 30\\text{ fm}}$$",
+      "tip": "Direct NCERT Solved Example 12.2—never forget the factor **$2$** for the $\\alpha$-particle's charge $+2e$!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Scaling of Closest Approach: Doubling Speed vs. Using a Proton (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "An $\\alpha$-particle of kinetic energy $K$ moving head-on toward a heavy nucleus ($+Ze$) stops at a distance of closest approach $r_0$. What will be the new distance of closest approach if:\n(i) the initial **speed $v$** of the $\\alpha$-particle is **doubled**, and\n(ii) the $\\alpha$-particle is replaced by a **proton** of the **same kinetic energy $K$**?",
+      "ans": "[1M] **(i) Speed Doubled ($v' = 2v$):** Kinetic energy $K = \\frac{1}{2}mv^2$ becomes **$4K$**. Since $r_0 \\propto \\frac{1}{K}$, the new distance becomes **$\\boxed{r_0' = \\frac{r_0}{4}}$**.\n[1M] **(ii) Replaced by Proton ($q_p = e = \\frac{1}{2}q_\\alpha$, Same $K$):** From $r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1(Ze)}{K} \\propto q_1$, halving projectile charge halves $r_0$: **$\\boxed{r_0'' = \\frac{r_0}{2}}$**.",
+      "tip": "Carefully distinguish doubling *speed* ($r_0/4$) from doubling *kinetic energy* ($r_0/2$)!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Bohr Orbit Radii & Electron de Broglie Wavelengths for n = 1, 2, 3 (NCERT Ex 12.6)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "Given the radius of the innermost ($n = 1$) Bohr orbit of a hydrogen atom is $a_0 = 0.529\\text{ Å}$, calculate (i) the radii of the $n = 2$ and $n = 3$ orbits, and (ii) the **de Broglie wavelength** of the electron in the $n = 1$ and $n = 3$ orbits.",
+      "ans": "[1M] **(i) Orbit Radii ($r_n = n^2 a_0$):** $$r_2 = 2^2(0.529) = \\boxed{2.12\\text{ Å}}, \\qquad r_3 = 3^2(0.529) = \\boxed{4.76\\text{ Å}}$$\n[1M] **(ii) de Broglie Wavelengths ($\\lambda_n = \\frac{2\\pi r_n}{n} = 2\\pi a_0 n$):** $$\\lambda_1 = 2\\pi(0.529) \\approx \\boxed{3.32\\text{ Å}}, \\qquad \\lambda_3 = 3\\lambda_1 \\approx \\boxed{9.97\\text{ Å}}$$",
+      "tip": "Direct NCERT Exercise 12.6—using $2\\pi r_n = n\\lambda_n$ gives $\\lambda_n$ in one clean step!"
+    },
+    {
+      "id": "bq-11",
+      "topic": "Maximum Spectral Lines from n = 4 & Spectral Region Breakdown (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "A large sample of hydrogen atoms is excited to the $n = 4$ state. (i) Calculate the **maximum number of distinct emission lines** observed during de-excitation to the ground state. (ii) Classify how many of these lines fall in the **UV**, **visible**, and **infrared** regions.",
+      "ans": "[1M] **(i) Maximum Number of Spectral Lines:** $$N = \\frac{n(n - 1)}{2} = \\frac{4(4 - 1)}{2} = \\boxed{6\\text{ spectral lines}}$$\n[1M] **(ii) Spectral Classification:**\n- **Ultraviolet (Lyman, ending at $n_1 = 1$):** $3$ lines ($4\\to 1, 3\\to 1, 2\\to 1$).\n- **Visible (Balmer, ending at $n_1 = 2$):** $2$ lines ($4\\to 2, 3\\to 2$).\n- **Infrared (Paschen, ending at $n_1 = 3$):** $1$ line ($4\\to 3$).",
+      "tip": "Always verify the region counts sum back to $N$: $3 + 2 + 1 = 6$!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "12.5 eV Electron Beam Exciting Ground-State Hydrogen (NCERT Ex 12.5)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "A $12.5\\text{ eV}$ electron beam is used to bombard gaseous hydrogen at room temperature. (i) Up to which highest energy level $n$ can the hydrogen atoms be excited? (ii) How many spectral lines will be emitted, and to which spectral series do they belong?",
+      "ans": "[1M] **(i) Highest Excited Level ($n$):** Ground-state energy $E_1 = -13.6\\text{ eV}$. After absorbing up to $12.5\\text{ eV}$, max possible energy is $-13.6 + 12.5 = -1.10\\text{ eV}$.\nSince $E_3 = -1.51\\text{ eV}$ (needs $12.09\\text{ eV} \\le 12.5\\text{ eV}$) while $E_4 = -0.85\\text{ eV}$ (needs $12.75\\text{ eV} > 12.5\\text{ eV}$), atoms are excited up to **$\\boxed{n = 3}$**.\n[1M] **(ii) Emitted Lines & Series:** $N = \\frac{3(3 - 1)}{2} = \\boxed{3\\text{ lines}}$: two **Lyman (UV)** lines ($3\\to 1, 2\\to 1$) and one **Balmer (visible $H_\\alpha$)** line ($3\\to 2$).",
+      "tip": "Direct NCERT Exercise 12.5—unlike a photon (which needs an *exact* $\\Delta E$), an electron beam transfers any energy $\\le 12.5\\text{ eV}$!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Ratio of Shortest Wavelengths of Lyman & Balmer Series (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "Using the Rydberg formula $\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, find the ratio of the **shortest wavelength of the Lyman series** to the **shortest wavelength of the Balmer series**.",
+      "ans": "[1M] **Shortest Wavelengths ($n_2 = \\infty$):**\n- **Lyman series limit ($n_1 = 1, n_2 = \\infty$):** $\\frac{1}{\\lambda_L} = R\\left(\\frac{1}{1^2} - 0\\right) = R \\implies \\lambda_L = \\frac{1}{R}$.\n- **Balmer series limit ($n_1 = 2, n_2 = \\infty$):** $\\frac{1}{\\lambda_B} = R\\left(\\frac{1}{2^2} - 0\\right) = \\frac{R}{4} \\implies \\lambda_B = \\frac{4}{R}$.\n[1M] **Ratio:** $$\\frac{\\lambda_L}{\\lambda_B} = \\frac{1/R}{4/R} = \\boxed{1 : 4}$$",
+      "tip": "Notice $R$ cancels completely—general rule for series limits: $\\lambda_{\\min} \\propto n_1^2$!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Orbital Speed, Time Period & Frequency in n = 1 & n = 2 Orbits (NCERT Ex 12.8)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "In accordance with the Bohr model, given $v_1 = 2.18 \\times 10^6\\text{ m s}^{-1}$ and $r_1 = 0.529\\text{ Å}$ for the ground state ($n = 1$) of hydrogen, calculate (i) the orbital time period $T_1$ and orbital frequency $f_1$ in $n = 1$, and (ii) the speed $v_2$ and time period $T_2$ in the $n = 2$ orbit.",
+      "ans": "[1M] **(i) Period & Frequency in $n = 1$:** $$T_1 = \\frac{2\\pi r_1}{v_1} = \\frac{2 \\times 3.1416 \\times 0.529 \\times 10^{-10}}{2.18 \\times 10^6} \\approx \\boxed{1.52 \\times 10^{-16}\\text{ s}}$$ $$f_1 = \\frac{1}{T_1} \\approx \\boxed{6.56 \\times 10^{15}\\text{ Hz}}$$\n[1M] **(ii) Speed & Period in $n = 2$ ($v_n \\propto 1/n, \\; T_n \\propto n^3$):** $$v_2 = \\frac{v_1}{2} = \\boxed{1.09 \\times 10^6\\text{ m s}^{-1}}, \\qquad T_2 = 2^3 T_1 = 8(1.525 \\times 10^{-16}) \\approx \\boxed{1.22 \\times 10^{-15}\\text{ s}}$$",
+      "tip": "Direct NCERT Exercise 12.8—using scaling $T_n \\propto n^3$ saves huge calculation time!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Ground-State Energy, Ionisation Potential & Radius of He⁺ and Li²⁺ (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Using Bohr's model for hydrogen-like single-electron ions, calculate the (i) **ground-state total energy ($E_1$)** and **ionisation potential**, and (ii) **first Bohr orbit radius ($r_1$)** for both $\\text{He}^+$ ($Z = 2$) and $\\text{Li}^{2+}$ ($Z = 3$).",
+      "ans": "[1M] **(i) $\\text{He}^+$ ($Z = 2, n = 1$):** $$E_1 = -13.6(2)^2 = \\boxed{-54.4\\text{ eV}} \\;(\\text{IP} = 54.4\\text{ V}), \\qquad r_1 = \\frac{0.529}{2} = \\boxed{0.265\\text{ Å}}$$\n[1M] **(ii) $\\text{Li}^{2+}$ ($Z = 3, n = 1$):** $$E_1 = -13.6(3)^2 = \\boxed{-122.4\\text{ eV}} \\;(\\text{IP} = 122.4\\text{ V}), \\qquad r_1 = \\frac{0.529}{3} = \\boxed{0.176\\text{ Å}}$$",
+      "tip": "ISC & WBCHSE favourite—remember $E_n \\propto Z^2/n^2$ and $r_n \\propto n^2/Z$!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Geiger–Marsden Experiment: Observations, Nuclear Model & Two Limitations (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(i) State the **three key experimental observations** of the Geiger–Marsden $\\alpha$-particle scattering experiment and the nuclear conclusion drawn from each.\n(ii) State the **two fundamental limitations** of Rutherford's nuclear model of the atom.",
+      "ans": "[1.5M] **(i) Three Key Observations & Conclusions (0.5M each):**\n1. **$> 99.86\\%$ $\\alpha$-particles passed undeflected ($\\theta < 1^\\circ$):** Proves that **most of the space inside an atom is empty**.\n2. **$\\sim 0.14\\%$ scattered through $\\theta > 1^\\circ$:** Indicates a concentrated positive charge repelling the positively charged $\\alpha$-particles via Coulomb force.\n3. **About $1$ in $8000$ deflected by $\\theta > 90^\\circ$ (a few recoiled at $180^\\circ$):** Proves that the **entire positive charge and $> 99.9\\%$ of the atomic mass** are concentrated in an extraordinarily tiny, dense central **nucleus** ($\\sim 10^{-15}$–$10^{-14}\\text{ m}$).\n[1.5M] **(ii) Two Major Limitations of Rutherford's Model:**\n1. **Inability to Explain Atomic Stability:** According to classical electrodynamics, an orbiting electron undergoes continuous centripetal acceleration and must radiate electromagnetic waves continuously, losing energy and spiralling into the nucleus in $\\sim 10^{-8}\\text{ s}$—yet real atoms are stable.\n2. **Inability to Explain Discrete Line Spectra:** As the electron spirals inward with continuously increasing frequency, it should emit a **continuous spectrum**, contradicting the sharp **discrete line spectra** observed experimentally.",
+      "tip": "Pair each observation directly with its conclusion, then give both classical failures cleanly for 3/3 marks!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "Derivation of Closest Approach r₀ + 5.5 MeV α-Particle Gold Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(a) Derive an expression for the **distance of closest approach ($r_0$)** of an $\\alpha$-particle of kinetic energy $K$ heading straight toward a stationary nucleus of atomic number $Z$. (1.5M)\n(b) Calculate $r_0$ when a $5.5\\text{ MeV}$ $\\alpha$-particle from a $^{214}_{83}\\text{Bi}$ source approaches a gold nucleus ($Z = 79$) head-on. What does this tell us about the gold nuclear radius? (1.5M)",
+      "ans": "[1.5M] **(a) Derivation of Distance of Closest Approach ($r_0$):**\nConsider an $\\alpha$-particle (charge $q_1 = +2e$, mass $m$, initial kinetic energy $K = \\frac{1}{2}mv^2$ far from the nucleus) directed head-on ($b = 0$) toward a heavy stationary nucleus (charge $q_2 = +Ze$).\nAs it approaches, repulsive Coulomb force slows it down until it momentarily comes to rest ($v = 0$) at distance $r = r_0$, converting all initial kinetic energy into electrostatic potential energy:\n$$K = U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r_0} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{r_0}$$\nSolving for $r_0$:\n$$\\boxed{r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{4Ze^2}{mv^2}}$$\n[1.5M] **(b) Numerical ($K = 5.5\\text{ MeV},\\; Z = 79$):**\n**Given (in SI Units):** $K = 5.5 \\times 10^6 \\times 1.6 \\times 10^{-19} = 8.80 \\times 10^{-13}\\text{ J}$; $\\frac{1}{4\\pi\\varepsilon_0} = 9.0 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.\n$$r_0 = \\frac{(9.0 \\times 10^9)(2)(79)(1.6 \\times 10^{-19})^2}{8.80 \\times 10^{-13}} = \\frac{3.640 \\times 10^{-26}}{8.80 \\times 10^{-13}} \\approx \\boxed{4.14 \\times 10^{-14}\\text{ m} = 41.4\\text{ fm}}$$\n**Conclusion:** The actual radius of the gold nucleus must be **strictly less than $41.4\\text{ fm}$** ($R_{\\text{Au}} \\approx 6\\text{ fm} < r_0$).",
+      "tip": "Always conclude explicitly that $r_0 = 41.4\\text{ fm}$ sets an **upper bound** on nuclear radius!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "de Broglie's Standing-Wave Proof of Bohr's 2nd Postulate + Electron λ in Orbits (CBSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Using **de Broglie's matter-wave hypothesis**, derive **Bohr's second postulate** of quantisation of orbital angular momentum ($L = \\frac{nh}{2\\pi}$). Sketch the standing wave for $n = 4$. (2M)\n(b) Calculate the de Broglie wavelength of an electron in the $n = 1$ and $n = 3$ Bohr orbits of hydrogen ($a_0 = 0.529\\text{ Å}$). (1M)",
+      "ans": "[1.5M] **(a) de Broglie's Standing-Wave Derivation:**\nAccording to de Broglie (1924), an electron of mass $m$ moving at speed $v_n$ in a circular orbit of radius $r_n$ behaves as a matter wave of wavelength $\\lambda = \\frac{h}{m v_n}$.\nFor the orbit to be **stationary** (stable and non-radiating), the electron wave must interfere **constructively** with itself after every complete revolution—meaning the circumference must contain an **exact integral number of wavelengths**:\n$$\\boxed{2\\pi r_n = n\\lambda} \\qquad (n = 1, 2, 3, \\dots)$$\nSubstituting $\\lambda = \\frac{h}{m v_n}$:\n$$2\\pi r_n = n\\left(\\frac{h}{m v_n}\\right) \\implies \\boxed{L_n = m v_n r_n = \\frac{nh}{2\\pi}}$$\nThis reproduces Bohr's angular momentum quantisation condition directly!\n[0.5M] **Standing-Wave Sketch ($n = 4$):** Draw a dashed circular orbit surrounded by a closed continuous wave with **4 full crests and 4 troughs** meeting smoothly.\n[1M] **(b) Electron de Broglie Wavelengths ($r_n = n^2 a_0 \\implies \\lambda_n = \\frac{2\\pi r_n}{n} = 2\\pi a_0 n$):**\n- **For $n = 1$:** $\\lambda_1 = 2\\pi(0.529\\text{ Å}) \\approx \\boxed{3.32\\text{ Å}}$.\n- **For $n = 3$:** $\\lambda_3 = 3\\lambda_1 = 3(3.324\\text{ Å}) \\approx \\boxed{9.97\\text{ Å}}$.",
+      "tip": "Top-3 most frequent 3M CBSE/ISC/WBCHSE modern-physics question—draw the closed standing wave neatly!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Hydrogen Energy Level Diagram + Hα (3→2) & Lyman-α (2→1) Wavelengths (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Draw a neat, labelled **energy level diagram of the hydrogen atom** for $n = 1, 2, 3, 4,$ and $\\infty$, showing the **Lyman, Balmer, and Paschen** series transitions. (1.5M)\n(b) Calculate the wavelengths emitted during transitions (i) $n = 2 \\to n = 1$ (Lyman-$\\alpha$) and (ii) $n = 3 \\to n = 2$ (Balmer $H_\\alpha$), and state their EM spectrum regions. ($hc = 12400\\text{ eV Å}$) (1.5M)",
+      "ans": "[1.5M] **(a) Hydrogen Energy Level Diagram:**\nDraw five horizontal lines spaced proportionally to energy: $E_1 = -13.6\\text{ eV}$, $E_2 = -3.40\\text{ eV}$, $E_3 = -1.51\\text{ eV}$, $E_4 = -0.85\\text{ eV}$, and $E_\\infty = 0\\text{ eV}$.\nMark downward arrows:\n- Ending on $n = 1$: **Lyman series (UV)**.\n- Ending on $n = 2$: **Balmer series (Visible)**.\n- Ending on $n = 3$: **Paschen series (Infrared)**.\n[0.75M] **(b)(i) Transition $n = 2 \\to n = 1$ (Lyman-$\\alpha$):**\n$$\\Delta E_1 = E_2 - E_1 = -3.40 - (-13.60) = 10.20\\text{ eV}$$\n$$\\lambda_1 = \\frac{hc}{\\Delta E_1} = \\frac{12400}{10.20} \\approx \\boxed{1216\\text{ Å} = 121.6\\text{ nm}} \\quad (\\text{Ultraviolet region})$$\n[0.75M] **(b)(ii) Transition $n = 3 \\to n = 2$ (Balmer $H_\\alpha$):**\n$$\\Delta E_2 = E_3 - E_2 = -1.51 - (-3.40) = 1.89\\text{ eV}$$\n$$\\lambda_2 = \\frac{hc}{\\Delta E_2} = \\frac{12400}{1.89} \\approx \\boxed{6561\\text{ Å} = 656.1\\text{ nm}} \\quad (\\text{Visible red region})$$",
+      "tip": "Keep the spacing between $n = 1$ and $n = 2$ visibly the largest ($10.2\\text{ eV}$) on your energy level diagram!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Ground-State Hydrogen Excited to n = 4 — Absorbed Photon & Emission Lines (NCERT Ex 12.4)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "A hydrogen atom initially in its ground state ($n = 1$) absorbs a photon which excites it to the $n = 4$ energy level.\n(i) Calculate the **energy** (in eV and J) of the absorbed photon.\n(ii) Calculate the **frequency ($\\nu$)** and **wavelength ($\\lambda$)** of the absorbed photon ($h = 6.626 \\times 10^{-34}\\text{ J s}$).\n(iii) If a sample of such excited atoms returns to the ground state, how many distinct emission lines appear, and how many belong to the **visible (Balmer)** series?",
+      "ans": "[0.5M] **Energy Levels of Hydrogen ($E_n = -13.6 / n^2\\text{ eV}$):**\n$E_1 = -13.6\\text{ eV}$; $E_4 = -\\frac{13.6}{4^2} = -\\frac{13.6}{16} = -0.85\\text{ eV}$.\n[0.75M] **(i) Absorbed Photon Energy ($\\Delta E = E_4 - E_1$):**\n$$\\Delta E = -0.85 - (-13.60) = \\boxed{12.75\\text{ eV}}$$\nIn joules: $\\Delta E = 12.75 \\times 1.6 \\times 10^{-19} = \\boxed{2.04 \\times 10^{-18}\\text{ J}}$.\n[1M] **(ii) Frequency ($\\nu$) & Wavelength ($\\lambda$) of Absorbed Photon:**\n$$\\nu = \\frac{\\Delta E}{h} = \\frac{2.04 \\times 10^{-18}}{6.626 \\times 10^{-34}} \\approx \\boxed{3.08 \\times 10^{15}\\text{ Hz}}$$\n$$\\lambda = \\frac{c}{\\nu} = \\frac{3.0 \\times 10^8}{3.079 \\times 10^{15}} \\approx 9.74 \\times 10^{-8}\\text{ m} = \\boxed{97.4\\text{ nm} = 974\\text{ Å}}$$\n[0.75M] **(iii) Total Emission Lines & Visible Lines:**\n- Total distinct emission lines: $N = \\frac{n(n - 1)}{2} = \\frac{4 \\times 3}{2} = \\boxed{6\\text{ lines}}$.\n- Visible (**Balmer**, ending at $n_1 = 2$) lines: **$\\boxed{2\\text{ lines}}$** ($4 \\to 2$ and $3 \\to 2$).",
+      "tip": "Direct NCERT Exercise 12.4—verify $\\lambda \\approx 12400 / 12.75 = 973\\text{ Å}$ instantly!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Shortest & Longest Wavelengths of Lyman and Balmer Series (NCERT Ex 12.7 / PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "Using the Rydberg formula ($R = 1.097 \\times 10^7\\text{ m}^{-1}$), calculate the **shortest** and **longest** wavelengths of the:\n(i) **Lyman series** ($n_1 = 1$), and\n(ii) **Balmer series** ($n_1 = 2$) of the hydrogen spectrum.\nState the electromagnetic region of each series.",
+      "ans": "[0.5M] **Rydberg Formula & Reciprocal Constant ($1/R$):**\n$$\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right), \\qquad \\frac{1}{R} = \\frac{1}{1.097 \\times 10^7} \\approx 9.116 \\times 10^{-8}\\text{ m} = 911.6\\text{ Å}$$\n[1.25M] **(i) Lyman Series ($n_1 = 1$, Ultraviolet Region):**\n- **Shortest $\\lambda$ ($n_2 = \\infty \\to 1$):**\n$$\\frac{1}{\\lambda_{\\min}} = R\\left(\\frac{1}{1^2} - 0\\right) = R \\implies \\lambda_{\\min} = \\frac{1}{R} \\approx \\boxed{911.6\\text{ Å} = 91.2\\text{ nm}}$$\n- **Longest $\\lambda$ ($n_2 = 2 \\to 1$):**\n$$\\frac{1}{\\lambda_{\\max}} = R\\left(1 - \\frac{1}{4}\\right) = \\frac{3R}{4} \\implies \\lambda_{\\max} = \\frac{4}{3R} = \\frac{4(911.6)}{3} \\approx \\boxed{1215\\text{ Å} = 121.5\\text{ nm}}$$\n[1.25M] **(ii) Balmer Series ($n_1 = 2$, Visible Region):**\n- **Shortest $\\lambda$ ($n_2 = \\infty \\to 2$):**\n$$\\frac{1}{\\lambda_{\\min}} = R\\left(\\frac{1}{4} - 0\\right) = \\frac{R}{4} \\implies \\lambda_{\\min} = \\frac{4}{R} = 4(911.6) \\approx \\boxed{3646\\text{ Å} = 364.6\\text{ nm}}$$\n- **Longest $\\lambda$ ($H_\\alpha, n_2 = 3 \\to 2$):**\n$$\\frac{1}{\\lambda_{\\max}} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36} \\implies \\lambda_{\\max} = \\frac{36}{5R} = 7.2(911.6) \\approx \\boxed{6563\\text{ Å} = 656.3\\text{ nm}}$$",
+      "tip": "Compute $1/R = 911.6\\text{ Å}$ once at the top, and all four wavelengths pop out with zero division errors!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Kinetic Energy, Potential Energy, Speed & Frequency of Electron in n = 1 & n = 2 (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "The ground-state energy of a hydrogen atom is $E_1 = -13.6\\text{ eV}$ and its Bohr radius is $r_1 = 0.529\\text{ Å}$ ($m_e = 9.11 \\times 10^{-31}\\text{ kg}$). Calculate:\n(i) the **kinetic energy ($K_1$)** and **potential energy ($U_1$)** in the ground state ($n = 1$),\n(ii) the **orbital speed ($v_1$)** and **orbital frequency ($f_1$)** in $n = 1$, and\n(iii) the kinetic energy ($K_2$), potential energy ($U_2$), and orbital frequency ($f_2$) in the first excited state ($n = 2$).",
+      "ans": "[0.75M] **(i) Kinetic & Potential Energy in Ground State ($n = 1$):**\nUsing $K_n = -E_n$ and $U_n = 2E_n$:\n$$K_1 = -(-13.6) = \\boxed{+13.6\\text{ eV}}, \\qquad U_1 = 2(-13.6) = \\boxed{-27.2\\text{ eV}}$$\n[1.25M] **(ii) Orbital Speed ($v_1$) & Frequency ($f_1$) in $n = 1$:**\nConverting $K_1$ to joules: $K_1 = 13.6 \\times 1.6 \\times 10^{-19} = 2.176 \\times 10^{-18}\\text{ J}$.\n$$v_1 = \\sqrt{\\frac{2 K_1}{m_e}} = \\sqrt{\\frac{2(2.176 \\times 10^{-18})}{9.11 \\times 10^{-31}}} = \\sqrt{4.777 \\times 10^{12}} \\approx \\boxed{2.19 \\times 10^6\\text{ m s}^{-1}}$$\n$$f_1 = \\frac{v_1}{2\\pi r_1} = \\frac{2.186 \\times 10^6}{2 \\times 3.1416 \\times 0.529 \\times 10^{-10}} \\approx \\boxed{6.58 \\times 10^{15}\\text{ Hz}}$$\n[1M] **(iii) Values in First Excited State ($n = 2$):**\nSince $E_n \\propto 1/n^2$ and $f_n \\propto 1/n^3$:\n- $E_2 = -\\frac{13.6}{4} = -3.40\\text{ eV} \\implies \\boxed{K_2 = +3.40\\text{ eV}}, \\quad \\boxed{U_2 = -6.80\\text{ eV}}$.\n- $f_2 = \\frac{f_1}{2^3} = \\frac{6.58 \\times 10^{15}}{8} \\approx \\boxed{8.22 \\times 10^{14}\\text{ Hz}}$.",
+      "tip": "Direct NCERT Solved Example 12.3 extended with Bohr scaling—always double-check $K + U = E$!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Orbital Magnetic Moment & Bohr Magneton Derivation + Equivalent Current (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "(a) Derive the relation $\\mu_l = \\frac{e}{2m_e} L$ between the **orbital magnetic dipole moment ($\\mu_l$)** and **orbital angular momentum ($L$)** of an electron revolving in a circular orbit, and hence deduce the expression for the **Bohr magneton ($\\mu_B$)**. (2M)\n(b) Given orbital frequency $f_1 = 6.57 \\times 10^{15}\\text{ Hz}$ and radius $r_1 = 0.529\\text{ Å}$ in the $n = 1$ orbit, calculate the equivalent circular current $I_1$ and verify $\\mu_1 = \\mu_B$. (1M)",
+      "ans": "[1.25M] **(a) Relation Between $\\mu_l$ and $L$:**\nAn electron (charge $e$, mass $m_e$) revolving in a circular orbit of radius $r$ at speed $v$ completes $f = \\frac{v}{2\\pi r}$ revolutions per second, constituting an equivalent circular current $I = ef = \\frac{ev}{2\\pi r}$.\nMagnetic dipole moment $\\mu_l = I A = I(\\pi r^2)$:\n$$\\mu_l = \\left(\\frac{ev}{2\\pi r}\\right)(\\pi r^2) = \\frac{evr}{2} = \\frac{e}{2m_e}(m_e v r) = \\boxed{\\frac{e}{2m_e} L}$$\n*(In vector form, $\\vec{\\mu}_l = -\\frac{e}{2m_e}\\vec{L}$ because the electron is negatively charged.)*\n[0.75M] **Bohr Magneton ($\\mu_B$):**\nSubstituting Bohr's quantised angular momentum $L_n = \\frac{nh}{2\\pi}$:\n$$\\mu_n = n\\left(\\frac{eh}{4\\pi m_e}\\right) = n\\mu_B \\implies \\boxed{\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2}$$\n[1M] **(b) Equivalent Current & Verification ($n = 1$):**\n$$I_1 = e f_1 = (1.602 \\times 10^{-19})(6.57 \\times 10^{15}) \\approx 1.05 \\times 10^{-3}\\text{ A} = \\boxed{1.05\\text{ mA}}$$\n$$\\mu_1 = I_1 (\\pi r_1^2) = (1.052 \\times 10^{-3})\\pi(0.529 \\times 10^{-10})^2 \\approx \\boxed{9.25 \\times 10^{-24}\\text{ A m}^2 \\approx \\mu_B}$$",
+      "tip": "Bridges Chapter 4 (Magnetism) and Chapter 12 (Atoms)—a top 3M ISC & WBCHSE derivation!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Hydrogen-Like Ion (He⁺) Transition Matching H-Line + Atomic Recoil Speed (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "(i) Which electronic transition in a singly ionised helium atom ($\\text{He}^+, Z = 2$) emits a photon of the **exact same wavelength** as the **first Lyman line ($n = 2 \\to n = 1$)** of hydrogen? Show mathematically. (1.5M)\n(ii) Calculate the **recoil speed** of a stationary hydrogen atom ($M_H = 1.67 \\times 10^{-27}\\text{ kg}$) when it emits a photon during the $n = 2 \\to n = 1$ ($10.2\\text{ eV}$) transition. (1.5M)",
+      "ans": "[1.5M] **(i) Matching Transition in $\\text{He}^+$ ($Z = 2$):**\nFor hydrogen ($Z = 1$), the first Lyman line ($2 \\to 1$) has wave number:\n$$\\frac{1}{\\lambda_H} = R(1)^2\\left(\\frac{1}{1^2} - \\frac{1}{2^2}\\right) = \\frac{3R}{4}$$\nFor a transition $n_2 \\to n_1$ in $\\text{He}^+$ ($Z = 2$):\n$$\\frac{1}{\\lambda_{\\text{He}^+}} = R(2)^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = R\\left(\\frac{1}{(n_1/2)^2} - \\frac{1}{(n_2/2)^2}\\right)$$\nEquating $\\lambda_{\\text{He}^+} = \\lambda_H$ directly gives $\\frac{n_1}{2} = 1 \\implies n_1 = 2$ and $\\frac{n_2}{2} = 2 \\implies n_2 = 4$.\nHence the transition **$\\boxed{n = 4 \\to n = 2}$** (Balmer $H_\\beta$ analogue) in $\\text{He}^+$ emits the exact same wavelength!\n[1.5M] **(ii) Recoil Speed of Hydrogen Atom ($2 \\to 1, \\Delta E = 10.2\\text{ eV}$):**\nPhoton energy in joules: $\\Delta E = 10.2 \\times 1.6 \\times 10^{-19} = 1.632 \\times 10^{-18}\\text{ J}$.\nBy conservation of linear momentum ($M_H v_{\\text{recoil}} = p_{\\text{ph}} = \\frac{\\Delta E}{c}$):\n$$v_{\\text{recoil}} = \\frac{\\Delta E}{M_H c} = \\frac{1.632 \\times 10^{-18}}{(1.67 \\times 10^{-27})(3.0 \\times 10^8)} = \\frac{1.632 \\times 10^{-18}}{5.01 \\times 10^{-19}} \\approx \\boxed{3.26\\text{ m s}^{-1}}$$",
+      "tip": "High-value ISC & WBCHSE problem—clean scaling shortcut for $\\text{He}^+$: multiply both $(n_1, n_2)$ by $Z = 2$!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Case Study 1: Rutherford α-Particle Scattering, Impact Parameter & Nuclear Size",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "<b>Passage:</b> In 1911, Geiger and Marsden directed a collimated beam of $5.5\\text{ MeV}$ $\\alpha$-particles onto a $2.1 \\times 10^{-7}\\text{ m}$ thin gold foil ($Z = 79$) and detected scattered particles using a rotatable ZnS scintillation screen. Almost all particles passed straight through, while roughly $1$ in $8000$ bounced backward through $\\theta > 90^\\circ$.\n(i) What key structural conclusion about the atom follows from the fact that $> 99.8\\%$ of $\\alpha$-particles passed nearly undeflected? (1M)\n(ii) How does the **scattering angle $\\theta$** depend on the **impact parameter $b$**? What is $\\theta$ when $b = 0$? (1M)\n(iii) If the gold foil ($Z = 79$) is replaced by an **aluminium foil ($Z = 13$)** of similar thickness, how does the distance of closest approach $r_0$ change? (1M)\n(iv) Why did Rutherford's planetary model fail to explain the **stability** of atoms? (1M)",
+      "ans": "[1M] **(i)** Almost the entire volume of an atom is **empty space**, with the positive charge and mass concentrated in an exceedingly tiny central nucleus.\n[1M] **(ii)** Smaller impact parameter $b$ produces a **larger scattering angle $\\theta$** ($b \\propto \\cot(\\theta/2)$); for $b = 0$ (head-on collision), **$\\theta = 180^\\circ$**.\n[1M] **(iii)** Since $r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} \\propto Z$, reducing $Z$ from $79$ to $13$ **decreases $r_0$** by a factor of $79/13 \\approx 6.1$.\n[1M] **(iv)** Classical electrodynamics requires an accelerating orbiting electron to continuously radiate energy and spiral into the nucleus in $\\sim 10^{-8}\\text{ s}$, contradicting observed atomic stability.",
+      "tip": "Direct CBSE Section D competency case study covering all conceptual angles of Rutherford scattering!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Case Study 2: Hydrogen Emission Spectrum & Stellar Spectroscopy",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "<b>Passage:</b> Astronomers identify chemical elements in distant stars by analysing their discrete optical line spectra. Hydrogen—the most abundant element in the universe—produces prominent visible **Balmer** emission lines ($H_\\alpha = 656.3\\text{ nm}$, $H_\\beta = 486.1\\text{ nm}$) as well as ultraviolet **Lyman** lines observed by space telescopes.\n(i) Which electronic transition ($n_2 \\to n_1$) produces the red **$H_\\alpha$** line ($656.3\\text{ nm}$)? (1M)\n(ii) Calculate the energy (in eV) of a photon corresponding to the **$H_\\beta$** ($n = 4 \\to n = 2$) transition. (1M)\n(iii) Why do **absorption spectra** of cool hydrogen gas at room temperature normally show **only Lyman series** lines and NOT Balmer lines? (1M)\n(iv) What happens to the spacing between adjacent energy levels of hydrogen as the principal quantum number $n$ increases? (1M)",
+      "ans": "[1M] **(i)** **$\\boxed{n = 3 \\to n = 2}$** ($\\Delta E = 1.89\\text{ eV}$).\n[1M] **(ii)** $\\Delta E = E_4 - E_2 = -0.85 - (-3.40) = \\boxed{2.55\\text{ eV}}$.\n[1M] **(iii)** At room temperature, virtually all hydrogen atoms sit in the **ground state ($n = 1$)**, so upward absorption jumps start exclusively from $n = 1$ (Lyman series), whereas Balmer absorption requires atoms already populated in $n = 2$.\n[1M] **(iv)** Since $E_n = -13.6/n^2\\text{ eV}$, adjacent energy levels **crowd closer and closer together** as $n$ increases, converging to $0\\text{ eV}$ at $n = \\infty$.",
+      "tip": "Part (iii) is a classic conceptual gem explaining absorption vs. emission spectra!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Bohr's 3 Postulates + Derivation of Orbit Radius rₙ & Velocity vₙ + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "(a) State **Bohr's three postulates** for the hydrogen atom. Using them, derive expressions for the **radius ($r_n$)** and **orbital speed ($v_n$)** of an electron in the $n^{\\text{th}}$ stationary orbit, showing $r_n \\propto n^2$ and $v_n \\propto 1/n$. (3.5M)\n(b) Given Bohr radius $a_0 = 0.529\\text{ Å}$ and ground-state speed $v_1 = 2.18 \\times 10^6\\text{ m s}^{-1}$, calculate the radius, speed, and orbital angular momentum of the electron in the **$n = 3$** orbit. (1.5M)",
+      "ans": "[1.5M] **(a) Bohr's Three Postulates (0.5M each):**\n1. **Stationary Orbits:** Electrons revolve only in certain stable circular orbits without radiating energy; electrostatic attraction provides centripetal force: $\\frac{mv_n^2}{r_n} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{e^2}{r_n^2}$.\n2. **Angular Momentum Quantisation:** Allowed orbits satisfy $L_n = m v_n r_n = \\frac{nh}{2\\pi}$ ($n = 1, 2, 3, \\dots$).\n3. **Frequency Condition:** A photon of energy $h\\nu = |E_i - E_f|$ is emitted or absorbed only during a jump between stationary states.\n[1M] **Derivation of Orbit Radius ($r_n$):**\nFrom Postulate 2, $v_n = \\frac{nh}{2\\pi m r_n}$. Substituting into Postulate 1 ($m v_n^2 r_n = \\frac{e^2}{4\\pi\\varepsilon_0}$):\n$$m\\left(\\frac{n^2 h^2}{4\\pi^2 m^2 r_n^2}\\right)r_n = \\frac{e^2}{4\\pi\\varepsilon_0} \\implies \\boxed{r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m e^2} = a_0 n^2} \\quad (r_n \\propto n^2)$$\n[1M] **Derivation of Orbital Speed ($v_n$):**\nSubstituting $r_n$ back into $v_n = \\frac{nh}{2\\pi m r_n}$:\n$$v_n = \\frac{nh}{2\\pi m}\\left(\\frac{\\pi m e^2}{\\varepsilon_0 h^2 n^2}\\right) = \\boxed{\\frac{e^2}{2\\varepsilon_0 h n}} \\quad \\left(v_n \\propto \\frac{1}{n}\\right)$$\n[1.5M] **(b) Numerical for $n = 3$ ($a_0 = 0.529\\text{ Å},\\; v_1 = 2.18 \\times 10^6\\text{ m s}^{-1},\\; h = 6.626 \\times 10^{-34}\\text{ J s}$):**\n- **Radius:** $r_3 = 3^2 a_0 = 9(0.529) = \\boxed{4.76\\text{ Å}}$.\n- **Speed:** $v_3 = \\frac{v_1}{3} = \\frac{2.18 \\times 10^6}{3} \\approx \\boxed{7.27 \\times 10^5\\text{ m s}^{-1}}$.\n- **Angular Momentum:** $L_3 = \\frac{3h}{2\\pi} = \\frac{3(6.626 \\times 10^{-34})}{2 \\times 3.1416} \\approx \\boxed{3.16 \\times 10^{-34}\\text{ J s}}$.",
+      "tip": "Flagship 5M Bohr derivation—clearly number all three postulates and box both $r_n$ and $v_n$!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "Derivation of Total Energy Eₙ = -13.6/n² eV + Energy Level Diagram + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Starting from Bohr's postulates, derive the expression for the **total energy ($E_n$)** of an electron in the $n^{\\text{th}}$ stationary orbit of a hydrogen atom. Show that $K_n = -E_n$ and $U_n = 2E_n$, and draw the energy level diagram. (3.5M)\n(b) A hydrogen atom is in its second excited state ($n = 3$). Calculate the energy (in eV) and wavelength (in Å) of the photons emitted when it jumps directly to (i) $n = 2$, and (ii) $n = 1$. ($hc = 12400\\text{ eV Å}$) (1.5M)",
+      "ans": "[1.5M] **(a) Kinetic, Potential & Total Energy in Terms of $r_n$:**\nFrom Coulomb force = centripetal force ($\\frac{m v_n^2}{r_n} = \\frac{e^2}{4\\pi\\varepsilon_0 r_n^2}$):\n- **Kinetic energy:** $K_n = \\frac{1}{2}m v_n^2 = +\\frac{e^2}{8\\pi\\varepsilon_0 r_n}$.\n- **Potential energy:** $U_n = -\\frac{e^2}{4\\pi\\varepsilon_0 r_n}$.\n- **Total energy ($E_n = K_n + U_n$):**\n$$E_n = \\frac{e^2}{8\\pi\\varepsilon_0 r_n} - \\frac{e^2}{4\\pi\\varepsilon_0 r_n} = \\boxed{-\\frac{e^2}{8\\pi\\varepsilon_0 r_n}}$$\nClearly, **$\\boxed{K_n = -E_n}$** and **$\\boxed{U_n = 2E_n}$**.\n[1M] **Substituting $r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m e^2}$:**\n$$E_n = -\\frac{e^2}{8\\pi\\varepsilon_0}\\left(\\frac{\\pi m e^2}{\\varepsilon_0 h^2 n^2}\\right) = \\boxed{-\\frac{m e^4}{8\\varepsilon_0^2 h^2 n^2} = -\\frac{13.6}{n^2}\\text{ eV}}$$\n[1M] **Energy Level Diagram:**\nDraw $E_1 = -13.6\\text{ eV},\\; E_2 = -3.40\\text{ eV},\\; E_3 = -1.51\\text{ eV},\\; E_4 = -0.85\\text{ eV},\\; E_\\infty = 0\\text{ eV}$ with Lyman, Balmer, and Paschen downward transitions.\n[1.5M] **(b) Transitions from $n = 3$ ($E_3 = -1.51\\text{ eV}$):**\n- **(i) $n = 3 \\to n = 2$ (Balmer $H_\\alpha$):**\n$\\Delta E_1 = -1.51 - (-3.40) = \\boxed{1.89\\text{ eV}} \\implies \\lambda_1 = \\frac{12400}{1.89} \\approx \\boxed{6561\\text{ Å}}$.\n- **(ii) $n = 3 \\to n = 1$ (Lyman-$\\beta$):**\n$\\Delta E_2 = -1.51 - (-13.60) = \\boxed{12.09\\text{ eV}} \\implies \\lambda_2 = \\frac{12400}{12.09} \\approx \\boxed{1026\\text{ Å}}$.",
+      "tip": "Watch out for wording: **\"second excited state\"** means **$n = 3$** (NOT $n = 2$, which is the *first* excited state)!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Rydberg Formula & Constant R Derivation + Spectral Series + Balmer Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Using Bohr's expression for energy $E_n = -\\frac{m e^4}{8\\varepsilon_0^2 h^2 n^2}$, derive the **Rydberg formula** for wave number ($\\bar{\\nu} = 1/\\lambda$) of spectral lines of hydrogen and obtain the expression for the **Rydberg constant ($R$)**. List all five spectral series with their EM regions. (3.5M)\n(b) Calculate the wavelengths of the **$H_\\alpha$ ($3 \\to 2$)**, **$H_\\beta$ ($4 \\to 2$)**, and **series limit ($\\infty \\to 2$)** lines of the Balmer series ($R = 1.097 \\times 10^7\\text{ m}^{-1}$). (1.5M)",
+      "ans": "[2M] **(a) Derivation of Rydberg Formula & Constant ($R$):**\nWhen an electron jumps from higher stationary orbit $n_2$ to lower orbit $n_1$ ($n_2 > n_1$), Bohr's third postulate gives photon energy $h\\nu = \\frac{hc}{\\lambda} = E_{n_2} - E_{n_1}$:\n$$\\frac{hc}{\\lambda} = \\left(-\\frac{m e^4}{8\\varepsilon_0^2 h^2 n_2^2}\\right) - \\left(-\\frac{m e^4}{8\\varepsilon_0^2 h^2 n_1^2}\\right) = \\frac{m e^4}{8\\varepsilon_0^2 h^2}\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$$\nDividing both sides by $hc$:\n$$\\boxed{\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)}, \\qquad \\boxed{R = \\frac{m e^4}{8\\varepsilon_0^2 h^3 c} \\approx 1.097 \\times 10^7\\text{ m}^{-1}}$$\n[1.5M] **Five Spectral Series of Hydrogen:**\n1. **Lyman ($n_1 = 1$):** Ultraviolet; 2. **Balmer ($n_1 = 2$):** Visible; 3. **Paschen ($n_1 = 3$):** Near IR; 4. **Brackett ($n_1 = 4$):** Infrared; 5. **Pfund ($n_1 = 5$):** Far IR.\n[1.5M] **(b) Balmer Series Wavelengths ($1/R = 911.6\\text{ Å}$):**\n- **$H_\\alpha$ ($3 \\to 2$):** $\\frac{1}{\\lambda_\\alpha} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36} \\implies \\lambda_\\alpha = \\frac{36}{5R} = 7.2(911.6) \\approx \\boxed{6563\\text{ Å}}$.\n- **$H_\\beta$ ($4 \\to 2$):** $\\frac{1}{\\lambda_\\beta} = R\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = \\frac{3R}{16} \\implies \\lambda_\\beta = \\frac{16}{3R} = \\frac{16(911.6)}{3} \\approx \\boxed{4862\\text{ Å}}$.\n- **Series Limit ($\\infty \\to 2$):** $\\frac{1}{\\lambda_{\\min}} = \\frac{R}{4} \\implies \\lambda_{\\min} = \\frac{4}{R} = 4(911.6) \\approx \\boxed{3646\\text{ Å}}$.",
+      "tip": "Complete 5M ISC & WBCHSE Rydberg derivation + Balmer series calculation!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "de Broglie Explanation of Bohr's 2nd Postulate + Limitations + 12.5 eV Excitation (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Show clearly how **de Broglie's matter-wave hypothesis** provides a physical explanation for **Bohr's second postulate** of angular momentum quantisation. State **three limitations** of Bohr's model. (3M)\n(b) Hydrogen gas at room temperature is bombarded with a **$12.5\\text{ eV}$ electron beam**. (i) Determine the highest excited level reached, (ii) list all emitted transitions, and (iii) calculate the **longest** and **shortest** wavelengths emitted ($hc = 12400\\text{ eV Å}$). (2M)",
+      "ans": "[1.5M] **(a) de Broglie's Standing-Wave Explanation:**\nAn electron of mass $m$ moving at speed $v_n$ in a circular orbit of radius $r_n$ has de Broglie wavelength $\\lambda = \\frac{h}{m v_n}$.\nTo avoid destructive self-interference and form a stable, non-radiating **standing wave**, the orbit circumference must equal an integer multiple of $\\lambda$:\n$$2\\pi r_n = n\\lambda = n\\left(\\frac{h}{m v_n}\\right) \\implies \\boxed{L_n = m v_n r_n = \\frac{nh}{2\\pi}} \\quad (n = 1, 2, 3, \\dots)$$\n[1.5M] **Three Limitations of Bohr's Model (0.5M each):**\n1. Works **only for single-electron atoms/ions** ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$); fails for multi-electron atoms.\n2. Cannot explain the **relative intensities** (brightness) of spectral lines.\n3. Cannot account for **fine structure** (closely spaced doublets) or spectral splitting in magnetic (**Zeeman**) and electric (**Stark**) fields.\n[2M] **(b) $12.5\\text{ eV}$ Electron-Beam Excitation Numerical:**\n- **(i) Highest Excited Level:** Ground state $E_1 = -13.6\\text{ eV}$. Max possible energy $= -13.6 + 12.5 = -1.10\\text{ eV}$. Since $E_3 = -1.51\\text{ eV}$ ($\\Delta E = 12.09\\text{ eV} \\le 12.5\\text{ eV}$) while $E_4 = -0.85\\text{ eV}$ ($12.75\\text{ eV} > 12.5\\text{ eV}$), atoms reach **$\\boxed{n = 3}$**.\n- **(ii) All Emitted Transitions ($N = \\frac{3 \\times 2}{2} = 3$ lines):** $3 \\to 1$ ($12.09\\text{ eV}$, Lyman), $2 \\to 1$ ($10.20\\text{ eV}$, Lyman), and $3 \\to 2$ ($1.89\\text{ eV}$, Balmer $H_\\alpha$).\n- **(iii) Shortest & Longest Emitted Wavelengths:**\n  - Shortest $\\lambda$ ($3 \\to 1$, largest $\\Delta E = 12.09\\text{ eV}$): $\\lambda_{\\min} = \\frac{12400}{12.09} \\approx \\boxed{1026\\text{ Å}}$ (UV).\n  - Longest $\\lambda$ ($3 \\to 2$, smallest $\\Delta E = 1.89\\text{ eV}$): $\\lambda_{\\max} = \\frac{12400}{1.89} \\approx \\boxed{6561\\text{ Å}}$ (Visible red).",
+      "tip": "Flagship CBSE/ISC/WBCHSE 5M synthesis linking de Broglie waves, Bohr limitations, and NCERT Ex 12.5!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Thomson's Plum-Pudding Model vs. Rutherford's Nuclear Model (NCERT Ex 12.1 & 12.2)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Explain clearly why **Thomson's plum-pudding model** could **not** account for the large-angle scattering ($\\theta > 90^\\circ$) of $\\alpha$-particles observed in the Geiger–Marsden experiment, whereas **Rutherford's nuclear model** succeeded.",
+      "ans": "[1M] **Failure of Thomson's Model:** In Thomson's model, positive charge is spread uniformly over the entire atomic sphere ($R \\sim 10^{-10}\\text{ m}$), producing a very weak maximum electric field ($E \\propto 1/R^2$). The repulsive force on a fast $5.5\\text{ MeV}$ $\\alpha$-particle is far too small to deflect it by more than a fraction of a degree—making $180^\\circ$ back-scattering impossible.\n[1M] **Success of Rutherford's Model:** Concentrating the entire positive charge $+Ze$ and mass into a tiny central nucleus ($r \\sim 10^{-15}\\text{ m}$) increases the peak Coulomb force by a factor of $(10^5)^2 = 10^{10}$, easily turning head-on $\\alpha$-particles straight back through $180^\\circ$.",
+      "tip": "Direct NCERT Exercises 12.1 & 12.2—contrast the $10^{-10}\\text{ m}$ spread vs. $10^{-15}\\text{ m}$ nuclear concentration!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "12.5 eV Photon vs. 12.5 eV Electron Beam Incident on Ground-State Hydrogen (CBSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-13",
+      "q": "A ground-state hydrogen atom ($E_1 = -13.6\\text{ eV}$) is irradiated separately with (i) a **$12.5\\text{ eV}$ photon**, and (ii) a **$12.5\\text{ eV}$ electron**. State with reason whether the hydrogen atom gets excited in each case.",
+      "ans": "[1M] **(i) $12.5\\text{ eV}$ Photon:** **NO excitation occurs.** Photon absorption is an all-or-nothing process requiring the photon energy to **exactly equal** an allowed level gap ($10.2\\text{ eV}, 12.09\\text{ eV}, 12.75\\text{ eV}, \\dots$). Since $12.5\\text{ eV}$ matches none of these gaps (and is $< 13.6\\text{ eV}$), the photon passes straight through unabsorbed.\n[1M] **(ii) $12.5\\text{ eV}$ Electron:** **YES, excited up to $n = 3$.** A colliding electron can transfer an exact portion of its kinetic energy ($12.09\\text{ eV}$ for $1 \\to 3$, or $10.2\\text{ eV}$ for $1 \\to 2$) and scatter away carrying the remaining kinetic energy ($0.41\\text{ eV}$ or $2.3\\text{ eV}$).",
+      "tip": "Top CBSE competency trap—always remember: **photons need EXACT $\\Delta E$; electrons need $K \\ge \\Delta E$**!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Bohr Quantisation Applied to Earth Orbiting the Sun (NCERT Ex 12.10)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "In accordance with Bohr's model, find the **quantum number $n$** that characterises the Earth's revolution around the Sun in an orbit of radius $r = 1.5 \\times 10^{11}\\text{ m}$ with orbital speed $v = 3.0 \\times 10^4\\text{ m s}^{-1}$ (mass of Earth $M = 6.0 \\times 10^{24}\\text{ kg}$). Why do macroscopic planetary orbits appear continuous?",
+      "ans": "[1.25M] **Quantum Number ($L = Mvr = nh / 2\\pi$):**\nOrbital angular momentum $L = Mvr = (6.0 \\times 10^{24})(3.0 \\times 10^4)(1.5 \\times 10^{11}) = 2.70 \\times 10^{40}\\text{ kg m}^2\\text{ s}^{-1}$.\n$$n = \\frac{2\\pi L}{h} = \\frac{2(3.1416)(2.70 \\times 10^{40})}{6.626 \\times 10^{-34}} \\approx \\boxed{2.56 \\times 10^{74}}$$\n[0.75M] **Continuity of Macroscopic Orbits:** Because $n \\sim 10^{74}$ is astronomically huge, the fractional gap between successive quantised levels ($\\Delta L / L = 1/n \\sim 10^{-74}$) is utterly unobservable, making macroscopic motion appear strictly continuous (**Bohr's Correspondence Principle**).",
+      "tip": "Direct NCERT Exercise 12.10 (retained in rationalised NCERT 2026–27)!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Rutherford α-Scattering Count Ratio Numerical at 60°, 90°, 120° & 180° (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "In a Geiger–Marsden $\\alpha$-particle scattering experiment, the detector records **$N_1 = 144$ $\\alpha$-particles per minute** scattered at an angle of $\\theta_1 = 60^\\circ$. Using Rutherford's scattering law $N(\\theta) \\propto \\frac{1}{\\sin^4(\\theta/2)}$:\n(i) Calculate the number of $\\alpha$-particles scattered per minute at **$\\theta_2 = 90^\\circ$**.\n(ii) Calculate the number scattered per minute at **$\\theta_3 = 120^\\circ$** and **$\\theta_4 = 180^\\circ$**.\n(iii) Sketch the qualitative graph of $N(\\theta)$ vs. $\\theta$ from $0^\\circ$ to $180^\\circ$.",
+      "ans": "[0.5M] **Rutherford Scattering Ratio Formula:**\n$$N(\\theta) \\propto \\frac{1}{\\sin^4(\\theta/2)} \\implies \\frac{N(\\theta_2)}{N(\\theta_1)} = \\frac{\\sin^4(\\theta_1/2)}{\\sin^4(\\theta_2/2)}$$\nAt $\\theta_1 = 60^\\circ$: $\\sin(60^\\circ/2) = \\sin 30^\\circ = \\frac{1}{2} \\implies \\sin^4 30^\\circ = \\frac{1}{16}$.\n[1M] **(i) Count at $\\theta_2 = 90^\\circ$ ($\\theta_2/2 = 45^\\circ$):**\n$\\sin 45^\\circ = \\frac{1}{\\sqrt{2}} \\implies \\sin^4 45^\\circ = \\frac{1}{4}$.\n$$N(90^\\circ) = 144 \\times \\frac{1/16}{1/4} = 144 \\times \\frac{1}{4} = \\boxed{36\\text{ particles min}^{-1}}$$\n[1M] **(ii) Counts at $\\theta_3 = 120^\\circ$ and $\\theta_4 = 180^\\circ$:**\n- At $\\theta_3 = 120^\\circ$ ($\\sin 60^\\circ = \\frac{\\sqrt{3}}{2} \\implies \\sin^4 60^\\circ = \\frac{9}{16}$):\n$$N(120^\\circ) = 144 \\times \\frac{1/16}{9/16} = \\frac{144}{9} = \\boxed{16\\text{ particles min}^{-1}}$$\n- At $\\theta_4 = 180^\\circ$ ($\\sin 90^\\circ = 1 \\implies \\sin^4 90^\\circ = 1$):\n$$N(180^\\circ) = 144 \\times \\frac{1/16}{1} = \\frac{144}{16} = \\boxed{9\\text{ particles min}^{-1}}$$\n[0.5M] **(iii) $N(\\theta)$ vs. $\\theta$ Graph:**\nPlot a steeply decaying curve from very large count near $\\theta \\to 0^\\circ$ down to a tiny non-zero minimum at $\\theta = 180^\\circ$.",
+      "tip": "Always halve the scattering angle ($\\theta/2$) BEFORE taking the sine and raising to the 4th power!"
+    },
+    {
+      "id": "bq-35",
+      "topic": "Classical Rutherford Electron Orbit Speed, Total Energy & Orbital Frequency (NCERT Solved Ex 12.3)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "Experimentally, it takes $13.6\\text{ eV}$ energy to separate a hydrogen atom into a proton and an electron. Treating the electron as revolving in a circular Rutherford orbit around a stationary proton:\n(i) Calculate the **orbital radius ($r$)** of the electron from its total energy $E = -13.6\\text{ eV}$.\n(ii) Calculate the **orbital speed ($v$)** of the electron ($m_e = 9.11 \\times 10^{-31}\\text{ kg}$).\n(iii) Calculate the **classical frequency of revolution ($f$)** and explain what classical electromagnetic theory predicts about the emitted light.",
+      "ans": "[0.5M] **Given (in SI Units):**\nTotal energy $E = -13.6\\text{ eV} = -13.6 \\times 1.6 \\times 10^{-19} = -2.176 \\times 10^{-18}\\text{ J}$; $\\frac{1}{4\\pi\\varepsilon_0} = 9.0 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$; $e = 1.6 \\times 10^{-19}\\text{ C}$.\n[1M] **(i) Orbital Radius ($r$):**\nIn a circular Coulomb orbit, total energy is $E = -\\frac{e^2}{8\\pi\\varepsilon_0 r} \\implies r = -\\frac{e^2}{8\\pi\\varepsilon_0 E}$:\n$$r = \\frac{(9.0 \\times 10^9)(1.6 \\times 10^{-19})^2}{2(2.176 \\times 10^{-18})} = \\frac{2.304 \\times 10^{-28}}{4.352 \\times 10^{-18}} \\approx \\boxed{5.29 \\times 10^{-11}\\text{ m} = 0.529\\text{ Å}}$$\n[0.75M] **(ii) Orbital Speed ($v$):**\nKinetic energy $K = -E = +2.176 \\times 10^{-18}\\text{ J} = \\frac{1}{2}m_e v^2$:\n$$v = \\sqrt{\\frac{2K}{m_e}} = \\sqrt{\\frac{2(2.176 \\times 10^{-18})}{9.11 \\times 10^{-31}}} = \\sqrt{4.777 \\times 10^{12}} \\approx \\boxed{2.19 \\times 10^6\\text{ m s}^{-1}}$$\n[0.75M] **(iii) Classical Orbital Frequency ($f$) & Classical Prediction:**\n$$f = \\frac{v}{2\\pi r} = \\frac{2.186 \\times 10^6}{2(3.1416)(5.29 \\times 10^{-11})} \\approx \\boxed{6.58 \\times 10^{15}\\text{ Hz}}$$\nClassical theory predicts the orbiting electron radiates EM waves at frequency $f$, losing energy continuously so $r$ shrinks and $f$ rises—producing a **continuous spectrum** and atomic collapse (resolved only by Bohr's stationary orbits!).",
+      "tip": "Direct NCERT Solved Example 12.3—explicitly retained in rationalised NCERT 2026–27!"
+    },
+    {
+      "id": "bq-36",
+      "topic": "Bohr Model of He⁺ (Z = 2) — Radius, Excitation Energy, Current & Magnetic Field at Nucleus (ISC/WBCHSE)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Consider a singly ionised helium atom ($\\text{He}^+, Z = 2$) in its ground state ($n = 1$). Given for hydrogen ($n = 1$): $a_0 = 0.529\\text{ Å}$ and $v_1(H) = 2.18 \\times 10^6\\text{ m s}^{-1}$. Calculate:\n(i) the ground-state **radius ($r_1$)** and **orbital speed ($v_1$)** of the electron in $\\text{He}^+$,\n(ii) the **first excitation energy ($1 \\to 2$)** and **ionisation energy** of $\\text{He}^+$ (in eV), and\n(iii) the equivalent circular **orbital current ($I_1$)** and **magnetic field ($B_1$)** produced by the orbiting electron at the helium nucleus.",
+      "ans": "[0.75M] **(i) Ground-State Radius ($r_1$) & Speed ($v_1$) of $\\text{He}^+$ ($Z = 2, n = 1$):**\nUsing Bohr scaling $r_n = a_0\\frac{n^2}{Z}$ and $v_n = v_1(H)\\frac{Z}{n}$:\n$$r_1 = \\frac{0.529}{2} = \\boxed{0.2645\\text{ Å} \\approx 0.265\\text{ Å}}, \\qquad v_1 = 2(2.18 \\times 10^6) = \\boxed{4.36 \\times 10^6\\text{ m s}^{-1}}$$\n[0.75M] **(ii) First Excitation Energy & Ionisation Energy ($E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$):**\n- $E_1 = -13.6(2)^2 = -54.4\\text{ eV} \\implies$ **Ionisation Energy** $= \\boxed{54.4\\text{ eV}}$.\n- $E_2 = \\frac{-54.4}{2^2} = -13.6\\text{ eV} \\implies$ **First Excitation Energy ($1 \\to 2$)** $= E_2 - E_1 = -13.6 - (-54.4) = \\boxed{40.8\\text{ eV}}$.\n[1.5M] **(iii) Equivalent Current ($I_1$) & Magnetic Field at the Nucleus ($B_1$):**\n$$I_1 = \\frac{e v_1}{2\\pi r_1} = \\frac{(1.602 \\times 10^{-19})(4.36 \\times 10^6)}{2(3.1416)(0.2645 \\times 10^{-10})} = \\frac{6.985 \\times 10^{-13}}{1.662 \\times 10^{-10}} \\approx \\boxed{4.20\\text{ mA}}$$\nMagnetic field at the centre of the circular orbit ($B_1 = \\frac{\\mu_0 I_1}{2 r_1}$):\n$$B_1 = \\frac{(4\\pi \\times 10^{-7})(4.203 \\times 10^{-3})}{2(0.2645 \\times 10^{-10})} = \\frac{5.282 \\times 10^{-9}}{5.29 \\times 10^{-11}} \\approx \\boxed{99.8\\text{ T} \\approx 100\\text{ T}}$$\n*(Scaling check: $B_n \\propto Z^3/n^5 \\implies B_1(\\text{He}^+) = 2^3 \\times 12.5\\text{ T} = 100\\text{ T}$!)*",
+      "tip": "Classic ISC & WBCHSE 3M synthesis connecting Chapter 4 Biot–Savart ($B = \\mu_0 I / 2r$) with Chapter 12 Bohr scaling!"
+    }
+  ]
+}
