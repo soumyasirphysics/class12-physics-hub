@@ -5,7 +5,7 @@
     { "id": "ch02-potential-cap", "num": "CH 2", "title": "Electrostatic Potential & Capacitance", "unit": "Unit I: Electrostatics", "ready": true },
     { "id": "ch03-current-elec", "num": "CH 3", "title": "Current Electricity", "unit": "Unit II: Current Electricity", "ready": true },
     { "id": "ch04-moving-charges", "num": "CH 4", "title": "Moving Charges & Magnetism", "unit": "Unit III: Magnetic Effects of Current", "ready": true },
-    { "id": "ch05-magnetism-matter", "num": "CH 5", "title": "Magnetism & Matter", "unit": "Unit III: Magnetic Effects of Current", "ready": false },
+    { "id": "ch05-magnetism-matter", "num": "CH 5", "title": "Magnetism & Matter", "unit": "Unit III: Magnetic Effects of Current", "ready": true },
     { "id": "ch06-emi", "num": "CH 6", "title": "Electromagnetic Induction", "unit": "Unit IV: EMI & AC", "ready": false },
     { "id": "ch07-ac", "num": "CH 7", "title": "Alternating Current", "unit": "Unit IV: EMI & AC", "ready": false },
     { "id": "ch08-em-waves", "num": "CH 8", "title": "Electromagnetic Waves", "unit": "Unit V: EM Waves", "ready": false },
