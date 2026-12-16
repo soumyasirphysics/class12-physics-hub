@@ -1,0 +1,770 @@
+{
+  "id": "ch12-atoms",
+  "number": 12,
+  "title": "পরমাণু",
+  "unit": "অধ্যায় ১২: পরমাণু ও নিউক্লিয়াস",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 4,
+    "WBCHSE": 4
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "গাইগার–মার্সডেনের α-কণা বিক্ষেপণ পরীক্ষা ও পর্যবেক্ষণসমূহ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "$^{214}_{83}\\text{Bi}$ উৎস থেকে নির্গত $5.5\\text{ MeV}$ শক্তির $\\alpha$-কণার ($^4_2\\text{He}^{2+}$) সরু রশ্মিগুচ্ছ অতি পাতলা সোনার পাতে ($2.1 \\times 10^{-7}\\text{ m}$) আপতিত করা হয়।\n**৩টি মূল পর্যবেক্ষণ:** (১) $99.86\\%$-এর বেশি $\\alpha$-কণা প্রায় সোজা ($\\theta < 1^\\circ$) বেরিয়ে যায় (**পরমাণুর অধিকাংশ স্থানই ফাঁকা**); (২) প্রায় $0.14\\%$ কণা $\\theta > 1^\\circ$ কোণে বিক্ষিপ্ত হয়; (৩) প্রায় $8000$-এ $1$ টি কণা $\\theta > 90^\\circ$ কোণে (কয়েকটি ঠিক $180^\\circ$ কোণে) ফিরে আসে—যা প্রমাণ করে সমগ্র ধনাত্মক আধান ও প্রায় সম্পূর্ণ ভর একটি অতি ক্ষুদ্র, ঘন **নিউক্লিয়াসে** ($\\sim 10^{-15}$–$10^{-14}\\text{ m}$) কেন্দ্রীভূত।",
+      "note": "বিক্ষিপ্ত $\\alpha$-কণার সংখ্যা রাদারফোর্ডের বিক্ষেপণ সূত্র মেনে চলে: $N(\\theta) \\propto \\frac{1}{\\sin^4(\\theta/2)}$!"
+    },
+    {
+      "id": "law-2",
+      "title": "নিকটতম ব্যবধান (r₀) ও সংঘাত প্রাচল (Impact Parameter, b)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **নিকটতম ব্যবধান ($r_0$):** নিউক্লিয়াসের কেন্দ্র বরাবর মুখোমুখি ধাবমান একটি $\\alpha$-কণা যে ন্যূনতম দূরত্বে এসে ক্ষণিকের জন্য স্থির হয় ($K = U$): $$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{4Ze^2}{m v^2}$$ এটি নিউক্লিয়াসের ব্যাসার্ধের **ঊর্ধ্বসীমা** নির্দেশ করে।\n২. **সংঘাত প্রাচল ($b$):** নিউক্লিয়াসের কেন্দ্র থেকে আপতিত $\\alpha$-কণার প্রাথমিক বেগ ভেক্টরের লম্ব দূরত্ব: $$b = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2\\cot(\\theta/2)}{K}$$",
+      "note": "মুখোমুখি সংঘর্ষে ($\\theta = 180^\\circ$) $\\cot 90^\\circ = 0 \\implies b = 0$! $b$ যত বড় হয়, বিক্ষেপণ কোণ $\\theta$ তত কম হয় ($\\theta \\to 0^\\circ$)।"
+    },
+    {
+      "id": "law-3",
+      "title": "রাদারফোর্ডের নিউক্লীয় পরমাণু মডেল ও এর দুটি প্রধান সীমাবদ্ধতা",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**নিউক্লীয় মডেল (১৯১১):** পরমাণুর সমগ্র ধনাত্মক আধান ও $> 99.9\\%$ ভর ক্ষুদ্র কেন্দ্রীয় নিউক্লিয়াসে ($\\sim 10^{-15}\\text{ m}$) আবদ্ধ থাকে এবং ইলেকট্রনগুলি তড়িৎ-আকর্ষণ বলের প্রভাবে বৃত্তাকার কক্ষপথে ($\\sim 10^{-10}\\text{ m}$) আবর্তন করে।\n**দুটি মারাত্মক সীমাবদ্ধতা:**\n১. **পরমাণুর অস্থায়িত্ব:** সনাতন তড়িৎচুম্বকীয় তত্ত্বানুযায়ী ত্বরিত ঘূর্ণায়মান ইলেকট্রন অনবরত তড়িৎচুম্বকীয় শক্তি বিকিরণ করে শক্তি হারাবে এবং $\\sim 10^{-8}\\text{ s}$ সময়ে কুণ্ডলাকার পথে নিউক্লিয়াসে ঝাঁপিয়ে পড়বে—অথচ পরমাণু স্থায়ী।\n২. **নিরবচ্ছিন্ন বনাম রেখা বর্ণালি:** কুণ্ডলাকার পথে পতনশীল ইলেকট্রন **নিরবচ্ছিন্ন বর্ণালি** সৃষ্টি করার কথা, যা গ্যাসের সুস্পষ্ট **বিচ্ছিন্ন রেখা বর্ণালির** পরিপন্থী।",
+      "note": "এই দুটি ব্যর্থতা দূর করতেই ১৯১৩ সালে নিলস বোর তাঁর কোয়ান্টাম পরমাণু মডেল প্রস্তাব করেন!"
+    },
+    {
+      "id": "law-4",
+      "title": "হাইড্রোজেন পরমাণু সম্পর্কে বোরের তিনটি স্বীকার্য (১৯১৩)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **স্থায়ী কক্ষপথ:** ইলেকট্রন নিউক্লিয়াসের চারপাশে কেবল কয়েকটি নির্দিষ্ট স্থায়ী বৃত্তাকার কক্ষপথে কোনো শক্তি বিকিরণ না করেই আবর্তন করে; কুলম্বীয় আকর্ষণ বল প্রয়োজনীয় অভিকেন্দ্র বল জোগায় ($\\frac{mv^2}{r} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{r^2}$)।\n২. **কৌণিক ভরবেগের কোয়ান্টায়ন:** কেবল সেই কক্ষপথগুলিই অনুমোদিত যেগুলিতে ইলেকট্রনের কৌণিক ভরবেগ $\\frac{h}{2\\pi}$-এর পূর্ণসংখ্যার গুণিতক: $$L = m v r = \\frac{nh}{2\\pi} \\qquad (n = 1, 2, 3, \\dots)$$\n৩. **কম্পাঙ্ক (সংক্রমণ) শর্ত:** ইলেকট্রন $E_i$ ও $E_f$ শক্তির দুটি স্থায়ী কক্ষপথের মধ্যে লাফ দিলেই কেবল বিকিরণ নিঃসৃত বা শোষিত হয়: $$h\\nu = |E_i - E_f|$$",
+      "note": "বোরের স্বীকার্য চাইলে তিনটি স্বীকার্যই ক্রমানুসারে স্পষ্টভাবে লিখবে—প্রতিটিতে ১ নম্বর থাকে!"
+    },
+    {
+      "id": "law-5",
+      "title": "হাইড্রোজেন পরমাণুর বোর কক্ষপথের ব্যাসার্ধ, বেগ ও মোট শক্তি",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "হাইড্রোজেনের ($Z = 1$) $n$-তম স্থায়ী কক্ষপথে ইলেকট্রনের জন্য:\n- **কক্ষপথের ব্যাসার্ধ:** $r_n = n^2 a_0 = 0.529\\,n^2\\text{ Å}$ ($r_n \\propto n^2$)।\n- **কক্ষীয় বেগ:** $v_n = \\frac{c}{137\\,n} \\approx \\frac{2.18 \\times 10^6}{n}\\text{ m s}^{-1}$ ($v_n \\propto 1/n$)।\n- **মোট শক্তি:** $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ ($K_n = +\\frac{13.6}{n^2}\\text{ eV}$, $U_n = -\\frac{27.2}{n^2}\\text{ eV}$)।\n- **মূল শক্তির অনুপাত:** $K_n = -E_n$ এবং $U_n = 2E_n$ ($K_n : U_n : E_n = +1 : -2 : -1$)।",
+      "note": "ঋণাত্মক মোট শক্তি নির্দেশ করে যে ইলেকট্রনটি নিউক্লিয়াসের সাথে **তড়িৎ-আকর্ষণে আবদ্ধ**!"
+    },
+    {
+      "id": "law-6",
+      "title": "উত্তেজন শক্তি, আয়নন শক্তি ও হাইড্রোজেনের শক্তিস্তরসমূহ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "- **ভৌম স্তর ($n = 1$):** সর্বনিম্ন শক্তিস্তর ($E_1 = -13.6\\text{ eV}$); উত্তেজিত স্তর: $E_2 = -3.40\\text{ eV}$, $E_3 = -1.51\\text{ eV}$, $E_4 = -0.85\\text{ eV}$, $E_\\infty = 0$।\n- **উত্তেজন শক্তি / বিভব:** ইলেকট্রনকে ভৌম স্তর ($n = 1$) থেকে উচ্চতর আবদ্ধ স্তরে তুলতে প্রয়োজনীয় শক্তি (যেমন **প্রথম উত্তেজন শক্তি** $1 \\to 2$ হল $10.2\\text{ eV}$; প্রথম উত্তেজন বিভব $= 10.2\\text{ V}$)।\n- **আয়নন শক্তি / বিভব:** ইলেকট্রনকে $n = 1$ থেকে অসীমে ($n = \\infty$) সম্পূর্ণ মুক্ত করতে প্রয়োজনীয় ন্যূনতম শক্তি (**$13.6\\text{ eV}$**; আয়নন বিভব $= 13.6\\text{ V}$)।",
+      "note": "$n$-তম স্তরে ইলেকট্রনের বন্ধন শক্তি হল $|E_n| = +13.6/n^2\\text{ eV}$!"
+    },
+    {
+      "id": "law-7",
+      "title": "হাইড্রোজেন বর্ণালির শ্রেণিসমূহ (লিম্যান থেকে ফুন্ড)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "উচ্চতর কক্ষপথ $n_2$ থেকে নির্দিষ্ট নিম্নতর কক্ষপথ $n_1$-এ সংক্রমণের ফলে পাঁচটি বর্ণালি শ্রেণি সৃষ্টি হয় ($\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, $R = 1.097 \\times 10^7\\text{ m}^{-1}$):\n১. **লিম্যান ($n_1 = 1, n_2 = 2,3,\\dots$):** **অতিবেগুনি (UV)** অঞ্চল ($912$–$1216\\text{ Å}$)।\n২. **বামার ($n_1 = 2, n_2 = 3,4,\\dots$):** **দৃশ্যমান** অঞ্চল ($3646$–$6563\\text{ Å}$; $H_\\alpha = 6563\\text{ Å}$)।\n৩. **প্যাশ্চেন ($n_1 = 3, n_2 = 4,5,\\dots$):** **নিকট অবলোহিত** অঞ্চল।\n৪. **ব্র্যাকেট ($n_1 = 4, n_2 = 5,6,\\dots$):** **অবলোহিত** অঞ্চল।\n৫. **ফুন্ড ($n_1 = 5, n_2 = 6,7,\\dots$):** **দূর অবলোহিত** অঞ্চল।",
+      "note": "ক্ষুদ্রতম $\\lambda$ (শ্রেণি সীমা): $n_2 = \\infty \\to n_1$। বৃহত্তম $\\lambda$ (প্রথম রেখা): $n_2 = n_1 + 1 \\to n_1$!"
+    },
+    {
+      "id": "law-8",
+      "title": "বোরের দ্বিতীয় স্বীকার্যের দ্য ব্রগলি ব্যাখ্যা ও বোর মডেলের সীমাবদ্ধতা",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**দ্য ব্রগলির স্থানু তরঙ্গ শর্ত (১৯২৪):** $r_n$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে ইলেকট্রন তরঙ্গ যাতে ধ্বংসাত্মক ব্যতিচারে লুপ্ত না হয়, তার জন্য কক্ষপথের পরিধি দ্য ব্রগলি তরঙ্গদৈর্ঘ্যের **পূর্ণসংখ্যার গুণিতক** হতে হবে: $$2\\pi r_n = n\\lambda = n\\left(\\frac{h}{mv_n}\\right) \\implies m v_n r_n = \\frac{nh}{2\\pi}$$\n**বোর মডেলের সীমাবদ্ধতা:** (১) **কেবল এক-ইলেকট্রনবিশিষ্ট পরমাণু/আয়নের** ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$) জন্য প্রযোজ্য—বহু-ইলেকট্রন পরমাণুতে ব্যর্থ; (২) বর্ণালি রেখার **আপেক্ষিক তীব্রতা** ব্যাখ্যা করতে পারে না; (৩) বর্ণালির **সূক্ষ্ম গঠন** (দ্বয়ী রেখা) বা **জিম্যান/স্টার্ক ক্রিয়া** ব্যাখ্যা করতে পারে না।",
+      "note": "CBSE, ISC ও WBCHSE পরীক্ষায় সর্বাধিক সম্ভাব্য ২ নম্বরের প্রমাণগুলির একটি!"
+    },
+    {
+      "id": "law-9",
+      "title": "হাইড্রোজেন-সদৃশ আয়ন (Z > 1) ও বোর ম্যাগনেটন (μB)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **হাইড্রোজেন-সদৃশ এক-ইলেকট্রন আয়ন ($\\text{He}^+, \\text{Li}^{2+}$):** পারমাণবিক সংখ্যা $Z$-এর সাথে পরিবর্তন: $$r_n = 0.529\\frac{n^2}{Z}\\text{ Å}, \\qquad v_n = \\frac{c Z}{137\\,n}, \\qquad E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$$\n২. **কক্ষীয় চুম্বক ভ্রামক ও বোর ম্যাগনেটন:** $n$-তম বোর কক্ষপথে ঘূর্ণায়মান ইলেকট্রনের চুম্বক দ্বিমেরু ভ্রামক $\\mu_n = n\\left(\\frac{eh}{4\\pi m_e}\\right) = n\\mu_B$, যেখানে **বোর ম্যাগনেটন** $\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2$।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "মুখোমুখি বিক্ষেপণে α-কণার নিকটতম ব্যবধানের (r₀) রাশিমালা",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ক্ষণিক স্থিরাবস্থায় ($r = r_0$) শক্তির সংরক্ষণ",
+          "math": "$+Ze$ আধানযুক্ত ভারী স্থির নিউক্লিয়াসের কেন্দ্র বরাবর $+2e$ আধান ও $K = \\frac{1}{2}mv^2$ প্রাথমিক গতিশক্তির $\\alpha$-কণা ধাবিত হলে $r = r_0$ দূরত্বে স্থির হয় ($v = 0$) এবং সমগ্র গতিশক্তি স্থিরতড়িৎ স্থিতিশক্তিতে রূপান্তরিত হয়: $$K = U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r_0}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$r_0$-এর রাশিমালা",
+          "math": "$$\\boxed{r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{4Ze^2}{mv^2}}$$ *(যেহেতু $\\alpha$-কণা নিউক্লিয়াসের পৃষ্ঠ স্পর্শ করার আগেই ফিরে আসে, তাই নিউক্লিয়াসের ব্যাসার্ধ $R < r_0$।)*"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "হাইড্রোজেন পরমাণুর n-তম বোর কক্ষপথের ব্যাসার্ধ (rₙ) ও বোর ব্যাসার্ধ (a₀)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "স্থিরতড়িৎ আকর্ষণ বল = অভিকেন্দ্র বল",
+          "math": "$+Ze$ নিউক্লিয়াসের চারপাশে $r_n$ ব্যাসার্ধের কক্ষপথে $v_n$ বেগে ঘূর্ণায়মান ইলেকট্রনের ($m, -e$) জন্য: $$\\frac{m v_n^2}{r_n} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{r_n^2} \\implies m v_n^2 r_n = \\frac{Ze^2}{4\\pi\\varepsilon_0} \\quad \\text{--- (1)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বোরের কৌণিক ভরবেগের কোয়ান্টায়ন",
+          "math": "দ্বিতীয় স্বীকার্য অনুযায়ী $m v_n r_n = \\frac{nh}{2\\pi} \\implies v_n = \\frac{nh}{2\\pi m r_n}$ --- (2)।"
+        },
+        {
+          "mark": "1M",
+          "label": "$v_n$ অপসারণ করে $r_n$ নির্ণয়",
+          "math": "(২) থেকে $v_n$-এর মান (১)-এ বসিয়ে: $m\\left(\\frac{n^2 h^2}{4\\pi^2 m^2 r_n^2}\\right)r_n = \\frac{Ze^2}{4\\pi\\varepsilon_0}$, অর্থাৎ: $$\\boxed{r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2} = a_0\\frac{n^2}{Z}}$$ হাইড্রোজেনের ($Z = 1, n = 1$) ক্ষেত্রে **বোর ব্যাসার্ধ** $a_0 = \\frac{\\varepsilon_0 h^2}{\\pi m e^2} = \\boxed{0.529\\text{ Å}}$ ($r_n \\propto n^2$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "n-তম বোর কক্ষপথে ইলেকট্রনের বেগ (vₙ), আবর্তন কম্পাঙ্ক (fₙ) ও পর্যায়কাল (Tₙ)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "কক্ষীয় বেগ ($v_n$)",
+          "math": "$v_n = \\frac{nh}{2\\pi m r_n}$ সমীকরণে $r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2}$ বসিয়ে পাই: $$\\boxed{v_n = \\frac{Z e^2}{2\\varepsilon_0 h n} = \\frac{c}{137}\\frac{Z}{n}} \\quad \\left(\\alpha = \\frac{e^2}{2\\varepsilon_0 h c} \\approx \\frac{1}{137}\\right)$$ H-এর ($n = 1$) জন্য $v_1 \\approx 2.18 \\times 10^6\\text{ m s}^{-1}$ ($v_n \\propto 1/n$)।"
+        },
+        {
+          "mark": "1M",
+          "label": "পর্যায়কাল ($T_n$) ও আবর্তন কম্পাঙ্ক ($f_n$)",
+          "math": "যেহেতু $r_n \\propto n^2/Z$ এবং $v_n \\propto Z/n$: $$T_n = \\frac{2\\pi r_n}{v_n} \\propto \\boxed{\\frac{n^3}{Z^2}}, \\qquad f_n = \\frac{1}{T_n} = \\frac{v_n}{2\\pi r_n} \\propto \\boxed{\\frac{Z^2}{n^3}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "n-তম বোর কক্ষপথে মোট শক্তি (Eₙ), গতিশক্তি (Kₙ) ও স্থিতিশক্তি (Uₙ)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "গতিশক্তি ($K_n$) ও স্থিরতড়িৎ স্থিতিশক্তি ($U_n$)",
+          "math": "$\\frac{mv_n^2}{r_n} = \\frac{Ze^2}{4\\pi\\varepsilon_0 r_n^2}$ থেকে:\n- গতিশক্তি: $K_n = \\frac{1}{2}m v_n^2 = \\boxed{+\\frac{Ze^2}{8\\pi\\varepsilon_0 r_n}}$।\n- স্থিতিশক্তি: $U_n = \\boxed{-\\frac{Ze^2}{4\\pi\\varepsilon_0 r_n}}$ (লক্ষ্য রাখবে $U_n = -2 K_n$)।"
+        },
+        {
+          "mark": "1M",
+          "label": "মোট শক্তি ($E_n = K_n + U_n$)",
+          "math": "$$E_n = \\frac{Ze^2}{8\\pi\\varepsilon_0 r_n} - \\frac{Ze^2}{4\\pi\\varepsilon_0 r_n} = -\\frac{Ze^2}{8\\pi\\varepsilon_0 r_n} \\quad (\\text{সুতরাং } K_n = -E_n, \\; U_n = 2E_n)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2}$ বসিয়ে চূড়ান্ত রাশিমালা",
+          "math": "$$\\boxed{E_n = -\\frac{m Z^2 e^4}{8\\varepsilon_0^2 h^2 n^2} = -13.6\\frac{Z^2}{n^2}\\text{ eV}}$$ হাইড্রোজেনের ($Z = 1$) জন্য: $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ ($E_1 = -13.6\\text{ eV}, E_2 = -3.40\\text{ eV}, E_3 = -1.51\\text{ eV}$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "হাইড্রোজেন বর্ণালির রিডবার্গ সূত্র ও রিডবার্গ ধ্রুবকের (R) রাশিমালা",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বোরের তৃতীয় স্বীকার্য থেকে নিঃসৃত ফোটনের শক্তি",
+          "math": "উচ্চতর কক্ষপথ $n_2$ থেকে নিম্নতর কক্ষপথ $n_1$-এ ($n_2 > n_1$) সংক্রমণে নিঃসৃত ফোটনের শক্তি: $$h\\nu = \\frac{hc}{\\lambda} = E_{n_2} - E_{n_1} = \\left(-\\frac{m Z^2 e^4}{8\\varepsilon_0^2 h^2 n_2^2}\\right) - \\left(-\\frac{m Z^2 e^4}{8\\varepsilon_0^2 h^2 n_1^2}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "তরঙ্গ সংখ্যা ($\\bar{\\nu} = 1/\\lambda$) ও রিডবার্গ ধ্রুবক ($R$)",
+          "math": "উভয় পক্ষকে $hc$ দিয়ে ভাগ করে পাই: $$\\boxed{\\frac{1}{\\lambda} = R Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)}, \\qquad \\boxed{R = \\frac{m e^4}{8\\varepsilon_0^2 h^3 c} \\approx 1.097 \\times 10^7\\text{ m}^{-1}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বর্ণালি শ্রেণিসমূহ ও শ্রেণি-সীমা (হাইড্রোজেন, $Z = 1$)",
+          "math": "$n_1 = 1, 2, 3, 4, 5$ বসালে যথাক্রমে **লিম্যান, বামার, প্যাশ্চেন, ব্র্যাকেট ও ফুন্ড** শ্রেণি পাওয়া যায়। ক্ষুদ্রতম $\\lambda$ (শ্রেণি-সীমা): $n_2 = \\infty \\implies \\lambda_{\\min} = \\frac{n_1^2}{R}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "বোরের দ্বিতীয় স্বীকার্যের দ্য ব্রগলি ব্যাখ্যা (কৌণিক ভরবেগের কোয়ান্টায়ন)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বৃত্তাকার কক্ষপথে স্থানু তরঙ্গের শর্ত",
+          "math": "আবর্তনশীল ইলেকট্রনকে $\\lambda = \\frac{h}{mv_n}$ তরঙ্গদৈর্ঘ্যের দ্য ব্রগলি পদার্থ তরঙ্গ ধরলে, কোনো কক্ষপথ তখনই **স্থায়ী (অ-বিকিরণশীল)** হবে যখন প্রতিটি পূর্ণ আবর্তনের পর তরঙ্গটি গঠনমূলক ব্যতিচারে স্থানু তরঙ্গ গঠন করে—অর্থাৎ পরিধি $\\lambda$-এর পূর্ণসংখ্যার গুণিতক হয়: $$\\boxed{2\\pi r_n = n\\lambda} \\qquad (n = 1, 2, 3, \\dots)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বোরের কোয়ান্টায়ন সূত্র প্রাপ্তি",
+          "math": "$\\lambda = \\frac{h}{m v_n}$ বসিয়ে পাই: $$2\\pi r_n = n\\left(\\frac{h}{m v_n}\\right) \\implies \\boxed{L_n = m v_n r_n = \\frac{nh}{2\\pi}}$$ *(এভাবেই ইলেকট্রনের স্থানু তরঙ্গ ধর্ম থেকে বোরের দ্বিতীয় স্বীকার্য স্বাভাবিকভাবে প্রমাণিত হয়!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "লিম্যান ও বামার শ্রেণির ক্ষুদ্রতম ও বৃহত্তম তরঙ্গদৈর্ঘ্য নির্ণয়",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "লিম্যান শ্রেণি ($n_1 = 1$, UV অঞ্চল, $1/R = 911.6\\text{ Å}$)",
+          "math": "- **ক্ষুদ্রতম $\\lambda$ ($\\infty \\to 1$):** $\\frac{1}{\\lambda_{\\min}} = R(1 - 0) \\implies \\lambda_{\\min} = \\frac{1}{R} \\approx \\boxed{912\\text{ Å}}$ ($91.2\\text{ nm}$)।\n- **বৃহত্তম $\\lambda$ ($2 \\to 1$):** $\\frac{1}{\\lambda_{\\max}} = R\\left(1 - \\frac{1}{4}\\right) = \\frac{3R}{4} \\implies \\lambda_{\\max} = \\frac{4}{3R} \\approx \\boxed{1216\\text{ Å}}$ ($121.6\\text{ nm}$)।"
+        },
+        {
+          "mark": "1M",
+          "label": "বামার শ্রেণি ($n_1 = 2$, দৃশ্যমান অঞ্চল)",
+          "math": "- **ক্ষুদ্রতম $\\lambda$ ($\\infty \\to 2$):** $\\frac{1}{\\lambda_{\\min}} = \\frac{R}{4} \\implies \\lambda_{\\min} = \\frac{4}{R} \\approx \\boxed{3646\\text{ Å}}$ ($364.6\\text{ nm}$)।\n- **বৃহত্তম $\\lambda$ ($H_\\alpha, 3 \\to 2$):** $\\frac{1}{\\lambda_{\\max}} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36} \\implies \\lambda_{\\max} = \\frac{36}{5R} \\approx \\boxed{6563\\text{ Å}}$ ($656.3\\text{ nm}$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "n-তম উত্তেজিত স্তর থেকে সর্বাধিক সম্ভাব্য নিঃসরণ বর্ণালি রেখার সংখ্যা",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সমস্ত সম্ভাব্য নিম্নমুখী সংক্রমণের গণনা",
+          "math": "বহু হাইড্রোজেন পরমাণুর নমুনা $n$-তম শক্তিস্তরে উত্তেজিত হলে ভৌম স্তরে ($n = 1$) ফেরার সময় $1 \\le n_1 < n_2 \\le n$ শর্তাধীনে প্রতিটি $(n_2, n_1)$ জোড়ের মাধ্যমে সংক্রমণ ঘটতে পারে।"
+        },
+        {
+          "mark": "1M",
+          "label": "সমবায় সূত্র",
+          "math": "মোট স্বতন্ত্র নিঃসরণ রেখার সংখ্যা $^nC_2$-এর সমান: $$\\boxed{N = \\frac{n(n - 1)}{2}}$$ *($n = 4 \\to 1$-এর জন্য $N = \\frac{4 \\times 3}{2} = 6$ টি রেখা: ৩টি লিম্যান, ২টি বামার, ১টি প্যাশ্চেন!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "রাদারফোর্ডের পরমাণুর সনাতন অস্থায়িত্ব (গুণগত শক্তি বিশ্লেষণ)",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "অভিকেন্দ্র ত্বরণ ও সনাতন বিকিরণ",
+          "math": "রাদারফোর্ডের গ্রহতুল্য মডেলে বৃত্তাকার কক্ষপথে ঘূর্ণায়মান ইলেকট্রনের অবিরত অভিকেন্দ্র ত্বরণ $a = v^2/r$ থাকে। ম্যাক্সওয়েলের সনাতন তড়িৎচুম্বকত্ব অনুযায়ী প্রতিটি ত্বরিত আধান অনবরত তড়িৎচুম্বকীয় শক্তি বিকিরণ করে।"
+        },
+        {
+          "mark": "1M",
+          "label": "কক্ষপথের পতন ও নিরবচ্ছিন্ন বর্ণালি",
+          "math": "ক্রমাগত শক্তি ক্ষয়ের ফলে কক্ষপথের ব্যাসার্ধ $r$ কমতে থাকে ও কম্পাঙ্ক ধারাবাহিকভাবে বাড়তে থাকায় ইলেকট্রন $\\sim 10^{-8}\\text{ s}$ সময়ে নিউক্লিয়াসে ভেঙে পড়ে এবং **নিরবচ্ছিন্ন বর্ণালি** সৃষ্টি করার কথা—যা বাস্তব পরমাণুর স্থায়িত্ব ও রেখা বর্ণালির বিরোধী।"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "n-তম বোর কক্ষপথে আবর্তনশীল ইলেকট্রনের দ্য ব্রগলি তরঙ্গদৈর্ঘ্য",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বোর ব্যাসার্ধ $a_0$-এর সাথে $\\lambda_n$-এর সরাসরি সম্পর্ক",
+          "math": "দ্য ব্রগলির স্থানু তরঙ্গ শর্ত $2\\pi r_n = n\\lambda_n$ এবং বোর ব্যাসার্ধ $r_n = n^2 a_0 / Z$ থেকে: $$\\lambda_n = \\frac{2\\pi r_n}{n} = \\frac{2\\pi (n^2 a_0 / Z)}{n} = \\boxed{\\frac{2\\pi a_0 n}{Z}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "হাইড্রোজেনের গাণিতিক মান ($Z = 1, a_0 = 0.529\\text{ Å}$)",
+          "math": "$$\\lambda_1 = 2\\pi a_0 \\approx \\boxed{3.32\\text{ Å}}, \\qquad \\lambda_n = 3.32\\,n\\text{ Å} \\quad (\\lambda_n \\propto n)$$ *(কক্ষপথ সংখ্যা $n$ বাড়লে বেগ $v_n \\propto 1/n$ কমে, ফলে দ্য ব্রগলি তরঙ্গদৈর্ঘ্য $n$-এর সাথে রৈখিকভাবে বাড়ে!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "কক্ষীয় চুম্বক দ্বিমেরু ভ্রামক (μₗ) ও বোর ম্যাগনেটন (μB)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ঘূর্ণায়মান ইলেকট্রনের তুল্য প্রবাহ ও চুম্বক ভ্রামক",
+          "math": "$r$ ব্যাসার্ধের কক্ষপথে $v$ বেগে আবর্তনশীল ইলেকট্রনের ($e$) কম্পাঙ্ক $f = v/(2\\pi r)$ ও তুল্য বৃত্তাকার প্রবাহ $I = ef = \\frac{ev}{2\\pi r}$। চুম্বক দ্বিমেরু ভ্রামক: $$\\mu_l = I A = \\left(\\frac{ev}{2\\pi r}\\right)(\\pi r^2) = \\frac{evr}{2} = \\frac{e}{2m_e}(m_e v r) = \\boxed{\\frac{e}{2m_e} L}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "কোয়ান্টায়ন ও বোর ম্যাগনেটন ($\\mu_B$)",
+          "math": "বোরের কৌণিক ভরবেগ $L_n = \\frac{nh}{2\\pi}$ বসিয়ে পাই: $$\\mu_n = n\\left(\\frac{eh}{4\\pi m_e}\\right) = \\boxed{n\\mu_B}, \\qquad \\mu_B = \\frac{eh}{4\\pi m_e} = \\boxed{9.27 \\times 10^{-24}\\text{ A m}^2}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "বর্ণালি ফোটন নিঃসরণে হাইড্রোজেন পরমাণুর প্রতিক্ষেপ বেগ (Recoil Speed)",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ফোটন নিঃসরণে রৈখিক ভরবেগের সংরক্ষণ",
+          "math": "স্থির হাইড্রোজেন পরমাণু (ভর $M_H$) $\\Delta E$ শক্তির একটি ফোটন (ভরবেগ $p_{\\text{ph}} = \\frac{\\Delta E}{c}$) নিঃসরণ করলে বিপরীত দিকে $v_{\\text{recoil}}$ বেগে প্রতিক্ষিপ্ত হয়, যাতে $M_H v_{\\text{recoil}} = p_{\\text{ph}}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "প্রতিক্ষেপ বেগের রাশিমালা",
+          "math": "$$\\boxed{v_{\\text{recoil}} = \\frac{\\Delta E}{M_H c} = \\frac{h}{M_H \\lambda}}$$ *($n = 2 \\to 1$, $\\Delta E = 10.2\\text{ eV}$-এর জন্য $v_{\\text{recoil}} \\approx 3.26\\text{ m s}^{-1}$।)*"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "ফোটন বনাম ইলেকট্রন-রশ্মি দ্বারা হাইড্রোজেনের উত্তেজন ও শোষণ বনাম নিঃসরণ বর্ণালি",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-exr' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-exg' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='24' y1='40' x2='184' y2='40' stroke='#0f172a' stroke-width='1.8'/><line x1='24' y1='86' x2='184' y2='86' stroke='#0f172a' stroke-width='1.8'/><line x1='24' y1='148' x2='184' y2='148' stroke='#0f172a' stroke-width='2.2'/><text x='18' y='34' font-size='9' font-weight='bold' fill='#475569'>n=3 (-1.51 eV)</text><text x='18' y='80' font-size='9' font-weight='bold' fill='#475569'>n=2 (-3.40 eV)</text><text x='18' y='162' font-size='9' font-weight='bold' fill='#475569'>n=1 (-13.6 eV)</text><line x1='104' y1='146' x2='104' y2='22' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='4,3' marker-end='url(#arr-ch12-exr)'/><text x='112' y='118' font-size='10' font-weight='bold' fill='#dc2626'>12.5 eV Photon</text><text x='112' y='132' font-size='9' font-weight='bold' fill='#dc2626'>NOT absorbed!</text><text x='32' y='178' font-size='10' font-weight='bold' fill='#dc2626'>(a) Needs EXACT ΔE</text><line x1='244' y1='40' x2='404' y2='40' stroke='#0f172a' stroke-width='1.8'/><line x1='244' y1='86' x2='404' y2='86' stroke='#0f172a' stroke-width='1.8'/><line x1='244' y1='148' x2='404' y2='148' stroke='#0f172a' stroke-width='2.2'/><line x1='304' y1='146' x2='304' y2='44' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch12-exg)'/><text x='314' y='108' font-size='10' font-weight='bold' fill='#15803d'>12.5 eV e⁻ Beam</text><text x='314' y='122' font-size='9' font-weight='bold' fill='#15803d'>Excites 1 → 3</text><text x='314' y='136' font-size='9' fill='#475569'>(0.41 eV left on e⁻)</text><text x='246' y='178' font-size='10' font-weight='bold' fill='#15803d'>(b) Partial transfer OK</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ফোটন উত্তেজনের নিয়ম (সম্পূর্ণ-শোষণ শর্ত)",
+          "math": "ভৌম স্তরের হাইড্রোজেন পরমাণু কেবল সেই ফোটনই শোষণ করে যার শক্তি $E_{\\text{ph}} = h\\nu$ কোনো অনুমোদিত শক্তিস্তর ব্যবধানের ($\\Delta E = E_n - E_1 = 10.2\\text{ eV}, 12.09\\text{ eV}, 12.75\\text{ eV}, \\dots$) **হুবহু সমান** হয় (অথবা $\\ge 13.6\\text{ eV}$)। তাই $12.5\\text{ eV}$ ফোটন **অশোষিত** থেকে বেরিয়ে যায়!"
+        },
+        {
+          "mark": "1M",
+          "label": "ইলেকট্রন-রশ্মি উত্তেজনের নিয়ম (আংশিক শক্তি হস্তান্তর সম্ভব)",
+          "math": "আঘাতকারী ইলেকট্রন অস্থিতিস্থাপক সংঘর্ষে তার গতিশক্তির **যেকোনো সঠিক অংশ** পরমাণুকে দিয়ে অবশিষ্ট গতিশক্তি নিয়ে ছিটকে যেতে পারে। ফলে $12.5\\text{ eV}$ ইলেকট্রন $12.09\\text{ eV}$ দিয়ে H-কে $n = 3$-এ তুলে নিজে $0.41\\text{ eV}$ নিয়ে বেরিয়ে যায়!"
+        },
+        {
+          "mark": "0.5M",
+          "label": "শোষণ বনাম নিঃসরণ বর্ণালি",
+          "math": "সাধারণ উষ্ণতায় প্রায় সব H পরমাণু $n = 1$-এ থাকায় **শোষণ বর্ণালিতে** কেবল **লিম্যান** কালো রেখা দেখা যায়; আর উত্তেজিত গ্যাসের **নিঃসরণ বর্ণালিতে** লিম্যান, বামার ও প্যাশ্চেন সব শ্রেণির উজ্জ্বল রেখাই দেখা যায়।"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "রাদারফোর্ডের α-কণা বিক্ষেপণ গতিপথ (সংঘাত প্রাচল b ও নিকটতম ব্যবধান r₀)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: কেন্দ্রে ভারী ধনাত্মক নিউক্লিয়াস (+Ze); মুখোমুখি α-কণা (b = 0) r₀ দূরত্বে থেমে 180° ফিরে আসে; b বড় হলে বিক্ষেপণ কোণ θ কমে।",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-d1b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><line x1='24' y1='106' x2='392' y2='106' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='5,3'/><circle cx='302' cy='106' r='16' fill='#fee2e2' stroke='#dc2626' stroke-width='2.2'/><text x='289' y='110' font-size='11' font-weight='bold' fill='#dc2626'>+Ze</text><line x1='36' y1='106' x2='240' y2='106' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch12-d1r)'/><path d='M 244,106 Q 252,114 236,118 L 154,118' fill='none' stroke='#dc2626' stroke-width='1.8' stroke-dasharray='4,2' marker-end='url(#arr-ch12-d1r)'/><path d='M 36,68 L 234,68 Q 288,68 358,24' fill='none' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ch12-d1b)'/><path d='M 36,144 L 234,144 Q 288,144 358,184' fill='none' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch12-d1b)'/><path d='M 36,36 L 382,36' fill='none' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch12-d1b)'/><line x1='224' y1='68' x2='224' y2='106' stroke='#15803d' stroke-width='1.8'/><line x1='244' y1='96' x2='244' y2='116' stroke='#dc2626' stroke-width='1.6'/><text x='206' y='92' font-size='12' font-weight='bold' fill='#15803d'>b</text><text x='254' y='96' font-size='11' font-weight='bold' fill='#dc2626'>← r₀ →</text><text x='362' y='28' font-size='11' font-weight='bold' fill='#1e3a8a'>θ</text><text x='42' y='28' font-size='10' font-weight='bold' fill='#15803d'>Large b (θ ≈ 0°)</text><text x='42' y='132' font-size='10' font-weight='bold' fill='#dc2626'>b = 0 (180° recoil)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "রাদারফোর্ড বিক্ষেপণ লেখচিত্র: বিক্ষিপ্ত α-কণার সংখ্যা N(θ) বনাম বিক্ষেপণ কোণ θ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: N(θ) ∝ 1/sin⁴(θ/2); ক্ষুদ্র কোণে (θ → 0°) বিপুল কণা এবং 180°-এর দিকে খাড়াভাবে কমে ন্যূনতম হয়।",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='54' y1='146' x2='370' y2='146' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d2)'/><line x1='54' y1='146' x2='54' y2='20' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d2)'/><path d='M 70,26 C 84,84 126,120 206,132 C 266,139 314,141 352,142' fill='none' stroke='#dc2626' stroke-width='2.8'/><text x='64' y='32' font-size='11' font-weight='bold' fill='#0f172a'>N(θ) (log scale)</text><text x='324' y='164' font-size='11' font-weight='bold' fill='#0f172a'>180° (θ)</text><text x='194' y='164' font-size='10' font-weight='bold' fill='#475569'>90°</text><text x='50' y='164' font-size='10' font-weight='bold' fill='#475569'>0°</text><text x='154' y='74' font-size='12' font-weight='bold' fill='#dc2626'>N(θ) ∝ 1 / sin⁴(θ/2)</text><text x='154' y='96' font-size='10' font-weight='bold' fill='#1e3a8a'>Matches point-like nucleus!</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "বোরের স্থায়ী কক্ষপথ (rₙ = n²a₀) ও কোয়ান্টাম সংক্রমণে ফোটন নিঃসরণ",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: কেন্দ্রে নিউক্লিয়াস (+e); সমকেন্দ্রিক কক্ষপথ n = 1, 2, 3; n = 3 → n = 2 সংক্রমণে ফোটন hν = E₃ - E₂ নিঃসরণ।",
+      "svg": "<svg viewBox='0 0 410 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='410' height='190' fill='#ffffff'/><circle cx='120' cy='95' r='78' fill='none' stroke='#93c5fd' stroke-width='2'/><circle cx='120' cy='95' r='52' fill='none' stroke='#3b82f6' stroke-width='2'/><circle cx='120' cy='95' r='26' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='120' cy='95' r='7' fill='#dc2626'/><circle cx='198' cy='95' r='4.5' fill='#15803d'/><line x1='192' y1='95' x2='176' y2='95' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch12-d3)'/><path d='M 188,78 Q 198,68 208,78 T 228,78 T 248,78' fill='none' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch12-d3)'/><text x='106' y='64' font-size='10' font-weight='bold' fill='#1e3a8a'>n=1</text><text x='106' y='38' font-size='10' font-weight='bold' fill='#3b82f6'>n=2</text><text x='106' y='13' font-size='10' font-weight='bold' fill='#1e3a8a'>n=3</text><text x='232' y='50' font-size='11' font-weight='bold' fill='#dc2626'>Emitted Photon:</text><text x='232' y='68' font-size='11' font-weight='bold' fill='#dc2626'>hν = Ei - Ef</text><text x='232' y='106' font-size='11' font-weight='bold' fill='#0f172a'>Quantised Orbits:</text><text x='232' y='126' font-size='11' font-weight='bold' fill='#1e3a8a'>rn = 0.529 n² Å</text><text x='232' y='148' font-size='11' font-weight='bold' fill='#15803d'>L = n(h / 2π)</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "হাইড্রোজেন পরমাণুর শক্তিস্তর চিত্র: লিম্যান, বামার ও প্যাশ্চেন শ্রেণি",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: অনুভূমিক স্তর n = 1 (-13.6 eV), n = 2 (-3.4 eV), n = 3 (-1.51 eV), n = 4 (-0.85 eV), n = ∞ (0 eV); লিম্যান (UV), বামার (দৃশ্যমান) ও প্যাশ্চেন (IR) তীর।",
+      "svg": "<svg viewBox='0 0 430 205' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d4r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-d4b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch12-d4g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='205' fill='#ffffff'/><line x1='74' y1='20' x2='370' y2='20' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='74' y1='42' x2='370' y2='42' stroke='#0f172a' stroke-width='1.6'/><line x1='74' y1='64' x2='370' y2='64' stroke='#0f172a' stroke-width='1.8'/><line x1='74' y1='102' x2='370' y2='102' stroke='#0f172a' stroke-width='2'/><line x1='74' y1='176' x2='370' y2='176' stroke='#0f172a' stroke-width='2.4'/><text x='14' y='24' font-size='10' font-weight='bold' fill='#475569'>n=∞  0 eV</text><text x='14' y='46' font-size='10' font-weight='bold' fill='#0f172a'>n=4 -0.85</text><text x='14' y='68' font-size='10' font-weight='bold' fill='#0f172a'>n=3 -1.51</text><text x='14' y='106' font-size='10' font-weight='bold' fill='#0f172a'>n=2 -3.40</text><text x='14' y='180' font-size='10' font-weight='bold' fill='#dc2626'>n=1 -13.6</text><line x1='108' y1='102' x2='108' y2='172' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch12-d4b)'/><line x1='128' y1='64' x2='128' y2='172' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch12-d4b)'/><line x1='148' y1='42' x2='148' y2='172' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch12-d4b)'/><line x1='216' y1='64' x2='216' y2='98' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch12-d4r)'/><line x1='236' y1='42' x2='236' y2='98' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch12-d4r)'/><line x1='256' y1='20' x2='256' y2='98' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-ch12-d4r)'/><line x1='326' y1='42' x2='326' y2='60' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch12-d4g)'/><line x1='346' y1='20' x2='346' y2='60' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch12-d4g)'/><text x='98' y='194' font-size='10' font-weight='bold' fill='#7e22ce'>Lyman (UV)</text><text x='194' y='122' font-size='10' font-weight='bold' fill='#dc2626'>Balmer (Visible)</text><text x='304' y='82' font-size='10' font-weight='bold' fill='#15803d'>Paschen (IR)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "n = 4 বোর কক্ষপথে ইলেকট্রনের দ্য ব্রগলি স্থানু তরঙ্গ (2πr₄ = 4λ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: r₄ ব্যাসার্ধের বৃত্তাকার কক্ষপথ বরাবর ঠিক ৪টি পূর্ণ তরঙ্গদৈর্ঘ্য মিলে বদ্ধ স্থানু তরঙ্গ গঠন করেছে।",
+      "svg": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><rect width='410' height='185' fill='#ffffff'/><circle cx='120' cy='92' r='56' fill='none' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='120' cy='92' r='6' fill='#dc2626'/><path d='M 120,24 C 146,24 148,54 160,52 C 172,50 188,66 188,92 C 188,118 160,120 160,132 C 160,144 146,160 120,160 C 94,160 92,130 80,132 C 68,134 52,118 52,92 C 52,66 80,64 80,52 C 80,40 94,24 120,24 Z' fill='rgba(30,58,138,0.06)' stroke='#1e3a8a' stroke-width='2.4'/><text x='216' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Standing Wave (n = 4):</text><text x='216' y='78' font-size='12' font-weight='bold' fill='#1e3a8a'>2π rₙ = n λ</text><text x='216' y='106' font-size='11' font-weight='bold' fill='#dc2626'>Since λ = h / (mvₙ):</text><text x='216' y='134' font-size='12' font-weight='bold' fill='#15803d'>m vₙ rₙ = n (h / 2π)</text><text x='72' y='176' font-size='10' font-weight='bold' fill='#475569'>4 full waves = stable orbit</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "কক্ষপথ সংখ্যা n-এর সাথে গতিশক্তি (Kₙ), স্থিতিশক্তি (Uₙ) ও মোট শক্তির (Eₙ) পরিবর্তন",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: Kₙ = +13.6/n² (ধনাত্মক, 0-এর দিকে নামে); Eₙ = -13.6/n² (ঋণাত্মক); Uₙ = -27.2/n² = 2Eₙ (সর্বনিম্ন ঋণাত্মক রেখা)।",
+      "svg": "<svg viewBox='0 0 410 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='185' fill='#ffffff'/><line x1='52' y1='86' x2='378' y2='86' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d6)'/><line x1='58' y1='174' x2='58' y2='14' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch12-d6)'/><path d='M 84,30 C 122,68 184,78 354,83' fill='none' stroke='#15803d' stroke-width='2.6'/><path d='M 84,132 C 122,102 184,93 354,89' fill='none' stroke='#1e3a8a' stroke-width='2.6'/><path d='M 84,168 C 122,120 184,102 354,92' fill='none' stroke='#dc2626' stroke-width='2.4' stroke-dasharray='5,3'/><text x='66' y='24' font-size='11' font-weight='bold' fill='#0f172a'>Energy (eV)</text><text x='366' y='100' font-size='11' font-weight='bold' fill='#0f172a'>n</text><text x='150' y='44' font-size='11' font-weight='bold' fill='#15803d'>Kₙ = +13.6/n² (&gt; 0)</text><text x='184' y='118' font-size='11' font-weight='bold' fill='#1e3a8a'>Eₙ = -13.6/n²</text><text x='150' y='158' font-size='11' font-weight='bold' fill='#dc2626'>Uₙ = -27.2/n² = 2Eₙ</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "আবর্তনশীল ইলেকট্রনের কক্ষীয় চুম্বক দ্বিমেরু ভ্রামক (μₗ) ও কৌণিক ভরবেগ (L)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: বামাবর্তী ইলেকট্রনের জন্য L ওপরের দিকে এবং ঋণাত্মক আধানের কারণে চুম্বক ভ্রামক μₗ বিপরীতে নিচের দিকে।",
+      "svg": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch12-d7r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch12-d7b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><ellipse cx='120' cy='92' rx='72' ry='24' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><circle cx='120' cy='92' r='6' fill='#dc2626'/><circle cx='192' cy='92' r='5' fill='#15803d'/><line x1='120' y1='92' x2='120' y2='22' stroke='#1e3a8a' stroke-width='2.6' marker-end='url(#arr-ch12-d7b)'/><line x1='120' y1='92' x2='120' y2='162' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch12-d7r)'/><text x='128' y='34' font-size='12' font-weight='bold' fill='#1e3a8a'>L (up)</text><text x='128' y='162' font-size='12' font-weight='bold' fill='#dc2626'>μₗ (down)</text><text x='198' y='88' font-size='11' font-weight='bold' fill='#15803d'>e⁻</text><text x='224' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Orbital Dipole Moment:</text><text x='224' y='78' font-size='11' font-weight='bold' fill='#1e3a8a'>μₗ = -(e / 2mₑ) L</text><text x='224' y='106' font-size='11' font-weight='bold' fill='#dc2626'>μₙ = n μB  (n = 1, 2...)</text><text x='224' y='134' font-size='10' font-weight='bold' fill='#15803d'>μB = 9.27 × 10⁻²⁴ A m²</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "নিকটতম ব্যবধান ও সংঘাত প্রাচল (Impact Parameter)",
+      "expr": "$$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K}, \\qquad b = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2\\cot(\\theta/2)}{K}$$",
+      "units": "$K$ = $\\alpha$-কণার প্রাথমিক গতিশক্তি (জু্লে); $b = 0 \\iff \\theta = 180^\\circ$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "রাদারফোর্ডের α-বিক্ষেপণ সূত্র",
+      "expr": "$$N(\\theta) \\propto \\frac{Z^2}{K^2 \\sin^4(\\theta/2)}$$",
+      "units": "অতি পাতলা ধাতব পাতে একক বিক্ষেপণের জন্য প্রযোজ্য",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "বোরের তিনটি স্বীকার্য (বল, কোয়ান্টায়ন ও ফোটন সংক্রমণ)",
+      "expr": "$$\\frac{mv^2}{r} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{r^2}, \\qquad L = mvr = \\frac{nh}{2\\pi}, \\qquad h\\nu = |E_i - E_f|$$",
+      "units": "$\\hbar = \\frac{h}{2\\pi} = 1.055 \\times 10^{-34}\\text{ J s}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "n-তম বোর কক্ষপথের ব্যাসার্ধ",
+      "expr": "$$r_n = \\frac{\\varepsilon_0 h^2 n^2}{\\pi m Z e^2} = 0.529\\frac{n^2}{Z}\\text{ Å}$$",
+      "units": "বোর ব্যাসার্ধ ($Z=1, n=1$): $a_0 = 0.529\\text{ Å} = 5.29 \\times 10^{-11}\\text{ m}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "n-তম কক্ষপথে বেগ, পর্যায়কাল ও কম্পাঙ্ক",
+      "expr": "$$v_n = \\frac{Z e^2}{2\\varepsilon_0 h n} = \\frac{c}{137}\\frac{Z}{n} \\approx 2.18 \\times 10^6\\frac{Z}{n}\\text{ m s}^{-1}$$\n$$T_n \\propto \\frac{n^3}{Z^2}, \\qquad f_n \\propto \\frac{Z^2}{n^3}$$",
+      "units": "সূক্ষ্ম-গঠন ধ্রুবক $\\alpha = \\frac{v_1}{c} \\approx \\frac{1}{137}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "n-তম বোর কক্ষপথে গতিশক্তি, স্থিতিশক্তি ও মোট শক্তি",
+      "expr": "$$E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}, \\qquad K_n = -E_n, \\qquad U_n = 2E_n$$",
+      "units": "অনুপাত $K_n : U_n : E_n = +1 : -2 : -1$; H-এর জন্য $E_1 = -13.6\\text{ eV}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "হাইড্রোজেনের শক্তিস্তর ও প্রধান সংক্রমণ শক্তিসমূহ",
+      "expr": "$$E_1 = -13.6\\text{ eV}, \\; E_2 = -3.40\\text{ eV}, \\; E_3 = -1.51\\text{ eV}, \\; E_4 = -0.85\\text{ eV}$$\n$$2\\to 1: 10.2\\text{ eV}; \\quad 3\\to 1: 12.09\\text{ eV}; \\quad 3\\to 2\\,(H_\\alpha): 1.89\\text{ eV}$$",
+      "units": "দ্রুত তরঙ্গদৈর্ঘ্য: $\\lambda\\text{ (Å)} = \\frac{12400}{\\Delta E\\text{ (eV)}}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "রিডবার্গ সূত্র ও রিডবার্গ ধ্রুবক (R)",
+      "expr": "$$\\frac{1}{\\lambda} = R Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right), \\qquad R = \\frac{me^4}{8\\varepsilon_0^2 h^3 c} = 1.097 \\times 10^7\\text{ m}^{-1}$$",
+      "units": "$\\frac{1}{R} = 911.6\\text{ Å} = 91.16\\text{ nm}$ (লিম্যান শ্রেণি-সীমা)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "বর্ণালি শ্রেণিসমূহের অঞ্চল এবং ক্ষুদ্রতম/বৃহত্তম তরঙ্গদৈর্ঘ্য (H)",
+      "expr": "$$\\text{লিম্যান }(n_1=1, \\text{UV}): 912\\text{–}1216\\text{ Å}; \\quad \\text{বামার }(n_1=2, \\text{দৃশ্যমান}): 3646\\text{–}6563\\text{ Å}$$\n$$\\text{প্যাশ্চেন }(n_1=3), \\; \\text{ব্র্যাকেট }(n_1=4), \\; \\text{ফুন্ড }(n_1=5): \\text{অবলোহিত}$$",
+      "units": "ক্ষুদ্রতম $\\lambda$: $n_2 = \\infty$; বৃহত্তম $\\lambda$: $n_2 = n_1 + 1$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "সর্বাধিক নিঃসরণ বর্ণালি রেখার সংখ্যা",
+      "expr": "$$N_{\\max} = \\frac{n(n - 1)}{2} \\quad (n \\text{ থেকে } 1); \\qquad N_{n_2 \\to n_1} = \\frac{(n_2 - n_1)(n_2 - n_1 + 1)}{2}$$",
+      "units": "$n = 3$-এ ৩টি; $n = 4$-এ ৬টি; $n = 5$-এ ১০টি রেখা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "n-তম কক্ষপথে দ্য ব্রগলি স্থানু তরঙ্গ ও ইলেকট্রনের তরঙ্গদৈর্ঘ্য",
+      "expr": "$$2\\pi r_n = n\\lambda_n \\implies \\lambda_n = \\frac{2\\pi a_0 n}{Z} = 3.32\\frac{n}{Z}\\text{ Å}$$",
+      "units": "কক্ষপথ সংখ্যা $n$ = কক্ষপথে পূর্ণ দ্য ব্রগলি তরঙ্গের সংখ্যা!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "কক্ষীয় চুম্বক ভ্রামক, বোর ম্যাগনেটন ও প্রতিক্ষেপ বেগ",
+      "expr": "$$\\mu_n = n\\mu_B, \\qquad \\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ A m}^2, \\qquad v_{\\text{recoil}} = \\frac{\\Delta E}{M_H c}$$",
+      "units": "WBCHSE ও ISC; জাইরোম্যাগনেটিক অনুপাত $\\mu_l / L = e / (2m_e)$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "বিক্ষেপণ অনুপাত, নিউক্লিয়াসে চুম্বকক্ষেত্র ও স্থূল কোয়ান্টাম সংখ্যা",
+      "expr": "$$\\frac{N(\\theta_2)}{N(\\theta_1)} = \\frac{\\sin^4(\\theta_1 / 2)}{\\sin^4(\\theta_2 / 2)}, \\qquad n_{\\text{স্থূল}} = \\frac{2\\pi M v r}{h}$$\n$$I_n = \\frac{e v_n}{2\\pi r_n} \\propto \\frac{Z^2}{n^3}, \\qquad B_{\\text{নিউক্লিয়াস}} = \\frac{\\mu_0 I_n}{2 r_n} \\propto \\frac{Z^3}{n^5}$$",
+      "units": "H-এ ($n = 1$): $I_1 = 1.05\\text{ mA}$, $B_1 \\approx 12.5\\text{ T}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "উচ্চতর কক্ষপথে গেলে মোট শক্তি কমে ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$3.4 < 13.6$ দেখে $E_2 = -3.4\\text{ eV}$-কে $E_1 = -13.6\\text{ eV}$-এর চেয়ে ছোট বলা।",
+      "fix": "**ঋণাত্মক চিহ্ন** খেয়াল রাখবে! $-3.4 > -13.6$: তাই $n$ বাড়লে **মোট শক্তি $E_n$ ও স্থিতিশক্তি $U_n$ বাড়ে** ($0$-এর দিকে এগোয়), আর **গতিশক্তি $K_n$ কমে**!"
+    },
+    {
+      "id": "trp-2",
+      "title": "গতিশক্তি, স্থিতিশক্তি ও মোট শক্তির চিহ্ন গুলিয়ে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ভৌম স্তরের হাইড্রোজেনে $U_1 = -13.6\\text{ eV}$ ও $K_1 = +6.8\\text{ eV}$ লেখা।",
+      "fix": "সুবর্ণ নিয়ম মুখস্থ রাখবে: **$K_n = -E_n$** এবং **$U_n = 2E_n$**! $E_1 = -13.6\\text{ eV}$-এর জন্য **$K_1 = +13.6\\text{ eV}$** এবং **$U_1 = -27.2\\text{ eV}$** ($+13.6 - 27.2 = -13.6\\text{ eV}$)!"
+    },
+    {
+      "id": "trp-3",
+      "title": "ক্ষুদ্রতম ও বৃহত্তম তরঙ্গদৈর্ঘ্যের সংক্রমণ উল্টে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "লিম্যান শ্রেণির *ক্ষুদ্রতম* তরঙ্গদৈর্ঘ্যের জন্য $n_2 = 2 \\to n_1 = 1$ বসানো।",
+      "fix": "$\\lambda = hc/\\Delta E$ ব্যস্তানুপাতিক হওয়ায়: **ক্ষুদ্রতম $\\lambda$ (শ্রেণি-সীমা)** = **সর্বোচ্চ শক্তি পার্থক্য ($\\infty \\to n_1$)**; **বৃহত্তম $\\lambda$ (প্রথম রেখা)** = **সর্বনিম্ন শক্তি পার্থক্য ($n_1 + 1 \\to n_1$)**!"
+    },
+    {
+      "id": "trp-4",
+      "title": "নিকটতম ব্যবধান (r₀)-কে নিউক্লিয়াসের প্রকৃত ব্যাসার্ধ বলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "রাদারফোর্ড পরীক্ষায় প্রাপ্ত $r_0$-কে সোনার নিউক্লিয়াসের প্রকৃত ব্যাসার্ধ লেখা।",
+      "fix": "$r_0$ হল নিউক্লিয়াসের ব্যাসার্ধের কেবলমাত্র **ঊর্ধ্বসীমা ($R < r_0$)**, কারণ কুলম্বীয় বিকর্ষণ $5.5\\text{ MeV}$ $\\alpha$-কণাকে নিউক্লিয়াসের পৃষ্ঠে পৌঁছনোর আগেই ফিরিয়ে দেয়!"
+    },
+    {
+      "id": "trp-5",
+      "title": "r₀ ও b সূত্রে α-কণার আধান 2e-এর ২ গুণক ভুলে যাওয়া",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Ze^2}{K}$ লেখা (সঠিক $\\frac{2Ze^2}{K}$-এর বদলে)।",
+      "fix": "$\\alpha$-কণার ($^4_2\\text{He}^{2+}$) আধান **$q_1 = +2e$**, তাই $q_1 q_2 = 2Ze^2$! (কেবল **প্রোটন** নিক্ষেপ করলে $q_1 = +e$ হওয়ায় $r_0$ অর্ধেক হয়!)"
+    },
+    {
+      "id": "trp-6",
+      "title": "উত্তেজন শক্তিকে উত্তেজিত স্তরের শক্তির সমান ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "হাইড্রোজেনের প্রথম উত্তেজন শক্তি $|E_2| = 3.4\\text{ eV}$ লেখা।",
+      "fix": "উত্তেজন শক্তি হল দুটি স্তরের **পার্থক্য** $\\Delta E = E_n - E_1$! $n = 2$-এর জন্য: $E_2 - E_1 = -3.4 - (-13.6) = \\mathbf{10.2\\text{ eV}}$ ($3.4\\text{ eV}$ নয়)!"
+    },
+    {
+      "id": "trp-7",
+      "title": "He⁺ / Li²⁺ আয়নে শক্তির Z² ও ব্যাসার্ধের 1/Z ভুলে যাওয়া",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "একক আয়নিত হিলিয়াম ($\\text{He}^+$)-এর ভৌম শক্তি $E_1 = -13.6\\text{ eV}$ লেখা।",
+      "fix": "$Z$ পারমাণবিক সংখ্যার হাইড্রোজেন-সদৃশ আয়নে **$E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$** এবং **$r_n = 0.529\\frac{n^2}{Z}\\text{ Å}$**! $\\text{He}^+$ ($Z = 2$)-এর ভৌম শক্তি $-13.6 \\times 4 = \\mathbf{-54.4\\text{ eV}}$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "n = 4 থেকে নামলে কেবল ৩টি বর্ণালি রেখা নির্গত হয় লেখা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$n = 4$ স্তরে উত্তেজিত গ্যাস নমুনার জন্য কেবল $4\\to 3, 3\\to 2, 2\\to 1$ ($= ৩টি$) রেখা গোনা।",
+      "fix": "গ্যাসের কোটি কোটি পরমাণু সব সম্ভাব্য পথে ($4\\to 3, 4\\to 2, 4\\to 1, 3\\to 2, 3\\to 1, 2\\to 1$) নামে, তাই মোট $N = \\frac{n(n-1)}{2} = \\mathbf{6}$ টি রেখা পাওয়া যায়! (কেবল *একটিমাত্র* পরমাণু সর্বাধিক $n - 1 = 3$ টি ফোটন ছাড়ে!)"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
