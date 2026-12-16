@@ -79,7 +79,7 @@
         "WBCHSE"
       ],
       "statement": "**Statement (Louis de Broglie, 1924):** Every moving material particle of momentum $p = mv$ has a wave (**matter wave**) associated with it, whose **de Broglie wavelength** is: $$\\lambda = \\frac{h}{p} = \\frac{h}{mv} = \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}$$ where $h = 6.626 \\times 10^{-34}\\text{ J s}$ is Planck's constant.\nMatter waves are **not** electromagnetic waves (they require no charge; even neutral neutrons show diffraction). Macroscopic objects have undetectably tiny $\\lambda \\sim 10^{-34}\\text{ m}$ due to large mass $m$.",
-      "note": "For an electron accelerated through potential $V$ volts: $\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$!"
+      "note": "For an electron accelerated through potential $V$ volts: $\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ Å}$!"
     },
     {
       "id": "law-7",
@@ -241,7 +241,7 @@
         {
           "mark": "1M",
           "label": "Final High-Speed Shortcut Formula",
-          "math": "$$\\boxed{\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}}$$ *(At $V = 100\\text{ V}$: $\\lambda_e = 1.227\\text{ \\AA} = 0.1227\\text{ nm}$, comparable to X-rays!)*"
+          "math": "$$\\boxed{\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ Å}}$$ *(At $V = 100\\text{ V}$: $\\lambda_e = 1.227\\text{ Å} = 0.1227\\text{ nm}$, comparable to X-rays!)*"
         }
       ]
     },
@@ -497,7 +497,7 @@
     {
       "id": "for-1",
       "name": "Photon Energy & eV-nm Shortcut",
-      "expr": "$$E = h\\nu = \\frac{hc}{\\lambda}, \\qquad E\\text{ (in eV)} = \\frac{1240}{\\lambda\\text{ (in nm)}} = \\frac{12400}{\\lambda\\text{ (in \\AA)}}$$",
+      "expr": "$$E = h\\nu = \\frac{hc}{\\lambda}, \\qquad E\\text{ (in eV)} = \\frac{1240}{\\lambda\\text{ (in nm)}} = \\frac{12400}{\\lambda\\text{ (in Å)}}$$",
       "units": "$h = 6.626 \\times 10^{-34}\\text{ J s}$; $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$",
       "boards": [
         "CBSE",
@@ -563,7 +563,7 @@
     {
       "id": "for-7",
       "name": "de Broglie Wavelength of an Accelerated Electron",
-      "expr": "$$\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$$",
+      "expr": "$$\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ Å}$$",
       "units": "$V$ = accelerating potential in volts",
       "boards": [
         "CBSE",
@@ -689,8 +689,8 @@
         "ISC",
         "WBCHSE"
       ],
-      "mistake": "Plugging $V$ into $\\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$ to find the de Broglie wavelength of a proton.",
-      "fix": "$\\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$ is ONLY for **electrons** ($m_e$)! For protons, neutrons, or $\\alpha$-particles, ALWAYS use the full formula $\\lambda = \\frac{h}{\\sqrt{2mqV}}$!"
+      "mistake": "Plugging $V$ into $\\frac{12.27}{\\sqrt{V}}\\text{ Å}$ to find the de Broglie wavelength of a proton.",
+      "fix": "$\\frac{12.27}{\\sqrt{V}}\\text{ Å}$ is ONLY for **electrons** ($m_e$)! For protons, neutrons, or $\\alpha$-particles, ALWAYS use the full formula $\\lambda = \\frac{h}{\\sqrt{2mqV}}$!"
     },
     {
       "id": "trp-7",
@@ -785,7 +785,7 @@
         "$0.0123\\text{ nm}$"
       ],
       "ans": 0,
-      "exp": "$\\lambda_e = \\frac{1.227}{\\sqrt{100}}\\text{ nm} = 0.1227\\text{ nm} \\approx 0.123\\text{ nm}$ ($1.23\\text{ \\AA}$)."
+      "exp": "$\\lambda_e = \\frac{1.227}{\\sqrt{100}}\\text{ nm} = 0.1227\\text{ nm} \\approx 0.123\\text{ nm}$ ($1.23\\text{ Å}$)."
     },
     {
       "id": "drl-5",
@@ -1203,7 +1203,7 @@
       ],
       "diagram": "REF:dia-6",
       "q": "Calculate (i) the **momentum ($p$)**, and (ii) the **de Broglie wavelength ($\\lambda$)** of an electron accelerated from rest through a potential difference of $V = 56\\text{ V}$.",
-      "ans": "[1M] **(i) Momentum ($p = \\sqrt{2 m_e e V}$):** $$p = \\sqrt{2(9.11 \\times 10^{-31})(1.6 \\times 10^{-19})(56)} = \\sqrt{1.632 \\times 10^{-47}} \\approx \\boxed{4.04 \\times 10^{-24}\\text{ kg m s}^{-1}}$$\n[1M] **(ii) de Broglie Wavelength ($\\lambda_e = 1.227/\\sqrt{V}\\text{ nm}$):** $$\\lambda_e = \\frac{1.227}{\\sqrt{56}} = \\frac{1.227}{7.483} \\approx \\boxed{0.164\\text{ nm} = 1.64\\text{ \\AA}}$$",
+      "ans": "[1M] **(i) Momentum ($p = \\sqrt{2 m_e e V}$):** $$p = \\sqrt{2(9.11 \\times 10^{-31})(1.6 \\times 10^{-19})(56)} = \\sqrt{1.632 \\times 10^{-47}} \\approx \\boxed{4.04 \\times 10^{-24}\\text{ kg m s}^{-1}}$$\n[1M] **(ii) de Broglie Wavelength ($\\lambda_e = 1.227/\\sqrt{V}\\text{ nm}$):** $$\\lambda_e = \\frac{1.227}{\\sqrt{56}} = \\frac{1.227}{7.483} \\approx \\boxed{0.164\\text{ nm} = 1.64\\text{ Å}}$$",
       "tip": "Direct NCERT Exercise 11.15—cross-check $\\lambda = h/p = 6.626 \\times 10^{-34} / 4.04 \\times 10^{-24} = 0.164\\text{ nm}$!"
     },
     {
@@ -1328,7 +1328,7 @@
       ],
       "diagram": "",
       "q": "A beam of **thermal neutrons** is in thermal equilibrium with heavy water at temperature $27^\\circ\\text{C}$.\n(i) Calculate the average kinetic energy $K = \\frac{3}{2}k_B T$ of a thermal neutron (in J and eV).\n(ii) Calculate the **de Broglie wavelength ($\\lambda_{\\text{th}}$)** of the thermal neutron ($m_n = 1.675 \\times 10^{-27}\\text{ kg}$, $k_B = 1.38 \\times 10^{-23}\\text{ J K}^{-1}$).\n(iii) Explain why thermal neutrons are ideal for studying **crystal diffraction**.",
-      "ans": "[0.5M] **Given (in SI Units):**\nTemperature $T = 27 + 273 = 300\\text{ K}$; $m_n = 1.675 \\times 10^{-27}\\text{ kg}$; $k_B = 1.38 \\times 10^{-23}\\text{ J K}^{-1}$; $h = 6.626 \\times 10^{-34}\\text{ J s}$.\n[1M] **(i) Average Thermal Kinetic Energy ($K = \\frac{3}{2}k_B T$):**\n$$K = \\frac{3}{2}(1.38 \\times 10^{-23})(300) = \\boxed{6.21 \\times 10^{-21}\\text{ J}} \\;\\left(= \\frac{6.21 \\times 10^{-21}}{1.6 \\times 10^{-19}} \\approx \\boxed{0.0388\\text{ eV}}\\right)$$\n[1M] **(ii) Thermal de Broglie Wavelength ($\\lambda_{\\text{th}} = h / \\sqrt{3 m_n k_B T}$):**\n$$\\lambda_{\\text{th}} = \\frac{6.626 \\times 10^{-34}}{\\sqrt{3(1.675 \\times 10^{-27})(1.38 \\times 10^{-23})(300)}} = \\frac{6.626 \\times 10^{-34}}{\\sqrt{2.080 \\times 10^{-47}}} = \\frac{6.626 \\times 10^{-34}}{4.561 \\times 10^{-24}}$$\n$$\\implies \\lambda_{\\text{th}} \\approx 1.45 \\times 10^{-10}\\text{ m} = \\boxed{1.45\\text{ \\AA} = 0.145\\text{ nm}}$$\n[0.5M] **(iii) Suitability for Crystal Diffraction:**\nBecause $\\lambda_{\\text{th}} \\approx 1.45\\text{ \\AA}$ is **comparable to interatomic spacing** in crystals ($\\sim 1$–$2\\text{ \\AA}$), thermal neutrons undergo sharp Bragg diffraction.",
+      "ans": "[0.5M] **Given (in SI Units):**\nTemperature $T = 27 + 273 = 300\\text{ K}$; $m_n = 1.675 \\times 10^{-27}\\text{ kg}$; $k_B = 1.38 \\times 10^{-23}\\text{ J K}^{-1}$; $h = 6.626 \\times 10^{-34}\\text{ J s}$.\n[1M] **(i) Average Thermal Kinetic Energy ($K = \\frac{3}{2}k_B T$):**\n$$K = \\frac{3}{2}(1.38 \\times 10^{-23})(300) = \\boxed{6.21 \\times 10^{-21}\\text{ J}} \\;\\left(= \\frac{6.21 \\times 10^{-21}}{1.6 \\times 10^{-19}} \\approx \\boxed{0.0388\\text{ eV}}\\right)$$\n[1M] **(ii) Thermal de Broglie Wavelength ($\\lambda_{\\text{th}} = h / \\sqrt{3 m_n k_B T}$):**\n$$\\lambda_{\\text{th}} = \\frac{6.626 \\times 10^{-34}}{\\sqrt{3(1.675 \\times 10^{-27})(1.38 \\times 10^{-23})(300)}} = \\frac{6.626 \\times 10^{-34}}{\\sqrt{2.080 \\times 10^{-47}}} = \\frac{6.626 \\times 10^{-34}}{4.561 \\times 10^{-24}}$$\n$$\\implies \\lambda_{\\text{th}} \\approx 1.45 \\times 10^{-10}\\text{ m} = \\boxed{1.45\\text{ Å} = 0.145\\text{ nm}}$$\n[0.5M] **(iii) Suitability for Crystal Diffraction:**\nBecause $\\lambda_{\\text{th}} \\approx 1.45\\text{ Å}$ is **comparable to interatomic spacing** in crystals ($\\sim 1$–$2\\text{ Å}$), thermal neutrons undergo sharp Bragg diffraction.",
       "tip": "Direct NCERT Exercise 11.13/11.14—always convert $27^\\circ\\text{C}$ to **$300\\text{ K}$** first!"
     },
     {
@@ -1342,8 +1342,8 @@
       ],
       "diagram": "",
       "q": "Electrons in an X-ray tube are accelerated from rest through a potential difference of $V = 30\\text{ kV}$ before striking a heavy metal target.\n(i) Calculate the maximum kinetic energy of the electrons hitting the target (in eV and J).\n(ii) Calculate the **maximum frequency ($\\nu_{\\max}$)** of the X-rays produced.\n(iii) Calculate the **minimum (cut-off) wavelength ($\\lambda_{\\min}$)** of the emitted X-rays.",
-      "ans": "[0.5M] **Given (in SI Units):**\nAccelerating potential $V = 30\\text{ kV} = 3.0 \\times 10^4\\text{ V}$; $e = 1.6 \\times 10^{-19}\\text{ C}$; $h = 6.626 \\times 10^{-34}\\text{ J s}$; $c = 3.0 \\times 10^8\\text{ m s}^{-1}$.\n[0.75M] **(i) Maximum Kinetic Energy of Incident Electrons ($K = eV$):**\n$$K = eV = (1.6 \\times 10^{-19})(3.0 \\times 10^4) = \\boxed{4.80 \\times 10^{-15}\\text{ J} = 30\\text{ keV}}$$\n[0.75M] **(ii) Maximum Frequency of X-Rays ($h\\nu_{\\max} = eV$):**\nWhen an electron converts $100\\%$ of its kinetic energy into a single X-ray photon:\n$$\\nu_{\\max} = \\frac{eV}{h} = \\frac{4.80 \\times 10^{-15}}{6.626 \\times 10^{-34}} \\approx \\boxed{7.24 \\times 10^{18}\\text{ Hz}}$$\n[1M] **(iii) Minimum Cut-Off Wavelength ($\\lambda_{\\min} = c / \\nu_{\\max}$):**\n$$\\lambda_{\\min} = \\frac{c}{\\nu_{\\max}} = \\frac{3.0 \\times 10^8}{7.244 \\times 10^{18}} \\approx 4.14 \\times 10^{-11}\\text{ m} = \\boxed{0.0414\\text{ nm} = 0.414\\text{ \\AA}}$$",
-      "tip": "Direct NCERT Exercise 11.1—quick check: $\\lambda_{\\min}(\\text{\\AA}) = \\frac{12400}{V(\\text{volts})} = \\frac{12400}{30000} = 0.413\\text{ \\AA}$!"
+      "ans": "[0.5M] **Given (in SI Units):**\nAccelerating potential $V = 30\\text{ kV} = 3.0 \\times 10^4\\text{ V}$; $e = 1.6 \\times 10^{-19}\\text{ C}$; $h = 6.626 \\times 10^{-34}\\text{ J s}$; $c = 3.0 \\times 10^8\\text{ m s}^{-1}$.\n[0.75M] **(i) Maximum Kinetic Energy of Incident Electrons ($K = eV$):**\n$$K = eV = (1.6 \\times 10^{-19})(3.0 \\times 10^4) = \\boxed{4.80 \\times 10^{-15}\\text{ J} = 30\\text{ keV}}$$\n[0.75M] **(ii) Maximum Frequency of X-Rays ($h\\nu_{\\max} = eV$):**\nWhen an electron converts $100\\%$ of its kinetic energy into a single X-ray photon:\n$$\\nu_{\\max} = \\frac{eV}{h} = \\frac{4.80 \\times 10^{-15}}{6.626 \\times 10^{-34}} \\approx \\boxed{7.24 \\times 10^{18}\\text{ Hz}}$$\n[1M] **(iii) Minimum Cut-Off Wavelength ($\\lambda_{\\min} = c / \\nu_{\\max}$):**\n$$\\lambda_{\\min} = \\frac{c}{\\nu_{\\max}} = \\frac{3.0 \\times 10^8}{7.244 \\times 10^{18}} \\approx 4.14 \\times 10^{-11}\\text{ m} = \\boxed{0.0414\\text{ nm} = 0.414\\text{ Å}}$$",
+      "tip": "Direct NCERT Exercise 11.1—quick check: $\\lambda_{\\min}(\\text{Å}) = \\frac{12400}{V(\\text{volts})} = \\frac{12400}{30000} = 0.413\\text{ Å}$!"
     },
     {
       "id": "bq-23",
@@ -1397,7 +1397,7 @@
       ],
       "diagram": "REF:dia-6",
       "q": "<b>Passage:</b> Optical microscopes cannot resolve details smaller than the wavelength of visible light ($\\sim 500\\text{ nm}$). Modern **electron microscopes** overcome this limit by accelerating electrons through high voltages ($V \\sim 10\\text{ kV}$ to $100\\text{ kV}$) so their de Broglie wavelength becomes thousands of times shorter than visible light.\n(i) Calculate the de Broglie wavelength $\\lambda_e$ of an electron accelerated through $V = 10{,}000\\text{ V}$ ($10\\text{ kV}$). (1M)\n(ii) By what factor does the resolving power of this $10\\text{ kV}$ electron microscope exceed an optical microscope using $500\\text{ nm}$ light (since $\\text{RP} \\propto 1/\\lambda$)? (1M)\n(iii) If the accelerating voltage is increased from $10\\text{ kV}$ to $40\\text{ kV}$, how does $\\lambda_e$ change? (1M)\n(iv) Do uncharged particles like **neutrons** also exhibit de Broglie waves? Explain briefly. (1M)",
-      "ans": "[1M] **(i)** $\\lambda_e = \\frac{1.227}{\\sqrt{10000}}\\text{ nm} = \\frac{1.227}{100} = \\boxed{0.0123\\text{ nm} = 0.123\\text{ \\AA}}$.\n[1M] **(ii)** Ratio $= \\frac{\\lambda_{\\text{light}}}{\\lambda_e} = \\frac{500\\text{ nm}}{0.01227\\text{ nm}} \\approx \\boxed{4.07 \\times 10^4}$ (over $40{,}000\\times$ sharper resolution!).\n[1M] **(iii)** Since $\\lambda_e \\propto 1/\\sqrt{V}$, quadrupling $V$ **halves** the de Broglie wavelength ($\\lambda_e' = \\lambda_e / 2$).\n[1M] **(iv)** **Yes**—matter waves depend on momentum $p = mv$ ($\\lambda = h/mv$) and do **not** require electric charge.",
+      "ans": "[1M] **(i)** $\\lambda_e = \\frac{1.227}{\\sqrt{10000}}\\text{ nm} = \\frac{1.227}{100} = \\boxed{0.0123\\text{ nm} = 0.123\\text{ Å}}$.\n[1M] **(ii)** Ratio $= \\frac{\\lambda_{\\text{light}}}{\\lambda_e} = \\frac{500\\text{ nm}}{0.01227\\text{ nm}} \\approx \\boxed{4.07 \\times 10^4}$ (over $40{,}000\\times$ sharper resolution!).\n[1M] **(iii)** Since $\\lambda_e \\propto 1/\\sqrt{V}$, quadrupling $V$ **halves** the de Broglie wavelength ($\\lambda_e' = \\lambda_e / 2$).\n[1M] **(iv)** **Yes**—matter waves depend on momentum $p = mv$ ($\\lambda = h/mv$) and do **not** require electric charge.",
       "tip": "Real-world competency question linking Chapter 10 resolving power with Chapter 11 de Broglie waves!"
     },
     {
@@ -1439,7 +1439,7 @@
       ],
       "diagram": "REF:dia-6",
       "q": "(a) State **de Broglie's hypothesis** of matter waves. Derive expressions for the de Broglie wavelength of a charged particle ($m, q$) accelerated through potential $V$, and obtain the numerical shortcut $\\lambda_e = \\frac{1.227}{\\sqrt{V}}\\text{ nm}$ for an electron. (3M)\n(b) A proton and an $\\alpha$-particle are accelerated through the same potential difference $V = 400\\text{ V}$. Find (i) the ratio $\\lambda_p : \\lambda_\\alpha$, and (ii) the de Broglie wavelength of an electron accelerated through the same $400\\text{ V}$. (2M)",
-      "ans": "[1.5M] **(a) de Broglie Hypothesis & General Formula:**\nEvery moving material particle of momentum $p = mv$ has an associated matter wave of wavelength $\\lambda = \\frac{h}{p}$.\nWhen a particle of mass $m$ and charge $q$ is accelerated from rest through potential difference $V$, its kinetic energy is $K = qV = \\frac{p^2}{2m} \\implies p = \\sqrt{2mqV}$. Hence:\n$$\\boxed{\\lambda = \\frac{h}{\\sqrt{2mqV}}}$$\n[1.5M] **Electron Shortcut Formula:**\nSubstituting $h = 6.626 \\times 10^{-34}\\text{ J s}$, $m_e = 9.11 \\times 10^{-31}\\text{ kg}$, and $e = 1.602 \\times 10^{-19}\\text{ C}$:\n$$\\lambda_e = \\frac{6.626 \\times 10^{-34}}{\\sqrt{2(9.11 \\times 10^{-31})(1.602 \\times 10^{-19})V}} = \\frac{1.227 \\times 10^{-9}}{\\sqrt{V}}\\text{ m} = \\boxed{\\frac{1.227}{\\sqrt{V}}\\text{ nm}}$$\n[2M] **(b) Numerical ($V = 400\\text{ V}$):**\n- **(i) Proton vs. $\\alpha$-Particle ($m_\\alpha = 4m_p, q_\\alpha = 2q_p$, same $V$):**\n$$\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{\\frac{4 \\times 2}{1 \\times 1}} = \\sqrt{8} = \\boxed{2\\sqrt{2} : 1}$$\n- **(ii) Electron Accelerated Through $400\\text{ V}$:**\n$$\\lambda_e = \\frac{1.227}{\\sqrt{400}} = \\frac{1.227}{20} = \\boxed{0.06135\\text{ nm} = 0.614\\text{ \\AA}}$$",
+      "ans": "[1.5M] **(a) de Broglie Hypothesis & General Formula:**\nEvery moving material particle of momentum $p = mv$ has an associated matter wave of wavelength $\\lambda = \\frac{h}{p}$.\nWhen a particle of mass $m$ and charge $q$ is accelerated from rest through potential difference $V$, its kinetic energy is $K = qV = \\frac{p^2}{2m} \\implies p = \\sqrt{2mqV}$. Hence:\n$$\\boxed{\\lambda = \\frac{h}{\\sqrt{2mqV}}}$$\n[1.5M] **Electron Shortcut Formula:**\nSubstituting $h = 6.626 \\times 10^{-34}\\text{ J s}$, $m_e = 9.11 \\times 10^{-31}\\text{ kg}$, and $e = 1.602 \\times 10^{-19}\\text{ C}$:\n$$\\lambda_e = \\frac{6.626 \\times 10^{-34}}{\\sqrt{2(9.11 \\times 10^{-31})(1.602 \\times 10^{-19})V}} = \\frac{1.227 \\times 10^{-9}}{\\sqrt{V}}\\text{ m} = \\boxed{\\frac{1.227}{\\sqrt{V}}\\text{ nm}}$$\n[2M] **(b) Numerical ($V = 400\\text{ V}$):**\n- **(i) Proton vs. $\\alpha$-Particle ($m_\\alpha = 4m_p, q_\\alpha = 2q_p$, same $V$):**\n$$\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{\\frac{4 \\times 2}{1 \\times 1}} = \\sqrt{8} = \\boxed{2\\sqrt{2} : 1}$$\n- **(ii) Electron Accelerated Through $400\\text{ V}$:**\n$$\\lambda_e = \\frac{1.227}{\\sqrt{400}} = \\frac{1.227}{20} = \\boxed{0.06135\\text{ nm} = 0.614\\text{ Å}}$$",
       "tip": "Complete 5M de Broglie script—always show the $K = qV = p^2/2m$ bridge cleanly!"
     },
     {
@@ -1522,7 +1522,7 @@
       ],
       "diagram": "REF:der-11",
       "q": "Ultraviolet light of wavelength $\\lambda = 200\\text{ nm}$ falls on a metal surface whose work function is $\\phi_0 = 2.20\\text{ eV}$ ($hc = 1240\\text{ eV nm}$, $m_e = 9.11 \\times 10^{-31}\\text{ kg}$). Calculate:\n(i) the maximum kinetic energy $K_{\\max}$ (in eV) and stopping potential $V_0$,\n(ii) the **maximum speed ($v_{\\max}$)** of the emitted photoelectrons, and\n(iii) the **minimum de Broglie wavelength ($\\lambda_{\\min}$)** associated with the emitted photoelectrons.",
-      "ans": "[0.75M] **(i) Maximum Kinetic Energy ($K_{\\max}$) & Stopping Potential ($V_0$):**\nIncident photon energy: $E = \\frac{1240}{200} = 6.20\\text{ eV}$.\nBy Einstein's photoelectric equation:\n$$K_{\\max} = E - \\phi_0 = 6.20 - 2.20 = \\boxed{4.00\\text{ eV}} \\implies \\boxed{V_0 = 4.00\\text{ V}}$$\n[1M] **(ii) Maximum Speed ($v_{\\max}$):**\nConverting $K_{\\max}$ to joules: $K_{\\max} = 4.00 \\times 1.6 \\times 10^{-19} = 6.40 \\times 10^{-19}\\text{ J}$.\n$$v_{\\max} = \\sqrt{\\frac{2 K_{\\max}}{m_e}} = \\sqrt{\\frac{2(6.40 \\times 10^{-19})}{9.11 \\times 10^{-31}}} = \\sqrt{1.405 \\times 10^{12}} \\approx \\boxed{1.19 \\times 10^6\\text{ m s}^{-1}}$$\n[1.25M] **(iii) Minimum de Broglie Wavelength ($\\lambda_{\\min}$):**\nFastest photoelectrons ($K_{\\max} = eV_0$) have the shortest de Broglie wavelength:\n$$\\lambda_{\\min} = \\frac{1.227}{\\sqrt{V_0}}\\text{ nm} = \\frac{1.227}{\\sqrt{4.00}} = \\frac{1.227}{2.0} = \\boxed{0.614\\text{ nm} = 6.14\\text{ \\AA}}$$\n*(Cross-check: $\\lambda_{\\min} = \\frac{h}{m_e v_{\\max}} = \\frac{6.626 \\times 10^{-34}}{(9.11 \\times 10^{-31})(1.185 \\times 10^6)} = 0.614\\text{ nm}$!)*",
+      "ans": "[0.75M] **(i) Maximum Kinetic Energy ($K_{\\max}$) & Stopping Potential ($V_0$):**\nIncident photon energy: $E = \\frac{1240}{200} = 6.20\\text{ eV}$.\nBy Einstein's photoelectric equation:\n$$K_{\\max} = E - \\phi_0 = 6.20 - 2.20 = \\boxed{4.00\\text{ eV}} \\implies \\boxed{V_0 = 4.00\\text{ V}}$$\n[1M] **(ii) Maximum Speed ($v_{\\max}$):**\nConverting $K_{\\max}$ to joules: $K_{\\max} = 4.00 \\times 1.6 \\times 10^{-19} = 6.40 \\times 10^{-19}\\text{ J}$.\n$$v_{\\max} = \\sqrt{\\frac{2 K_{\\max}}{m_e}} = \\sqrt{\\frac{2(6.40 \\times 10^{-19})}{9.11 \\times 10^{-31}}} = \\sqrt{1.405 \\times 10^{12}} \\approx \\boxed{1.19 \\times 10^6\\text{ m s}^{-1}}$$\n[1.25M] **(iii) Minimum de Broglie Wavelength ($\\lambda_{\\min}$):**\nFastest photoelectrons ($K_{\\max} = eV_0$) have the shortest de Broglie wavelength:\n$$\\lambda_{\\min} = \\frac{1.227}{\\sqrt{V_0}}\\text{ nm} = \\frac{1.227}{\\sqrt{4.00}} = \\frac{1.227}{2.0} = \\boxed{0.614\\text{ nm} = 6.14\\text{ Å}}$$\n*(Cross-check: $\\lambda_{\\min} = \\frac{h}{m_e v_{\\max}} = \\frac{6.626 \\times 10^{-34}}{(9.11 \\times 10^{-31})(1.185 \\times 10^6)} = 0.614\\text{ nm}$!)*",
       "tip": "Bridges both halves of Chapter 11—always use $V_0$ (stopping potential) inside $\\lambda_{\\min} = 1.227/\\sqrt{V_0}\\text{ nm}$!"
     },
     {
