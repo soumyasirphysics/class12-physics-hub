@@ -1,0 +1,757 @@
+{
+  "id": "ch05-magnetism-matter",
+  "number": 5,
+  "title": "চুম্বকত্ব ও পদার্থ",
+  "unit": "অধ্যায় ৫: তড়িৎপ্রবাহের চুম্বকীয় ক্রিয়া ও চুম্বকত্ব",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 6,
+    "WBCHSE": 6
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "দণ্ডচুম্বক, চুম্বকীয় দ্বিমেরু ভ্রামক ও চুম্বক বলরেখার ধর্মাবলি",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "$q_m$ মেরুশক্তি ও $2l$ চুম্বক দৈর্ঘ্যবিশিষ্ট একটি দণ্ডচুম্বকের **চুম্বকীয় দ্বিমেরু ভ্রামক** $\\vec{m} = q_m(2\\vec{l})$, যার অভিমুখ **দক্ষিণ মেরু ($S$) থেকে উত্তর মেরুর ($N$) দিকে** (SI একক: **$\\text{A m}^2$** বা $\\text{J T}^{-1}$)।\n**চুম্বক বলরেখার ৪টি মূল ধর্ম:** (১) এগুলি **নিরবচ্ছিন্ন বদ্ধ বক্ররেখা** গঠন করে (বাইরে $N \\to S$, ভেতরে $S \\to N$); (২) কোনো বিন্দুতে স্পর্শক $\\vec{B}$-এর অভিমুখ নির্দেশ করে; (৩) দুটি বলরেখা **কখনো পরস্পরকে ছেদ করে না**; (৪) বলরেখার ঘনত্ব বেশি হলে সেখানে **চুম্বকক্ষেত্র শক্তিশালী** হয়।",
+      "note": "চুম্বক দৈর্ঘ্য ($2l$) জ্যামিতিক দৈর্ঘ্যের চেয়ে সামান্য কম ($\\approx 0.84 \\times \\text{জ্যামিতিক দৈর্ঘ্য}$)।"
+    },
+    {
+      "id": "law-2",
+      "title": "চুম্বকত্বে গাউসের উপপাদ্য",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "যে-কোনো বদ্ধ তল $S$-এর মধ্য দিয়ে অতিক্রান্ত মোট চুম্বক ফ্লাক্স সর্বদা **শূন্য**: $$\\Phi_B = \\oint_S \\vec{B} \\cdot d\\vec{S} = 0$$ **ভৌত তাৎপর্য:** এটি প্রমাণ করে যে প্রকৃতিতে **বিচ্ছিন্ন একক চুম্বক মেরুর (magnetic monopole) অস্তিত্ব নেই**—চুম্বক মেরু সর্বদা সমান ও বিপরীত জোড়ায় ($N$ ও $S$) থাকে, ফলে যত সংখ্যক বলরেখা কোনো বদ্ধ তলে প্রবেশ করে, ঠিক তত সংখ্যকই নির্গত হয়।",
+      "note": "স্থিরতড়িতে গাউসের সূত্রের ($\\oint \\vec{E}\\cdot d\\vec{S} = q/\\varepsilon_0$) সাথে পার্থক্য লক্ষ্য করবে—সেখানে একক আধানের অস্তিত্ব আছে!"
+    },
+    {
+      "id": "law-3",
+      "title": "তুল্য সলিনয়েড রূপে দণ্ডচুম্বক",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "একটি দণ্ডচুম্বক এবং একটি সসীম তড়িৎবাহী সলিনয়েডের বাইরে ও ভেতরে চুম্বক বলরেখার সজ্জা **সম্পূর্ণ অভিন্ন**। সলিনয়েডকে কাটলে যেমন দুটি ক্ষুদ্রতর সলিনয়েড তৈরি হয়, দণ্ডচুম্বক কাটলেও দুটি ক্ষুদ্রতর চুম্বক তৈরি হয়। দূরবর্তী অক্ষীয় বিন্দুতে ($r \\gg l$) উভয়ের ক্ষেত্রেই: $$B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3} \\qquad (m = NIA)$$",
+      "note": "WBCHSE ও ISC পরীক্ষায় এর পূর্ণ গাণিতিক প্রমাণ গুরুত্বপূর্ণ (CBSE ২০২৬–২৭-এ গুণগত আলোচনা নির্ধারিত)।"
+    },
+    {
+      "id": "law-4",
+      "title": "সুষম চুম্বকক্ষেত্রে চুম্বকীয় দ্বিমেরু (টর্ক ও স্থিতিশক্তি)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "সুষম চুম্বকক্ষেত্র $\\vec{B}$-এর সাথে $\\theta$ কোণে স্থাপিত $\\vec{m}$ চুম্বকীয় দ্বিমেরুর ওপর লব্ধি রৈখিক বল শূন্য, কিন্তু ক্রিয়াশীল **প্রত্যাবর্তক টর্ক**: $$\\vec{\\tau} = \\vec{m} \\times \\vec{B} \\implies \\tau = mB\\sin\\theta$$ এবং **চুম্বকীয় স্থিতিশক্তি** ($\\theta = 90^\\circ$-কে শূন্য ধরে): $$U = -\\vec{m} \\cdot \\vec{B} = -mB\\cos\\theta$$",
+      "note": "$\\theta = 0^\\circ$: স্থায়ী সাম্যাবস্থা ($U_{\\min} = -mB$); $\\theta = 180^\\circ$: অস্থায়ী সাম্যাবস্থা ($U_{\\max} = +mB$)।"
+    },
+    {
+      "id": "law-5",
+      "title": "চুম্বকন মাত্রা (M), চুম্বকন ক্ষেত্র (H), চুম্বক প্রবণতা (χ) ও চুম্বকভেদ্যতা",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **চুম্বকন মাত্রা ($\\vec{M}$):** পদার্থের একক আয়তনে উদ্ভূত লব্ধি চুম্বক ভ্রামক ($\\vec{M} = \\vec{m}_{\\text{net}}/V$, একক: $\\text{A m}^{-1}$)।\n২. **চুম্বকন ক্ষেত্র প্রাবল্য ($\\vec{H}$):** মুক্ত তড়িৎপ্রবাহের জন্য সৃষ্ট বাহ্যিক ক্ষেত্র ($H = nI$, একক: $\\text{A m}^{-1}$)।\n৩. **চুম্বক প্রবণতা ($\\chi$):** পদার্থের চুম্বকিত হওয়ার প্রবণতার মাত্রাহীন পরিমাপ: $\\chi = \\frac{M}{H}$।\n৪. **মোট চুম্বক আবেশ ও আপেক্ষিক চুম্বকভেদ্যতা:** $$\\vec{B} = \\mu_0(\\vec{H} + \\vec{M}) = \\mu_0(1 + \\chi)\\vec{H} \\implies \\mu_r = 1 + \\chi$$",
+      "note": "$M$ ও $H$ উভয়ের SI একক $\\text{A m}^{-1}$ হওয়ায় $\\chi$ এবং $\\mu_r$ সম্পূর্ণ এককবিহীন ও মাত্রাহীন!"
+    },
+    {
+      "id": "law-6",
+      "title": "তিরশ্চুম্বকীয়, পরাচুম্বকীয় ও অয়শ্চুম্বকীয় পদার্থ",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **তিরশ্চুম্বকীয় (বিসমাথ, তামা, সীসা, সিলিকন, জল, NaCl):** চুম্বক দ্বারা ক্ষীণভাবে **বিকর্ষিত** হয়; শক্তিশালী থেকে দুর্বল ক্ষেত্রে সরে; বলরেখা বিকর্ষিত করে; $-1 \\le \\chi < 0$ (ক্ষুদ্র ঋণাত্মক), $0 \\le \\mu_r < 1$; **উষ্ণতা-নিরপেক্ষ**।\n২. **পরাচুম্বকীয় (অ্যালুমিনিয়াম, সোডিয়াম, ক্যালসিয়াম, অক্সিজেন, $\\text{CuCl}_2$):** ক্ষীণভাবে **আকর্ষিত** হয়; দুর্বল থেকে শক্তিশালী ক্ষেত্রে সরে; বলরেখা সামান্য ঘন হয়; $\\chi$ ক্ষুদ্র ধনাত্মক, $\\mu_r > 1$; কুরির সূত্র মানে ($\\chi \\propto 1/T$)।\n৩. **অয়শ্চুম্বকীয় (লোহা, কোবাল্ট, নিকেল, গ্যাডোলিনিয়াম, অ্যালনিকো):** প্রবলভাবে **আকর্ষিত** হয় (ডোমেইন সজ্জা); বলরেখা প্রবলভাবে ঘনীভূত করে; $\\chi \\gg 1$ (হাজারের ঘরে), $\\mu_r \\gg 1$; কুরি উষ্ণতা $T_c$-র ওপরে পরাচুম্বকীয় হয়।",
+      "note": "অতিপরিবাহী (superconductor) হল আদর্শ তিরশ্চুম্বকীয় পদার্থ ($\\chi = -1, \\mu_r = 0$, মাইসনার ক্রিয়া)!"
+    },
+    {
+      "id": "law-7",
+      "title": "কুরির সূত্র ও কুরি উষ্ণতা (উষ্ণতার প্রভাব)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **কুরির সূত্র (পরাচুম্বকীয় পদার্থ):** কোনো পরাচুম্বকীয় পদার্থের চুম্বক প্রবণতা তার পরম উষ্ণতা $T$-এর ব্যস্তানুপাতিক: $$\\chi = \\frac{C}{T} \\quad \\text{অথবা} \\quad M = C\\frac{B_0}{T}$$ যেখানে $C$ হল কুরি ধ্রুবক।\n২. **কুরি উষ্ণতা ($T_c$, অয়শ্চুম্বকীয় পদার্থ):** যে নির্দিষ্ট উষ্ণতার ওপরে তাপীয় আন্দোলনে ডোমেইন সজ্জা ভেঙে গিয়ে অয়শ্চুম্বকীয় পদার্থ **পরাচুম্বকীয় পদার্থে** রূপান্তরিত হয় (লোহার $T_c \\approx 1043\\text{ K}$)। $T > T_c$-তে কুরি-ভাইস সূত্র প্রযোজ্য: $\\chi = \\frac{C}{T - T_c}$।",
+      "note": "তিরশ্চুম্বকত্ব কক্ষীয় ইলেকট্রনের আবেশ থেকে সৃষ্টি হওয়ায় এটি **উষ্ণতার ওপর সম্পূর্ণ অনির্ভরশীল**।"
+    },
+    {
+      "id": "law-8",
+      "title": "ভূ-চুম্বকত্বের উপাদানসমূহ",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "ভূপৃষ্ঠের কোনো স্থানে পৃথিবীর চুম্বকক্ষেত্রকে সম্পূর্ণরূপে প্রকাশ করার তিনটি **ভূ-চৌম্বক উপাদান**:\n১. **চুম্বকীয় বিচ্যুতি ($\\theta$):** **ভৌগোলিক মধ্যতল** ও **চুম্বকীয় মধ্যতলের** মধ্যবর্তী সূক্ষ্মকোণ।\n২. **বিনতি কোণ ($\\delta$):** চুম্বকীয় মধ্যতলে পৃথিবীর লব্ধি চুম্বকক্ষেত্র $\\vec{B}$ অনুভূমিকের সাথে যে কোণ উৎপন্ন করে (চুম্বকীয় নিরক্ষরেখায় $\\delta = 0^\\circ$; চুম্বকীয় মেরুতে $\\delta = 90^\\circ$)।\n৩. **অনুভূমিক উপাংশ ($B_H$):** চুম্বকীয় মধ্যতলে $\\vec{B}$-এর অনুভূমিক উপাংশ ($B_H = B\\cos\\delta$, $B_V = B\\sin\\delta$, $\\tan\\delta = B_V / B_H$)।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রমের অত্যন্ত গুরুত্বপূর্ণ অংশ।"
+    },
+    {
+      "id": "law-9",
+      "title": "চুম্বকীয় শৈথিল্য (হিস্টেরেসিস), ধারণশীলতা ও সহনশীলতা",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "কোনো অয়শ্চুম্বকীয় পদার্থকে চুম্বকন ও বিচুম্বকনের পূর্ণ চক্রে নিয়ে গেলে চুম্বক আবেশ $B$ (বা চুম্বকন $M$) চুম্বকন ক্ষেত্র $H$-এর চেয়ে পিছিয়ে পড়ে—এই ঘটনাকে **চুম্বকীয় শৈথিল্য (হিস্টেরেসিস)** বলে।\n- **ধারণশীলতা (Retentivity, $B_r$):** $H$ শূন্য করার পরও পদার্থে যে অবশিষ্ট চুম্বক আবেশ থেকে যায়।\n- **সহনশীলতা / নিগ্রহ বল (Coercivity, $H_c$):** অবশিষ্ট চুম্বকত্ব সম্পূর্ণ শূন্য ($B = 0$) করতে যে বিপরীতমুখী চুম্বকন ক্ষেত্র প্রয়োগ করতে হয়।\n- **হিস্টেরেসিস অপচয়:** $B$-$H$ লুপের ক্ষেত্রফল প্রতি চক্রে একক আয়তনে তাপরূপে অপচয়িত শক্তির সমান।",
+      "note": "কেবলমাত্র **অয়শ্চুম্বকীয়** পদার্থেই চুম্বকীয় শৈথিল্য (হিস্টেরেসিস) দেখা যায়!"
+    },
+    {
+      "id": "law-10",
+      "title": "তড়িৎচুম্বক, ট্রান্সফর্মার মজ্জা ও স্থায়ী চুম্বকের উপাদান নির্বাচন",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **স্থায়ী চুম্বক (ইস্পাত, অ্যালনিকো, টিকোনাল):** প্রয়োজন **উচ্চ ধারণশীলতা** (শক্তিশালী ক্ষেত্র) এবং **উচ্চ সহনশীলতা** (বাহ্যিক আঘাত বা বিক্ষিপ্ত ক্ষেত্রে বিচুম্বকিত না হওয়া)।\n২. **তড়িৎচুম্বক ও ট্রান্সফর্মার মজ্জা (কাঁচা লোহা, পার্মঅ্যালয়):** প্রয়োজন **উচ্চ প্রাথমিক চুম্বকভেদ্যতা**, **নিম্ন সহনশীলতা** (সহজে চুম্বকন-বিচুম্বকন) এবং **সরু হিস্টেরেসিস লুপ** (প্রতি AC চক্রে সর্বনিম্ন তাপ-অপচয়)।",
+      "note": "WBCHSE ও ISC পরীক্ষার ২ ও ৩ নম্বরের সর্বাধিক সম্ভাব্য যুক্তিমূলক প্রশ্ন।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "দণ্ডচুম্বকের অক্ষীয় (প্রান্তমুখী) অবস্থানে চুম্বকক্ষেত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "উত্তর ও দক্ষিণ মেরুর জন্য পৃথক ক্ষেত্র",
+          "math": "$q_m$ মেরুশক্তি ও $2l$ চুম্বক দৈর্ঘ্যের ($m = 2q_m l$) দণ্ডচুম্বকের মধ্যবিন্দু $O$ থেকে অক্ষের ওপর $N$-মেরুর দিকে $r$ দূরত্বে $P$ বিন্দুতে $NP = r - l$ ও $SP = r + l$।\n- $N$-মেরুর জন্য ($N$ থেকে দূরে): $B_N = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{(r - l)^2}$।\n- $S$-মেরুর জন্য ($S$-এর দিকে): $B_S = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{(r + l)^2}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "লব্ধি অক্ষীয় চুম্বকক্ষেত্র",
+          "math": "$B_N > B_S$ হওয়ায় লব্ধি ক্ষেত্র $\\vec{m}$-এর অভিমুখে: $$B_{\\text{axial}} = B_N - B_S = \\frac{\\mu_0 q_m}{4\\pi}\\left[\\frac{1}{(r - l)^2} - \\frac{1}{(r + l)^2}\\right] = \\frac{\\mu_0 q_m}{4\\pi}\\frac{4rl}{(r^2 - l^2)^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র চুম্বকের ক্ষেত্রে ($r \\gg l$)",
+          "math": "$m = 2q_m l$ বসিয়ে এবং $r^2$-এর তুলনায় $l^2$ উপেক্ষা করে: $$\\boxed{\\vec{B}_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2\\vec{m}}{r^3}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "দণ্ডচুম্বকের নিরক্ষীয় (পার্শ্বমুখী) অবস্থানে চুম্বকক্ষেত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "উভয় মেরুর জন্য ক্ষেত্রের মান",
+          "math": "লম্ব সমদ্বিখণ্ডকের ওপর $r$ দূরত্বে $Q$ বিন্দুতে $NQ = SQ = \\sqrt{r^2 + l^2}$। উভয় মেরুর জন্য ক্ষেত্রের মান সমান: $$B_N = B_S = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{r^2 + l^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "উপাংশ বিভাজন",
+          "math": "উল্লম্ব উপাংশ দুটি ($B_N\\sin\\theta$ ও $B_S\\sin\\theta$) সমান ও বিপরীত হওয়ায় নাকচ হয়। অনুভূমিক উপাংশ দুটি **$\\vec{m}$-এর বিপরীতে** যুক্ত হয়: $$B_{\\text{eq}} = 2B_N\\cos\\theta = \\frac{\\mu_0}{4\\pi}\\frac{2q_m}{r^2 + l^2}\\left(\\frac{l}{\\sqrt{r^2 + l^2}}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র চুম্বকের ক্ষেত্রে ($r \\gg l$)",
+          "math": "$m = 2q_m l$ বসিয়ে ও $l^2$ উপেক্ষা করে: $$\\boxed{\\vec{B}_{\\text{eq}} = -\\frac{\\mu_0}{4\\pi}\\frac{\\vec{m}}{r^3}} \\qquad \\left(\\text{অনুপাত: } \\frac{B_{\\text{axial}}}{B_{\\text{eq}}} = 2 : 1\\right)$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "তুল্য সলিনয়েড রূপে দণ্ডচুম্বক (দূরবর্তী অক্ষীয় প্রমাণ)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সলিনয়েডের ক্ষুদ্র $dx$ অংশের জন্য চুম্বকক্ষেত্র",
+          "math": "$2l$ দৈর্ঘ্য, $a$ ব্যাসার্ধ, একক দৈর্ঘ্যে $n$ পাকসংখ্যা ও $I$ প্রবাহবিশিষ্ট সলিনয়েডের $dx$ অংশে ($n\\,dx$ পাক) দূরবর্তী অক্ষীয় বিন্দু $P$-তে ($r \\gg a, l$) ক্ষেত্র: $$dB = \\frac{\\mu_0 (n\\,dx) I a^2}{2\\left[(r - x)^2 + a^2\\right]^{3/2}} \\approx \\frac{\\mu_0 n I a^2}{2 r^3}\\,dx$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$-l$ থেকে $+l$ পর্যন্ত সমাকলন",
+          "math": "$$B = \\frac{\\mu_0 n I a^2}{2 r^3}\\int_{-l}^{+l} dx = \\frac{\\mu_0 n I a^2 (2l)}{2 r^3}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "চুম্বকীয় ভ্রামক $m = (2nl)I(\\pi a^2)$-এর আকারে প্রকাশ",
+          "math": "লব ও হরকে $2\\pi$ দিয়ে গুণ করে: $$B = \\frac{\\mu_0}{4\\pi}\\frac{2[(n\\cdot 2l)I(\\pi a^2)]}{r^3} = \\boxed{\\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}}$$ (ক্ষুদ্র দণ্ডচুম্বকের সাথে সম্পূর্ণ অভিন্ন!)"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "সুষম চুম্বকক্ষেত্রে চুম্বকীয় দ্বিমেরুর টর্ক ও স্থিতিশক্তি",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "দ্বিমেরুর ওপর ক্রিয়াশীল টর্ক",
+          "math": "$\\vec{B}$-এর সাথে $\\theta$ কোণে থাকা দণ্ডচুম্বকের ($q_m, 2l$) দুই মেরুতে বল $+q_m\\vec{B}$ ও $-q_m\\vec{B}$। লব্ধি বল $= 0$, কিন্তু দ্বন্দ্বের লম্ব দূরত্ব $2l\\sin\\theta$: $$\\tau = (q_m B)(2l\\sin\\theta) = mB\\sin\\theta \\implies \\boxed{\\vec{\\tau} = \\vec{m} \\times \\vec{B}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$\\theta_1$ থেকে $\\theta_2$ কোণে ঘোরাতে কৃতকার্য",
+          "math": "$$W = \\int_{\\theta_1}^{\\theta_2} mB\\sin\\theta\\,d\\theta = \\boxed{mB(\\cos\\theta_1 - \\cos\\theta_2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "স্থিতিশক্তি ($\\theta_1 = 90^\\circ$-এ $U = 0$)",
+          "math": "$\\theta_1 = 90^\\circ$ এবং $\\theta_2 = \\theta$ বসিয়ে: $$\\boxed{U(\\theta) = -mB\\cos\\theta = -\\vec{m} \\cdot \\vec{B}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "সুষম চুম্বকক্ষেত্রে দণ্ডচুম্বকের ক্ষুদ্র দোলনের পর্যায়কাল",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ঘূর্ণন গতির সমীকরণ",
+          "math": "সুষম ক্ষেত্র $\\vec{B}$-এ ঝুলন্ত চুম্বককে (জড়তা ভ্রামক $I$, চুম্বক ভ্রামক $m$) সাম্যাবস্থা থেকে ক্ষুদ্র কোণ $\\theta$ সরালে প্রত্যাবর্তক টর্ক $\\tau = -mB\\sin\\theta$।"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষুদ্র কোণে সরল দোলগতির সমীকরণ ($\\sin\\theta \\approx \\theta$)",
+          "math": "$$I\\frac{d^2\\theta}{dt^2} = -mB\\theta \\implies \\frac{d^2\\theta}{dt^2} = -\\left(\\frac{mB}{I}\\right)\\theta = -\\omega^2\\theta$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "দোলনকাল ($T = 2\\pi/\\omega$)",
+          "math": "$\\omega = \\sqrt{\\frac{mB}{I}}$ হওয়ায় পর্যায়কাল: $$\\boxed{T = 2\\pi\\sqrt{\\frac{I}{mB}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "আপেক্ষিক চুম্বকভেদ্যতা (μᵣ) ও চুম্বক প্রবণতার (χ) সম্পর্ক",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "চুম্বকিত পদার্থের অভ্যন্তরে মোট ক্ষেত্র",
+          "math": "রৈখিক চুম্বকীয় পদার্থের অভ্যন্তরে মোট চুম্বক আবেশ $B$ হল বাহ্যিক ক্ষেত্র $B_0 = \\mu_0 H$ এবং পদার্থের চুম্বকন ক্ষেত্র $B_m = \\mu_0 M$-এর যোগফল: $$B = B_0 + B_m = \\mu_0(H + M)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$M = \\chi H$ এবং $B = \\mu_0 \\mu_r H$ বসিয়ে",
+          "math": "$$\\mu_0 \\mu_r H = \\mu_0(H + \\chi H) = \\mu_0(1 + \\chi)H \\implies \\boxed{\\mu_r = 1 + \\chi}, \\quad \\boxed{\\mu = \\mu_0(1 + \\chi)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "দণ্ডচুম্বক কাটার প্রভাব (প্রস্থ বরাবর বনাম দৈর্ঘ্য বরাবর কর্তন)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 175' xmlns='http://www.w3.org/2000/svg'><rect width='410' height='175' fill='#ffffff'/><rect x='24' y='28' width='80' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='104' y='28' width='80' height='36' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='104' y1='16' x2='104' y2='76' stroke='#15803d' stroke-width='2.2' stroke-dasharray='4,3'/><text x='36' y='51' font-size='12' font-weight='bold' fill='#dc2626'>S</text><text x='164' y='51' font-size='12' font-weight='bold' fill='#1d4ed8'>N</text><text x='22' y='100' font-size='11' font-weight='bold' fill='#15803d'>(a) Transverse Cut (⊥ length)</text><text x='22' y='120' font-size='11' font-weight='bold' fill='#0f172a'>qₘ′ = qₘ (same)</text><text x='22' y='138' font-size='11' font-weight='bold' fill='#0f172a'>l′ = l/2  ⇒  m′ = m/2</text><rect x='225' y='28' width='80' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='305' y='28' width='80' height='36' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='212' y1='46' x2='398' y2='46' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='4,3'/><text x='236' y='51' font-size='12' font-weight='bold' fill='#dc2626'>S</text><text x='366' y='51' font-size='12' font-weight='bold' fill='#1d4ed8'>N</text><text x='220' y='100' font-size='11' font-weight='bold' fill='#dc2626'>(b) Longitudinal Cut (∥ length)</text><text x='220' y='120' font-size='11' font-weight='bold' fill='#0f172a'>qₘ′ = qₘ/2 (area halves)</text><text x='220' y='138' font-size='11' font-weight='bold' fill='#0f172a'>l′ = l  ⇒  m′ = m/2</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ক্ষেত্র ১: দৈর্ঘ্যের লম্ব বরাবর (প্রস্থচ্ছেদে) সমদ্বিখণ্ডন",
+          "math": "প্রস্থচ্ছেদের ক্ষেত্রফল অপরিবর্তিত থাকায় মেরুশক্তি **$q_m' = q_m$ (একই থাকে)**, কিন্তু দৈর্ঘ্য অর্ধেক হয় ($2l' = l$): $$m' = q_m(l) = \\boxed{\\frac{m}{2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ক্ষেত্র ২: দৈর্ঘ্য বরাবর (অনুদৈর্ঘ্য) সমদ্বিখণ্ডন",
+          "math": "প্রস্থচ্ছেদ অর্ধেক হওয়ায় মেরুশক্তি অর্ধেক হয় (**$q_m' = q_m/2$**), কিন্তু দৈর্ঘ্য **$2l$** একই থাকে: $$m' = \\left(\\frac{q_m}{2}\\right)(2l) = \\boxed{\\frac{m}{2}}$$ *(উভয় ক্ষেত্রেই চুম্বক ভ্রামক অর্ধেক হয়—কেবল মেরুশক্তির পরিবর্তন ভিন্ন!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "চুম্বকত্বে গাউসের সূত্র ও একক মেরুর অনস্তিত্বের প্রমাণ",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "চুম্বকক্ষেত্রে বদ্ধ তল",
+          "math": "কোনো বদ্ধ তল $S$-এর ক্ষুদ্র ক্ষেত্রাংশ $d\\vec{S}$-এর ফ্লাক্স $d\\Phi_B = \\vec{B}\\cdot d\\vec{S}$। যেহেতু চুম্বক বলরেখা সর্বদা **বদ্ধ লুপ** গঠন করে, তাই প্রতিটি প্রবেশকারী বলরেখা (ঋণাত্মক ফ্লাক্স) তলটি থেকে বেরিয়েও যায় (ধনাত্মক ফ্লাক্স)।"
+        },
+        {
+          "mark": "1M",
+          "label": "শূন্য মোট ফ্লাক্স ও সিদ্ধান্ত",
+          "math": "সমগ্র বদ্ধ তলে সমাকলন করে: $$\\boxed{\\Phi_B = \\oint_S \\vec{B}\\cdot d\\vec{S} = 0}$$ বিচ্ছিন্ন $N$ বা $S$ মেরু থাকলে ফ্লাক্স অশূন্য হত—যা একক মেরুর অনস্তিত্ব প্রমাণ করে।"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "ভূ-চুম্বকত্বের উপাদানগুলির পারস্পরিক সম্পর্ক (B, BH, BV, δ)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "চুম্বকীয় মধ্যতলে লব্ধি ক্ষেত্র $\\vec{B}$-এর উপাংশ",
+          "math": "বিনতি কোণ $\\delta$ হলে অনুভূমিক ও উল্লম্ব উপাংশ: $$\\boxed{B_H = B\\cos\\delta}, \\qquad \\boxed{B_V = B\\sin\\delta}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "লব্ধি মান ও বিনতি কোণের সম্পর্ক",
+          "math": "বর্গ করে যোগ করলে $B_H^2 + B_V^2 = B^2 \\implies \\boxed{B = \\sqrt{B_H^2 + B_V^2}}$ এবং ভাগ করে: $$\\boxed{\\tan\\delta = \\frac{B_V}{B_H}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "চুম্বকীয় মধ্যতলের সাথে α কোণে আনত উল্লম্ব তলে আপাত বিনতি কোণ (δ')",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "আবর্তিত উল্লম্ব তলে কার্যকর উপাংশ",
+          "math": "নতিবৃত্তকে চুম্বকীয় মধ্যতলের সাথে $\\alpha$ কোণে ঘোরালে উল্লম্ব উপাংশ $B_V$ **অপরিবর্তিত** থাকে, কিন্তু অনুভূমিক উপাংশ কমে হয় $B_H' = B_H\\cos\\alpha$।"
+        },
+        {
+          "mark": "1M",
+          "label": "আপাত বিনতি কোণের সূত্র",
+          "math": "$$\\tan\\delta' = \\frac{B_V}{B_H'} = \\frac{B_V}{B_H\\cos\\alpha} \\implies \\boxed{\\tan\\delta' = \\frac{\\tan\\delta}{\\cos\\alpha}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "পরস্পর লম্ব দুটি উল্লম্ব তলের অভেদ ($\\alpha$ ও $90^\\circ - \\alpha$)",
+          "math": "$\\cot\\delta_1 = \\cot\\delta\\cos\\alpha$ এবং $\\cot\\delta_2 = \\cot\\delta\\sin\\alpha$। বর্গ করে যোগ করলে বোর্ডের বিখ্যাত অভেদ: $$\\boxed{\\cot^2\\delta_1 + \\cot^2\\delta_2 = \\cot^2\\delta}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "হিস্টেরেসিস লুপে প্রতি চক্রে একক আয়তনে শক্তির অপচয়",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ফ্লাক্স পরিবর্তনে আবিষ্ট তড়িচ্চালক বল",
+          "math": "$L$ দৈর্ঘ্য, $A$ প্রস্থচ্ছেদ ও একক দৈর্ঘ্যে $n$ পাকসংখ্যাযুক্ত টরয়েডের ভেতরে অয়শ্চুম্বকীয় মজ্জা থাকলে $dB$ পরিবর্তনে আবিষ্ট EMF: $\\mathcal{E} = N\\frac{d\\Phi}{dt} = (nL)A\\frac{dB}{dt}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "একক আয়তনে ($V = AL$) ব্যয়িত শক্তি",
+          "math": "ক্ষুদ্র কার্য $dW = \\mathcal{E}I\\,dt = (nI)(AL)\\,dB$। যেহেতু $H = nI$: $$\\frac{dW}{V} = H\\,dB \\implies \\boxed{w_{\\text{অপচয়}} = \\oint H\\,dB = B\\text{-}H \\text{ লুপের ক্ষেত্রফল}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "পরস্পর লম্ব দুটি সুষম চুম্বকক্ষেত্রে চুম্বক শলাকার ট্যানজেন্ট সূত্র (B = BH tan θ)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-tl1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch5-tl2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><line x1='150' y1='150' x2='150' y2='24' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch5-tl1)'/><line x1='70' y1='90' x2='240' y2='90' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch5-tl2)'/><line x1='114' y1='132' x2='186' y2='48' stroke='#1e3a8a' stroke-width='5' stroke-linecap='round'/><circle cx='186' cy='48' r='5' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='114' cy='132' r='5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='158' y='34' font-size='11' font-weight='bold' fill='#15803d'>BH (North)</text><text x='220' y='82' font-size='11' font-weight='bold' fill='#dc2626'>B (⊥ BH)</text><text x='156' y='66' font-size='11' font-weight='bold' fill='#0f172a'>θ</text><text x='194' y='52' font-size='11' font-weight='bold' fill='#dc2626'>N</text><text x='98' y='140' font-size='11' font-weight='bold' fill='#1d4ed8'>S</text><text x='258' y='60' font-size='11' font-weight='bold' fill='#0f172a'>Equilibrium:</text><text x='258' y='82' font-size='11' font-weight='bold' fill='#1e3a8a'>mB cos θ = mBH sin θ</text><text x='258' y='112' font-size='12' font-weight='bold' fill='#dc2626'>⇒ B = BH tan θ</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বিক্ষেপক ও প্রত্যাবর্তক টর্ক",
+          "math": "পরস্পর লম্ব দুটি সুষম অনুভূমিক চুম্বকক্ষেত্র $\\vec{B}$ ও $\\vec{B}_H$-এ অবাধে ঝুলন্ত চুম্বক শলাকা ($m$) সাম্যাবস্থায় $\\vec{B}_H$-এর সাথে $\\theta$ কোণ করলে:\n- $B_H$-এর প্রত্যাবর্তক টর্ক: $\\tau_1 = m B_H\\sin\\theta$।\n- $B$-এর বিক্ষেপক টর্ক: $\\tau_2 = m B\\sin(90^\\circ - \\theta) = m B\\cos\\theta$।"
+        },
+        {
+          "mark": "1M",
+          "label": "সাম্যাবস্থার শর্ত ($\\tau_1 = \\tau_2$)",
+          "math": "$$m B\\cos\\theta = m B_H\\sin\\theta \\implies \\boxed{B = B_H\\tan\\theta}$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "(a) দণ্ডচুম্বক এবং (b) তড়িৎবাহী সলিনয়েডের চুম্বক বলরেখা",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: নিরবচ্ছিন্ন বদ্ধ লুপ; বাইরে N → S এবং ভেতরে S → N তিরচিহ্ন; উভয়ের বিন্যাস অভিন্ন।",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><ellipse cx='108' cy='88' rx='82' ry='56' fill='none' stroke='#1e3a8a' stroke-width='1.5'/><ellipse cx='108' cy='88' rx='66' ry='36' fill='none' stroke='#1e3a8a' stroke-width='1.5'/><line x1='52' y1='88' x2='164' y2='88' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-ch5-d1)'/><rect x='64' y='74' width='44' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><rect x='108' y='74' width='44' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='114' y1='32' x2='102' y2='32' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-ch5-d1)'/><line x1='114' y1='144' x2='102' y2='144' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-ch5-d1)'/><text x='79' y='93' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='123' y='93' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='38' y='172' font-size='11' font-weight='bold' fill='#0f172a'>(a) Bar Magnet (Closed Loops)</text><ellipse cx='322' cy='88' rx='82' ry='56' fill='none' stroke='#15803d' stroke-width='1.5'/><ellipse cx='322' cy='88' rx='66' ry='36' fill='none' stroke='#15803d' stroke-width='1.5'/><rect x='278' y='72' width='88' height='32' fill='#f0fdf4' stroke='#15803d' stroke-width='1.8'/><line x1='290' y1='72' x2='290' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='306' y1='72' x2='306' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='322' y1='72' x2='322' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='338' y1='72' x2='338' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='354' y1='72' x2='354' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='328' y1='32' x2='316' y2='32' stroke='#15803d' stroke-width='1.8' marker-end='url(#arr-ch5-d1)'/><text x='262' y='93' font-size='11' font-weight='bold' fill='#1d4ed8'>S</text><text x='372' y='93' font-size='11' font-weight='bold' fill='#dc2626'>N</text><text x='246' y='172' font-size='11' font-weight='bold' fill='#0f172a'>(b) Equivalent Solenoid</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "দণ্ডচুম্বকের অক্ষীয় (প্রান্তমুখী) ও নিরক্ষীয় (পার্শ্বমুখী) চুম্বকক্ষেত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: m-এর অভিমুখ S → N; B_axial হলো m বরাবর এবং B_eq হলো m-এর বিপরীতে; অনুপাত 2 : 1।",
+      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d2r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch5-d2g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='35' y1='132' x2='385' y2='132' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='145' y1='20' x2='145' y2='175' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><rect x='95' y='118' width='50' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='145' y='118' width='50' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='310' cy='132' r='4' fill='#0f172a'/><line x1='310' y1='132' x2='375' y2='132' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch5-d2r)'/><circle cx='145' cy='46' r='4' fill='#0f172a'/><line x1='145' y1='46' x2='92' y2='46' stroke='#15803d' stroke-width='2.6' marker-end='url(#arr-ch5-d2g)'/><line x1='95' y1='132' x2='145' y2='46' stroke='#cbd5e1' stroke-width='1.3' stroke-dasharray='3,3'/><line x1='195' y1='132' x2='145' y2='46' stroke='#cbd5e1' stroke-width='1.3' stroke-dasharray='3,3'/><text x='114' y='137' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='164' y='137' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='139' y='162' font-size='11' font-weight='bold' fill='#0f172a'>O (m →)</text><text x='304' y='122' font-size='11' font-weight='bold' fill='#0f172a'>P (Axial)</text><text x='275' y='154' font-size='11' font-weight='bold' fill='#dc2626'>B_axial = (μ₀/4π)(2m/r³)</text><text x='154' y='44' font-size='11' font-weight='bold' fill='#0f172a'>Q (Equatorial)</text><text x='18' y='36' font-size='11' font-weight='bold' fill='#15803d'>← B_eq = (μ₀/4π)(m/r³)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "সুষম চুম্বকক্ষেত্রে চুম্বকীয় দ্বিমেরুর ওপর টর্ক (τ = mB sin θ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: সুষম অনুভূমিক B রেখা, θ কোণে দণ্ডচুম্বক, সমান ও বিপরীত বল +qₘB ও -qₘB এবং লম্ব দূরত্ব 2l sin θ।",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d3b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-ch5-d3r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch5-d3bl' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1d4ed8'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='28' y1='42' x2='372' y2='42' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch5-d3b)'/><line x1='28' y1='92' x2='372' y2='92' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch5-d3b)'/><line x1='28' y1='142' x2='372' y2='142' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch5-d3b)'/><line x1='138' y1='132' x2='252' y2='52' stroke='#0f172a' stroke-width='7' stroke-linecap='round'/><circle cx='138' cy='132' r='6' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='252' cy='52' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><line x1='258' y1='52' x2='332' y2='52' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-ch5-d3r)'/><line x1='132' y1='132' x2='58' y2='132' stroke='#1d4ed8' stroke-width='2.3' marker-end='url(#arr-ch5-d3bl)'/><line x1='138' y1='132' x2='252' y2='132' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='252' y1='52' x2='252' y2='132' stroke='#15803d' stroke-width='1.6' stroke-dasharray='4,3'/><text x='352' y='34' font-size='12' font-weight='bold' fill='#475569'>B</text><text x='246' y='40' font-size='11' font-weight='bold' fill='#dc2626'>N</text><text x='132' y='152' font-size='11' font-weight='bold' fill='#1d4ed8'>S</text><text x='284' y='66' font-size='11' font-weight='bold' fill='#dc2626'>+qₘB</text><text x='64' y='124' font-size='11' font-weight='bold' fill='#1d4ed8'>-qₘB</text><text x='184' y='124' font-size='12' font-weight='bold' fill='#0f172a'>θ</text><text x='258' y='98' font-size='11' font-weight='bold' fill='#15803d'>2l sin θ</text><text x='98' y='172' font-size='11' font-weight='bold' fill='#0f172a'>τ = mB sin θ,   U = -mB cos θ</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "তিরশ্চুম্বকীয়, পরাচুম্বকীয় ও অয়শ্চুম্বকীয় পদার্থের মধ্য দিয়ে চুম্বক বলরেখা",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) তিরশ্চুম্বকীয় বলরেখা বাইরের দিকে ঠেলে; (b) পরাচুম্বকীয় সামান্য ভেতরে টানে; (c) অয়শ্চুম্বকীয় প্রবলভাবে ঘনীভূত করে।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><circle cx='72' cy='86' r='30' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><path d='M 16,44 Q 72,30 128,44' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 16,66 Q 72,42 128,66' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 16,106 Q 72,130 128,106' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 16,128 Q 72,142 128,128' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='18' y='170' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Diamagnetic (expels)</text><circle cx='216' cy='86' r='30' fill='#f0fdf4' stroke='#15803d' stroke-width='2'/><path d='M 160,44 Q 216,54 272,44' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 160,68 Q 216,74 272,68' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 160,104 Q 216,98 272,104' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 160,128 Q 216,118 272,128' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='160' y='170' font-size='11' font-weight='bold' fill='#15803d'>(b) Paramagnetic (slight)</text><circle cx='358' cy='86' r='30' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><path d='M 302,40 Q 358,74 414,40' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 302,66 Q 358,82 414,66' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 302,106 Q 358,90 414,106' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 302,132 Q 358,98 414,132' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='294' y='170' font-size='11' font-weight='bold' fill='#b45309'>(c) Ferromagnetic (strong)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "চুম্বক প্রবণতা (χ) বনাম পরম উষ্ণতা (T) লেখচিত্র: তিরশ্‌-, পরা- ও অয়শ্চুম্বকীয়",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: তিরশ্চুম্বকীয়ে ঋণাত্মক অনুভূমিক সরলরেখা; পরাচুম্বকীয়ে সমপরাবৃত্ত χ = C/T; অয়শ্চুম্বকীয়ে Tc-র পর দ্রুত হ্রাস।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='24' y1='84' x2='128' y2='84' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='24' y1='145' x2='24' y2='28' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='24' y1='114' x2='116' y2='114' stroke='#1e3a8a' stroke-width='2.5'/><text x='30' y='38' font-size='11' font-weight='bold' fill='#0f172a'>χ</text><text x='118' y='98' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='36' y='132' font-size='10' font-weight='bold' fill='#1e3a8a'>χ &lt; 0 (const)</text><text x='26' y='172' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Diamagnetic</text><line x1='164' y1='140' x2='268' y2='140' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='164' y1='140' x2='164' y2='28' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><path d='M 174,36 Q 192,110 260,130' fill='none' stroke='#15803d' stroke-width='2.5'/><text x='170' y='38' font-size='11' font-weight='bold' fill='#0f172a'>χ</text><text x='258' y='154' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='204' y='88' font-size='10' font-weight='bold' fill='#15803d'>χ = C/T</text><text x='164' y='172' font-size='11' font-weight='bold' fill='#15803d'>(b) Paramagnetic</text><line x1='304' y1='140' x2='408' y2='140' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='304' y1='140' x2='304' y2='28' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='344' y1='140' x2='344' y2='36' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='4,3'/><path d='M 348,40 Q 362,112 402,132' fill='none' stroke='#dc2626' stroke-width='2.5'/><text x='310' y='38' font-size='11' font-weight='bold' fill='#0f172a'>χ</text><text x='338' y='154' font-size='10' font-weight='bold' fill='#dc2626'>Tc</text><text x='398' y='154' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='300' y='172' font-size='11' font-weight='bold' fill='#dc2626'>(c) Ferromagnetic</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "ভূ-চুম্বকত্বের উপাদানসমূহ (বিচ্যুতি θ, বিনতি কোণ δ, BH ও BV)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: ভৌগোলিক ও চুম্বকীয় মধ্যতলের মাঝে কোণ θ; চুম্বকীয় মধ্যতলে B ও BH-এর মাঝে বিনতি কোণ δ।",
+      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d6b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch5-d6r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch5-d6g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='200' fill='#ffffff'/><polygon points='115,34 245,34 245,146 115,146' fill='#f8fafc' stroke='#94a3b8' stroke-width='1.5'/><polygon points='115,34 215,64 215,176 115,146' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='115' y1='34' x2='210' y2='62' stroke='#15803d' stroke-width='2.3' marker-end='url(#arr-ch5-d6g)'/><line x1='115' y1='34' x2='115' y2='142' stroke='#1e3a8a' stroke-width='2.3' marker-end='url(#arr-ch5-d6b)'/><line x1='115' y1='34' x2='208' y2='156' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch5-d6r)'/><text x='250' y='44' font-size='11' font-weight='bold' fill='#475569'>Geographic Meridian</text><text x='224' y='172' font-size='11' font-weight='bold' fill='#1e3a8a'>Magnetic Meridian</text><text x='186' y='48' font-size='11' font-weight='bold' fill='#0f172a'>θ (Declination)</text><text x='220' y='70' font-size='12' font-weight='bold' fill='#15803d'>BH</text><text x='92' y='118' font-size='12' font-weight='bold' fill='#1e3a8a'>BV</text><text x='166' y='100' font-size='12' font-weight='bold' fill='#dc2626'>δ (Dip)</text><text x='180' y='140' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='260' y='104' font-size='11' font-weight='bold' fill='#0f172a'>BH = B cos δ</text><text x='260' y='124' font-size='11' font-weight='bold' fill='#0f172a'>BV = B sin δ</text><text x='260' y='144' font-size='11' font-weight='bold' fill='#dc2626'>tan δ = BV / BH</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "চুম্বকীয় শৈথিল্য বা হিস্টেরেসিস লুপ (ধারণশীলতা Br ও সহনশীলতা Hc)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: সম্পৃক্ত বিন্দু, y-অক্ষে ধারণশীলতা Br (H = 0) এবং ঋণাত্মক x-অক্ষে সহনশীলতা Hc (B = 0) চিহ্নিত।",
+      "svg": "<svg viewBox='0 0 400 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d7' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='195' fill='#ffffff'/><line x1='45' y1='98' x2='355' y2='98' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d7)'/><line x1='200' y1='178' x2='200' y2='18' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d7)'/><path d='M 300,38 C 235,38 212,48 200,56 C 172,72 162,84 156,98 C 148,122 136,158 100,158 C 165,158 188,148 200,140 C 228,124 238,112 244,98 C 252,74 264,38 300,38 Z' fill='rgba(37,99,235,0.08)' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='200' cy='56' r='3.5' fill='#dc2626'/><circle cx='156' cy='98' r='3.5' fill='#15803d'/><circle cx='300' cy='38' r='3.5' fill='#1e3a8a'/><text x='208' y='28' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='346' y='114' font-size='12' font-weight='bold' fill='#0f172a'>H</text><text x='304' y='36' font-size='10' font-weight='bold' fill='#1e3a8a'>Saturation</text><text x='110' y='54' font-size='11' font-weight='bold' fill='#dc2626'>Retentivity (Br)</text><text x='74' y='115' font-size='11' font-weight='bold' fill='#15803d'>Coercivity (Hc)</text><text x='250' y='158' font-size='10' font-weight='bold' fill='#475569'>Area = Loss/vol/cycle</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "হিস্টেরেসিস লুপের তুলনা: কাঁচা লোহা (সরু ও উঁচু) বনাম ইস্পাত (চওড়া)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: কাঁচা লোহার লুপ সরু (কম সহনশীলতা ও কম অপচয়); ইস্পাতের লুপ চওড়া (উচ্চ সহনশীলতা)।",
+      "svg": "<svg viewBox='0 0 400 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d8' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='195' fill='#ffffff'/><line x1='45' y1='98' x2='355' y2='98' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch5-d8)'/><line x1='200' y1='178' x2='200' y2='18' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch5-d8)'/><path d='M 310,48 C 230,48 205,58 190,66 C 158,80 144,88 136,98 C 126,122 115,148 90,148 C 170,148 195,138 210,130 C 242,116 256,108 264,98 C 274,74 285,48 310,48 Z' fill='rgba(220,38,38,0.08)' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='5,3'/><path d='M 290,32 C 228,32 208,42 200,50 C 188,66 184,82 182,98 C 178,124 166,164 110,164 C 172,164 192,154 200,146 C 212,130 216,114 218,98 C 222,72 234,32 290,32 Z' fill='rgba(30,58,138,0.1)' stroke='#1e3a8a' stroke-width='2.4'/><text x='208' y='28' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='346' y='114' font-size='12' font-weight='bold' fill='#0f172a'>H</text><text x='46' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>— Soft Iron (Narrow)</text><text x='46' y='62' font-size='11' font-weight='bold' fill='#dc2626'>-- Steel (Wide)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "চুম্বকীয় দ্বিমেরু ভ্রামক ও চুম্বক কাটার শর্টকাট",
+      "expr": "$$m = q_m(2l) = NIA$$\n$$\\text{প্রস্থে কাটা } (\\perp l): q_m' = q_m, \\; m' = m/2$$\n$$\\text{দৈর্ঘ্যে কাটা } (\\parallel l): q_m' = q_m/2, \\; m' = m/2$$",
+      "units": "$m$-এর SI একক: $\\text{A m}^2$ (বা $\\text{J T}^{-1}$); মেরুশক্তি $q_m$: $\\text{A m}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "ক্ষুদ্র দণ্ডচুম্বকের চুম্বকক্ষেত্র (r >> l)",
+      "expr": "$$B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}, \\qquad B_{\\text{eq}} = \\frac{\\mu_0}{4\\pi}\\frac{m}{r^3}$$\n$$B_{\\text{সাধারণ}} = \\frac{\\mu_0}{4\\pi}\\frac{m}{r^3}\\sqrt{1 + 3\\cos^2\\theta}$$",
+      "units": "$B_{\\text{axial}} : B_{\\text{eq}} = 2 : 1$; $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "দ্বিমেরুর টর্ক, স্থিতিশক্তি ও ঘূর্ণনে কৃতকার্য",
+      "expr": "$$\\vec{\\tau} = \\vec{m} \\times \\vec{B}, \\qquad U = -\\vec{m}\\cdot\\vec{B} = -mB\\cos\\theta$$\n$$W_{\\theta_1 \\to \\theta_2} = mB(\\cos\\theta_1 - \\cos\\theta_2)$$",
+      "units": "$0^\\circ$ থেকে $180^\\circ$ ঘোরাতে কৃতকার্য $W = 2mB$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "সুষম চুম্বকক্ষেত্রে চুম্বক শলাকার দোলনকাল",
+      "expr": "$$T = 2\\pi\\sqrt{\\frac{I}{mB}}$$",
+      "units": "$I$ = ঘূর্ণন অক্ষের সাপেক্ষে জড়তা ভ্রামক ($\\text{kg m}^2$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "চুম্বকত্বে গাউসের সূত্র ও স্থিরতড়িতের সাথে সাদৃশ্য",
+      "expr": "$$\\oint_S \\vec{B} \\cdot d\\vec{S} = 0$$\n$$\\text{সাদৃশ্য: } \\frac{1}{\\varepsilon_0} \\leftrightarrow \\mu_0, \\; \\vec{p} \\leftrightarrow \\vec{m}, \\; \\vec{E} \\leftrightarrow \\vec{B}$$",
+      "units": "শূন্য ফ্লাক্স একক চুম্বক মেরুর অনস্তিত্ব প্রমাণ করে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "চুম্বকন মাত্রা (M), চুম্বকন ক্ষেত্র (H) ও মোট আবেশ (B)",
+      "expr": "$$M = \\frac{m_{\\text{net}}}{V}, \\qquad H = nI$$\n$$\\vec{B} = \\mu_0(\\vec{H} + \\vec{M})$$",
+      "units": "$M$ ও $H$ উভয়ের SI একক $\\text{A m}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "চুম্বক প্রবণতা (χ) ও আপেক্ষিক চুম্বকভেদ্যতা (μᵣ)",
+      "expr": "$$\\chi = \\frac{M}{H}, \\qquad \\mu_r = \\frac{\\mu}{\\mu_0} = 1 + \\chi$$\n$$B = \\mu_0(1 + \\chi)H = \\mu_0 \\mu_r H$$",
+      "units": "$\\chi$ এবং $\\mu_r$ সম্পূর্ণ মাত্রাহীন",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "কুরির সূত্র ও কুরি-ভাইস সূত্র",
+      "expr": "$$\\chi_{\\text{পরা}} = \\frac{C}{T}, \\qquad \\chi_{\\text{অয়শ্‌ } (T > T_c)} = \\frac{C}{T - T_c}$$",
+      "units": "$T$ সর্বদা **কেলভিন ($\\text{K}$)** এককে বসাবে!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "চুম্বকীয় পদার্থের শ্রেণিবিভাগ পাল্লা",
+      "expr": "$$\\text{তিরশ্চুম্বকীয়: } -1 \\le \\chi < 0, \\; 0 \\le \\mu_r < 1$$\n$$\\text{পরাচুম্বকীয়: } 0 < \\chi < \\varepsilon, \\; 1 < \\mu_r < 1 + \\varepsilon$$\n$$\\text{অয়শ্চুম্বকীয়: } \\chi \\gg 1, \\; \\mu_r \\gg 1$$",
+      "units": "অতিপরিবাহী (আদর্শ তিরশ্চুম্বকীয়): $\\chi = -1, \\; \\mu_r = 0$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "ভূ-চুম্বকত্বের উপাদানসমূহ",
+      "expr": "$$B_H = B\\cos\\delta, \\qquad B_V = B\\sin\\delta$$\n$$B = \\sqrt{B_H^2 + B_V^2}, \\qquad \\tan\\delta = \\frac{B_V}{B_H}$$",
+      "units": "নিরক্ষরেখায় $\\delta = 0^\\circ$, মেরুতে $\\delta = 90^\\circ$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "আপাত বিনতি কোণ ও লম্ব তলের অভেদ",
+      "expr": "$$\\tan\\delta' = \\frac{\\tan\\delta}{\\cos\\alpha}$$\n$$\\cot^2\\delta_1 + \\cot^2\\delta_2 = \\cot^2\\delta$$",
+      "units": "আপাত বিনতি সর্বদা প্রকৃত বিনতির চেয়ে বড় বা সমান ($\\delta' \\ge \\delta$)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "ট্যানজেন্ট সূত্র ও দোলন চুম্বকত্বমাপক অনুপাত",
+      "expr": "$$B = B_H \\tan\\theta \\quad (\\text{ট্যানজেন্ট সূত্র})$$\n$$\\frac{T_1}{T_2} = \\sqrt{\\frac{B_2}{B_1}} \\quad (\\text{একই চুম্বক})$$",
+      "units": "WBCHSE ও ISC পাঠ্যক্রম",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "দণ্ডচুম্বক কাটায় মেরুশক্তি বনাম চুম্বক ভ্রামকের ভুল",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "দৈর্ঘ্যের লম্বভাবে চুম্বক কাটলে মেরুশক্তি $q_m$ অর্ধেক হয় ভাবা।",
+      "fix": "**প্রস্থে (লম্বভাবে) কাটলে:** প্রস্থচ্ছেদ এক থাকায় **$q_m$ অপরিবর্তিত**, দৈর্ঘ্য অর্ধেক $\\implies m' = m/2$। **দৈর্ঘ্য বরাবর কাটলে:** প্রস্থচ্ছেদ অর্ধেক হওয়ায় **$q_m$ অর্ধেক**, দৈর্ঘ্য এক $\\implies m' = m/2$!"
+    },
+    {
+      "id": "trp-2",
+      "title": "দণ্ডচুম্বকের অভ্যন্তরে বলরেখার অভিমুখ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "চুম্বকের ভেতরে বলরেখা উত্তর ($N$) থেকে দক্ষিণ ($S$) মেরুর দিকে আঁকা (বা মেরুতে শেষ করে দেওয়া)।",
+      "fix": "চুম্বক বলরেখা **নিরবচ্ছিন্ন বদ্ধ লুপ**: চুম্বকের **বাইরে $N \\to S$** এবং **ভেতরে $S \\to N$** অভিমুখে যায়!"
+    },
+    {
+      "id": "trp-3",
+      "title": "শূন্য স্থিতিশক্তির অবস্থান ও চুম্বক উল্টাতে কৃতকার্য",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$\\theta = 0^\\circ$-এ $U = 0$ ভাবা বা $0^\\circ$ থেকে $180^\\circ$ ঘোরাতে কার্য $mB$ লেখা।",
+      "fix": "$U = -mB\\cos\\theta$ শূন্য হয় $\\theta = 90^\\circ$-এ। স্থায়ী ($0^\\circ$) থেকে অস্থায়ী ($180^\\circ$) সাম্যে ঘোরাতে কার্য **$W = mB(1 - (-1)) = 2mB$**!"
+    },
+    {
+      "id": "trp-4",
+      "title": "চুম্বকন ক্ষেত্র H ও চুম্বক আবেশ B গুলিয়ে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$H$-এর একক টেসলা ($\\text{T}$) লেখা বা সলিনয়েডে লোহার মজ্জা ঢোকালে $H$ বদলায় ভাবা।",
+      "fix": "$B$-এর একক **টেসলা ($\\text{T}$)**, কিন্তু $H = nI$ ও $M$-এর একক **$\\text{A m}^{-1}$**। মজ্জা ঢোকালে কেবল **$B$ বাড়ে**, মুক্ত প্রবাহ স্থির থাকলে **$H = nI$ অপরিবর্তিত থাকে**!"
+    },
+    {
+      "id": "trp-5",
+      "title": "তিরশ্চুম্বকীয় পদার্থের ওপর উষ্ণতার প্রভাব",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "উষ্ণতা বাড়ালে তিরশ্চুম্বকীয় পদার্থের প্রবণতা $1/T$ হারে কমে লেখা।",
+      "fix": "কুরির সূত্র ($\\chi \\propto 1/T$) কেবল **পরাচুম্বকীয়** পদার্থের জন্য! **তিরশ্চুম্বকত্ব উষ্ণতার ওপর সম্পূর্ণ অনির্ভরশীল**!"
+    },
+    {
+      "id": "trp-6",
+      "title": "তড়িৎচুম্বক ও ট্রান্সফর্মারে কাঁচা লোহা বনাম ইস্পাত",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ইস্পাতের ধারণশীলতা বেশি বলে তড়িৎচুম্বক বা ট্রান্সফর্মারের মজ্জায় ইস্পাত নির্বাচন করা।",
+      "fix": "তড়িৎচুম্বক ও AC ট্রান্সফর্মারে দ্রুত চুম্বকন-বিচুম্বকন ও কম তাপ-অপচয় দরকার—তাই **কাঁচা লোহা** (সরু লুপ, নিম্ন সহনশীলতা, উচ্চ ভেদ্যতা)। **ইস্পাত/অ্যালনিকো** কেবল **স্থায়ী চুম্বকের** জন্য!"
+    },
+    {
+      "id": "trp-7",
+      "title": "নিরক্ষরেখা ও মেরুতে বিনতি কোণ উল্টে ফেলা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "নিরক্ষরেখায় $\\delta = 90^\\circ$ এবং মেরুতে $\\delta = 0^\\circ$ লেখা।",
+      "fix": "**চুম্বকীয় নিরক্ষরেখায়** ক্ষেত্র অনুভূমিক ($B_V = 0$) $\\implies \\mathbf{\\delta = 0^\\circ}$। **চুম্বকীয় মেরুতে** ক্ষেত্র উল্লম্ব ($B_H = 0$) $\\implies \\mathbf{\\delta = 90^\\circ}$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "আপাত বিনতি প্রকৃত বিনতির চেয়ে ছোট ভাবা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$\\tan\\delta' = \\tan\\delta\\cos\\alpha$ লেখা।",
+      "fix": "$B_H' = B_H\\cos\\alpha < B_H$ হওয়ায় $\\tan\\delta' = \\mathbf{\\frac{\\tan\\delta}{\\cos\\alpha}}$—তাই আপাত বিনতি $\\delta'$ সর্বদা প্রকৃত বিনতি $\\delta$-এর চেয়ে **বড় বা সমান** হয়!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
