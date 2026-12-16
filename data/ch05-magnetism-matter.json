@@ -200,7 +200,6 @@
       "marks": "3M",
       "priority": "Tier 1",
       "boards": [
-        "CBSE",
         "ISC",
         "WBCHSE"
       ],
@@ -258,7 +257,6 @@
       "marks": "2M-3M",
       "priority": "Tier 1",
       "boards": [
-        "CBSE",
         "ISC",
         "WBCHSE"
       ],
@@ -424,6 +422,39 @@
           "mark": "1M",
           "label": "Energy Supplied Per Unit Volume ($V = AL$)",
           "math": "Elementary work done $dW = \\mathcal{E}I\\,dt = (nI)(AL)\\,dB$. Since $H = nI$: $$\\frac{dW}{V} = H\\,dB \\implies \\boxed{w_{\\text{loss}} = \\oint H\\,dB = \\text{Area of } B\\text{-}H \\text{ loop}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Tangent Law for a Magnetic Dipole in Crossed Uniform Fields (B = BH tan θ)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-tl1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch5-tl2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><line x1='150' y1='150' x2='150' y2='24' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch5-tl1)'/><line x1='70' y1='90' x2='240' y2='90' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch5-tl2)'/><line x1='114' y1='132' x2='186' y2='48' stroke='#1e3a8a' stroke-width='5' stroke-linecap='round'/><circle cx='186' cy='48' r='5' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><circle cx='114' cy='132' r='5' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='158' y='34' font-size='11' font-weight='bold' fill='#15803d'>BH (North)</text><text x='220' y='82' font-size='11' font-weight='bold' fill='#dc2626'>B (⊥ BH)</text><text x='156' y='66' font-size='11' font-weight='bold' fill='#0f172a'>θ</text><text x='194' y='52' font-size='11' font-weight='bold' fill='#dc2626'>N</text><text x='98' y='140' font-size='11' font-weight='bold' fill='#1d4ed8'>S</text><text x='258' y='60' font-size='11' font-weight='bold' fill='#0f172a'>Equilibrium:</text><text x='258' y='82' font-size='11' font-weight='bold' fill='#1e3a8a'>mB cos θ = mBH sin θ</text><text x='258' y='112' font-size='12' font-weight='bold' fill='#dc2626'>⇒ B = BH tan θ</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Deflecting & Restoring Torques",
+          "math": "Suspend a magnetic needle (dipole moment $m$) freely in two mutually perpendicular uniform horizontal fields $\\vec{B}$ and $\\vec{B}_H$. At equilibrium angle $\\theta$ with $\\vec{B}_H$ (and $90^\\circ - \\theta$ with $\\vec{B}$):"
+        },
+        {
+          "mark": "- Restoring torque due to $B_H$: $\\tau_1 = m B_H \\sin\\theta$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- Deflecting torque due to $B$: $\\tau_2 = m B \\sin(90^\\circ - \\theta) = m B \\cos\\theta$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Equilibrium Condition ($\\tau_1 = \\tau_2$)",
+          "math": "$$m B \\cos\\theta = m B_H \\sin\\theta \\implies \\boxed{B = B_H \\tan\\theta}$$"
         }
       ]
     }
@@ -989,6 +1020,42 @@
       ],
       "ans": 1,
       "exp": "$\\tan\\delta' = \\frac{\\tan\\delta}{\\cos 60^\\circ} = \\frac{\\tan\\delta}{1/2} = 2\\tan\\delta$."
+    },
+    {
+      "id": "drl-15",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In a magnetisation ($M$) versus magnetising field intensity ($H$) plot, a material gives a straight line through the origin with a small **negative slope**. The material is:",
+      "options": [
+        "Paramagnetic",
+        "Diamagnetic",
+        "Ferromagnetic",
+        "Non-magnetic vacuum"
+      ],
+      "ans": 1,
+      "exp": "Slope of $M$ vs. $H$ is susceptibility $\\chi = M/H$. A small negative $\\chi$ uniquely identifies a diamagnetic substance."
+    },
+    {
+      "id": "drl-16",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An unmagnetised iron nail is strongly attracted toward a bar magnet primarily because:",
+      "options": [
+        "A uniform magnetic field exerts net translational force on a dipole",
+        "The bar magnet produces a non-uniform field that pulls the closer induced opposite pole more strongly",
+        "Iron is diamagnetic",
+        "Magnetic field lines start on the nail and end on the magnet"
+      ],
+      "ans": 1,
+      "exp": "A uniform field exerts zero net force; attraction occurs because the bar magnet's **non-uniform field** pulls the nearer induced opposite pole more strongly than it repels the farther like pole."
     }
   ],
   "questions": [
@@ -1367,7 +1434,6 @@
       "topic": "Bar Magnet as Equivalent Solenoid Derivation + Dipole Field Numerical (5M PYQ)",
       "marks": "5M",
       "boards": [
-        "CBSE",
         "ISC",
         "WBCHSE"
       ],
@@ -1429,6 +1495,89 @@
       "q": "(a) Draw a labelled **hysteresis loop ($B$-$H$ curve)** for a ferromagnetic material, marking saturation, **retentivity**, and **coercivity**. Using the hysteresis loops of **soft iron** and **steel**, justify which material is suited for (i) permanent magnets and (ii) transformer cores. (3.5M)\n(b) At a place, $B_H = 0.36\\text{ G}$ and angle of dip $\\delta = 30^\\circ$. Calculate Earth's total magnetic field $B$ and vertical component $B_V$. (1.5M)",
       "ans": "[1.5M] **(a) Hysteresis Loop, Retentivity & Coercivity:**\nWhen magnetising field $H$ is increased from $0$, $B$ rises to **saturation**. Reducing $H$ to $0$ leaves residual induction $B_r$ (**retentivity**). Applying reverse field $-H_c$ (**coercivity**) reduces $B$ to $0$. Completing the cycle traces a closed loop whose **enclosed area equals hysteresis heat loss per unit volume per cycle**.\n[2M] **Soft Iron vs. Steel Selection (1M each):**\n- **(i) Permanent Magnets $\\to$ Steel / Alnico:** Steel has a **wide loop** with **very high coercivity** (resists demagnetisation from mechanical shocks, temperature, or stray fields) and high retentivity.\n- **(ii) Transformer Cores & Electromagnets $\\to$ Soft Iron:** Soft iron has a **tall, narrow loop** with **high permeability**, **low coercivity** (easy magnetisation/demagnetisation), and **minimum loop area** (minimal hysteresis heat loss at $50\\text{ Hz}$ AC).\n[1.5M] **(b) Earth's Elements Numerical ($B_H = 0.36\\text{ G},\\; \\delta = 30^\\circ$):**\n- **Total Field ($B = B_H / \\cos\\delta$):**\n$$B = \\frac{0.36}{\\cos 30^\\circ} = \\frac{0.36}{0.866} \\approx \\boxed{0.416\\text{ G} = 4.16 \\times 10^{-5}\\text{ T}}$$\n- **Vertical Component ($B_V = B_H \\tan\\delta$):**\n$$B_V = 0.36 \\times \\tan 30^\\circ = \\frac{0.36}{1.732} \\approx \\boxed{0.208\\text{ G} = 2.08 \\times 10^{-5}\\text{ T}}$$",
       "tip": "Complete 5M ISC & WBCHSE Hysteresis + Earth's Magnetism master answer!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Magnetic Field Lines vs. Electric Field Lines — 4 Differences (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "State **four key differences** between magnetic field lines and electrostatic field lines.",
+      "ans": "[0.5M] **1. Closed vs. Open:** Magnetic field lines always form **continuous closed loops**; electrostatic field lines start on positive charges and terminate on negative charges (never form closed loops).\n[0.5M] **2. Inside Source:** Magnetic field lines exist **inside** a bar magnet ($S \\to N$); electrostatic field lines do **not** exist inside a conductor ($E = 0$).\n[0.5M] **3. Monopole Origin:** Zero net magnetic flux through a closed surface reflects absence of magnetic monopoles, whereas electric flux can be non-zero due to isolated charges.\n[0.5M] **4. Tangent Force Direction:** Tangent to an electric field line gives force direction on $+q$, whereas magnetic force on a moving charge is **perpendicular** to the magnetic field line.",
+      "tip": "Crisp 4-point comparison—top recurring 2M question across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Electrostatic–Magnetic Dipole Analogy & Attraction of an Iron Nail (NCERT Sec 5.2)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "(i) Write the **electrostatic–magnetic dipole analogy** mapping $\\vec{E}, \\vec{p}, \\frac{1}{4\\pi\\varepsilon_0}$ to their magnetic counterparts. (1M)\n(ii) A bar magnet experiences zero net force in a uniform magnetic field. Why, then, does a bar magnet attract an unmagnetised iron nail? (1M)",
+      "ans": "[1M] **(i) Analogy Mapping:** $\\vec{E} \\leftrightarrow \\vec{B}$, electric dipole moment $\\vec{p} \\leftrightarrow \\vec{m}$, $\\frac{1}{4\\pi\\varepsilon_0} \\leftrightarrow \\frac{\\mu_0}{4\\pi}$ (thus $\\vec{\\tau} = \\vec{p} \\times \\vec{E} \\leftrightarrow \\vec{m} \\times \\vec{B}$ and $U = -\\vec{p}\\cdot\\vec{E} \\leftrightarrow -\\vec{m}\\cdot\\vec{B}$).\n[1M] **(ii) Attraction of Iron Nail:** The bar magnet produces a **non-uniform magnetic field** and induces an opposite pole on the nearer end of the iron nail (and like pole on the farther end). Because the field is stronger at the nearer end, the **attractive force exceeds the repulsive force**, pulling the nail toward the magnet.",
+      "tip": "Direct NCERT Section 5.2.3 concept—keyword: **non-uniform magnetic field + induced opposite pole closer**!"
+    },
+    {
+      "id": "bq-35",
+      "topic": "Oscillating Circular Coil in Magnetic Field — Moment of Inertia (NCERT Ex 5.6)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A circular coil of $16$ turns and radius $10\\text{ cm}$ carrying a current of $0.75\\text{ A}$ rests with its plane normal to an external uniform magnetic field of $5.0 \\times 10^{-2}\\text{ T}$. When turned slightly about an axis in its plane perpendicular to the field, it oscillates at its stable equilibrium with frequency $2.0\\text{ s}^{-1}$. Calculate the **moment of inertia ($I$)** of the coil about its axis of rotation.",
+      "ans": "[0.5M] **Given & Magnetic Moment ($m$):** $N = 16,\\; R = 0.10\\text{ m},\\; I_{\\text{curr}} = 0.75\\text{ A},\\; B = 5.0 \\times 10^{-2}\\text{ T},\\; f = 2.0\\text{ s}^{-1}$.\n$$m = N I_{\\text{curr}} (\\pi R^2) = (16)(0.75)(3.1416)(0.10)^2 = 0.377\\text{ A m}^2$$\n[1.5M] **Moment of Inertia from $f = \\frac{1}{2\\pi}\\sqrt{\\frac{mB}{I}}$:** $$I = \\frac{mB}{4\\pi^2 f^2} = \\frac{(0.377)(5.0 \\times 10^{-2})}{4(3.1416)^2(2.0)^2} = \\frac{1.885 \\times 10^{-2}}{157.91} \\approx \\boxed{1.2 \\times 10^{-4}\\text{ kg m}^2}$$",
+      "tip": "Direct NCERT Exercise 5.6—don't confuse current $I_{\\text{curr}}$ with moment of inertia $I$!"
+    },
+    {
+      "id": "bq-36",
+      "topic": "Physically Impossible Magnetic Field Line Patterns — Competency Audit (NCERT Fig 5.5)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Identify which of the following magnetic field line configurations are **physically impossible** and give a clear physical reason for each:\n(i) Straight parallel field lines starting from one shaded metal plate and terminating perpendicularly on a second parallel plate.\n(ii) Field lines emerging radially outward in all directions from a single point in space.\n(iii) Field lines forming concentric circles around a long straight current-carrying wire.",
+      "ans": "[1M] **(i) Parallel Lines Starting & Ending on Plates — IMPOSSIBLE:**\nSuch lines have distinct starting and ending points, implying non-zero net magnetic flux ($\\oint \\vec{B}\\cdot d\\vec{S} \\ne 0$) through a closed box around either plate. This violates **Gauss's law for magnetism** (it depicts an **electrostatic** parallel-plate capacitor, not a magnetic field).\n[1M] **(ii) Radially Diverging Lines from a Point — IMPOSSIBLE:**\nField lines diverging from a single point represent an **isolated magnetic monopole** with positive outward flux through a surrounding sphere, violating $\\oint \\vec{B}\\cdot d\\vec{S} = 0$.\n[1M] **(iii) Concentric Circles Around a Straight Wire — PHYSICALLY VALID:**\nConcentric circles form **continuous closed loops** with zero net flux through any closed surface and satisfy both Gauss's law for magnetism and Ampere's circuital law.",
+      "tip": "Direct NCERT Figure 5.5 competency favourite—anchor every invalid case to **closed loops & Gauss's law for magnetism**!"
+    },
+    {
+      "id": "bq-37",
+      "topic": "Derivation of μᵣ = 1 + χ & Identifying Materials from M-H Graph Slopes (CBSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Establish the relation $\\mu_r = 1 + \\chi$ between relative permeability ($\\mu_r$) and magnetic susceptibility ($\\chi$) of a linear magnetic material. (1.5M)\n(b) The graph of magnetisation ($M$) versus magnetising field intensity ($H$) for two materials $A$ and $B$ shows two straight lines through the origin: line $A$ has a **positive slope** ($+2.4 \\times 10^{-5}$) and line $B$ has a **negative slope** ($-1.8 \\times 10^{-5}$). Identify $A$ and $B$, calculate $\\mu_r$ for each, and state how each slope changes on cooling. (1.5M)",
+      "ans": "[1.5M] **(a) Derivation of $\\mu_r = 1 + \\chi$:**\nInside a magnetised linear medium subjected to external magnetic intensity $\\vec{H}$, the total magnetic field $\\vec{B}$ is the sum of the vacuum field ($\\mu_0\\vec{H}$) and the field due to material magnetisation ($\\mu_0\\vec{M}$):\n$$B = \\mu_0(H + M)$$\nUsing $M = \\chi H$ and $B = \\mu H = \\mu_0 \\mu_r H$:\n$$\\mu_0 \\mu_r H = \\mu_0(H + \\chi H) = \\mu_0(1 + \\chi)H \\implies \\boxed{\\mu_r = 1 + \\chi}$$\n[1.5M] **(b) $M$-$H$ Graph Analysis ($\\text{Slope} = \\frac{M}{H} = \\chi$):**\n- **Material $A$ ($\\chi_A = +2.4 \\times 10^{-5}$, small positive):** **Paramagnetic**; $\\mu_{rA} = 1 + 2.4 \\times 10^{-5} = \\boxed{1.000024}$. On cooling ($T$ decreases), by Curie's law ($\\chi \\propto 1/T$), the slope **increases**.\n- **Material $B$ ($\\chi_B = -1.8 \\times 10^{-5}$, small negative):** **Diamagnetic**; $\\mu_{rB} = 1 - 1.8 \\times 10^{-5} = \\boxed{0.999982}$. On cooling, its slope stays **completely unchanged** (independent of $T$).",
+      "tip": "Top-3 CBSE 2025/2026/2027 competency question—remember the slope of an $M$-$H$ line equals $\\chi$!"
+    },
+    {
+      "id": "bq-38",
+      "topic": "Tangent Law Proof & Deflection Magnetometer Numerical (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-12",
+      "q": "(a) State and prove the **Tangent Law** ($B = B_H\\tan\\theta$) for a magnetic needle suspended in two mutually perpendicular uniform horizontal magnetic fields. (1.5M)\n(b) In a deflection magnetometer (Tan-A / axial position), a short bar magnet placed $20\\text{ cm}$ from the needle produces a steady deflection of $30^\\circ$. Given $B_H = 0.36\\text{ G}$, calculate the **magnetic dipole moment ($m$)** of the bar magnet. (1.5M)",
+      "ans": "[1.5M] **(a) Statement & Proof of Tangent Law:**\nWhen a freely suspended magnetic needle ($m$) is acted upon simultaneously by two mutually perpendicular uniform horizontal fields $\\vec{B}$ and $\\vec{B}_H$, it comes to rest at angle $\\theta$ with $\\vec{B}_H$ such that $B = B_H\\tan\\theta$.\n- Restoring torque due to $B_H$: $\\tau_1 = m B_H\\sin\\theta$.\n- Deflecting torque due to $B$: $\\tau_2 = m B\\sin(90^\\circ - \\theta) = m B\\cos\\theta$.\nAt equilibrium ($\\tau_1 = \\tau_2$): $m B\\cos\\theta = m B_H\\sin\\theta \\implies \\boxed{B = B_H\\tan\\theta}$.\n[1.5M] **(b) Deflection Magnetometer Numerical (Tan-A Position):**\n**Given:** $r = 20\\text{ cm} = 0.20\\text{ m}$, $\\theta = 30^\\circ$, $B_H = 0.36\\text{ G} = 3.6 \\times 10^{-5}\\text{ T}$.\nBy Tangent Law, axial field of the magnet is:\n$$B = B_H\\tan 30^\\circ = \\frac{3.6 \\times 10^{-5}}{1.732} \\approx 2.08 \\times 10^{-5}\\text{ T}$$\nUsing $B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}$:\n$$m = \\frac{B r^3}{2 \\times 10^{-7}} = \\frac{(2.08 \\times 10^{-5})(0.20)^3}{2 \\times 10^{-7}} = \\frac{(2.08 \\times 10^{-5})(8 \\times 10^{-3})}{2 \\times 10^{-7}} \\approx \\boxed{0.832\\text{ A m}^2}$$",
+      "tip": "Classic 3M ISC & WBCHSE practical-theory combo—check whether the magnet is in Tan-A (axial, $2m/r^3$) or Tan-B (equatorial, $m/r^3$) position!"
     }
   ]
 }
