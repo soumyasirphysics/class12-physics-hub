@@ -1,0 +1,1581 @@
+{
+  "id": "ch06-emi",
+  "number": 6,
+  "title": "Electromagnetic Induction",
+  "unit": "Unit IV: Electromagnetic Induction & AC",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 6,
+    "WBCHSE": 6
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Magnetic Flux (ΦB)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "The total number of magnetic field lines passing normally through a surface area $\\vec{A}$ placed in a uniform magnetic field $\\vec{B}$ is called **magnetic flux**: $$\\Phi_B = \\vec{B} \\cdot \\vec{A} = BA\\cos\\theta$$ (For non-uniform fields: $\\Phi_B = \\int \\vec{B} \\cdot d\\vec{A}$.) It is a **scalar** quantity; SI unit is **weber ($\\text{Wb}$)**, where $1\\text{ Wb} = 1\\text{ T m}^2 = 10^8\\text{ maxwell}$ (CGS).",
+      "note": "Here $\\theta$ is the angle between $\\vec{B}$ and the **area normal $\\hat{n}$**—NOT the angle with the plane of the coil!"
+    },
+    {
+      "id": "law-2",
+      "title": "Faraday's Laws of Electromagnetic Induction",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **First Law:** Whenever the magnetic flux linked with a closed circuit changes, an **induced EMF** is produced in it, lasting only as long as the change in flux continues.\n2. **Second Law:** The magnitude of the induced EMF is directly proportional to the **time rate of change of magnetic flux** linked with the circuit. For an $N$-turn coil: $$\\mathcal{E} = -N\\frac{d\\Phi_B}{dt}$$",
+      "note": "Total induced charge $q = \\frac{N|\\Delta\\Phi_B|}{R}$ depends ONLY on total flux change and resistance $R$—it is completely **independent of time**!"
+    },
+    {
+      "id": "law-3",
+      "title": "Lenz's Law & Conservation of Energy",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Statement:** The polarity of induced EMF (and direction of induced current) is always such that it tends to **oppose the change in magnetic flux** that produced it (represented by the minus sign in $\\mathcal{E} = -\\frac{d\\Phi_B}{dt}$).\n**Energy Conservation:** Because induced current opposes the motion of a magnet (e.g., inducing a like $N$-pole against an approaching $N$-pole), an external agent must perform **mechanical work** against this magnetic repulsion—which converts directly into electrical/Joule heat energy.",
+      "note": "If Lenz's law were reversed, a magnet would self-accelerate into the coil generating free energy—violating conservation of energy!"
+    },
+    {
+      "id": "law-4",
+      "title": "Motional EMF & Fleming's Right-Hand Rule",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "When a straight conducting rod of length $l$ moves with velocity $v$ perpendicular to a uniform magnetic field $B$, magnetic Lorentz force ($q\\vec{v} \\times \\vec{B}$) separates free electrons to one end, generating a **motional EMF**: $$\\mathcal{E} = B l v \\quad (\\text{general: } \\mathcal{E} = (\\vec{v} \\times \\vec{B}) \\cdot \\vec{l})$$ For a rod of length $l$ rotating about one end at angular speed $\\omega$ perpendicular to $B$: $\\mathcal{E} = \\frac{1}{2}B\\omega l^2$.\n**Fleming's Right-Hand Rule:** Stretch thumb (**Motion $\\vec{v}$**), forefinger (**Field $\\vec{B}$**), and middle finger (**Induced Current $I$**) mutually perpendicular.",
+      "note": "Use **Right-Hand Rule** for induced current (generator), and **Left-Hand Rule** for magnetic force (motor)!"
+    },
+    {
+      "id": "law-5",
+      "title": "Self-Induction & Coefficient of Self-Inductance (L)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Self-Induction** is the phenomenon in which a changing current in a coil induces an opposing **back EMF** in the *same* coil: $$\\Phi_B = LI, \\qquad \\mathcal{E} = -L\\frac{dI}{dt}$$ **Self-Inductance ($L$)** equals the magnetic flux linked with the coil per unit current (or induced EMF per unit rate of change of current). SI unit: **henry ($\\text{H}$)**, where $1\\text{ H} = 1\\text{ V s A}^{-1} = 1\\text{ Wb A}^{-1}$.",
+      "note": "Self-inductance acts as **electrical inertia**—it opposes both the growth and decay of current in a circuit!"
+    },
+    {
+      "id": "law-6",
+      "title": "Mutual Induction, Mutual Inductance (M) & Reciprocity Theorem",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Mutual Induction** is the phenomenon in which a changing current in a primary coil induces an EMF in a neighbouring secondary coil: $$\\Phi_2 = M I_1, \\qquad \\mathcal{E}_2 = -M\\frac{dI_1}{dt}$$ **Reciprocity Theorem:** For any pair of coils, mutual inductance is strictly symmetric ($M_{12} = M_{21} = M$). It depends on geometry, number of turns, relative orientation, separation, and core permeability ($\\mu_r$).",
+      "note": "SI unit of $M$ is also **henry ($\\text{H}$)**. Mutual inductance is the working principle of transformers!"
+    },
+    {
+      "id": "law-7",
+      "title": "Magnetic Potential Energy Stored in an Inductor & Energy Density",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Work done by an external source against self-induced back EMF to establish a steady current $I$ in an inductor $L$ is stored as **magnetic potential energy**: $$U = \\frac{1}{2}LI^2$$ Inside a uniform magnetic field $B$ in vacuum, the **magnetic energy density** (energy per unit volume) is: $$u_B = \\frac{B^2}{2\\mu_0} \\quad (\\text{SI unit: J m}^{-3})$$",
+      "note": "Direct counterpart to electrostatic capacitor energy $U = \\frac{1}{2}CV^2$ and electric energy density $u_E = \\frac{1}{2}\\varepsilon_0 E^2$!"
+    },
+    {
+      "id": "law-8",
+      "title": "AC Generator (Principle & Output EMF)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Principle:** Works on **electromagnetic induction**—rotating an armature coil ($N$ turns, area $A$) at constant angular speed $\\omega = 2\\pi f$ in a uniform magnetic field $\\vec{B}$ continuously varies linked flux $\\Phi_B = NBA\\cos(\\omega t)$, inducing a sinusoidal alternating EMF: $$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(\\omega t)$$ where peak EMF $\\mathcal{E}_0 = NBA\\omega$.",
+      "note": "AC generator uses **two complete slip rings** (to maintain alternating output); a DC dynamo uses a split-ring commutator."
+    },
+    {
+      "id": "law-9",
+      "title": "Eddy Currents, Lamination & Practical Applications",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Eddy Currents (Foucault Currents):** Swirling closed loops of induced current set up in the **bulk volume** of a solid conductor subjected to a changing magnetic flux.\n**Minimisation:** Use **laminated cores** (thin insulated sheets stacked perpendicular to the eddy-current planes) or cut narrow slots to increase resistance.\n**4 Applications:** (1) Magnetic braking in electric trains; (2) Electromagnetic damping in dead-beat galvanometers; (3) Induction furnaces; (4) Electric power (energy) meters.",
+      "note": "ISC & WBCHSE syllabus (deleted from CBSE 2026–27)."
+    },
+    {
+      "id": "law-10",
+      "title": "Growth & Decay of Current in an L-R Circuit (Time Constant τ = L/R)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "When a DC source $\\mathcal{E}$ is switched on across an inductor $L$ and resistor $R$ in series, current grows exponentially toward steady value $I_0 = \\mathcal{E}/R$: $$I(t) = I_0\\left(1 - e^{-t/\\tau}\\right), \\qquad \\tau = \\frac{L}{R}$$ On short-circuiting the source, current decays as $I(t) = I_0 e^{-t/\\tau}$. **Inductive time constant ($\\tau = L/R$)** is the time in which current rises to **$63.2\\%$** of $I_0$ during growth (or falls to **$36.8\\%$** during decay).",
+      "note": "ISC & WBCHSE syllabus. Dimension of $L/R$ is purely time ($[T]$)."
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Faraday's Law & Proof That Induced Charge Is Independent of Time",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Instantaneous Induced EMF & Current",
+          "math": "For an $N$-turn closed coil of total resistance $R$, Faraday's second law gives $ | \\mathcal{E} | = N\\left | \\frac{d\\Phi_B}{dt}\\right | $. Instantaneous induced current is: $$I = \\frac{ | \\mathcal{E} | }{R} = \\frac{N}{R}\\left | \\frac{d\\Phi_B}{dt}\\right | $$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate Over Time to Find Total Induced Charge ($q$)",
+          "math": "Since $I = \\frac{dq}{dt}$, we get $dq = \\frac{N}{R} | d\\Phi_B | $. Integrating from initial flux $\\Phi_1$ to final flux $\\Phi_2$: $$\\boxed{q = \\frac{N | \\Phi_2 - \\Phi_1 | }{R} = \\frac{N | \\Delta\\Phi_B | }{R}}$$ *(Notice time $dt$ cancels out—fast or slow motion transfers the exact same total charge!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Motional EMF in a Straight Conductor (Flux Method & Lorentz Force Method)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "Method 1: Faraday's Flux-Change Rule",
+          "math": "A conducting rod $PQ$ of length $l$ slides at constant speed $v$ on U-shaped rails perpendicular to uniform field $B$ (into page). At instant $t$, enclosed loop area is $A = lx$, so magnetic flux is $\\Phi_B = Blx$. By Faraday's law (with $\\frac{dx}{dt} = -v$ as $x$ shrinks): $$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = -Bl\\frac{dx}{dt} = \\boxed{Blv}$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Method 2: Magnetic Lorentz Force (Microscopic Origin)",
+          "math": "Free electrons ($-e$) moving with rod speed $v$ experience magnetic force $F_m = evB$ along the rod, accumulating negative charge at one end and positive at the other until internal electric field $E = \\mathcal{E}/l$ balances $F_m$: $$eE = evB \\implies \\frac{\\mathcal{E}}{l} = vB \\implies \\boxed{\\mathcal{E} = Blv}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Energy Conservation in Motional EMF (Mechanical Power = Joule Heat)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Induced Current & Opposing Magnetic Force",
+          "math": "For rod $PQ$ (length $l$, resistance $R$, rails resistanceless) moving at speed $v$ in perpendicular field $B$, motional EMF $\\mathcal{E} = Blv$ drives current: $$I = \\frac{\\mathcal{E}}{R} = \\frac{Blv}{R}$$ The magnetic field exerts an opposing force on this current-carrying rod: $$F_m = IlB = \\left(\\frac{Blv}{R}\\right)lB = \\boxed{\\frac{B^2 l^2 v}{R}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Mechanical Power Supplied by External Agent",
+          "math": "To maintain constant velocity $v$, an external pulling force $F_{\\text{ext}} = F_m$ is needed. Mechanical power supplied: $$P_{\\text{mech}} = F_{\\text{ext}} \\cdot v = \\boxed{\\frac{B^2 l^2 v^2}{R}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Electrical Power Dissipated as Joule Heat",
+          "math": "$$P_{\\text{elec}} = I^2 R = \\left(\\frac{Blv}{R}\\right)^2 R = \\boxed{\\frac{B^2 l^2 v^2}{R}} = P_{\\text{mech}}$$ Mechanical energy converts 100% into thermal energy—confirming **conservation of energy**!"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Motional EMF Across a Rotating Conducting Rod / Wheel Spoke",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Elementary EMF Across Segment $dr$ at Radius $r$",
+          "math": "Consider a metallic rod of length $l$ rotating about one end $O$ with uniform angular velocity $\\omega$ perpendicular to uniform magnetic field $B$. A tiny element $dr$ at distance $r$ from $O$ moves with linear speed $v = r\\omega$, generating elementary EMF: $$d\\mathcal{E} = B v\\,dr = B(r\\omega)\\,dr$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate from $r = 0$ to $r = l$",
+          "math": "Since all segments are in series along the rod: $$\\mathcal{E} = \\int_0^l B\\omega r\\,dr = B\\omega\\left[\\frac{r^2}{2}\\right]_0^l = \\boxed{\\frac{1}{2}B\\omega l^2} = B f (\\pi l^2)$$ *(If a wheel has $N$ spokes, all spokes are in **parallel** between hub and rim, so EMF remains $\\frac{1}{2}B\\omega l^2$, independent of $N$!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Self-Inductance of a Long Straight Solenoid",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Magnetic Field Inside the Solenoid",
+          "math": "Consider a long air-core solenoid of length $l$, cross-sectional area $A$, total turns $N$ ($n = N/l$ turns per unit length), carrying current $I$. Uniform internal magnetic field is: $$B = \\mu_0 n I = \\frac{\\mu_0 N I}{l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Total Magnetic Flux Linked with All $N$ Turns",
+          "math": "Flux through one turn is $BA$; total flux linkage across $N$ turns is: $$\\Phi_{\\text{total}} = N(BA) = N\\left(\\frac{\\mu_0 N I}{l}\\right)A = \\frac{\\mu_0 N^2 A I}{l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Coefficient of Self-Inductance ($L = \\Phi_{\\text{total}} / I$)",
+          "math": "$$\\boxed{L = \\frac{\\mu_0 N^2 A}{l} = \\mu_0 n^2 A l}$$ With a core of relative permeability $\\mu_r$: $\\boxed{L = \\mu_0 \\mu_r n^2 A l}$."
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Mutual Inductance of Two Long Coaxial Solenoids & Reciprocity Proof",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Magnetic Field of Outer Solenoid $S_2$ & Flux Through Inner $S_1$",
+          "math": "Consider two long coaxial solenoids of equal length $l$: inner solenoid $S_1$ (radius $r_1$, turns/length $n_1$, area $A_1 = \\pi r_1^2$) and outer solenoid $S_2$ (radius $r_2 > r_1$, turns/length $n_2$). Current $I_2$ in $S_2$ creates uniform field $B_2 = \\mu_0 n_2 I_2$ throughout $S_1$. Total flux linked with $S_1$ ($N_1 = n_1 l$ turns): $$\\Phi_{12} = N_1 B_2 A_1 = (n_1 l)(\\mu_0 n_2 I_2)(\\pi r_1^2) \\implies \\boxed{M_{12} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Reverse Case: Current $I_1$ in Inner Solenoid $S_1$",
+          "math": "Field $B_1 = \\mu_0 n_1 I_1$ exists ONLY inside $S_1$ (area $\\pi r_1^2$, zero outside $S_1$). Therefore, flux through each turn of outer solenoid $S_2$ is still $B_1(\\pi r_1^2)$ (NOT $\\pi r_2^2$!). Total flux linked with $S_2$ ($N_2 = n_2 l$): $$\\Phi_{21} = (n_2 l)(\\mu_0 n_1 I_1)(\\pi r_1^2) \\implies \\boxed{M_{21} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Reciprocity & Core Permeability",
+          "math": "Clearly $M_{12} = M_{21} = M$. With a ferromagnetic core ($\\mu_r$): $\\boxed{M = \\mu_0 \\mu_r n_1 n_2 \\pi r_1^2 l = \\frac{\\mu_0 \\mu_r N_1 N_2 A_1}{l}}$."
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Mutual Inductance of Two Coplanar Concentric Circular Coils (r << R)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-cc' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><circle cx='120' cy='90' r='64' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='120' cy='90' r='20' fill='#fef2f2' stroke='#dc2626' stroke-width='2.2'/><line x1='120' y1='90' x2='180' y2='66' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='3,3'/><line x1='120' y1='90' x2='135' y2='104' stroke='#dc2626' stroke-width='1.5'/><path d='M 182,76 A 64,64 0 0,0 164,42' fill='none' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch6-cc)'/><text x='152' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>R</text><text x='128' y='110' font-size='11' font-weight='bold' fill='#dc2626'>r</text><text x='176' y='44' font-size='11' font-weight='bold' fill='#dc2626'>I₂ (N₂)</text><text x='214' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Coplanar Coils (r &lt;&lt; R):</text><text x='214' y='78' font-size='11' font-weight='bold' fill='#1e3a8a'>B₂ = μ₀N₂I₂ / (2R)</text><text x='214' y='104' font-size='11' font-weight='bold' fill='#15803d'>Φ₁₂ = N₁(πr²)B₂</text><text x='214' y='134' font-size='12' font-weight='bold' fill='#dc2626'>M = μ₀π N₁N₂ r² / (2R)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Uniform Magnetic Field of Outer Coil at Centre",
+          "math": "Pass current $I_2$ through the larger outer circular coil (radius $R$, $N_2$ turns). At its centre, magnetic field is $B_2 = \\frac{\\mu_0 N_2 I_2}{2R}$. Because the inner coil is very small ($r \\ll R$), $B_2$ is practically **uniform** across its area $\\pi r^2$."
+        },
+        {
+          "mark": "1M",
+          "label": "Total Flux Linked with Inner Coil ($N_1$ Turns) & $M$",
+          "math": "$$\\Phi_{12} = N_1 B_2 (\\pi r^2) = N_1\\left(\\frac{\\mu_0 N_2 I_2}{2R}\\right)(\\pi r^2) \\implies \\boxed{M = \\frac{\\mu_0 \\pi N_1 N_2 r^2}{2R}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Magnetic Potential Energy Stored in an Inductor & Magnetic Energy Density",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Elementary Work Against Back EMF",
+          "math": "While current grows from $0$ to $I$ in an inductor $L$, back EMF opposes growth with magnitude $ | \\mathcal{E} | = L\\frac{di}{dt}$. Rate of work done by the source is $\\frac{dW}{dt} = | \\mathcal{E} | i = L i\\frac{di}{dt}$, so: $$dW = L i\\,di$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Total Energy Stored ($U$)",
+          "math": "Integrating from $i = 0$ to $i = I$: $$U = \\int_0^I L i\\,di = \\boxed{\\frac{1}{2}LI^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Magnetic Energy Density ($u_B$) in a Long Solenoid",
+          "math": "Using $L = \\mu_0 n^2 A l$, $B = \\mu_0 n I \\implies I = \\frac{B}{\\mu_0 n}$, and solenoid volume $V = Al$: $$u_B = \\frac{U}{Al} = \\frac{1}{2}\\frac{(\\mu_0 n^2 Al)}{Al}\\left(\\frac{B}{\\mu_0 n}\\right)^2 = \\boxed{\\frac{B^2}{2\\mu_0}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Coefficient of Coupling & Series / Parallel Combination of Inductors",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 175' xmlns='http://www.w3.org/2000/svg'><rect width='410' height='175' fill='#ffffff'/><path d='M 24,52 L 50,52 Q 58,34 66,52 Q 74,34 82,52 Q 90,34 98,52 L 118,52 Q 126,34 134,52 Q 142,34 150,52 Q 158,34 166,52 L 190,52' fill='none' stroke='#1e3a8a' stroke-width='2.3'/><text x='64' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>L₁</text><text x='132' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>L₂</text><text x='24' y='108' font-size='11' font-weight='bold' fill='#0f172a'>Series (isolated): Leq = L₁ + L₂</text><text x='24' y='128' font-size='11' font-weight='bold' fill='#dc2626'>Coupled: Leq = L₁ + L₂ ± 2M</text><line x1='230' y1='52' x2='256' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='256' y1='28' x2='256' y2='76' stroke='#0f172a' stroke-width='2'/><path d='M 256,28 L 272,28 Q 280,14 288,28 Q 296,14 304,28 Q 312,14 320,28 L 340,28' fill='none' stroke='#15803d' stroke-width='2.2'/><path d='M 256,76 L 272,76 Q 280,62 288,76 Q 296,62 304,76 Q 312,62 320,76 L 340,76' fill='none' stroke='#15803d' stroke-width='2.2'/><line x1='340' y1='28' x2='340' y2='76' stroke='#0f172a' stroke-width='2'/><line x1='340' y1='52' x2='375' y2='52' stroke='#0f172a' stroke-width='2'/><text x='290' y='44' font-size='10' font-weight='bold' fill='#15803d'>L₁</text><text x='290' y='92' font-size='10' font-weight='bold' fill='#15803d'>L₂</text><text x='232' y='118' font-size='11' font-weight='bold' fill='#15803d'>Parallel: 1/Leq = 1/L₁ + 1/L₂</text><text x='232' y='144' font-size='11' font-weight='bold' fill='#1e3a8a'>Coupling: k = M / √(L₁L₂) ≤ 1</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Coefficient of Coupling ($k$)",
+          "math": "For two coils ($L_1, L_2$) with mutual inductance $M$, if fraction $k \\le 1$ of flux links them: $$\\boxed{M = k\\sqrt{L_1 L_2}} \\quad (k = 1 \\text{ for tight coupling})$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Inductors in Series ($L_{\\text{eq}}$)",
+          "math": "Same current $I$ flows through both. Induced EMF $\\mathcal{E} = -L_1\\frac{dI}{dt} - L_2\\frac{dI}{dt} \\mp 2M\\frac{dI}{dt}$: $$\\boxed{L_{\\text{eq}} = L_1 + L_2 \\pm 2M} \\quad (\\text{isolated: } L_1 + L_2)$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Isolated Inductors in Parallel",
+          "math": "Same EMF across both and $I = I_1 + I_2$: $$\\boxed{\\frac{1}{L_{\\text{eq}}} = \\frac{1}{L_1} + \\frac{1}{L_2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "AC Generator — Principle, Derivation of ε = NBAω sin(ωt) & Graph",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Magnetic Flux Linked with Rotating Armature Coil",
+          "math": "An armature coil ($N$ turns, area $A$) rotates at uniform angular speed $\\omega = 2\\pi f$ in uniform magnetic field $\\vec{B}$. At time $t$, angle between area normal $\\vec{A}$ and $\\vec{B}$ is $\\theta = \\omega t$, so flux linkage is: $$\\Phi_B(t) = N B A \\cos(\\omega t)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Instantaneous Induced EMF by Faraday's Law",
+          "math": "$$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = -\\frac{d}{dt}\\left[NBA\\cos(\\omega t)\\right] = \\boxed{NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(\\omega t)}$$ where maximum (peak) EMF is $\\boxed{\\mathcal{E}_0 = NBA\\omega = 2\\pi f NBA}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Special Positions & Sinusoidal Waveform",
+          "math": "At $\\theta = 0^\\circ, 180^\\circ$ (coil plane $\\perp \\vec{B}$): flux is **max**, EMF is **$0$**. At $\\theta = 90^\\circ, 270^\\circ$ (coil plane $\\parallel \\vec{B}$): flux is **$0$**, EMF is **maximum ($\\pm\\mathcal{E}_0$)**, reversing polarity every half-cycle via slip rings."
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Lenz's Law as a Direct Consequence of Conservation of Energy",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Approaching & Receding Bar Magnet",
+          "math": "When the $N$-pole of a bar magnet is pushed toward a closed coil, induced current makes the nearer face a **$N$-pole** (anti-clockwise current), **repelling** the magnet. When pulled away, the nearer face becomes an **$S$-pole** (clockwise current), **attracting** the magnet."
+        },
+        {
+          "mark": "1M",
+          "label": "Energy Balance",
+          "math": "In BOTH cases, an external agent must do **positive mechanical work** against the opposing magnetic force. This mechanical work transforms into Joule heat ($I^2 R t$) in the coil. Violating Lenz's law would create kinetic and electrical energy out of nothing—impossible!"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "Rectangular Coil Pulled Out of Uniform Magnetic Field (Flux, EMF, Force & Power)",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Flux & Induced EMF While Exiting ($0 \\le x \\le a$)",
+          "math": "Pull a rectangular coil (width $b$, length $a$, resistance $R$) at constant speed $v$ out of uniform perpendicular field $B$. While exiting, flux drops linearly ($\\Phi = B b(a - vt)$), inducing constant EMF: $$ | \\mathcal{E} | = B b v, \\qquad I = \\frac{B b v}{R}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Pulling Force & Power",
+          "math": "Inside the field, opposing force on the trailing side of length $b$ is $F = IbB = \\frac{B^2 b^2 v}{R}$; mechanical power $= Fv = \\frac{B^2 b^2 v^2}{R} = I^2 R$."
+        },
+        {
+          "mark": "1M",
+          "label": "After Full Exit ($x > a$)",
+          "math": "Once completely outside the field, $\\Phi = 0$ (constant), so $\\mathcal{E} = 0$, $I = 0$, $F = 0$, and $P = 0$."
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "Eddy Currents — Origin, Laminated Core Mitigation & Applications",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Origin & Undesirable Heating",
+          "math": "When a solid metal plate or core experiences a changing magnetic flux, circular induced **eddy currents** flow throughout its bulk volume. Due to low bulk resistance, large $I^2 R$ Joule heating wastes energy in transformers and motors."
+        },
+        {
+          "mark": "1M",
+          "label": "Mitigation by Lamination",
+          "math": "Replacing a solid iron block with thin insulated sheets (**laminations**) stacked parallel to $\\vec{B}$ breaks up large current loops, drastically increasing electrical resistance and cutting $I^2 R$ heat loss."
+        },
+        {
+          "mark": "0.5M",
+          "label": "Useful Applications",
+          "math": "Magnetic braking in electric trains, induction furnaces, dead-beat galvanometers (electromagnetic damping), and induction energy meters."
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "Growth & Decay of Current in a Series L-R Circuit",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "Growth of Current (Switch Closed with DC Cell $\\mathcal{E}$)",
+          "math": "By Kirchhoff's loop rule: $\\mathcal{E} - L\\frac{dI}{dt} - IR = 0 \\implies \\frac{dI}{I_0 - I} = \\frac{R}{L}\\,dt$ (where $I_0 = \\mathcal{E}/R$). Integrating from $0$ to $I$ over $0$ to $t$: $$-\\ln\\left(\\frac{I_0 - I}{I_0}\\right) = \\frac{R}{L}t \\implies \\boxed{I(t) = I_0\\left(1 - e^{-t/\\tau}\\right)} \\quad \\left(\\tau = \\frac{L}{R}\\right)$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "Decay of Current (Cell Shorted Out)",
+          "math": "Loop equation $L\\frac{dI}{dt} + IR = 0 \\implies \\frac{dI}{I} = -\\frac{R}{L}\\,dt$. Integrating from $I_0$ to $I$: $$\\boxed{I(t) = I_0 e^{-t/\\tau}}$$ At $t = \\tau = L/R$: growth reaches **$63.2\\%\\,I_0$**; decay drops to **$36.8\\%\\,I_0$**."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Faraday's Experiment & Lenz's Law (Approaching vs. Receding Bar Magnet)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) N-pole approaching induces N-pole (anti-clockwise current) opposing motion; (b) N-pole receding induces S-pole (clockwise current) attracting magnet back.",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch6-d1b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><ellipse cx='68' cy='86' rx='22' ry='46' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><path d='M 56,50 A 22,46 0 0,0 56,122' fill='none' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch6-d1r)'/><rect x='116' y='72' width='40' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='156' y='72' width='40' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='164' y1='52' x2='118' y2='52' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch6-d1r)'/><text x='130' y='91' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='170' y='91' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='132' y='44' font-size='11' font-weight='bold' fill='#dc2626'>← v</text><text x='62' y='90' font-size='13' font-weight='bold' fill='#dc2626'>N</text><text x='22' y='162' font-size='11' font-weight='bold' fill='#dc2626'>(a) Approaches → Repels (N)</text><ellipse cx='278' cy='86' rx='22' ry='46' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><path d='M 290,122 A 22,46 0 0,0 290,50' fill='none' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ch6-d1b)'/><rect x='326' y='72' width='40' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='366' y='72' width='40' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='334' y1='52' x2='384' y2='52' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch6-d1b)'/><text x='340' y='91' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='380' y='91' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='346' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>v →</text><text x='272' y='90' font-size='13' font-weight='bold' fill='#1d4ed8'>S</text><text x='238' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>(b) Recedes → Attracts (S)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Motional EMF in a Sliding Rod on U-Shaped Rails (ε = Blv & Opposing Force Fm)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Uniform B into page (×), rails of width l, sliding rod PQ moving left at speed v, induced current I = Blv/R, opposing magnetic force Fm opposite to v.",
+      "svg": "<svg viewBox='0 0 410 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d2g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch6-d2r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='410' height='190' fill='#ffffff'/><rect x='26' y='18' width='358' height='138' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.4' rx='6'/><text x='42' y='40' font-size='12' fill='#94a3b8'>×      ×      ×      ×      ×      ×      ×</text><text x='42' y='146' font-size='12' fill='#94a3b8'>×      ×      ×      ×      ×      ×      ×</text><polyline points='340,46 72,46 72,130 340,130' fill='none' stroke='#1e3a8a' stroke-width='2.6'/><line x1='240' y1='40' x2='240' y2='136' stroke='#dc2626' stroke-width='4.5'/><line x1='240' y1='88' x2='184' y2='88' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch6-d2g)'/><line x1='240' y1='88' x2='296' y2='88' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch6-d2r)'/><text x='234' y='34' font-size='12' font-weight='bold' fill='#dc2626'>P</text><text x='234' y='152' font-size='12' font-weight='bold' fill='#dc2626'>Q</text><text x='56' y='92' font-size='12' font-weight='bold' fill='#1e3a8a'>l</text><text x='152' y='74' font-size='11' font-weight='bold' fill='#15803d'>← v</text><text x='282' y='74' font-size='11' font-weight='bold' fill='#dc2626'>Fm →</text><text x='150' y='122' font-size='11' font-weight='bold' fill='#0f172a'>←── x ──→</text><text x='98' y='178' font-size='11' font-weight='bold' fill='#0f172a'>ε = Blv,   I = Blv/R,   P = B²l²v²/R</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Motional EMF Across a Rotating Conducting Rod (ε = ½ Bωl²)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Uniform B into page (×), pivot O at centre, rod of length l rotating at ω, tiny element dr at radius r with tangential speed v = rω.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><circle cx='125' cy='92' r='68' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5' stroke-dasharray='5,3'/><text x='78' y='54' font-size='11' fill='#94a3b8'>×       ×</text><text x='78' y='136' font-size='11' fill='#94a3b8'>×       ×</text><line x1='125' y1='92' x2='184' y2='58' stroke='#1e3a8a' stroke-width='4' stroke-linecap='round'/><line x1='154' y1='75' x2='164' y2='69' stroke='#dc2626' stroke-width='5'/><circle cx='125' cy='92' r='4.5' fill='#0f172a'/><path d='M 188,66 A 68,68 0 0,0 162,36' fill='none' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch6-d3)'/><text x='110' y='100' font-size='11' font-weight='bold' fill='#0f172a'>O</text><text x='144' y='64' font-size='11' font-weight='bold' fill='#dc2626'>dr</text><text x='184' y='44' font-size='11' font-weight='bold' fill='#15803d'>ω (v = rω)</text><text x='222' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Rotating Rod (B ⊗):</text><text x='222' y='78' font-size='11' font-weight='bold' fill='#dc2626'>dε = B (rω) dr</text><text x='222' y='108' font-size='12' font-weight='bold' fill='#1e3a8a'>ε = ½ Bωl² = Bf(πl²)</text><text x='222' y='136' font-size='10' font-weight='bold' fill='#15803d'>Independent of spoke count N!</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Self-Induction in a Long Solenoid (L = μ₀n²Al & Back EMF)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Solenoid of length l, area A, N turns; uniform internal field B = μ₀nI; back EMF ε = -L(dI/dt) opposing current change.",
+      "svg": "<svg viewBox='0 0 410 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d4b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch6-d4r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='410' height='180' fill='#ffffff'/><rect x='65' y='44' width='240' height='64' fill='#eff6ff' stroke='#93c5fd' stroke-width='1.5' rx='6'/><path d='M 40,108 L 80,108 L 80,44 L 110,108 L 110,44 L 140,108 L 140,44 L 170,108 L 170,44 L 200,108 L 200,44 L 230,108 L 230,44 L 260,108 L 260,44 L 290,108 L 330,108' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><line x1='88' y1='76' x2='284' y2='76' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch6-d4b)'/><line x1='150' y1='132' x2='215' y2='132' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch6-d4b)'/><line x1='215' y1='152' x2='150' y2='152' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch6-d4r)'/><text x='314' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>B = μ₀nI</text><text x='158' y='34' font-size='11' font-weight='bold' fill='#0f172a'>←── Length l, Area A ──→</text><text x='224' y='136' font-size='11' font-weight='bold' fill='#15803d'>Rising I (dI/dt &gt; 0)</text><text x='224' y='156' font-size='11' font-weight='bold' fill='#dc2626'>Opposing Back EMF ε = -L dI/dt</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Mutual Induction Between Two Long Coaxial Solenoids (S₁ Inner, S₂ Outer)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Inner solenoid S₁ (radius r₁, n₁ turns/m) nested coaxially inside outer solenoid S₂ (radius r₂, n₂ turns/m); flux area is ALWAYS inner area πr₁².",
+      "svg": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='185' fill='#ffffff'/><rect x='50' y='34' width='260' height='104' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2' rx='8'/><rect x='74' y='58' width='212' height='56' fill='#fef2f2' stroke='#dc2626' stroke-width='2.2' rx='6'/><line x1='38' y1='86' x2='330' y2='86' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,3'/><line x1='178' y1='86' x2='178' y2='58' stroke='#dc2626' stroke-width='1.8'/><line x1='224' y1='86' x2='224' y2='34' stroke='#1e3a8a' stroke-width='1.8'/><text x='184' y='74' font-size='11' font-weight='bold' fill='#dc2626'>r₁ (S₁, n₁)</text><text x='230' y='52' font-size='11' font-weight='bold' fill='#1e3a8a'>r₂ (S₂, n₂)</text><text x='320' y='62' font-size='11' font-weight='bold' fill='#0f172a'>Flux Area:</text><text x='320' y='82' font-size='11' font-weight='bold' fill='#dc2626'>A₁ = πr₁²</text><text x='320' y='106' font-size='10' font-weight='bold' fill='#1e3a8a'>(Smaller core)</text><text x='86' y='164' font-size='12' font-weight='bold' fill='#0f172a'>M₁₂ = M₂₁ = μ₀ n₁ n₂ (πr₁²) l</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "AC Generator: Armature, Slip Rings & Sinusoidal Induced EMF Graph",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: N-S magnetic poles, rotating rectangular armature coil ABCD, TWO separate slip rings R₁, R₂ with brushes B₁, B₂, and sinusoidal ε = ε₀ sin(ωt) wave.",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='195' fill='#ffffff'/><rect x='14' y='44' width='36' height='68' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='164' y='44' width='36' height='68' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='26' y='84' font-size='15' font-weight='bold' fill='#dc2626'>N</text><text x='176' y='84' font-size='15' font-weight='bold' fill='#1d4ed8'>S</text><polygon points='76,46 138,34 138,110 76,122' fill='#f0fdf4' stroke='#15803d' stroke-width='2.4'/><line x1='98' y1='118' x2='98' y2='142' stroke='#15803d' stroke-width='2'/><line x1='118' y1='114' x2='118' y2='160' stroke='#15803d' stroke-width='2'/><ellipse cx='98' cy='142' rx='12' ry='4.5' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><ellipse cx='118' cy='160' rx='12' ry='4.5' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='136' y='154' font-size='10' font-weight='bold' fill='#b45309'>Slip Rings</text><text x='74' y='182' font-size='11' font-weight='bold' fill='#0f172a'>(a) Armature &amp; Rings</text><line x1='234' y1='102' x2='414' y2='102' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-d6)'/><line x1='244' y1='164' x2='244' y2='30' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-d6)'/><path d='M 244,102 Q 264,34 284,102 T 324,102 T 364,102 T 404,102' fill='none' stroke='#dc2626' stroke-width='2.5'/><text x='250' y='40' font-size='11' font-weight='bold' fill='#dc2626'>+ε₀</text><text x='250' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>-ε₀</text><text x='394' y='118' font-size='11' font-weight='bold' fill='#0f172a'>ωt</text><text x='260' y='182' font-size='11' font-weight='bold' fill='#dc2626'>(b) ε = NBAω sin(ωt)</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Eddy Currents in Solid Core vs. Reduced Loops in Laminated Core",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Large swirling eddy current loops in solid metal block causing high I²R heating; (b) Thin insulated laminations break loops into tiny high-resistance paths.",
+      "svg": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='185' fill='#ffffff'/><rect x='36' y='28' width='134' height='108' fill='#fee2e2' stroke='#dc2626' stroke-width='2' rx='4'/><ellipse cx='103' cy='82' rx='48' ry='36' fill='none' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='6,3'/><ellipse cx='103' cy='82' rx='26' ry='18' fill='none' stroke='#dc2626' stroke-width='2'/><text x='36' y='158' font-size='11' font-weight='bold' fill='#dc2626'>(a) Solid Core (High Heat Loss)</text><rect x='246' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='274' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='302' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='330' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='358' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='257' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='285' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='313' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='341' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='369' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><text x='234' y='158' font-size='11' font-weight='bold' fill='#15803d'>(b) Laminated Core (Low Loss)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "Growth & Decay of Current in a Series L-R Circuit (Time Constant τ = L/R)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Exponential growth approaching asymptote I₀ = ε/R, reaching 0.632 I₀ at t = τ; (b) Exponential decay from I₀, dropping to 0.368 I₀ at t = τ.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d8' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='38' y1='144' x2='196' y2='144' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><line x1='38' y1='144' x2='38' y2='24' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><line x1='38' y1='44' x2='186' y2='44' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='4,3'/><path d='M 38,144 Q 68,54 186,46' fill='none' stroke='#15803d' stroke-width='2.6'/><circle cx='82' cy='81' r='3.5' fill='#dc2626'/><line x1='82' y1='144' x2='82' y2='81' stroke='#dc2626' stroke-width='1.2' stroke-dasharray='3,3'/><text x='16' y='48' font-size='11' font-weight='bold' fill='#0f172a'>I₀</text><text x='86' y='84' font-size='10' font-weight='bold' fill='#dc2626'>0.632 I₀</text><text x='74' y='158' font-size='10' font-weight='bold' fill='#dc2626'>τ = L/R</text><text x='42' y='175' font-size='11' font-weight='bold' fill='#15803d'>(a) Current Growth</text><line x1='244' y1='144' x2='404' y2='144' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><line x1='244' y1='144' x2='244' y2='24' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><path d='M 244,44 Q 274,134 394,141' fill='none' stroke='#dc2626' stroke-width='2.6'/><circle cx='288' cy='107' r='3.5' fill='#1e3a8a'/><line x1='288' y1='144' x2='288' y2='107' stroke='#1e3a8a' stroke-width='1.2' stroke-dasharray='3,3'/><text x='222' y='48' font-size='11' font-weight='bold' fill='#0f172a'>I₀</text><text x='294' y='108' font-size='10' font-weight='bold' fill='#1e3a8a'>0.368 I₀</text><text x='280' y='158' font-size='10' font-weight='bold' fill='#1e3a8a'>τ = L/R</text><text x='254' y='175' font-size='11' font-weight='bold' fill='#dc2626'>(b) Current Decay</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Magnetic Flux & Faraday–Lenz Law",
+      "expr": "$$\\Phi_B = \\vec{B}\\cdot\\vec{A} = BA\\cos\\theta$$\n$$\\mathcal{E} = -N\\frac{d\\Phi_B}{dt}, \\qquad \\mathcal{E}_{\\text{avg}} = -N\\frac{\\Delta\\Phi_B}{\\Delta t}$$",
+      "units": "SI unit of $\\Phi_B$: weber ($1\\text{ Wb} = 1\\text{ T m}^2 = 10^8\\text{ Mx}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Induced Current & Induced Charge",
+      "expr": "$$I = \\frac{|\\mathcal{E}|}{R} = \\frac{N}{R}\\left|\\frac{d\\Phi_B}{dt}\\right|, \\qquad q = \\frac{N|\\Delta\\Phi_B|}{R}$$",
+      "units": "Induced charge $q$ is **independent of time $\\Delta t$**!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Motional EMF, Opposing Force & Power (Sliding Rod)",
+      "expr": "$$\\mathcal{E} = Blv, \\qquad I = \\frac{Blv}{R}$$\n$$F_m = \\frac{B^2 l^2 v}{R}, \\qquad P = F_m v = I^2 R = \\frac{B^2 l^2 v^2}{R}$$",
+      "units": "Valid when $\\vec{v} \\perp \\vec{B} \\perp \\vec{l}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Motional EMF of Rotating Rod / Wheel Spoke / Disc",
+      "expr": "$$\\mathcal{E} = \\frac{1}{2}B\\omega l^2 = B f (\\pi l^2) = \\frac{B(\\pi l^2)}{T}$$",
+      "units": "Independent of number of spokes $N$ (all in parallel)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Self-Inductance & Solenoid Formula",
+      "expr": "$$\\Phi_B = LI, \\qquad \\mathcal{E} = -L\\frac{dI}{dt}$$\n$$L_{\\text{solenoid}} = \\frac{\\mu_0 \\mu_r N^2 A}{l} = \\mu_0 \\mu_r n^2 A l$$",
+      "units": "SI unit of $L$: henry ($1\\text{ H} = 1\\text{ V s A}^{-1} = 1\\,\\Omega\\text{ s}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Mutual Inductance & Coaxial Solenoids",
+      "expr": "$$\\Phi_2 = MI_1, \\qquad \\mathcal{E}_2 = -M\\frac{dI_1}{dt}$$\n$$M_{\\text{coaxial}} = \\mu_0 \\mu_r n_1 n_2 (\\pi r_1^2) l = \\frac{\\mu_0 \\mu_r N_1 N_2 A_{\\text{inner}}}{l}$$",
+      "units": "ALWAYS use **smaller (inner) radius $r_1$**!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Mutual Inductance of Coplanar Concentric Coils",
+      "expr": "$$M = \\frac{\\mu_0 \\pi N_1 N_2 r^2}{2R} \\quad (r \\ll R)$$",
+      "units": "$r$ = inner radius, $R$ = outer radius",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Magnetic Potential Energy & Energy Density",
+      "expr": "$$U = \\frac{1}{2}LI^2, \\qquad u_B = \\frac{B^2}{2\\mu_0}$$",
+      "units": "Unit of $u_B$: $\\text{J m}^{-3}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "AC Generator Output EMF & Current",
+      "expr": "$$\\mathcal{E} = NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(2\\pi f t)$$\n$$\\mathcal{E}_0 = NBA\\omega, \\qquad I_0 = \\frac{\\mathcal{E}_0}{R}$$",
+      "units": "Flip coil $180^\\circ$: $\\Delta\\Phi = 2NBA$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Earth's Field Cutting (Aircraft Wing / Train Axle)",
+      "expr": "$$\\text{Horizontal motion: } \\mathcal{E} = B_V l v = (B\\sin\\delta) l v$$\n$$\\text{Vertical fall (E-W rod): } \\mathcal{E} = B_H l v = (B\\cos\\delta) l v$$",
+      "units": "Horizontal wings cut vertical $B_V$; falling E-W rod cuts $B_H$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Coupling Coefficient & Inductor Combinations",
+      "expr": "$$M = k\\sqrt{L_1 L_2} \\; (0 \\le k \\le 1)$$\n$$\\text{Series: } L_{\\text{eq}} = L_1 + L_2 \\pm 2M; \\quad \\text{Parallel (isolated): } \\frac{1}{L_{\\text{eq}}} = \\frac{1}{L_1} + \\frac{1}{L_2}$$",
+      "units": "ISC & WBCHSE syllabus",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Growth & Decay in Series L-R Circuit",
+      "expr": "$$I_{\\text{growth}} = I_0\\left(1 - e^{-t/\\tau}\\right), \\qquad I_{\\text{decay}} = I_0 e^{-t/\\tau}$$\n$$\\tau = \\frac{L}{R}, \\qquad I_0 = \\frac{\\mathcal{E}}{R}$$",
+      "units": "ISC & WBCHSE; at $t = \\tau$: $63.2\\%$ growth, $36.8\\%$ decay",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Large Magnetic Flux Automatically Means Large Induced EMF",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying induced EMF is maximum when magnetic flux $\\Phi_B$ is maximum.",
+      "fix": "Induced EMF depends on the **RATE OF CHANGE** ($-\\frac{d\\Phi_B}{dt}$), NOT on flux magnitude! In an AC generator, when flux is maximum ($NBA$), EMF is **ZERO**; when flux passes through zero, EMF is **MAXIMUM**!"
+    },
+    {
+      "id": "trp-2",
+      "title": "Rotating Rod Formula Missing the Factor of 1/2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using $\\mathcal{E} = Blv = B\\omega l^2$ for a rod rotating about one end.",
+      "fix": "Different points along the rod move at different speeds ($v = r\\omega$ from $0$ to $\\omega l$), so the average speed is $\\frac{\\omega l}{2}$, giving **$\\mathcal{E} = \\frac{1}{2}B\\omega l^2$**! And adding $10$ spokes in parallel NEVER multiplies $\\mathcal{E}$ by $10$!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Induced Charge Depends on How Fast the Magnet Is Moved",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Claiming pulling a magnet out twice as fast doubles the total induced charge $q$.",
+      "fix": "Moving twice as fast doubles the **EMF and current**, but halves the **duration $\\Delta t$**, so total induced charge **$q = \\frac{N|\\Delta\\Phi_B|}{R}$ stays strictly UNCHANGED**!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Using Outer Area Instead of Inner Area in Coaxial Solenoids",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $M = \\mu_0 n_1 n_2 (\\pi r_2^2) l$ using the outer solenoid's larger radius $r_2$.",
+      "fix": "Magnetic flux overlap occurs ONLY over the **smaller (inner) cross-section $A_1 = \\pi r_1^2$**! Always plug the smaller radius into $M = \\mu_0 n_1 n_2 (\\pi r_1^2) l$!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Plane Angle vs. Normal Angle in Magnetic Flux",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Plugging $\\theta = 30^\\circ$ into $\\Phi = BA\\cos\\theta$ when the question states \"the **plane** of the coil makes $30^\\circ$ with $\\vec{B}$\".",
+      "fix": "In $\\Phi = BA\\cos\\theta$, $\\theta$ is the angle with the **area normal**! If the **plane** makes $30^\\circ$ with $\\vec{B}$, the normal makes $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Horizontal Aircraft Wings Cutting BH Instead of BV",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using Earth's horizontal component $B_H$ to find EMF across the wings of a horizontally flying aeroplane.",
+      "fix": "Horizontal wings moving horizontally sweep out a **horizontal area**—they cut ONLY the **vertical component $B_V = B\\sin\\delta$** ($\\mathcal{E} = B_V l v$)! A rod falling vertically cuts $B_H$!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Copper Ring Dropped Over Magnet Falls with Acceleration g",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying a closed copper ring dropped vertically over a bar magnet falls with $a = g$.",
+      "fix": "By Lenz's law, induced current opposes the falling motion, so **$a < g$**! Only if the ring has a **cut (slit)**—preventing induced current—does it fall with $a = g$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Stacking Laminations Parallel to Eddy Current Loops",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying laminations should be stacked perpendicular to $\\vec{B}$ (parallel to the eddy loops).",
+      "fix": "Laminated sheets must lie **parallel to $\\vec{B}$** (and **perpendicular to the eddy-current loops**) so the insulating varnish slices across the swirling current paths!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Lenz's law in electromagnetic induction is a direct consequence of the law of conservation of:",
+      "options": [
+        "Charge",
+        "Momentum",
+        "Energy",
+        "Angular momentum"
+      ],
+      "ans": 2,
+      "exp": "Mechanical work done against the opposing magnetic force converts directly into electrical/thermal energy."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The SI unit of magnetic flux is:",
+      "options": [
+        "weber ($\\text{Wb}$)",
+        "tesla ($\\text{T}$)",
+        "henry ($\\text{H}$)",
+        "maxwell ($\\text{Mx}$)"
+      ],
+      "ans": 0,
+      "exp": "$1\\text{ Wb} = 1\\text{ T m}^2$; maxwell is the CGS unit ($1\\text{ Wb} = 10^8\\text{ Mx}$)."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The total induced charge $q$ flowing through a closed coil of resistance $R$ when magnetic flux changes by $\\Delta\\Phi_B$ depends on:",
+      "options": [
+        "Time taken $\\Delta t$ only",
+        "Rate of change of flux only",
+        "Both $\\Delta\\Phi_B$ and $\\Delta t$",
+        "Total flux change $\\Delta\\Phi_B$ and $R$, independent of time $\\Delta t$"
+      ],
+      "ans": 3,
+      "exp": "$q = \\frac{N|\\Delta\\Phi_B|}{R}$—time $\\Delta t$ cancels out completely!"
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A metallic rod of length $l$ rotates about one end with uniform angular speed $\\omega$ in a plane perpendicular to a uniform magnetic field $B$. The EMF induced between its ends is:",
+      "options": [
+        "$B\\omega l^2$",
+        "$\\frac{1}{2}B\\omega l^2$",
+        "$\\frac{1}{4}B\\omega l^2$",
+        "$2B\\omega l^2$"
+      ],
+      "ans": 1,
+      "exp": "Integrating $d\\mathcal{E} = B(r\\omega)\\,dr$ from $0$ to $l$ gives $\\mathcal{E} = \\frac{1}{2}B\\omega l^2$."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If both the number of turns $N$ and the length $l$ of a long air-core solenoid are **doubled** (keeping cross-sectional area $A$ constant), its self-inductance $L$ becomes:",
+      "options": [
+        "Half ($L/2$)",
+        "Double ($2L$)",
+        "Four times ($4L$)",
+        "Unchanged ($L$)"
+      ],
+      "ans": 1,
+      "exp": "$L = \\frac{\\mu_0 N^2 A}{l} \\implies L' = \\frac{\\mu_0 (2N)^2 A}{2l} = 2L$."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "For two long coaxial solenoids of equal length $l$ and radii $r_1 < r_2$, their mutual inductance $M$ is proportional to:",
+      "options": [
+        "Area of inner solenoid ($\\pi r_1^2$)",
+        "Area of outer solenoid ($\\pi r_2^2$)",
+        "Difference of areas $\\pi(r_2^2 - r_1^2)$",
+        "Sum of areas $\\pi(r_1^2 + r_2^2)$"
+      ],
+      "ans": 0,
+      "exp": "Magnetic flux links both solenoids strictly across the smaller inner cross-sectional area $A_1 = \\pi r_1^2$."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The magnetic energy stored in an inductor of self-inductance $40\\text{ mH}$ carrying a steady current of $2.0\\text{ A}$ is:",
+      "options": [
+        "$0.02\\text{ J}$",
+        "$0.04\\text{ J}$",
+        "$0.08\\text{ J}$",
+        "$0.16\\text{ J}$"
+      ],
+      "ans": 2,
+      "exp": "$U = \\frac{1}{2}LI^2 = \\frac{1}{2}(40 \\times 10^{-3})(2.0)^2 = 80 \\times 10^{-3} = 0.08\\text{ J}$."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In an AC generator with $N$ turns, area $A$, magnetic field $B$, and angular speed $\\omega$, the peak induced EMF $\\mathcal{E}_0$ is:",
+      "options": [
+        "$NBA$",
+        "$NBA\\omega$",
+        "$NBA / \\omega$",
+        "$\\frac{1}{2}NBA\\omega$"
+      ],
+      "ans": 1,
+      "exp": "$\\mathcal{E}(t) = NBA\\omega\\sin(\\omega t) \\implies \\mathcal{E}_0 = NBA\\omega$."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which of the following units is equivalent to **1 henry ($1\\text{ H}$)**?",
+      "options": [
+        "$1\\text{ V s A}^{-1}$",
+        "$1\\text{ V A s}^{-1}$",
+        "$1\\text{ Wb A}$",
+        "$1\\text{ J A}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "From $|\\mathcal{E}| = L\\frac{dI}{dt}$, $L = \\frac{\\mathcal{E}\\,dt}{dI} \\implies 1\\text{ H} = 1\\text{ V s A}^{-1} = 1\\,\\Omega\\text{ s}$."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A closed copper ring is held horizontally and dropped vertically over the north pole of a fixed vertical bar magnet. Its downward acceleration $a$ is:",
+      "options": [
+        "Equal to $g$",
+        "Less than $g$",
+        "Greater than $g$",
+        "Zero throughout"
+      ],
+      "ans": 1,
+      "exp": "By Lenz's law, induced current creates an opposing upward magnetic force, reducing net acceleration to $a < g$."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Induced EMF in a coil is zero at the instant when magnetic flux linked with it is maximum in an AC generator. <b>Reason (R):</b> Induced EMF is proportional to the rate of change of flux ($-d\\Phi_B/dt$), which vanishes at the peak of a cosine wave.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "When $\\Phi_B = NBA\\cos\\omega t$ is maximum ($\\omega t = 0$), $\\mathcal{E} = NBA\\omega\\sin 0 = 0$."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Standard resistance coils in a resistance box are made by doubling the wire back on itself before winding. <b>Reason (R):</b> Equal and opposite currents in adjacent wires cancel out the net magnetic flux, making self-inductance practically zero.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Doubly wound (non-inductive) coils eliminate self-induction sparks and inductive reactance during switching."
+    },
+    {
+      "id": "drl-13",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The iron core of a transformer is made of thin insulated **laminations** primarily to minimise:",
+      "options": [
+        "Hysteresis loss",
+        "Copper loss",
+        "Eddy current loss",
+        "Flux leakage"
+      ],
+      "ans": 2,
+      "exp": "Thin insulated laminations increase resistance to swirling eddy currents, sharply cutting eddy current Joule heat."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The dimensional formula of the inductive time constant $L/R$ is identical to that of:",
+      "options": [
+        "Frequency",
+        "Velocity",
+        "Energy",
+        "Time"
+      ],
+      "ans": 3,
+      "exp": "Since $L$ has unit $\\Omega\\text{ s}$, $L/R$ has unit $\\text{s}$ and dimensional formula $[M^0 L^0 T^1]$."
+    },
+    {
+      "id": "drl-15",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The maximum possible mutual inductance between two coils of self-inductances $4\\text{ mH}$ and $9\\text{ mH}$ is:",
+      "options": [
+        "$5\\text{ mH}$",
+        "$6\\text{ mH}$",
+        "$13\\text{ mH}$",
+        "$36\\text{ mH}$"
+      ],
+      "ans": 1,
+      "exp": "$M_{\\max} = \\sqrt{L_1 L_2} = \\sqrt{4 \\times 9} = 6\\text{ mH}$ (for $k = 1$)."
+    },
+    {
+      "id": "drl-16",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "During the growth of current in a series $L$-$R$ circuit connected to a DC source, at time $t = \\tau = L/R$, the current reaches approximately what percentage of its steady value $I_0$?",
+      "options": [
+        "$36.8\\%$",
+        "$50.0\\%$",
+        "$63.2\\%$",
+        "$86.5\\%$"
+      ],
+      "ans": 2,
+      "exp": "$I(\\tau) = I_0(1 - e^{-1}) = I_0(1 - 0.368) = 0.632 I_0 = 63.2\\%$."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Direction of Induced Current by Lenz's Law (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "A bar magnet is pushed rapidly with its **North pole** facing a closed circular coil. State the polarity induced on the nearer face of the coil and the direction of induced current as viewed from the magnet's side.",
+      "ans": "[0.5M] **Induced Polarity:** By Lenz's law, the nearer face develops a **North pole** to oppose the approaching North pole.\n[0.5M] **Current Direction:** Viewed from the magnet's side, the induced current flows **anti-clockwise**.",
+      "tip": "Remember the clock-face rule: **Anti-clockwise = N-pole**, **Clockwise = S-pole**!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Why Standard Resistance Coils Are Doubly Wound (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Why are wire-wound standard resistors in a laboratory resistance box made by **doubling the insulated wire back on itself** before winding?",
+      "ans": "[0.5M] **Zero Net Magnetic Flux:** Current flows in **equal and opposite directions** in the two adjacent halves of the doubled wire, cancelling the magnetic field and net magnetic flux ($\\Phi_B \\approx 0$).\n[0.5M] **Zero Self-Inductance:** Consequently, **self-inductance $L \\approx 0$**, eliminating unwanted back EMF and switching sparks.",
+      "tip": "Keywords: \"opposite currents\", \"flux cancels\", and \"non-inductive winding ($L \\approx 0$)\"!"
+    },
+    {
+      "id": "bq-3",
+      "topic": "Induced Charge Is Independent of Time Taken (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A closed coil of $N$ turns and resistance $R$ experiences a magnetic flux change $\\Delta\\Phi_B$. Does the **total induced charge ($q$)** depend on how fast or slow the flux changes? Justify mathematically.",
+      "ans": "[0.5M] **Answer:** **No**, total induced charge $q$ is completely **independent of time $\\Delta t$**.\n[0.5M] **Proof:** $q = I\\,\\Delta t = \\left(\\frac{N|\\Delta\\Phi_B|}{R\\,\\Delta t}\\right)\\Delta t = \\boxed{\\frac{N|\\Delta\\Phi_B|}{R}}$.",
+      "tip": "Moving a magnet faster increases EMF and current, but reduces time proportionally so $q$ stays constant!"
+    },
+    {
+      "id": "bq-4",
+      "topic": "Why Sparks Appear When Switching OFF an Inductive Circuit (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "Why is a noticeable **electric spark** often seen across the switch contacts when a circuit containing a large electromagnet or inductor is suddenly switched **OFF**?",
+      "ans": "[0.5M] **High Rate of Current Decay:** Opening the switch drops current to zero in a tiny interval $\\Delta t \\to 0$, making $\\left|\\frac{dI}{dt}\\right|$ extremely large.\n[0.5M] **Large Self-Induced EMF:** By $|\\mathcal{E}| = L\\left|\\frac{dI}{dt}\\right|$, a very high induced EMF develops across the narrow air gap of the switch, ionising the air to produce a spark.",
+      "tip": "Write $|\\mathcal{E}| = L|dI/dt|$ explicitly to secure full 1M!"
+    },
+    {
+      "id": "bq-5",
+      "topic": "Falling Closed Copper Ring vs. Slotted Copper Ring Over Magnet (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A **closed** copper ring and an identical **slotted (cut)** copper ring are dropped simultaneously from the same height over two identical vertical bar magnets. Which ring hits the ground first and why?",
+      "ans": "[0.5M] **Winner:** The **slotted (cut) ring** hits the ground first (falling with full acceleration $a = g$).\n[0.5M] **Reason:** No induced current can circulate in the slotted ring (zero opposing force), whereas induced current in the **closed ring** creates an upward opposing magnetic force (Lenz's law), making its acceleration $a < g$.",
+      "tip": "Top-3 1M conceptual PYQ across CBSE, ISC, and WBCHSE!"
+    },
+    {
+      "id": "bq-6",
+      "topic": "Horizontal Wire Falling Freely in East-West vs. North-South Direction (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A straight metallic rod is dropped horizontally from a height. Will an EMF be induced across its ends if it is held along the (i) **East–West** direction, and (ii) **North–South** direction?",
+      "ans": "[0.5M] **(i) East–West Direction:** **Yes**—as it falls vertically, the E–W rod cuts Earth's horizontal magnetic field component $B_H$ (which runs South to North), inducing $\\mathcal{E} = B_H l v$.\n[0.5M] **(ii) North–South Direction:** **No ($\\mathcal{E} = 0$)**—the rod lies **parallel** to $B_H$ and cuts zero magnetic field lines.",
+      "tip": "Check perpendicularity: $\\vec{l}$ (E–W) $\\perp$ $\\vec{B}_H$ (N–S) $\\perp$ $\\vec{v}$ (downward)!"
+    },
+    {
+      "id": "bq-7",
+      "topic": "Why Transformer Cores Are Laminated (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "Why is the soft iron core of an AC transformer constructed from **thin insulated laminated sheets** instead of a single solid iron block?",
+      "ans": "[0.5M] **Breaking Eddy Paths:** Insulating varnish between thin sheets breaks up large swirling **eddy current loops** into tiny high-resistance paths.\n[0.5M] **Reduced Heat Loss:** This drastically reduces unwanted $I^2 R$ **eddy current heating** in the core.",
+      "tip": "ISC & WBCHSE classic—always mention \"reduces eddy current $I^2 R$ heat loss\"!"
+    },
+    {
+      "id": "bq-8",
+      "topic": "Predicting Polarity of Capacitor Plates via Lenz's Law (NCERT Ex 6.1)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "A bar magnet moves along the common axis between two coaxial coils: its **South pole** moves **away** from coil 1 (connected to a capacitor with upper plate $A$ and lower plate $B$) and its **North pole** moves **toward** coil 2. Predict (i) the polarity induced on the faces of both coils facing the magnet, and (ii) which capacitor plate ($A$ or $B$) becomes positively charged if current leaves the upper end of coil 1 into plate $A$.",
+      "ans": "[1M] **(i) Induced Polarities (Lenz's Law):**\n- **Coil 1 (S-pole receding):** Nearer face becomes an **N-pole** (attracting the receding S-pole) $\\implies$ anti-clockwise current viewed from magnet.\n- **Coil 2 (N-pole approaching):** Nearer face becomes an **N-pole** (repelling the approaching N-pole) $\\implies$ anti-clockwise current viewed from magnet.\n[1M] **(ii) Capacitor Plate Polarity:** Current flows into upper plate $A$ and leaves lower plate $B$, so **plate $A$ becomes positively charged** and **plate $B$ becomes negatively charged**.",
+      "tip": "Direct NCERT Exercise 6.1 concept—always state *from which side* you are viewing clockwise/anti-clockwise!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Motional EMF Across Wings of a Horizontally Flying Jet Plane (NCERT Ex 6.5)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A jet plane is travelling westward at a speed of $1800\\text{ km h}^{-1}$. Calculate the voltage difference developed between the ends of its wings having a span of $25\\text{ m}$, if Earth's total magnetic field at the location is $5.0 \\times 10^{-4}\\text{ T}$ and the angle of dip is $30^\\circ$.",
+      "ans": "[0.5M] **Given (SI Units):** $v = 1800 \\times \\frac{5}{18} = 500\\text{ m s}^{-1}$; wing span $l = 25\\text{ m}$; $B = 5.0 \\times 10^{-4}\\text{ T}$; $\\delta = 30^\\circ$.\n[1.5M] **Vertical Field Component & Motional EMF:** Horizontal wings cut only Earth's vertical component $B_V = B\\sin\\delta$: $$B_V = (5.0 \\times 10^{-4})\\sin 30^\\circ = 2.5 \\times 10^{-4}\\text{ T}$$ $$\\mathcal{E} = B_V l v = (2.5 \\times 10^{-4})(25)(500) = \\boxed{3.125\\text{ V}}$$",
+      "tip": "Direct NCERT Exercise 6.5—convert $\\text{km h}^{-1}$ to $\\text{m s}^{-1}$ (multiply by $5/18$) and use $B_V = B\\sin\\delta$!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Coil Flipped by 180° in Earth's Horizontal Magnetic Field (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A circular coil of $1000$ turns, radius $10\\text{ cm}$, and resistance $2.0\\,\\Omega$ is placed with its plane perpendicular to Earth's horizontal magnetic field $B_H = 3.0 \\times 10^{-5}\\text{ T}$. It is rotated through $180^\\circ$ about its vertical diameter in $0.25\\text{ s}$. Calculate the average induced EMF and induced current.",
+      "ans": "[1M] **Flux Change ($180^\\circ$ Flip):** $A = \\pi r^2 = \\pi(0.10)^2 = 3.1416 \\times 10^{-2}\\text{ m}^2$. Flipping reverses flux from $+NBA$ to $-NBA$, so $|\\Delta\\Phi| = 2NBA$: $$|\\Delta\\Phi| = 2(1000)(3.0 \\times 10^{-5})(3.1416 \\times 10^{-2}) = 1.885 \\times 10^{-3}\\text{ Wb}$$\n[1M] **Average EMF & Current:** $$|\\mathcal{E}| = \\frac{|\\Delta\\Phi|}{\\Delta t} = \\frac{1.885 \\times 10^{-3}}{0.25} \\approx \\boxed{7.54\\text{ mV}}, \\qquad I = \\frac{|\\mathcal{E}|}{R} = \\frac{7.54\\text{ mV}}{2.0} \\approx \\boxed{3.77\\text{ mA}}$$",
+      "tip": "Classic $180^\\circ$ flip trap: $\\Delta\\Phi = 2NBA$ (NOT $NBA$ or zero)!"
+    },
+    {
+      "id": "bq-11",
+      "topic": "Rotating Metallic Wheel with 10 Spokes (NCERT Solved Ex 6.7)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A wheel with $10$ metallic spokes each $0.50\\text{ m}$ long is rotated with a speed of $120\\text{ rev min}^{-1}$ in a plane normal to Earth's horizontal magnetic field $B_H = 0.40\\text{ G}$. Calculate the induced EMF between the axle and the rim of the wheel.",
+      "ans": "[0.5M] **Given (SI Units):** $l = 0.50\\text{ m}$; frequency $f = \\frac{120}{60} = 2.0\\text{ rps}$ ($\\omega = 2\\pi f = 4\\pi\\text{ rad s}^{-1}$); $B_H = 0.40 \\times 10^{-4}\\text{ T}$.\n[1.5M] **Induced EMF Across Axle & Rim:** All $10$ spokes are connected in **parallel** between the axle and the rim, so net EMF equals that of a single spoke (independent of spoke count $10$): $$\\mathcal{E} = \\frac{1}{2}B_H \\omega l^2 = \\frac{1}{2}(4.0 \\times 10^{-5})(4\\pi)(0.50)^2 = 2\\pi \\times 10^{-5} \\approx \\boxed{6.28 \\times 10^{-5}\\text{ V}}$$",
+      "tip": "Direct NCERT Solved Example 6.7—never multiply by the number of spokes!"
+    },
+    {
+      "id": "bq-12",
+      "topic": "Self-Inductance & Stored Energy from Rapid Current Drop (NCERT Ex 6.8)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "Current in a circuit falls uniformly from $5.0\\text{ A}$ to $0.0\\text{ A}$ in $0.10\\text{ s}$. If an average EMF of $200\\text{ V}$ is induced, estimate (i) the self-inductance $L$ of the circuit, and (ii) the magnetic energy initially stored in the inductor.",
+      "ans": "[1M] **(i) Self-Inductance ($L$):** From $|\\mathcal{E}| = L\\left|\\frac{\\Delta I}{\\Delta t}\\right|$: $$200 = L\\left(\\frac{5.0 - 0.0}{0.10}\\right) = 50 L \\implies \\boxed{L = 4.0\\text{ H}}$$\n[1M] **(ii) Initial Magnetic Energy Stored ($I = 5.0\\text{ A}$):** $$U = \\frac{1}{2}LI^2 = \\frac{1}{2}(4.0)(5.0)^2 = \\boxed{50\\text{ J}}$$",
+      "tip": "Direct NCERT Exercise 6.8—crisp 2-formula board numerical!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Mutual Inductance — Flux Change & Induced EMF (NCERT Ex 6.9)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "A pair of adjacent coils has a mutual inductance of $1.5\\text{ H}$. If the current in the primary coil changes uniformly from $0\\text{ A}$ to $20\\text{ A}$ in $0.50\\text{ s}$, calculate (i) the change in magnetic flux linkage with the secondary coil, and (ii) the induced EMF in the secondary coil.",
+      "ans": "[1M] **(i) Change in Flux Linkage ($\\Delta\\Phi_2$):** $$\\Delta\\Phi_2 = M\\,\\Delta I_1 = (1.5)(20 - 0) = \\boxed{30\\text{ Wb}}$$\n[1M] **(ii) Induced EMF ($|\\mathcal{E}_2|$):** $$|\\mathcal{E}_2| = \\frac{\\Delta\\Phi_2}{\\Delta t} = \\frac{30}{0.50} = \\boxed{60\\text{ V}}$$",
+      "tip": "Direct NCERT Exercise 6.9—always include units ($\\text{Wb}$ and $\\text{V}$)!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Factors Affecting Self-Inductance (L) & Mutual Inductance (M) (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "State two factors on which (i) the self-inductance $L$ of a solenoid and (ii) the mutual inductance $M$ of a pair of coils depend. How does $M$ change if the axes of two coils are turned from **coaxial ($0^\\circ$)** to **perpendicular ($90^\\circ$)**?",
+      "ans": "[1M] **Factors:** (i) $L = \\frac{\\mu_0 \\mu_r N^2 A}{l}$ depends on **number of turns ($N$)**, geometry ($A, l$), and **core permeability ($\\mu_r$)**; (ii) $M$ additionally depends on **separation** and **relative orientation** of the two coils.\n[1M] **Orientation Effect:** Coaxial ($0^\\circ$) gives **maximum $M$** (maximum flux linkage); perpendicular ($90^\\circ$) gives **$M = 0$** (zero flux linkage).",
+      "tip": "Frequent 2M CBSE/ISC/WBCHSE conceptual question!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Four Practical Applications of Eddy Currents (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "What are **eddy currents**? Explain briefly any **four** useful applications of eddy currents in engineering and instrumentation.",
+      "ans": "[0.5M] **Definition:** Swirling closed loops of induced current generated inside the bulk volume of a solid conductor subjected to a changing magnetic flux.\n[1.5M] **Four Applications:** (1) **Magnetic braking** in electric trains (smooth, frictionless braking); (2) **Electromagnetic damping** in dead-beat moving coil galvanometers; (3) **Induction furnace** (melting metals via intense eddy Joule heat); (4) **Electric power/energy meters** (rotating aluminium disc).",
+      "tip": "ISC & WBCHSE syllabus—name and give a 1-line mechanism for all four applications!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Time-Varying Magnetic Flux — Instantaneous EMF, Current & Total Charge (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "The magnetic flux linked with a single-turn closed loop of resistance $R = 10\\,\\Omega$ varies with time $t$ (in seconds) as $\\Phi_B(t) = (6t^2 + 7t + 1)\\text{ mWb}$. Calculate:\n(i) the magnitude of induced EMF at $t = 2\\text{ s}$,\n(ii) the induced current at $t = 2\\text{ s}$, and\n(iii) the total charge flowing through the loop between $t = 0$ and $t = 2\\text{ s}$.",
+      "ans": "[0.5M] **Given (in SI Units):**\nFlux $\\Phi_B(t) = (6t^2 + 7t + 1) \\times 10^{-3}\\text{ Wb}$; Resistance $R = 10\\,\\Omega$; $N = 1$.\n[1M] **(i) Magnitude of Induced EMF at $t = 2\\text{ s}$:**\nBy Faraday's second law, $|\\mathcal{E}(t)| = \\left|\\frac{d\\Phi_B}{dt}\\right|$:\n$$|\\mathcal{E}(t)| = \\frac{d}{dt}\\left[(6t^2 + 7t + 1) \\times 10^{-3}\\right] = (12t + 7) \\times 10^{-3}\\text{ V}$$\nSubstituting $t = 2\\text{ s}$:\n$$|\\mathcal{E}| = [12(2) + 7] \\times 10^{-3} = (24 + 7) \\times 10^{-3} = 31 \\times 10^{-3}\\text{ V} = \\boxed{31\\text{ mV}}$$\n[0.5M] **(ii) Induced Current at $t = 2\\text{ s}$:**\n$$I = \\frac{|\\mathcal{E}|}{R} = \\frac{31 \\times 10^{-3}}{10} = 3.1 \\times 10^{-3}\\text{ A} = \\boxed{3.1\\text{ mA}}$$\n[1M] **(iii) Total Induced Charge Between $t = 0$ and $t = 2\\text{ s}$:**\n- At $t = 0$: $\\Phi_1 = [6(0)^2 + 7(0) + 1]\\text{ mWb} = 1\\text{ mWb}$.\n- At $t = 2\\text{ s}$: $\\Phi_2 = [6(2)^2 + 7(2) + 1]\\text{ mWb} = (24 + 14 + 1)\\text{ mWb} = 39\\text{ mWb}$.\n- Flux change: $\\Delta\\Phi_B = \\Phi_2 - \\Phi_1 = 39 - 1 = 38\\text{ mWb} = 38 \\times 10^{-3}\\text{ Wb}$.\n$$q = \\frac{|\\Delta\\Phi_B|}{R} = \\frac{38 \\times 10^{-3}}{10} = 3.8 \\times 10^{-3}\\text{ C} = \\boxed{3.8\\text{ mC}}$$",
+      "tip": "Top-3 calculus-based 3M PYQ—don't forget the $\\text{mWb} = 10^{-3}\\text{ Wb}$ prefix!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "Square Loop in Decreasing North-East Magnetic Field (NCERT Ex 6.4)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A square loop of side $10\\text{ cm}$ and resistance $0.50\\,\\Omega$ is placed vertically in the **East–West plane**. A uniform magnetic field of $0.10\\text{ T}$ is set up across the plane in the **North–East direction**. The magnetic field is decreased to zero in $0.70\\text{ s}$ at a steady rate. Determine the magnitudes of (i) initial magnetic flux, (ii) induced EMF, and (iii) induced current during this time interval.",
+      "ans": "[0.5M] **Given & Orientation Geometry:**\nSide $a = 10\\text{ cm} = 0.10\\text{ m} \\implies$ Area $A = a^2 = 0.01\\text{ m}^2$; resistance $R = 0.50\\,\\Omega$; initial field $B_1 = 0.10\\text{ T}$; final field $B_2 = 0$; time $\\Delta t = 0.70\\text{ s}$.\nSince the loop lies vertically in the **East–West plane**, its area normal $\\hat{n}$ points along the **North–South line**. The magnetic field $\\vec{B}$ points **North–East**, making an angle $\\theta = 45^\\circ$ with the area normal $\\hat{n}$.\n[1M] **(i) Initial & Final Magnetic Flux ($\\Phi_1, \\Phi_2$):**\n$$\\Phi_1 = B_1 A \\cos\\theta = (0.10)(0.01)\\cos 45^\\circ = \\frac{10^{-3}}{\\sqrt{2}} \\approx \\boxed{7.07 \\times 10^{-4}\\text{ Wb}}$$\nWhen $B_2 = 0$, final flux $\\Phi_2 = 0$.\n[0.75M] **(ii) Magnitude of Induced EMF ($|\\mathcal{E}|$):**\n$$|\\mathcal{E}| = \\frac{|\\Phi_2 - \\Phi_1|}{\\Delta t} = \\frac{7.071 \\times 10^{-4}}{0.70} \\approx 1.01 \\times 10^{-3}\\text{ V} \\approx \\boxed{1.0\\text{ mV}}$$\n[0.75M] **(iii) Magnitude of Induced Current ($I$):**\n$$I = \\frac{|\\mathcal{E}|}{R} = \\frac{1.01 \\times 10^{-3}}{0.50} \\approx 2.02 \\times 10^{-3}\\text{ A} \\approx \\boxed{2.0\\text{ mA}}$$",
+      "tip": "Direct NCERT Exercise 6.4—explicitly justify why $\\theta = 45^\\circ$ (normal is N–S, field is N–E)!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "Rectangular Wire Loop Exiting Magnetic Field — Longer vs. Shorter Side (NCERT Ex 6.3)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "A rectangular wire loop of sides $8\\text{ cm}$ and $2\\text{ cm}$ with a small cut is moving out of a region of uniform magnetic field of magnitude $0.30\\text{ T}$ directed normal to the loop. Calculate the EMF developed across the cut and how long the induced voltage lasts if the velocity of the loop is $1.0\\text{ cm s}^{-1}$ in a direction normal to: (i) the **longer side**, and (ii) the **shorter side** of the loop.",
+      "ans": "[0.5M] **Given (in SI Units):**\nLength $l = 8\\text{ cm} = 0.08\\text{ m}$; breadth $b = 2\\text{ cm} = 0.02\\text{ m}$; magnetic field $B = 0.30\\text{ T}$; constant velocity $v = 1.0\\text{ cm s}^{-1} = 0.01\\text{ m s}^{-1}$.\n[1.25M] **(i) Velocity Normal to the Longer Side ($l = 0.08\\text{ m}$):**\nHere the effective flux-cutting length inside the field is the longer side $l$:\n$$\\mathcal{E}_1 = B l v = (0.30)(0.08)(0.01) = 2.4 \\times 10^{-4}\\text{ V} = \\boxed{0.24\\text{ mV}}$$\nThe loop must move through a distance equal to its shorter side ($b = 2\\text{ cm}$) to exit completely. Hence duration:\n$$t_1 = \\frac{b}{v} = \\frac{2\\text{ cm}}{1.0\\text{ cm s}^{-1}} = \\boxed{2.0\\text{ s}}$$\n[1.25M] **(ii) Velocity Normal to the Shorter Side ($b = 0.02\\text{ m}$):**\nHere the effective flux-cutting length is the shorter side $b$:\n$$\\mathcal{E}_2 = B b v = (0.30)(0.02)(0.01) = 0.60 \\times 10^{-4}\\text{ V} = \\boxed{0.06\\text{ mV}}$$\nThe loop must move through a distance equal to its longer side ($l = 8\\text{ cm}$) to exit completely. Hence duration:\n$$t_2 = \\frac{l}{v} = \\frac{8\\text{ cm}}{1.0\\text{ cm s}^{-1}} = \\boxed{8.0\\text{ s}}$$\n*(Check: $\\mathcal{E}_1 t_1 = \\mathcal{E}_2 t_2 = 0.48\\text{ mV s} = B l b = \\Delta\\Phi_B$!)*",
+      "tip": "Direct NCERT Exercise 6.3—notice the larger EMF lasts for a shorter time so $\\mathcal{E} t = \\Delta\\Phi_B$ stays identical!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Sliding Rod on U-Rails — EMF, Current, Force & Power Conservation (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "A conducting rod $PQ$ of length $l = 1.0\\text{ m}$ and resistance $R = 2.0\\,\\Omega$ slides smoothly at constant speed $v = 4.0\\text{ m s}^{-1}$ on resistanceless U-shaped metallic rails placed perpendicular to a uniform magnetic field $B = 0.50\\text{ T}$. Calculate: (i) motional EMF and induced current, (ii) external force needed to maintain constant velocity, and (iii) mechanical power supplied and rate of Joule heating.",
+      "ans": "[0.5M] **Given (in SI Units):**\nRod length $l = 1.0\\text{ m}$; resistance $R = 2.0\\,\\Omega$; speed $v = 4.0\\text{ m s}^{-1}$; magnetic field $B = 0.50\\text{ T}$ ($\\vec{v} \\perp \\vec{B} \\perp \\vec{l}$).\n[1M] **(i) Motional EMF ($\\mathcal{E}$) & Induced Current ($I$):**\n$$\\mathcal{E} = B l v = (0.50)(1.0)(4.0) = \\boxed{2.0\\text{ V}}$$\n$$I = \\frac{\\mathcal{E}}{R} = \\frac{2.0}{2.0} = \\boxed{1.0\\text{ A}}$$\n[0.75M] **(ii) External Pulling Force Required ($F_{\\text{ext}}$):**\nThe magnetic field exerts a retarding force $F_m = I l B$ opposing motion. To maintain constant velocity ($a = 0$), external force must equal $F_m$:\n$$F_{\\text{ext}} = F_m = I l B = (1.0)(1.0)(0.50) = \\boxed{0.50\\text{ N}}$$\n[0.75M] **(iii) Mechanical Power & Rate of Joule Heating:**\n- Mechanical power supplied: $P_{\\text{mech}} = F_{\\text{ext}} v = (0.50)(4.0) = \\boxed{2.0\\text{ W}}$.\n- Electrical power dissipated as heat: $P_{\\text{elec}} = I^2 R = (1.0)^2(2.0) = \\boxed{2.0\\text{ W}}$.\nSince $P_{\\text{mech}} = P_{\\text{elec}}$, conservation of energy is verified.",
+      "tip": "Always verify your final arithmetic using $P_{\\text{mech}} = Fv = I^2 R = P_{\\text{elec}}$!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Rotating Metallic Rod — Derivation & EMF/Power Numerical (NCERT Ex 6.4/6.6)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A $1.0\\text{ m}$ long metallic rod is rotated with an angular frequency of $400\\text{ rad s}^{-1}$ about an axis normal to the rod passing through one end, with its outer end touching a circular metallic ring. A constant uniform magnetic field of $0.50\\text{ T}$ acts parallel to the axis. (i) Derive $\\mathcal{E} = \\frac{1}{2}B\\omega l^2$, (ii) calculate the EMF developed between the centre and the ring, and (iii) if a $20\\,\\Omega$ resistor connects centre and ring, find the current and power dissipated.",
+      "ans": "[1M] **(i) Derivation of $\\mathcal{E} = \\frac{1}{2}B\\omega l^2$:**\nConsider a small element $dr$ of the rod at distance $r$ from pivot $O$. Its tangential velocity is $v = r\\omega$ perpendicular to $B$, inducing elementary EMF $d\\mathcal{E} = B v\\,dr = B\\omega r\\,dr$. Integrating from $r = 0$ to $r = l$:\n$$\\mathcal{E} = \\int_0^l B\\omega r\\,dr = B\\omega\\left[\\frac{r^2}{2}\\right]_0^l = \\boxed{\\frac{1}{2}B\\omega l^2}$$\n[1M] **(ii) EMF Developed Between Centre and Ring:**\n**Given:** $l = 1.0\\text{ m},\\; \\omega = 400\\text{ rad s}^{-1},\\; B = 0.50\\text{ T}$.\n$$\\mathcal{E} = \\frac{1}{2}(0.50)(400)(1.0)^2 = \\boxed{100\\text{ V}}$$\n[1M] **(iii) Induced Current & Power Dissipated ($R = 20\\,\\Omega$):**\n$$I = \\frac{\\mathcal{E}}{R} = \\frac{100}{20} = \\boxed{5.0\\text{ A}}, \\qquad P = \\mathcal{E}I = (100)(5.0) = \\boxed{500\\text{ W}}$$",
+      "tip": "Direct NCERT exercise—remember $\\omega$ is already in $\\text{rad s}^{-1}$ here (do NOT multiply by $2\\pi$)!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Mutual Inductance of Two Coplanar Concentric Coils — Derivation & Numerical (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-7",
+      "q": "Two concentric circular coils, one of small radius $r$ ($N_1$ turns) and the other of large radius $R$ ($N_2$ turns, with $r \\ll R$), are placed coplanarly with their centres coinciding.\n(i) Obtain the expression for their mutual inductance $M$.\n(ii) Calculate $M$ when $r = 1.0\\text{ cm},\\; R = 20\\text{ cm},$ and $N_1 = N_2 = 100$ turns.",
+      "ans": "[1.5M] **(i) Derivation of Mutual Inductance ($M$):**\nLet a steady current $I_2$ flow through the larger outer coil of radius $R$ and $N_2$ turns. The magnetic field produced at its centre is:\n$$B_2 = \\frac{\\mu_0 N_2 I_2}{2R}$$\nBecause the inner coil has very small radius ($r \\ll R$), $B_2$ may be treated as practically **uniform** over its entire cross-sectional area $A_1 = \\pi r^2$. Total magnetic flux linked with all $N_1$ turns of the inner coil is:\n$$\\Phi_{12} = N_1 B_2 A_1 = N_1\\left(\\frac{\\mu_0 N_2 I_2}{2R}\\right)(\\pi r^2) = \\left(\\frac{\\mu_0 \\pi N_1 N_2 r^2}{2R}\\right)I_2$$\nComparing with $\\Phi_{12} = M I_2$:\n$$\\boxed{M = \\frac{\\mu_0 \\pi N_1 N_2 r^2}{2R}}$$\n[1.5M] **(ii) Numerical Calculation:**\n**Given:** $r = 1.0\\text{ cm} = 10^{-2}\\text{ m}$, $R = 20\\text{ cm} = 0.20\\text{ m}$, $N_1 = N_2 = 100$, $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$.\n$$M = \\frac{(4\\pi \\times 10^{-7})(\\pi)(100)(100)(10^{-2})^2}{2 \\times 0.20} = \\frac{4\\pi^2 \\times 10^{-7}}{0.40} = 10\\pi^2 \\times 10^{-7}\\text{ H}$$\nUsing $\\pi^2 \\approx 9.87$:\n$$M \\approx 9.87 \\times 10^{-6}\\text{ H} = \\boxed{9.87\\,\\mu\\text{H}}$$",
+      "tip": "Always pass the test current in the **larger outer coil** so its central field is uniform across the small inner coil!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Self-Inductance, Magnetic Energy & Energy Density of a Solenoid (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "An air-core solenoid of length $l = 50\\text{ cm}$ and cross-sectional area $A = 20\\text{ cm}^2$ has $N = 1000$ turns and carries a steady current of $I = 5.0\\text{ A}$. Calculate: (i) its self-inductance $L$, (ii) total magnetic energy stored $U$, and (iii) magnetic energy density $u_B$ inside the solenoid.",
+      "ans": "[0.5M] **Given (in SI Units):**\nLength $l = 50\\text{ cm} = 0.50\\text{ m}$; area $A = 20\\text{ cm}^2 = 2.0 \\times 10^{-3}\\text{ m}^2$; turns $N = 1000$; current $I = 5.0\\text{ A}$; $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$.\n[1M] **(i) Self-Inductance ($L$):**\n$$L = \\frac{\\mu_0 N^2 A}{l} = \\frac{(4\\pi \\times 10^{-7})(1000)^2(2.0 \\times 10^{-3})}{0.50} = \\frac{8\\pi \\times 10^{-4}}{0.50} = 16\\pi \\times 10^{-4}\\text{ H} \\approx \\boxed{5.03\\text{ mH}}$$\n[0.75M] **(ii) Magnetic Potential Energy Stored ($U$):**\n$$U = \\frac{1}{2}LI^2 = \\frac{1}{2}(5.027 \\times 10^{-3})(5.0)^2 = \\frac{1}{2}(5.027 \\times 10^{-3})(25) \\approx \\boxed{6.28 \\times 10^{-2}\\text{ J} = 62.8\\text{ mJ}}$$\n[0.75M] **(iii) Magnetic Energy Density ($u_B$):**\nVolume of solenoid $V = Al = (2.0 \\times 10^{-3})(0.50) = 1.0 \\times 10^{-3}\\text{ m}^3$:\n$$u_B = \\frac{U}{V} = \\frac{6.283 \\times 10^{-2}}{1.0 \\times 10^{-3}} \\approx \\boxed{62.8\\text{ J m}^{-3}}$$\n*(Cross-check via $B = \\mu_0 n I = 4\\pi \\times 10^{-3}\\text{ T}$: $u_B = \\frac{B^2}{2\\mu_0} = 20\\pi = 62.8\\text{ J m}^{-3}$!)*",
+      "tip": "Watch unit conversion: $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, so $20\\text{ cm}^2 = 2.0 \\times 10^{-3}\\text{ m}^2$!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Rotating Circular Coil (AC Generator) — Peak EMF, Current & Average Power (NCERT Ex 6.7)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "A circular coil of radius $10\\text{ cm}$, $100$ turns, and resistance $10\\,\\Omega$ is rotated about its vertical diameter with angular speed $50\\text{ rad s}^{-1}$ in a uniform horizontal magnetic field of $3.0 \\times 10^{-2}\\text{ T}$. Calculate: (i) the maximum (peak) EMF and average EMF over a full cycle, (ii) the maximum induced current, and (iii) the average power lost as Joule heat.",
+      "ans": "[0.5M] **Given (in SI Units):**\nRadius $r = 10\\text{ cm} = 0.10\\text{ m} \\implies$ Area $A = \\pi r^2 = 3.1416 \\times 10^{-2}\\text{ m}^2$; $N = 100$; $R = 10\\,\\Omega$; $\\omega = 50\\text{ rad s}^{-1}$; $B = 3.0 \\times 10^{-2}\\text{ T}$.\n[1M] **(i) Maximum (Peak) EMF ($\\mathcal{E}_0$) & Average EMF:**\n$$\\mathcal{E}_0 = N B A \\omega = (100)(3.0 \\times 10^{-2})(3.1416 \\times 10^{-2})(50) = 1.5\\pi \\approx \\boxed{4.71\\text{ V}}$$\nOver one complete cycle, the positive and negative half-cycles of $\\sin(\\omega t)$ are symmetric and cancel out, so **$\\mathcal{E}_{\\text{avg}} = \\boxed{0}$**.\n[0.75M] **(ii) Maximum Induced Current ($I_0$):**\n$$I_0 = \\frac{\\mathcal{E}_0}{R} = \\frac{4.712}{10} \\approx \\boxed{0.471\\text{ A}}$$\n[0.75M] **(iii) Average Power Dissipated as Joule Heat ($P_{\\text{avg}}$):**\nSince average of $\\sin^2(\\omega t)$ over a full cycle is $\\frac{1}{2}$:\n$$P_{\\text{avg}} = \\frac{1}{2}\\mathcal{E}_0 I_0 = \\frac{1}{2}(4.712)(0.4712) \\approx \\boxed{1.11\\text{ W}}$$\n*(This heat energy is supplied by the external mechanical agent turning the coil against magnetic torque.)*",
+      "tip": "Remember: average EMF over a full cycle is $0$, but average power $\\frac{1}{2}\\mathcal{E}_0 I_0$ is NON-ZERO!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Coupled Inductors in Series Aiding & Opposing + Coupling Coefficient (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-9",
+      "q": "Two coils of self-inductances $L_1 = 8.0\\text{ mH}$ and $L_2 = 2.0\\text{ mH}$ are placed near each other with a mutual inductance of $M = 3.0\\text{ mH}$.\n(i) Calculate the **coefficient of coupling ($k$)** between the coils.\n(ii) Find their equivalent inductance when connected in **series aiding** (fluxes reinforce).\n(iii) Find their equivalent inductance when connected in **series opposing** (fluxes oppose).",
+      "ans": "[0.5M] **Given:**\n$L_1 = 8.0\\text{ mH}$, $L_2 = 2.0\\text{ mH}$, $M = 3.0\\text{ mH}$.\n[1M] **(i) Coefficient of Coupling ($k$):**\nBy definition, $M = k\\sqrt{L_1 L_2} \\implies k = \\frac{M}{\\sqrt{L_1 L_2}}$:\n$$k = \\frac{3.0}{\\sqrt{8.0 \\times 2.0}} = \\frac{3.0}{\\sqrt{16}} = \\frac{3.0}{4.0} = \\boxed{0.75} \\quad (75\\% \\text{ flux linkage})$$\n[0.75M] **(ii) Equivalent Inductance in Series Aiding ($L_{\\text{aid}}$):**\nWhen fluxes reinforce each other, mutual terms add positively:\n$$L_{\\text{aid}} = L_1 + L_2 + 2M = 8.0 + 2.0 + 2(3.0) = \\boxed{16.0\\text{ mH}}$$\n[0.75M] **(iii) Equivalent Inductance in Series Opposing ($L_{\\text{opp}}$):**\nWhen fluxes oppose each other, mutual terms subtract:\n$$L_{\\text{opp}} = L_1 + L_2 - 2M = 8.0 + 2.0 - 2(3.0) = \\boxed{4.0\\text{ mH}}$$",
+      "tip": "ISC & WBCHSE favourite—always check that $0 \\le k \\le 1$ (if $k$ exceeds $1$, re-check your arithmetic)!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Growth of Current in Series L-R Circuit — Time Constant & Half-Value Time (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "An inductor of inductance $L = 0.40\\text{ H}$ and a resistor of resistance $R = 20\\,\\Omega$ are connected in series to a $10\\text{ V}$ DC battery of negligible internal resistance. Calculate:\n(i) the inductive time constant $\\tau$,\n(ii) the steady-state current $I_0$ and the current at $t = \\tau$, and\n(iii) the time taken for the current to grow to **half** its steady-state value ($\\ln 2 = 0.693$).",
+      "ans": "[0.5M] **Given (in SI Units):**\nInductance $L = 0.40\\text{ H}$; resistance $R = 20\\,\\Omega$; battery EMF $\\mathcal{E} = 10\\text{ V}$.\n[0.75M] **(i) Inductive Time Constant ($\\tau$):**\n$$\\tau = \\frac{L}{R} = \\frac{0.40}{20} = \\boxed{0.020\\text{ s} = 20\\text{ ms}}$$\n[0.75M] **(ii) Steady-State Current ($I_0$) & Current at $t = \\tau$:**\n$$I_0 = \\frac{\\mathcal{E}}{R} = \\frac{10}{20} = \\boxed{0.50\\text{ A}}$$\nAt $t = \\tau$, $I(\\tau) = I_0(1 - e^{-1}) = 0.632 I_0$:\n$$I(\\tau) = 0.632 \\times 0.50 = \\boxed{0.316\\text{ A}}$$\n[1M] **(iii) Time Taken to Reach $I = I_0 / 2$:**\nSubstituting $I = 0.5 I_0$ into $I(t) = I_0\\left(1 - e^{-t/\\tau}\\right)$:\n$$0.5 = 1 - e^{-t/\\tau} \\implies e^{-t/\\tau} = 0.5 = \\frac{1}{2} \\implies e^{t/\\tau} = 2$$\nTaking natural logarithm on both sides:\n$$\\frac{t}{\\tau} = \\ln 2 \\implies t = \\tau\\ln 2 = (0.020)(0.693) = 0.01386\\text{ s} \\approx \\boxed{13.9\\text{ ms}}$$",
+      "tip": "ISC & WBCHSE classic—notice half-life $t_{1/2} = \\tau\\ln 2$ is identical in form to RC circuits and radioactivity!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Case Study 1: Lenz's Law, Energy Conservation & Falling Magnets",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "<b>Passage:</b> A strong neodymium bar magnet is dropped vertically down the axis of a long vertical **copper pipe** (which is non-magnetic). Observers notice that instead of falling rapidly under gravity, the magnet floats slowly down the pipe at a nearly constant terminal speed.\n(i) Why does the falling magnet slow down even though copper is non-magnetic (diamagnetic)? (1M)\n(ii) What happens to the mechanical gravitational potential energy lost by the magnet as it descends slowly? (1M)\n(iii) If the copper pipe has a long vertical **slit** cut along its entire length, how will the fall time change? (1M)\n(iv) State the fundamental conservation law underlying Lenz's law. (1M)",
+      "ans": "[1M] **(i)** As the magnet falls, changing magnetic flux induces circular currents in the copper wall; by **Lenz's law**, these induced currents produce an upward opposing magnetic force that brakes the magnet.\n[1M] **(ii)** The lost gravitational potential energy converts into **Joule thermal energy ($I^2 R t$)**, slightly warming the copper pipe.\n[1M] **(iii)** A full vertical slit breaks closed circular current loops, drastically reducing braking currents, so the magnet falls **much faster** (nearly at $g$).\n[1M] **(iv)** **Law of Conservation of Energy**.",
+      "tip": "High-probability CBSE Section D competency case study!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Case Study 2: Wireless Charging & Mutual Induction",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "<b>Passage:</b> Modern wireless smartphone chargers use **mutual induction** between a flat transmitter coil inside the charging pad ($L_1$) and a receiver coil inside the phone ($L_2$). An alternating current changing rapidly at $\\frac{dI_1}{dt} = 400\\text{ A s}^{-1}$ in the pad induces a voltage in the phone's coil. Assume mutual inductance $M = 15\\text{ mH}$.\n(i) Calculate the magnitude of EMF induced in the phone's receiver coil. (1M)\n(ii) Why does a wireless charger **not** work if a steady DC current is supplied to the transmitter coil? (1M)\n(iii) How does the induced voltage change if the phone is lifted slightly upward off the pad? Explain. (1M)\n(iv) If the two coils had identical geometry, how would $M_{12}$ compare with $M_{21}$? (1M)",
+      "ans": "[1M] **(i)** $|\\mathcal{E}_2| = M\\left|\\frac{dI_1}{dt}\\right| = (15 \\times 10^{-3})(400) = \\boxed{6.0\\text{ V}}$.\n[1M] **(ii)** A steady DC current produces a **constant** magnetic flux ($dI_1/dt = 0$), so by Faraday's law induced EMF is strictly **zero**.\n[1M] **(iii)** Lifting the phone increases coil separation, decreasing magnetic flux linkage and **mutual inductance $M$**, so the induced voltage **drops sharply**.\n[1M] **(iv)** By the **Reciprocity Theorem**, **$M_{12} = M_{21}$** always (even when the coils are NOT identical!).",
+      "tip": "Real-world competency question testing Faraday's law, $M$ geometry, and Reciprocity!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "Case Study 3: Eddy Currents in Electromagnetic Braking & Furnaces (ISC/WBCHSE)",
+      "marks": "4M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "<b>Passage:</b> High-speed electric trains employ **eddy current brakes** where strong electromagnets positioned just above the steel rails are switched on during braking. Meanwhile, heavy industrial **induction furnaces** use high-frequency alternating magnetic fields to melt scrap steel inside a crucible without any direct flame.\n(i) Explain briefly how switching on the train's electromagnets slows the train smoothly without mechanical friction. (1M)\n(ii) Why do induction furnaces use **high-frequency** alternating currents rather than $50\\text{ Hz}$? (1M)\n(iii) Why are solid iron cores undesirable inside power transformers? (1M)\n(iv) Suggest one structural modification to cut eddy current losses in transformer cores. (1M)",
+      "ans": "[1M] **(i)** Moving the electromagnets over the steel rails induces strong **eddy currents** in the rails; by Lenz's law, these currents exert an opposing braking force that slows the train smoothly without mechanical wear.\n[1M] **(ii)** Induced EMF ($\\propto d\\Phi/dt \\propto f$) and eddy current Joule heating ($P \\propto f^2$) rise rapidly with frequency, generating intense heat quickly enough to melt steel.\n[1M] **(iii)** Solid cores have very low bulk resistance, allowing huge eddy currents that waste electrical energy as excessive heat ($I^2 R$) and overheat the transformer.\n[1M] **(iv)** Use **thin insulated laminated soft-iron sheets** stacked parallel to the magnetic field.",
+      "tip": "Complete ISC & WBCHSE Eddy Currents competency case study!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Faraday's Laws + Lenz's Law Energy Conservation + Exiting Coil Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(a) State **Faraday's laws** of electromagnetic induction and **Lenz's law**. Show clearly how Lenz's law is a direct consequence of the **law of conservation of energy**. (3M)\n(b) A flat circular coil of $50$ turns, area $0.04\\text{ m}^2$, and resistance $5.0\\,\\Omega$ lies perpendicular to a uniform magnetic field of $0.25\\text{ T}$. It is pulled completely out of the field in $0.10\\text{ s}$. Calculate (i) average induced EMF, (ii) average induced current, and (iii) total charge circulated. (2M)",
+      "ans": "[1.5M] **(a) Statement of Faraday's Laws & Lenz's Law:**\n- **Faraday's First Law:** Whenever magnetic flux linked with a closed circuit changes, an induced EMF is set up in it and lasts as long as the flux continues to change.\n- **Faraday's Second Law:** The magnitude of induced EMF equals the time rate of change of magnetic flux linkage: $\\mathcal{E} = -N\\frac{d\\Phi_B}{dt}$.\n- **Lenz's Law:** The polarity of induced EMF is always such that it tends to **oppose the change in magnetic flux** that produced it.\n[1.5M] **Proof of Conservation of Energy:**\nWhen the North pole of a bar magnet is pushed toward a closed coil, Lenz's law induces a **North pole** (anti-clockwise current) on the nearer face, **repelling** the magnet. When pulled away, it induces a **South pole** (clockwise current), **attracting** the magnet back. In BOTH cases, an external mechanical agent must do positive work against the opposing magnetic force—and this mechanical work converts directly into electrical/Joule heat energy ($I^2 Rt$). If Lenz's law were reversed, the magnet would self-accelerate while generating free electrical energy—violating conservation of energy.\n[2M] **(b) Numerical ($N = 50,\\; A = 0.04\\text{ m}^2,\\; R = 5.0\\,\\Omega,\\; B = 0.25\\text{ T},\\; \\Delta t = 0.10\\text{ s}$):**\n- **Initial & Final Flux Linkage:** $\\Phi_1 = NBA = (50)(0.25)(0.04) = 0.50\\text{ Wb}$; $\\Phi_2 = 0 \\implies |\\Delta\\Phi| = 0.50\\text{ Wb}$.\n- **(i) Average Induced EMF:** $|\\mathcal{E}_{\\text{avg}}| = \\frac{|\\Delta\\Phi|}{\\Delta t} = \\frac{0.50}{0.10} = \\boxed{5.0\\text{ V}}$.\n- **(ii) Average Induced Current:** $I = \\frac{|\\mathcal{E}_{\\text{avg}}|}{R} = \\frac{5.0}{5.0} = \\boxed{1.0\\text{ A}}$.\n- **(iii) Total Induced Charge:** $q = \\frac{|\\Delta\\Phi|}{R} = \\frac{0.50}{5.0} = \\boxed{0.10\\text{ C}}$.",
+      "tip": "Always address BOTH approaching and receding magnet cases in the energy-conservation proof!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "Motional EMF (Flux + Lorentz Proof) + Energy Conservation + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "(a) Derive the expression $\\mathcal{E} = Blv$ for the **motional EMF** induced across a straight conductor sliding on U-shaped rails in a uniform perpendicular magnetic field using (i) **Faraday's law**, and (ii) **magnetic Lorentz force**. Show that mechanical power supplied equals electrical Joule heat dissipated. (3.5M)\n(b) A $0.50\\text{ m}$ rod of resistance $4.0\\,\\Omega$ slides at $5.0\\text{ m s}^{-1}$ across rails in $B = 0.40\\text{ T}$. Find $\\mathcal{E}$, $I$, opposing force $F_m$, and power dissipated. (1.5M)",
+      "ans": "[1M] **(a)(i) Flux-Change Derivation:**\nConsider a straight conductor $PQ$ of length $l$ sliding leftward at constant speed $v$ on frictionless U-rails in uniform field $B$ (into page). At instant $t$, enclosed area is $lx$, so $\\Phi_B = Blx$. Since $x$ decreases at rate $\\frac{dx}{dt} = -v$:\n$$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = -Bl\\frac{dx}{dt} = \\boxed{Blv}$$\n[1M] **(ii) Lorentz Force Derivation:**\nEach free electron ($-e$) moving with the rod at speed $v$ experiences magnetic Lorentz force $F_m = evB$ along the rod, accumulating charge at the ends until internal electric field $E = \\mathcal{E}/l$ balances $F_m$:\n$$eE = evB \\implies \\frac{\\mathcal{E}}{l} = vB \\implies \\boxed{\\mathcal{E} = Blv}$$\n[1.5M] **Energy Conservation Proof:**\nInduced current $I = \\frac{\\mathcal{E}}{R} = \\frac{Blv}{R}$ experiences opposing magnetic force $F_m = IlB = \\frac{B^2 l^2 v}{R}$. To sustain constant speed $v$, external pulling force $F_{\\text{ext}} = F_m$ supplies mechanical power:\n$$P_{\\text{mech}} = F_{\\text{ext}} v = \\frac{B^2 l^2 v^2}{R}$$\nRate of electrical Joule heating in resistance $R$:\n$$P_{\\text{elec}} = I^2 R = \\left(\\frac{Blv}{R}\\right)^2 R = \\frac{B^2 l^2 v^2}{R} = P_{\\text{mech}}$$\n[1.5M] **(b) Numerical ($l = 0.50\\text{ m},\\; B = 0.40\\text{ T},\\; v = 5.0\\text{ m s}^{-1},\\; R = 4.0\\,\\Omega$):**\n- **EMF:** $\\mathcal{E} = (0.40)(0.50)(5.0) = \\boxed{1.0\\text{ V}}$; **Current:** $I = \\frac{1.0}{4.0} = \\boxed{0.25\\text{ A}}$.\n- **Opposing Force:** $F_m = IlB = (0.25)(0.50)(0.40) = \\boxed{0.05\\text{ N}}$.\n- **Power Dissipated:** $P = I^2 R = (0.25)^2(4.0) = \\boxed{0.25\\text{ W}}$ ($= F_m v$).",
+      "tip": "Flagship 5M derivation covering both macroscopic Faraday and microscopic Lorentz origins!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Self-Inductance of Long Solenoid + Magnetic Energy & Density + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "(a) Define **self-inductance ($L$)** and its SI unit. Derive expressions for (i) the self-inductance of a long air-core solenoid, (ii) the magnetic potential energy $U = \\frac{1}{2}LI^2$ stored in an inductor, and (iii) magnetic energy density $u_B = \\frac{B^2}{2\\mu_0}$. (3.5M)\n(b) A long air-core solenoid of length $1.0\\text{ m}$, cross-sectional area $10\\text{ cm}^2$, and $1000$ turns carries $2.0\\text{ A}$. Calculate $L$, $U$, and the new inductance $L'$ if a soft iron core ($\\mu_r = 200$) is inserted. (1.5M)",
+      "ans": "[1M] **(a) Definition & Self-Inductance of Long Solenoid:**\nSelf-inductance $L$ is the magnetic flux linked with a coil per unit current ($L = \\Phi/I$); SI unit is **henry ($\\text{H}$)** ($1\\text{ H}$ = EMF of $1\\text{ V}$ induced when current changes at $1\\text{ A s}^{-1}$).\nInside a long solenoid ($l, A, N$, $n = N/l$), $B = \\frac{\\mu_0 N I}{l}$. Total flux linkage $\\Phi_{\\text{total}} = N(BA) = \\frac{\\mu_0 N^2 A I}{l}$, hence:\n$$\\boxed{L = \\frac{\\Phi_{\\text{total}}}{I} = \\frac{\\mu_0 N^2 A}{l} = \\mu_0 n^2 A l}$$\n[1.5M] **Magnetic Energy Stored ($U$) & Energy Density ($u_B$):**\nTo build current from $0$ to $I$ against back EMF $|\\mathcal{E}| = L\\frac{di}{dt}$, elementary work done is $dW = |\\mathcal{E}|i\\,dt = Li\\,di$. Integrating:\n$$U = \\int_0^I Li\\,di = \\boxed{\\frac{1}{2}LI^2}$$\nSubstituting $L = \\mu_0 n^2 Al$ and $I = \\frac{B}{\\mu_0 n}$ into energy per unit volume $u_B = U/(Al)$:\n$$u_B = \\frac{\\frac{1}{2}(\\mu_0 n^2 Al)\\left(\\frac{B}{\\mu_0 n}\\right)^2}{Al} = \\boxed{\\frac{B^2}{2\\mu_0}}$$\n[1.5M] **(b) Numerical ($l = 1.0\\text{ m},\\; A = 10\\text{ cm}^2 = 10^{-3}\\text{ m}^2,\\; N = 1000,\\; I = 2.0\\text{ A}$):**\n- **Air-Core $L$:** $L = \\frac{(4\\pi \\times 10^{-7})(10^6)(10^{-3})}{1.0} = 4\\pi \\times 10^{-4} \\approx \\boxed{1.26\\text{ mH}}$.\n- **Stored Energy $U$:** $U = \\frac{1}{2}(1.257 \\times 10^{-3})(2.0)^2 \\approx \\boxed{2.51\\text{ mJ}}$.\n- **With Iron Core ($\\mu_r = 200$):** $L' = \\mu_r L = 200 \\times 1.257\\text{ mH} \\approx \\boxed{0.251\\text{ H}}$.",
+      "tip": "Always convert $10\\text{ cm}^2 = 10 \\times 10^{-4} = 10^{-3}\\text{ m}^2$ cleanly in the Given block!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Mutual Inductance of Two Coaxial Solenoids + Reciprocity + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Define **mutual inductance ($M$)** of a pair of coils. Derive the expression for the mutual inductance of **two long coaxial solenoids** of equal length $l$ and radii $r_1 < r_2$, and prove the **reciprocity theorem ($M_{12} = M_{21}$)**. (3.5M)\n(b) Two long coaxial solenoids of length $1.0\\text{ m}$ have inner radius $r_1 = 2.0\\text{ cm}$ ($N_1 = 500$ turns) and outer radius $r_2 = 4.0\\text{ cm}$ ($N_2 = 1000$ turns). Find $M$, and the EMF induced in the inner solenoid if current in the outer solenoid changes at $10\\text{ A s}^{-1}$. (1.5M)",
+      "ans": "[1M] **(a) Definition & Setup:**\nMutual inductance $M$ equals the magnetic flux linked with the secondary coil per unit current in the primary coil ($\\Phi_2 = MI_1$); SI unit: **henry ($\\text{H}$)**.\nConsider inner solenoid $S_1$ (radius $r_1$, $N_1 = n_1 l$, area $A_1 = \\pi r_1^2$) nested coaxially inside outer solenoid $S_2$ (radius $r_2 > r_1$, $N_2 = n_2 l$) of equal length $l$.\n[1.25M] **Case 1: Current $I_2$ in Outer Solenoid $S_2$ ($M_{12}$):**\nUniform internal field of $S_2$ is $B_2 = \\mu_0 n_2 I_2$, passing uniformly through $S_1$:\n$$\\Phi_{12} = N_1 B_2 A_1 = (n_1 l)(\\mu_0 n_2 I_2)(\\pi r_1^2) \\implies \\boxed{M_{12} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$$\n[1.25M] **Case 2: Current $I_1$ in Inner Solenoid $S_1$ ($M_{21}$) & Reciprocity:**\nField $B_1 = \\mu_0 n_1 I_1$ is strictly confined **inside** $S_1$ (area $\\pi r_1^2$, zero outside $S_1$). Therefore, flux through each turn of outer solenoid $S_2$ is still $B_1(\\pi r_1^2)$:\n$$\\Phi_{21} = N_2 B_1 A_1 = (n_2 l)(\\mu_0 n_1 I_1)(\\pi r_1^2) \\implies \\boxed{M_{21} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$$\nHence $M_{12} = M_{21} = M = \\frac{\\mu_0 N_1 N_2 A_1}{l}$ (**Reciprocity Theorem** proved).\n[1.5M] **(b) Numerical ($l = 1.0\\text{ m},\\; r_1 = 0.02\\text{ m},\\; N_1 = 500,\\; N_2 = 1000$):**\nInner cross-sectional area $A_1 = \\pi r_1^2 = 3.1416 \\times (0.02)^2 = 1.257 \\times 10^{-3}\\text{ m}^2$ (ignore $r_2 = 4.0\\text{ cm}$!).\n- **Mutual Inductance:**\n$$M = \\frac{(4\\pi \\times 10^{-7})(500)(1000)(1.257 \\times 10^{-3})}{1.0} = 7.90 \\times 10^{-4}\\text{ H} = \\boxed{0.79\\text{ mH}}$$\n- **Induced EMF in Inner Solenoid ($dI_2/dt = 10\\text{ A s}^{-1}$):**\n$$|\\mathcal{E}_1| = M\\left|\\frac{dI_2}{dt}\\right| = (0.79 \\times 10^{-3})(10) = \\boxed{7.9\\text{ mV}}$$",
+      "tip": "The #1 most repeated 5M Mutual Induction proof in CBSE, ISC, and WBCHSE—never use outer radius $r_2$!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "AC Generator Principle, Labelled Diagram, Derivation & Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "(a) With a neat labelled diagram, explain the principle and working of an **AC Generator**. Derive the expression $\\mathcal{E} = NBA\\omega\\sin(\\omega t)$ for the instantaneous induced EMF, and sketch its variation over one full rotation. (3.5M)\n(b) An AC generator coil has $200$ turns, area $0.05\\text{ m}^2$, and rotates at $50\\text{ Hz}$ in a uniform magnetic field of $0.20\\text{ T}$. Calculate (i) peak EMF $\\mathcal{E}_0$, and (ii) RMS EMF $\\mathcal{E}_{\\text{rms}}$. (1.5M)",
+      "ans": "[1M] **(a) Principle & Construction:**\nWorks on **electromagnetic induction**—converting mechanical energy into sinusoidal alternating electrical energy by rotating an armature coil ($N$ turns, area $A$) uniformly in a magnetic field $\\vec{B}$. Key parts: **Field magnet ($N$-$S$)**, **Armature coil ($ABCD$)**, two complete **Slip rings ($R_1, R_2$)** rotating with the coil, and stationary **Carbon brushes ($B_1, B_2$)** connected to the external load.\n[1.5M] **Derivation of Instantaneous Induced EMF:**\nLet the coil rotate at constant angular velocity $\\omega = 2\\pi f$. At time $t$, angle between area normal $\\vec{A}$ and $\\vec{B}$ is $\\theta = \\omega t$, so total flux linkage is:\n$$\\Phi_B(t) = N B A \\cos(\\omega t)$$\nBy Faraday's law:\n$$\\mathcal{E}(t) = -\\frac{d\\Phi_B}{dt} = -NBA\\frac{d}{dt}[\\cos(\\omega t)] = -NBA(-\\omega\\sin\\omega t) = \\boxed{NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(\\omega t)}$$\nwhere peak EMF $\\mathcal{E}_0 = NBA\\omega$.\n[1M] **Working & Sinusoidal Graph:**\nDuring the first half-rotation ($0 \\to \\pi$), current flows in one direction ($\\mathcal{E} > 0$, peaking at $90^\\circ$ when plane $\\parallel \\vec{B}$); during the second half-rotation ($\\pi \\to 2\\pi$), arms $AB$ and $CD$ reverse motion direction, reversing polarity ($\\mathcal{E} < 0$, peaking at $270^\\circ$). Plot a smooth sine wave from $0$ to $2\\pi$ marking $+\\mathcal{E}_0$ and $-\\mathcal{E}_0$.\n[1.5M] **(b) Numerical ($N = 200,\\; A = 0.05\\text{ m}^2,\\; B = 0.20\\text{ T},\\; f = 50\\text{ Hz} \\implies \\omega = 100\\pi\\text{ rad s}^{-1}$):**\n- **(i) Peak EMF:** $\\mathcal{E}_0 = NBA\\omega = (200)(0.20)(0.05)(100\\pi) = 200\\pi \\approx \\boxed{628.3\\text{ V}}$.\n- **(ii) RMS EMF:** $\\mathcal{E}_{\\text{rms}} = \\frac{\\mathcal{E}_0}{\\sqrt{2}} = \\frac{628.3}{1.414} \\approx \\boxed{444.3\\text{ V}}$.",
+      "tip": "Always clearly distinguish the **two complete slip rings** (AC generator) from a split-ring commutator (DC dynamo)!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Growth & Decay of Current in Series L-R Circuit + Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "(a) Derive the expressions for the **growth** and **decay** of current in a series $L$-$R$ circuit connected to a DC source $\\mathcal{E}$. Define **inductive time constant ($\\tau = L/R$)** and sketch both graphs. (3.5M)\n(b) A series circuit with $L = 2.0\\text{ H}$ and $R = 10\\,\\Omega$ is connected to a $20\\text{ V}$ DC supply. Calculate (i) time constant $\\tau$, (ii) initial rate of rise of current at $t = 0$, and (iii) maximum magnetic energy stored at steady state. (1.5M)",
+      "ans": "[1.5M] **(a) Growth of Current ($I = 0$ at $t = 0$):**\nApplying Kirchhoff's loop rule after closing switch: $\\mathcal{E} - L\\frac{dI}{dt} - IR = 0$. Setting steady current $I_0 = \\mathcal{E}/R$:\n$$L\\frac{dI}{dt} = R(I_0 - I) \\implies \\frac{dI}{I_0 - I} = \\frac{R}{L}\\,dt$$\nIntegrating from $0$ to $I$ over $0$ to $t$:\n$$\\left[-\\ln(I_0 - I)\\right]_0^I = \\frac{R}{L}t \\implies \\ln\\left(\\frac{I_0 - I}{I_0}\\right) = -\\frac{R}{L}t \\implies \\boxed{I(t) = I_0\\left(1 - e^{-t/\\tau}\\right)}$$\n[1M] **Decay of Current ($I = I_0$ at $t = 0$, Source Shorted):**\nLoop rule: $L\\frac{dI}{dt} + IR = 0 \\implies \\frac{dI}{I} = -\\frac{R}{L}\\,dt$. Integrating from $I_0$ to $I$:\n$$\\ln\\left(\\frac{I}{I_0}\\right) = -\\frac{R}{L}t \\implies \\boxed{I(t) = I_0 e^{-t/\\tau}}$$\n[1M] **Time Constant ($\\tau = L/R$) & Graphs:**\nTime in which current rises to **$63.2\\%\\,I_0$** during growth or decays to **$36.8\\%\\,I_0$** during decay. Sketch exponential growth asymptotically approaching $I_0$ and exponential decay approaching $0$.\n[1.5M] **(b) Numerical ($L = 2.0\\text{ H},\\; R = 10\\,\\Omega,\\; \\mathcal{E} = 20\\text{ V}$):**\n- **(i) Time Constant:** $\\tau = \\frac{L}{R} = \\frac{2.0}{10} = \\boxed{0.20\\text{ s}}$.\n- **(ii) Initial Rate of Rise ($t = 0 \\implies I = 0$):** From $\\mathcal{E} = L\\frac{dI}{dt} + IR$: $$\\left.\\frac{dI}{dt}\\right|_{t=0} = \\frac{\\mathcal{E}}{L} = \\frac{20}{2.0} = \\boxed{10\\text{ A s}^{-1}}$$\n- **(iii) Steady-State Stored Energy ($I_0 = \\frac{20}{10} = 2.0\\text{ A}$):** $$U = \\frac{1}{2}L I_0^2 = \\frac{1}{2}(2.0)(2.0)^2 = \\boxed{4.0\\text{ J}}$$",
+      "tip": "Complete 5M ISC & WBCHSE $L$-$R$ transient answer—notice $\\left.\\frac{dI}{dt}\\right|_{t=0} = \\frac{\\mathcal{E}}{L}$ is independent of $R$!"
+    }
+  ]
+}
