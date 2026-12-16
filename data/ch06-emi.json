@@ -183,7 +183,6 @@
       "marks": "3M",
       "priority": "Tier 1",
       "boards": [
-        "CBSE",
         "ISC",
         "WBCHSE"
       ],
@@ -501,6 +500,59 @@
           "math": "Loop equation $L\\frac{dI}{dt} + IR = 0 \\implies \\frac{dI}{I} = -\\frac{R}{L}\\,dt$. Integrating from $I_0$ to $I$: $$\\boxed{I(t) = I_0 e^{-t/\\tau}}$$ At $t = \\tau = L/R$: growth reaches **$63.2\\%\\,I_0$**; decay drops to **$36.8\\%\\,I_0$**."
         }
       ]
+    },
+    {
+      "id": "der-15",
+      "title": "Self-Inductance of a Circular Coil & a Toroid",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Circular Coil ($N$ Turns, Radius $R$)",
+          "math": "Magnetic field at the centre of a closely wound circular coil carrying current $I$ is $B = \\frac{\\mu_0 N I}{2R}$. Taking $B$ approximately uniform across area $A = \\pi R^2$, total flux linkage is $\\Phi = N B A = \\frac{\\mu_0 \\pi N^2 R}{2} I$, giving: $$\\boxed{L_{\\text{coil}} = \\frac{\\mu_0 \\pi N^2 R}{2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Toroid ($N$ Turns, Mean Radius $r$, Core Area $A$)",
+          "math": "Internal field inside a toroid is $B = \\frac{\\mu_0 N I}{2\\pi r}$. Total flux linkage $\\Phi = N B A = \\frac{\\mu_0 N^2 A}{2\\pi r} I$, giving: $$\\boxed{L_{\\text{toroid}} = \\frac{\\mu_0 N^2 A}{2\\pi r}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-16",
+      "title": "Flux (Φ-t) & Induced EMF (ε-t) Graphs for a Square Loop Crossing a Uniform Magnetic Field",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-g1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><line x1='30' y1='144' x2='202' y2='144' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><line x1='30' y1='144' x2='30' y2='24' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><polyline points='30,144 68,48 144,48 182,144' fill='rgba(30,58,138,0.08)' stroke='#1e3a8a' stroke-width='2.6'/><line x1='68' y1='144' x2='68' y2='48' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='144' y1='144' x2='144' y2='48' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='3,3'/><text x='36' y='34' font-size='11' font-weight='bold' fill='#1e3a8a'>ΦB</text><text x='194' y='158' font-size='11' font-weight='bold' fill='#0f172a'>t</text><text x='62' y='158' font-size='10' fill='#475569'>t₁</text><text x='138' y='158' font-size='10' fill='#475569'>t₂</text><text x='176' y='158' font-size='10' fill='#475569'>t₃</text><text x='78' y='42' font-size='10' font-weight='bold' fill='#1e3a8a'>Φmax = Ba²</text><text x='44' y='178' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Magnetic Flux vs. t</text><line x1='234' y1='90' x2='412' y2='90' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><line x1='234' y1='154' x2='234' y2='24' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><polyline points='234,132 272,132 272,90 348,90 348,48 386,48 386,90' fill='none' stroke='#dc2626' stroke-width='2.6'/><text x='240' y='34' font-size='11' font-weight='bold' fill='#dc2626'>ε</text><text x='404' y='105' font-size='11' font-weight='bold' fill='#0f172a'>t</text><text x='240' y='146' font-size='10' font-weight='bold' fill='#dc2626'>-Bav</text><text x='350' y='42' font-size='10' font-weight='bold' fill='#15803d'>+Bav</text><text x='294' y='83' font-size='10' font-weight='bold' fill='#64748b'>ε = 0</text><text x='254' y='178' font-size='11' font-weight='bold' fill='#dc2626'>(b) Induced EMF vs. t</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Stage 1: Entering the Field ($0 \\le t \\le t_1$, $t_1 = a/v$)",
+          "math": "Area inside field increases linearly ($A = avt$), so $\\Phi_B = Bavt$ rises linearly from $0$ to $Ba^2$. Induced EMF is **constant and negative**: $\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = \\boxed{-Bav}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Stage 2: Moving Completely Inside ($t_1 < t \\le t_2$)",
+          "math": "Entire loop stays inside the uniform field ($L > a$), so flux stays **constant** at $\\Phi_{\\max} = Ba^2$ and induced EMF is strictly **$\\boxed{\\mathcal{E} = 0}$**."
+        },
+        {
+          "mark": "1M",
+          "label": "Stage 3: Exiting the Field ($t_2 < t \\le t_3$)",
+          "math": "Flux decreases linearly from $Ba^2$ back to $0$, reversing the polarity of the constant induced EMF: $\\boxed{\\mathcal{E} = +Bav}$."
+        }
+      ]
     }
   ],
   "diagrams": [
@@ -726,6 +778,17 @@
       "expr": "$$I_{\\text{growth}} = I_0\\left(1 - e^{-t/\\tau}\\right), \\qquad I_{\\text{decay}} = I_0 e^{-t/\\tau}$$\n$$\\tau = \\frac{L}{R}, \\qquad I_0 = \\frac{\\mathcal{E}}{R}$$",
       "units": "ISC & WBCHSE; at $t = \\tau$: $63.2\\%$ growth, $36.8\\%$ decay",
       "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "Circular Coil, Toroid & Wire–Square Loop Inductances",
+      "expr": "$$L_{\\text{coil}} = \\frac{\\mu_0 \\pi N^2 R}{2}, \\qquad L_{\\text{toroid}} = \\frac{\\mu_0 N^2 A}{2\\pi r}$$\n$$M_{\\text{wire-loop}} = \\frac{\\mu_0 a}{2\\pi}\\ln\\left(1 + \\frac{a}{d}\\right)$$",
+      "units": "For fixed wire length rewound to half radius ($R' = R/2, N' = 2N$): $L' = 2L$",
+      "boards": [
+        "CBSE",
         "ISC",
         "WBCHSE"
       ]
@@ -1104,6 +1167,42 @@
       ],
       "ans": 2,
       "exp": "$I(\\tau) = I_0(1 - e^{-1}) = I_0(1 - 0.368) = 0.632 I_0 = 63.2\\%$."
+    },
+    {
+      "id": "drl-17",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A horizontal metallic rod aligned along the **East–West** direction falls freely under gravity in Earth's horizontal magnetic field (South $\\to$ North). Which end of the rod acquires the **higher electrical potential**?",
+      "options": [
+        "Western end",
+        "Eastern end",
+        "Both ends stay at the same potential",
+        "Potential alternates between East and West"
+      ],
+      "ans": 1,
+      "exp": "By Fleming's Right-Hand Rule ($\u000bec{v}$ downward, $\u000bec{B}_H$ North), induced EMF acts West $\\to$ East inside the rod, making the **Eastern end** at higher potential."
+    },
+    {
+      "id": "drl-18",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A rectangular loop and a circular loop move out of a uniform perpendicular magnetic field with the **same constant velocity**. During exit, the induced EMF is constant in:",
+      "options": [
+        "Both loops",
+        "Neither loop",
+        "Only the circular loop",
+        "Only the rectangular loop"
+      ],
+      "ans": 3,
+      "exp": "In a rectangular loop, area exits at a constant rate ($dA/dt = bv$), producing constant EMF; in a circular loop, the boundary chord length varies continuously."
     }
   ],
   "questions": [
@@ -1576,6 +1675,89 @@
       "q": "(a) Derive the expressions for the **growth** and **decay** of current in a series $L$-$R$ circuit connected to a DC source $\\mathcal{E}$. Define **inductive time constant ($\\tau = L/R$)** and sketch both graphs. (3.5M)\n(b) A series circuit with $L = 2.0\\text{ H}$ and $R = 10\\,\\Omega$ is connected to a $20\\text{ V}$ DC supply. Calculate (i) time constant $\\tau$, (ii) initial rate of rise of current at $t = 0$, and (iii) maximum magnetic energy stored at steady state. (1.5M)",
       "ans": "[1.5M] **(a) Growth of Current ($I = 0$ at $t = 0$):**\nApplying Kirchhoff's loop rule after closing switch: $\\mathcal{E} - L\\frac{dI}{dt} - IR = 0$. Setting steady current $I_0 = \\mathcal{E}/R$:\n$$L\\frac{dI}{dt} = R(I_0 - I) \\implies \\frac{dI}{I_0 - I} = \\frac{R}{L}\\,dt$$\nIntegrating from $0$ to $I$ over $0$ to $t$:\n$$\\left[-\\ln(I_0 - I)\\right]_0^I = \\frac{R}{L}t \\implies \\ln\\left(\\frac{I_0 - I}{I_0}\\right) = -\\frac{R}{L}t \\implies \\boxed{I(t) = I_0\\left(1 - e^{-t/\\tau}\\right)}$$\n[1M] **Decay of Current ($I = I_0$ at $t = 0$, Source Shorted):**\nLoop rule: $L\\frac{dI}{dt} + IR = 0 \\implies \\frac{dI}{I} = -\\frac{R}{L}\\,dt$. Integrating from $I_0$ to $I$:\n$$\\ln\\left(\\frac{I}{I_0}\\right) = -\\frac{R}{L}t \\implies \\boxed{I(t) = I_0 e^{-t/\\tau}}$$\n[1M] **Time Constant ($\\tau = L/R$) & Graphs:**\nTime in which current rises to **$63.2\\%\\,I_0$** during growth or decays to **$36.8\\%\\,I_0$** during decay. Sketch exponential growth asymptotically approaching $I_0$ and exponential decay approaching $0$.\n[1.5M] **(b) Numerical ($L = 2.0\\text{ H},\\; R = 10\\,\\Omega,\\; \\mathcal{E} = 20\\text{ V}$):**\n- **(i) Time Constant:** $\\tau = \\frac{L}{R} = \\frac{2.0}{10} = \\boxed{0.20\\text{ s}}$.\n- **(ii) Initial Rate of Rise ($t = 0 \\implies I = 0$):** From $\\mathcal{E} = L\\frac{dI}{dt} + IR$: $$\\left.\\frac{dI}{dt}\\right|_{t=0} = \\frac{\\mathcal{E}}{L} = \\frac{20}{2.0} = \\boxed{10\\text{ A s}^{-1}}$$\n- **(iii) Steady-State Stored Energy ($I_0 = \\frac{20}{10} = 2.0\\text{ A}$):** $$U = \\frac{1}{2}L I_0^2 = \\frac{1}{2}(2.0)(2.0)^2 = \\boxed{4.0\\text{ J}}$$",
       "tip": "Complete 5M ISC & WBCHSE $L$-$R$ transient answer—notice $\\left.\\frac{dI}{dt}\\right|_{t=0} = \\frac{\\mathcal{E}}{L}$ is independent of $R$!"
+    },
+    {
+      "id": "bq-35",
+      "topic": "Falling East–West Horizontal Wire in Earth's BH — Higher Potential End (NCERT Ex 6.7)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A horizontal straight wire $10\\text{ m}$ long extending from **East to West** is falling with a speed of $5.0\\text{ m s}^{-1}$ at right angles to Earth's horizontal magnetic field $B_H = 0.30 \\times 10^{-4}\\text{ Wb m}^{-2}$.\n(i) Calculate the instantaneous induced EMF in the wire.\n(ii) State the direction of induced EMF and identify which end of the wire is at the **higher electrical potential**.",
+      "ans": "[1M] **(i) Instantaneous Motional EMF:** $$\\mathcal{E} = B_H l v = (0.30 \\times 10^{-4})(10)(5.0) = 1.5 \\times 10^{-3}\\text{ V} = \\boxed{1.5\\text{ mV}}$$\n[1M] **(ii) Direction & Higher-Potential End:** By Fleming's Right-Hand Rule (motion downward, $\\vec{B}_H$ South $\\to$ North), induced EMF acts from **West to East** inside the rod. Consequently, positive charges accumulate toward the East, making the **Eastern end at higher electrical potential**.",
+      "tip": "Direct NCERT Exercise 6.7—inside the moving rod (which acts as a cell), current flows from low potential (West) to high potential (East)!"
+    },
+    {
+      "id": "bq-36",
+      "topic": "Three Classic Conceptual EMI Traps (NCERT Solved Ex 6.5)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Answer briefly with reason:\n(i) Can current be induced in a closed loop held **stationary** between the poles of a very strong permanent magnet, or moved normal to a uniform **electric field** inside a parallel-plate capacitor? (1M)\n(ii) A **rectangular** loop and a **circular** loop are moving out of a uniform perpendicular magnetic field at constant velocity $v$. In which loop do you expect the induced EMF to be **constant** during exit? (1M)",
+      "ans": "[1M] **(i) Stationary Loop & Electric Field:** **No current is induced in either case.** Induced EMF requires a **time-varying magnetic flux** ($d\\Phi_B/dt \\ne 0$). A stationary loop has constant magnetic flux, and changing *electric* flux does NOT induce EMF in a wire loop.\n[1M] **(ii) Constant Induced EMF:** Expected only in the **rectangular loop**, because its area inside the field decreases at a **uniform rate** ($dA/dt = bv = \\text{constant}$). For a circular loop, the chord length cutting the boundary varies continuously, so induced EMF varies with time.",
+      "tip": "Direct NCERT Solved Example 6.5—extremely common 2M CBSE competency question!"
+    },
+    {
+      "id": "bq-37",
+      "topic": "Lenz's Law in Deforming Wire Loops (NCERT Ex 6.2)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Use Lenz's law to determine the direction of induced current in each of the following cases:\n(i) A wire of **irregular shape** placed perpendicular to a uniform magnetic field pointing **into the page ($\\otimes$)** is pulled into a **circular shape**.\n(ii) A **circular loop** placed perpendicular to a uniform magnetic field pointing **out of the page ($\\odot$)** is deformed into a **narrow straight wire**.",
+      "ans": "[1M] **(i) Irregular Shape $\\to$ Circle ($B$ into page $\\otimes$):** For a fixed perimeter, a circle encloses the **maximum area**, so inward magnetic flux **increases**. To oppose this increase, induced current creates an outward field ($\\odot$) $\\implies$ **anti-clockwise**.\n[1M] **(ii) Circle $\\to$ Straight Wire ($B$ out of page $\\odot$):** Enclosed area drops toward zero, so outward magnetic flux **decreases**. To oppose this decrease, induced current supports the outward field ($\\odot$) $\\implies$ **anti-clockwise**.",
+      "tip": "Direct NCERT Exercise 6.2—remember: fixed perimeter $\\implies$ circle has MAXIMUM area!"
+    },
+    {
+      "id": "bq-38",
+      "topic": "Square Loop Crossing a Uniform Magnetic Field — Graphs & Numerical (CBSE Competency PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-16",
+      "q": "A square loop of side $a = 10\\text{ cm}$ and resistance $R = 2.0\\,\\Omega$ moves with constant velocity $v = 2.0\\text{ cm s}^{-1}$ into and completely across a region of width $L = 30\\text{ cm}$ containing a uniform perpendicular magnetic field $B = 0.50\\text{ T}$ (directed into the page).\n(i) Calculate the maximum magnetic flux $\\Phi_{\\max}$, the induced EMF $\\mathcal{E}$, and induced current $I$ while entering.\n(ii) Determine the time intervals for entering, moving completely inside, and exiting.\n(iii) Sketch clearly the $\\Phi_B$ vs. $t$ and $\\mathcal{E}$ vs. $t$ graphs from $t = 0$ to $t = 20\\text{ s}$.",
+      "ans": "[1M] **(i) Maximum Flux, Induced EMF & Current:**\n**Given:** $a = 0.10\\text{ m},\\; R = 2.0\\,\\Omega,\\; v = 0.02\\text{ m s}^{-1},\\; B = 0.50\\text{ T},\\; L = 0.30\\text{ m}$.\n- Maximum flux: $\\Phi_{\\max} = Ba^2 = (0.50)(0.10)^2 = 5.0 \\times 10^{-3}\\text{ Wb} = \\boxed{5.0\\text{ mWb}}$.\n- Magnitude of induced EMF while entering/exiting: $|\\mathcal{E}| = Bav = (0.50)(0.10)(0.02) = 1.0 \\times 10^{-3}\\text{ V} = \\boxed{1.0\\text{ mV}}$.\n- Induced current: $I = \\frac{|\\mathcal{E}|}{R} = \\frac{1.0\\text{ mV}}{2.0\\,\\Omega} = \\boxed{0.50\\text{ mA}}$ (anti-clockwise while entering, clockwise while exiting).\n[1M] **(ii) Three Motion Intervals:**\n- **Entering ($0$ to $t_1$):** $t_1 = \\frac{a}{v} = \\frac{10}{2.0} = \\boxed{5.0\\text{ s}}$ ($\\mathcal{E} = -1.0\\text{ mV}$).\n- **Completely Inside ($5.0\\text{ s}$ to $t_2$):** Moves $L - a = 20\\text{ cm}$ in $10\\text{ s} \\implies t_2 = \\boxed{15.0\\text{ s}}$ ($\\Phi_B = 5.0\\text{ mWb}$ constant, $\\mathcal{E} = 0$).\n- **Exiting ($15.0\\text{ s}$ to $t_3$):** Moves final $a = 10\\text{ cm}$ in $5.0\\text{ s} \\implies t_3 = \\boxed{20.0\\text{ s}}$ ($\\mathcal{E} = +1.0\\text{ mV}$).\n[1M] **(iii) Graphs:**\n- **$\\Phi_B$ vs. $t$:** Trapezoid rising linearly $0 \\to 5\\text{ mWb}$ ($0$–$5\\text{ s}$), flat plateau at $5\\text{ mWb}$ ($5$–$15\\text{ s}$), dropping linearly $5\\text{ mWb} \\to 0$ ($15$–$20\\text{ s}$).\n- **$\\mathcal{E}$ vs. $t$:** Constant step at $-1.0\\text{ mV}$ ($0$–$5\\text{ s}$), zero ($5$–$15\\text{ s}$), and opposite step at $+1.0\\text{ mV}$ ($15$–$20\\text{ s}$).",
+      "tip": "Top-3 CBSE 2025/2026/2027 competency graph numerical—mark exact time instants $5\\text{ s}, 15\\text{ s}, 20\\text{ s}$ on the axis!"
+    },
+    {
+      "id": "bq-39",
+      "topic": "Self-Inductance of a Circular Coil & Fixed Wire Rewound to Half Radius (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-7",
+      "q": "(a) Obtain the expression for the self-inductance $L$ of a closely wound circular coil of $N$ turns and radius $R$. (1M)\n(b) Calculate $L$ for a circular coil of $N = 200$ turns and radius $R = 10\\text{ cm}$. (1M)\n(c) If the **same length of wire** is completely unwound and rewound into a circular coil of **half the radius ($R' = R/2$)**, find its new self-inductance $L'$. (1M)",
+      "ans": "[1M] **(a) Self-Inductance of a Circular Coil:**\nCentral magnetic field of an $N$-turn circular coil of radius $R$ carrying current $I$ is $B = \\frac{\\mu_0 N I}{2R}$. Taking $B$ approximately uniform over coil area $A = \\pi R^2$, total flux linkage is:\n$$\\Phi_{\\text{total}} = N B A = N\\left(\\frac{\\mu_0 N I}{2R}\\right)(\\pi R^2) = \\left(\\frac{\\mu_0 \\pi N^2 R}{2}\\right)I \\implies \\boxed{L = \\frac{\\mu_0 \\pi N^2 R}{2}}$$\n[1M] **(b) Numerical Calculation ($N = 200,\\; R = 0.10\\text{ m}$):**\n$$L = \\frac{(4\\pi \\times 10^{-7})(\\pi)(200)^2(0.10)}{2} = 2\\pi^2 \\times 10^{-7} \\times 4000 = 8\\pi^2 \\times 10^{-4}\\text{ H}$$\nSubstituting $\\pi^2 \\approx 9.87$:\n$$L \\approx 7.90 \\times 10^{-3}\\text{ H} = \\boxed{7.90\\text{ mH}}$$\n[1M] **(c) Rewinding Same Wire to Half Radius ($R' = R/2$):**\nSince total wire length stays constant ($2\\pi R N = 2\\pi R' N'$), halving the radius **doubles the number of turns** ($N' = 2N$). Therefore:\n$$L' = \\frac{\\mu_0 \\pi (N')^2 R'}{2} = \\frac{\\mu_0 \\pi (2N)^2 (R/2)}{2} = 2\\left(\\frac{\\mu_0 \\pi N^2 R}{2}\\right) = 2L \\approx \\boxed{15.8\\text{ mH}}$$",
+      "tip": "Classic rewinding twist: fixing wire length forces $N' R' = NR$, so $L \\propto N^2 R \\propto 1/R$!"
+    },
+    {
+      "id": "bq-40",
+      "topic": "Mutual Inductance of a Long Straight Wire & Coplanar Square Loop (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A square conducting loop of side $a$ lies in the same plane as an infinitely long straight wire carrying current $I$, with its nearest edge parallel to the wire at distance $d$.\n(i) Derive the expression for the **mutual inductance ($M$)** between the wire and the square loop.\n(ii) Calculate $M$ when $a = 10\\text{ cm}$ and $d = 10\\text{ cm}$ ($\\ln 2 = 0.693$).",
+      "ans": "[2M] **(i) Derivation by Integration:**\nConsider a thin strip of the square loop of length $a$ and infinitesimal width $dx$ parallel to the straight wire at distance $x$ (where $d \\le x \\le d + a$). Area of this strip is $dA = a\\,dx$.\nMagnetic field of the infinitely long straight wire at distance $x$ is $B(x) = \\frac{\\mu_0 I}{2\\pi x}$ (perpendicular to the plane of the loop). Elementary magnetic flux through the strip:\n$$d\\Phi_B = B(x)\\,dA = \\frac{\\mu_0 I a}{2\\pi x}\\,dx$$\nIntegrating across the full width of the loop from $x = d$ to $x = d + a$:\n$$\\Phi_B = \\frac{\\mu_0 I a}{2\\pi}\\int_d^{d+a} \\frac{dx}{x} = \\frac{\\mu_0 I a}{2\\pi}\\left[\\ln x\\right]_d^{d+a} = \\frac{\\mu_0 I a}{2\\pi}\\ln\\left(\\frac{d + a}{d}\\right)$$\nComparing with $\\Phi_B = M I$:\n$$\\boxed{M = \\frac{\\mu_0 a}{2\\pi}\\ln\\left(1 + \\frac{a}{d}\\right)}$$\n[1M] **(ii) Numerical Calculation ($a = 0.10\\text{ m},\\; d = 0.10\\text{ m},\\; \\frac{\\mu_0}{2\\pi} = 2 \\times 10^{-7}\\text{ T m A}^{-1}$):**\n$$M = (2 \\times 10^{-7})(0.10)\\ln\\left(1 + \\frac{0.10}{0.10}\\right) = (2 \\times 10^{-8})\\ln 2 = (2 \\times 10^{-8})(0.693) = 1.386 \\times 10^{-8}\\text{ H} \\approx \\boxed{13.9\\text{ nH}}$$",
+      "tip": "Flagship ISC & WBCHSE calculus-based mutual inductance derivation—never multiply $B$ at the centre by $a^2$ because $B(x)$ is non-uniform!"
     }
   ]
 }
