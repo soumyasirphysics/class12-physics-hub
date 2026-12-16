@@ -1,0 +1,888 @@
+{
+  "id": "ch06-emi",
+  "number": 6,
+  "title": "তড়িৎচুম্বকীয় আবেশ",
+  "unit": "অধ্যায় ৬: তড়িৎচুম্বকীয় আবেশ ও পরিবর্তী প্রবাহ",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 6,
+    "WBCHSE": 6
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "চুম্বক ফ্লাক্স (ΦB)",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "সুষম চুম্বকক্ষেত্র $\\vec{B}$-এ স্থাপিত $\\vec{A}$ ক্ষেত্রফলের কোনো তলের মধ্য দিয়ে লম্বভাবে অতিক্রান্ত মোট চুম্বক বলরেখার সংখ্যাকে **চুম্বক ফ্লাক্স** বলে: $$\\Phi_B = \\vec{B} \\cdot \\vec{A} = BA\\cos\\theta$$ (অসুষম ক্ষেত্রের জন্য: $\\Phi_B = \\int \\vec{B} \\cdot d\\vec{A}$)। এটি একটি **স্কেলার** রাশি; SI একক **ওয়েবার ($\\text{Wb}$)**, যেখানে $1\\text{ Wb} = 1\\text{ T m}^2 = 10^8\\text{ ম্যাক্সওয়েল}$ (CGS)।",
+      "note": "এখানে $\\theta$ হল $\\vec{B}$ ও **তলের অভিলম্ব $\\hat{n}$-এর** মধ্যবর্তী কোণ—কুণ্ডলীর তলের সাথে কোণ নয়!"
+    },
+    {
+      "id": "law-2",
+      "title": "ফ্যারাডের তড়িৎচুম্বকীয় আবেশের সূত্রাবলি",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **প্রথম সূত্র:** কোনো বদ্ধ বর্তনীর সাথে জড়িত চুম্বক ফ্লাক্সের পরিবর্তন হলেই ওই বর্তনীতে একটি **আবিষ্ট তড়িচ্চালক বল** সৃষ্টি হয় এবং ফ্লাক্সের পরিবর্তন যতক্ষণ চলে, তড়িচ্চালক বলও ততক্ষণ স্থায়ী হয়।\n২. **দ্বিতীয় সূত্র:** আবিষ্ট তড়িচ্চালক বলের মান বর্তনীর সাথে জড়িত **চুম্বক ফ্লাক্সের পরিবর্তনের হারের** সমানুপাতিক। $N$ পাকবিশিষ্ট কুণ্ডলীর ক্ষেত্রে: $$\\mathcal{E} = -N\\frac{d\\Phi_B}{dt}$$",
+      "note": "মোট আবিষ্ট আধান $q = \\frac{N|\\Delta\\Phi_B|}{R}$ কেবল মোট ফ্লাক্স পরিবর্তন ও রোধ $R$-এর ওপর নির্ভরশীল—এটি **সময়ের ওপর সম্পূর্ণ অনির্ভরশীল**!"
+    },
+    {
+      "id": "law-3",
+      "title": "লেন্‌জের সূত্র ও শক্তির সংরক্ষণ নীতি",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**বিবৃতি:** তড়িৎচুম্বকীয় আবেশের ক্ষেত্রে আবিষ্ট তড়িচ্চালক বলের (ও আবিষ্ট প্রবাহের) অভিমুখ সর্বদা এমন হয় যে, এটি **যে কারণে (চুম্বক ফ্লাক্সের পরিবর্তনে) সৃষ্টি হয়, সেই কারণকেই বাধা দেয়** ($\\mathcal{E} = -\\frac{d\\Phi_B}{dt}$ সমীকরণে ঋণাত্মক চিহ্ন)।\n**শক্তির সংরক্ষণ:** চুম্বককে কুণ্ডলীর দিকে ঠেললে সমমেরু ($N$-মেরু) আবিষ্ট হয়ে বিকর্ষণ করে; এই বাধার বিরুদ্ধে বাহ্যিক **যান্ত্রিক কার্যই** বর্তনীতে তড়িৎশক্তি ও জুলের তাপশক্তিতে রূপান্তরিত হয়।",
+      "note": "লেন্‌জের সূত্র বিপরীত হলে কোনো যান্ত্রিক কার্য ছাড়াই চুম্বক ত্বরান্বিত হয়ে অসীম শক্তি তৈরি হত—যা শক্তির সংরক্ষণ নীতি লঙ্ঘন করত!"
+    },
+    {
+      "id": "law-4",
+      "title": "গতীয় তড়িচ্চালক বল (Motional EMF) ও ফ্লেমিং-এর দক্ষিণহস্ত নিয়ম",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "$B$ সুষম চুম্বকক্ষেত্রের লম্বভাবে $l$ দৈর্ঘ্যের ঋজু পরিবাহী দণ্ড $v$ বেগে গতিশীল হলে চুম্বকীয় লরেঞ্জ বলের ($q\\vec{v} \\times \\vec{B}$) প্রভাবে মুক্ত ইলেকট্রন এক প্রান্তে সঞ্চিত হয়ে **গতীয় তড়িচ্চালক বল** সৃষ্টি করে: $$\\mathcal{E} = B l v \\quad (\\text{সাধারণ রূপ: } \\mathcal{E} = (\\vec{v} \\times \\vec{B}) \\cdot \\vec{l})$$ এক প্রান্তকে কেন্দ্র করে $\\omega$ কৌণিক বেগে ঘূর্ণায়মান $l$ দৈর্ঘ্যের দণ্ডের জন্য: $\\mathcal{E} = \\frac{1}{2}B\\omega l^2$।\n**ফ্লেমিং-এর দক্ষিণহস্ত নিয়ম:** ডান হাতের বৃদ্ধাঙ্গুষ্ঠ (**গতি $\\vec{v}$**), তর্জনী (**চুম্বকক্ষেত্র $\\vec{B}$**) ও মধ্যমা (**আবিষ্ট প্রবাহ $I$**) পরস্পর লম্বভাবে প্রসারিত রাখো।",
+      "note": "আবিষ্ট প্রবাহের জন্য (জেনারেটর) **দক্ষিণহস্ত নিয়ম**, আর চুম্বকীয় বলের জন্য (মোটর) **বামহস্ত নিয়ম** ব্যবহার করবে!"
+    },
+    {
+      "id": "law-5",
+      "title": "স্বাবেশ (Self-Induction) ও স্বাবেশাঙ্ক (L)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "কোনো কুণ্ডলীতে তড়িৎপ্রবাহমাত্রা পরিবর্তিত হলে ওই **একই কুণ্ডলীতে** যে বিপরীতমুখী **আবিষ্ট তড়িচ্চালক বল (back EMF)** সৃষ্টি হয়, তাকে **স্বাবেশ** বলে: $$\\Phi_B = LI, \\qquad \\mathcal{E} = -L\\frac{dI}{dt}$$ **স্বাবেশাঙ্ক ($L$):** কুণ্ডলীতে একক প্রবাহমাত্রার জন্য জড়িত মোট চুম্বক ফ্লাক্স (বা একক হারে প্রবাহ পরিবর্তনে সৃষ্ট আবিষ্ট EMF)। SI একক: **হেনরি ($\\text{H}$)**, যেখানে $1\\text{ H} = 1\\text{ V s A}^{-1} = 1\\text{ Wb A}^{-1}$।",
+      "note": "স্বাবেশাঙ্ক **তড়িৎ জাড্য (electrical inertia)** হিসেবে কাজ করে—প্রবাহের বৃদ্ধি ও হ্রাস উভয়কেই বাধা দেয়!"
+    },
+    {
+      "id": "law-6",
+      "title": "পারস্পরিক আবেশ, পারস্পরিক আবেশাঙ্ক (M) ও পারস্পরিকতা উপপাদ্য",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "মুখ্য কুণ্ডলীতে তড়িৎপ্রবাহমাত্রার পরিবর্তনের ফলে পার্শ্ববর্তী গৌণ কুণ্ডলীতে তড়িচ্চালক বল আবিষ্ট হওয়ার ঘটনাকে **পারস্পরিক আবেশ** বলে: $$\\Phi_2 = M I_1, \\qquad \\mathcal{E}_2 = -M\\frac{dI_1}{dt}$$ **পারস্পরিকতা উপপাদ্য:** যে-কোনো দুটি কুণ্ডলীর ক্ষেত্রে পারস্পরিক আবেশাঙ্ক প্রতিসম ($M_{12} = M_{21} = M$)। এটি কুণ্ডলীর জ্যামিতি, পাকসংখ্যা, আপেক্ষিক বিন্যাস, ব্যবধান ও মজ্জার চুম্বকভেদ্যতার ($\\mu_r$) ওপর নির্ভরশীল।",
+      "note": "$M$-এর SI এককও **হেনরি ($\\text{H}$)**। পারস্পরিক আবেশ হল ট্রান্সফর্মারের মূল কার্যনীতি!"
+    },
+    {
+      "id": "law-7",
+      "title": "আবেশকে সঞ্চিত চুম্বকীয় স্থিতিশক্তি ও চুম্বকীয় শক্তি ঘনত্ব",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "$L$ স্বাবেশাঙ্কের আবেশকে বিপরীত তড়িচ্চালক বলের বিরুদ্ধে $I$ স্থির প্রবাহ প্রতিষ্ঠা করতে বাহ্যিক উৎসের কৃতকার্য **চুম্বকীয় স্থিতিশক্তি** রূপে সঞ্চিত হয়: $$U = \\frac{1}{2}LI^2$$ শূন্যস্থানে $B$ সুষম চুম্বকক্ষেত্রের একক আয়তনে সঞ্চিত শক্তি বা **চুম্বকীয় শক্তি ঘনত্ব**: $$u_B = \\frac{B^2}{2\\mu_0} \\quad (\\text{SI একক: J m}^{-3})$$",
+      "note": "এটি ধারকের স্থিরতড়িৎ শক্তি $U = \\frac{1}{2}CV^2$ ও তড়িৎ শক্তি ঘনত্ব $u_E = \\frac{1}{2}\\varepsilon_0 E^2$-এর সরাসরি চুম্বকীয় অনুরূপ!"
+    },
+    {
+      "id": "law-8",
+      "title": "AC জেনারেটর বা পরিবর্তী প্রবাহ উৎপাদক (মূলনীতি ও রাশিমালা)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**মূলনীতি:** এটি **তড়িৎচুম্বকীয় আবেশের** নীতিতে কাজ করে—সুষম চুম্বকক্ষেত্র $\\vec{B}$-এ $N$ পাক ও $A$ ক্ষেত্রফলের আর্মেচার কুণ্ডলীকে স্থির $\\omega = 2\\pi f$ কৌণিক বেগে ঘোরালে চুম্বক ফ্লাক্স $\\Phi_B = NBA\\cos(\\omega t)$ নিরবচ্ছিন্নভাবে পরিবর্তিত হয়ে সাইনধর্মী পরিবর্তী তড়িচ্চালক বল আবিষ্ট করে: $$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(\\omega t)$$ যেখানে শীর্ষমান $\\mathcal{E}_0 = NBA\\omega$।",
+      "note": "AC জেনারেটরে **দুটি পূর্ণ স্লিপ রিং** (অবিচ্ছিন্ন বলয়) থাকে; আর DC ডায়নামোতে বিভক্ত বলয় কমিউটেটর থাকে।"
+    },
+    {
+      "id": "law-9",
+      "title": "ঘূর্ণিপ্রবাহ (Eddy Currents), স্তরীভূত মজ্জা ও ব্যবহারিক প্রয়োগ",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**ঘূর্ণিপ্রবাহ (ফুকো প্রবাহ):** কোনো নিরেট ধাতব খণ্ডের মধ্য দিয়ে চুম্বক ফ্লাক্স পরিবর্তিত হলে ধাতুটির **সমগ্র আয়তনে** জলের ঘূর্ণির মতো বদ্ধ লুপে যে আবিষ্ট প্রবাহ সৃষ্টি হয়।\n**হ্রাস করার উপায়:** নিরেট লোহার বদলে অন্তরিত পাতলা পাত সাজিয়ে **স্তরীভূত মজ্জা (laminated core)** ব্যবহার করা বা পাতে খাঁজ কাটা।\n**৪টি প্রয়োগ:** (১) বৈদ্যুতিক ট্রেনের চুম্বকীয় ব্রেকিং; (২) অকম্পমান (dead-beat) গ্যালভানোমিটারে তড়িৎচুম্বকীয় অবমন্দন; (৩) আবেশ চুল্লি (induction furnace); (৪) বৈদ্যুতিক শক্তি মিটার।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম (CBSE ২০২৬–২৭ থেকে বাদ)।"
+    },
+    {
+      "id": "law-10",
+      "title": "শ্রেণি L-R বর্তনীতে তড়িৎপ্রবাহের বৃদ্ধি ও হ্রাস (সময় ধ্রুবক τ = L/R)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "$L$ ও $R$-এর শ্রেণি সমবায়ে $\\mathcal{E}$ মানের DC উৎস যুক্ত করলে প্রবাহ সূচকীয়ভাবে স্থিরমান $I_0 = \\mathcal{E}/R$-এর দিকে বৃদ্ধি পায়: $$I(t) = I_0\\left(1 - e^{-t/\\tau}\\right), \\qquad \\tau = \\frac{L}{R}$$ উৎসটি শর্ট-সার্কিট করলে প্রবাহ হ্রাস পায়: $I(t) = I_0 e^{-t/\\tau}$। **আবেশীয় সময় ধ্রুবক ($\\tau = L/R$)** হল সেই সময় যাতে বৃদ্ধির সময় প্রবাহ $I_0$-এর **$63.2\\%$**-এ পৌঁছায় (বা হ্রাসের সময় **$36.8\\%$**-এ নামে)।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম। $L/R$-এর মাত্রা বিশুদ্ধ সময় ($[T]$)।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "ফ্যারাডের সূত্র ও মোট আবিষ্ট আধান সময়-নিরপেক্ষ হওয়ার প্রমাণ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "তাৎক্ষণিক আবিষ্ট EMF ও প্রবাহমাত্রা",
+          "math": "$N$ পাক ও $R$ রোধের বদ্ধ কুণ্ডলীতে ফ্যারাডের দ্বিতীয় সূত্র অনুযায়ী $|\\mathcal{E}| = N\\left|\\frac{d\\Phi_B}{dt}\\right|$। তাৎক্ষণিক আবিষ্ট প্রবাহ: $$I = \\frac{|\\mathcal{E}|}{R} = \\frac{N}{R}\\left|\\frac{d\\Phi_B}{dt}\\right|$$"
+        },
+        {
+          "mark": "1M",
+          "label": "সমাকলন করে মোট আবিষ্ট আধান ($q$)",
+          "math": "$I = \\frac{dq}{dt}$ হওয়ায় $dq = \\frac{N}{R}|d\\Phi_B|$। প্রাথমিক ফ্লাক্স $\\Phi_1$ থেকে অন্তিম ফ্লাক্স $\\Phi_2$ পর্যন্ত সমাকলন করে: $$\\boxed{q = \\frac{N|\\Phi_2 - \\Phi_1|}{R} = \\frac{N|\\Delta\\Phi_B|}{R}}$$ *(লক্ষ্য রাখবে: সময় $dt$ কাটাকাটি হয়ে যায়—দ্রুত বা ধীরে যেভাবেই ফ্লাক্স বদলাক, মোট আবিষ্ট আধান একই থাকে!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "ঋজু পরিবাহীতে গতীয় তড়িচ্চালক বল (ফ্লাক্স পদ্ধতি ও লরেঞ্জ বল পদ্ধতি)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "পদ্ধতি ১: ফ্যারাডের ফ্লাক্স পরিবর্তন সূত্র",
+          "math": "কাগজের ভেতর দিকে লম্ব $B$ সুষম ক্ষেত্রে U-আকৃতির রেলের ওপর $l$ দৈর্ঘ্যের দণ্ড $PQ$ বামদিকে $v$ ধ্রুববেগে চললে $t$ মুহূর্তে আবদ্ধ ক্ষেত্রফল $A = lx$ এবং ফ্লাক্স $\\Phi_B = Blx$। ফ্যারাডের সূত্র থেকে ($\\frac{dx}{dt} = -v$): $$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = -Bl\\frac{dx}{dt} = \\boxed{Blv}$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "পদ্ধতি ২: চুম্বকীয় লরেঞ্জ বল (আণুবীক্ষণিক উৎস)",
+          "math": "$v$ বেগে গতিশীল দণ্ডের প্রতিটি মুক্ত ইলেকট্রনে ($-e$) দণ্ড বরাবর চুম্বকীয় বল $F_m = evB$ ক্রিয়া করে। ফলে দুই প্রান্তে বিপরীত আধান জমে অভ্যন্তরীণ তড়িৎক্ষেত্র $E = \\mathcal{E}/l$ সৃষ্টি হয়। সাম্যাবস্থায় $eE = evB$: $$\\frac{\\mathcal{E}}{l} = vB \\implies \\boxed{\\mathcal{E} = Blv}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "গতীয় তড়িচ্চালক বলে শক্তির সংরক্ষণ (যান্ত্রিক ক্ষমতা = জুলের তাপ)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "আবিষ্ট প্রবাহ ও বাধাদানকারী চুম্বকীয় বল",
+          "math": "$R$ রোধের দণ্ড $PQ$-তে $\\mathcal{E} = Blv$ থেকে আবিষ্ট প্রবাহ $I = \\frac{Blv}{R}$। এই তড়িৎবাহী দণ্ডের ওপর চুম্বকক্ষেত্র গতির বিপরীত দিকে বল প্রয়োগ করে: $$F_m = IlB = \\left(\\frac{Blv}{R}\\right)lB = \\boxed{\\frac{B^2 l^2 v}{R}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "বাহ্যিক এজেন্ট দ্বারা সরবরাহকৃত যান্ত্রিক ক্ষমতা",
+          "math": "সমবেগ $v$ বজায় রাখতে সমান ও বিপরীত বাহ্যিক বল $F_{\\text{ext}} = F_m$ প্রয়োগ করতে হয়। যান্ত্রিক ক্ষমতা: $$P_{\\text{যান্ত্রিক}} = F_{\\text{ext}} \\cdot v = \\boxed{\\frac{B^2 l^2 v^2}{R}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "জুলের তাপ রূপে ব্যয়িত তড়িৎ ক্ষমতা",
+          "math": "$$P_{\\text{তড়িৎ}} = I^2 R = \\left(\\frac{Blv}{R}\\right)^2 R = \\boxed{\\frac{B^2 l^2 v^2}{R}} = P_{\\text{যান্ত্রিক}}$$ যান্ত্রিক শক্তি ১০০% তাপশক্তিতে রূপান্তরিত হয়—যা **শক্তির সংরক্ষণ** প্রমাণ করে!"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "ঘূর্ণায়মান ধাতব দণ্ড / চাকার স্পোকে গতীয় তড়িচ্চালক বল (ε = ½ Bωl²)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$r$ দূরত্বে ক্ষুদ্র অংশ $dr$-এ আবিষ্ট EMF",
+          "math": "সুষম চুম্বকক্ষেত্র $B$-এর লম্বতলে এক প্রান্ত $O$-কে কেন্দ্র করে $\\omega$ কৌণিক বেগে ঘূর্ণায়মান $l$ দৈর্ঘ্যের দণ্ডের $r$ দূরত্বে $dr$ অংশের রৈখিক বেগ $v = r\\omega$। এতে ক্ষুদ্র আবিষ্ট EMF: $$d\\mathcal{E} = B v\\,dr = B(r\\omega)\\,dr$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$r = 0$ থেকে $r = l$ পর্যন্ত সমাকলন",
+          "math": "সব ক্ষুদ্র অংশ শ্রেণিতে যুক্ত থাকায়: $$\\mathcal{E} = \\int_0^l B\\omega r\\,dr = B\\omega\\left[\\frac{r^2}{2}\\right]_0^l = \\boxed{\\frac{1}{2}B\\omega l^2} = B f (\\pi l^2)$$ *(চাকায় $N$ টি স্পোক থাকলে সব স্পোক অক্ষ ও পরিধির মাঝে **সমান্তরালে** যুক্ত থাকে, তাই EMF $N$-এর ওপর অনির্ভরশীল!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "দীর্ঘ ঋজু সলিনয়েডের স্বাবেশাঙ্ক (L = μ₀n²Al)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সলিনয়েডের অভ্যন্তরে চুম্বকক্ষেত্র",
+          "math": "$l$ দৈর্ঘ্য, $A$ প্রস্থচ্ছেদ ও মোট $N$ পাক ($n = N/l$) যুক্ত বায়ু-মজ্জার দীর্ঘ সলিনয়েডে $I$ প্রবাহের জন্য অভ্যন্তরীণ সুষম ক্ষেত্র: $$B = \\mu_0 n I = \\frac{\\mu_0 N I}{l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "$N$ টি পাকের সাথে জড়িত মোট চুম্বক ফ্লাক্স",
+          "math": "এক পাকের ফ্লাক্স $BA$; মোট ফ্লাক্স সংযোগ: $$\\Phi_{\\text{মোট}} = N(BA) = N\\left(\\frac{\\mu_0 N I}{l}\\right)A = \\frac{\\mu_0 N^2 A I}{l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "স্বাবেশাঙ্ক ($L = \\Phi_{\\text{মোট}} / I$)",
+          "math": "$$\\boxed{L = \\frac{\\mu_0 N^2 A}{l} = \\mu_0 n^2 A l}$$ $\\mu_r$ আপেক্ষিক চুম্বকভেদ্যতার মজ্জা প্রবেশ করালে: $\\boxed{L = \\mu_0 \\mu_r n^2 A l}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "দুটি দীর্ঘ সমাক্ষীয় সলিনয়েডের পারস্পরিক আবেশাঙ্ক ও পারস্পরিকতা উপপাদ্য",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বাইরের সলিনয়েড $S_2$-এ প্রবাহ $I_2 \\implies M_{12}$",
+          "math": "সমান দৈর্ঘ্য $l$-এর দুটি সমাক্ষীয় সলিনয়েড: ভেতরের $S_1$ (ব্যাসার্ধ $r_1$, $n_1$ পাক/মি, ক্ষেত্রফল $A_1 = \\pi r_1^2$) এবং বাইরের $S_2$ ($r_2 > r_1$, $n_2$ পাক/মি)। $S_2$-এ $I_2$ প্রবাহের ক্ষেত্র $B_2 = \\mu_0 n_2 I_2$ সুষমভাবে $S_1$-এর মধ্য দিয়ে যায়: $$\\Phi_{12} = (n_1 l)(\\mu_0 n_2 I_2)(\\pi r_1^2) \\implies \\boxed{M_{12} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ভেতরের সলিনয়েড $S_1$-এ প্রবাহ $I_1 \\implies M_{21}$",
+          "math": "$B_1 = \\mu_0 n_1 I_1$ ক্ষেত্র কেবল $S_1$-এর **ভেতরেই** ($\\pi r_1^2$ ক্ষেত্রফলে) সীমাবদ্ধ থাকে ($S_1$-এর বাইরে শূন্য)। তাই $S_2$-এর প্রতিটি পাকের ফ্লাক্সও $B_1(\\pi r_1^2)$ (কখনোই $\\pi r_2^2$ নয়!): $$\\Phi_{21} = (n_2 l)(\\mu_0 n_1 I_1)(\\pi r_1^2) \\implies \\boxed{M_{21} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "পারস্পরিকতা উপপাদ্য ও মজ্জার প্রভাব",
+          "math": "অতএব $M_{12} = M_{21} = M$। $\\mu_r$ ভেদ্যতার মজ্জা থাকলে: $\\boxed{M = \\mu_0 \\mu_r n_1 n_2 \\pi r_1^2 l = \\frac{\\mu_0 \\mu_r N_1 N_2 A_1}{l}}$।"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "সমতলীয় ও সমকেন্দ্রিক দুটি বৃত্তাকার কুণ্ডলীর পারস্পরিক আবেশাঙ্ক (r << R)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 400 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-cc' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='400' height='180' fill='#ffffff'/><circle cx='120' cy='90' r='64' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='120' cy='90' r='20' fill='#fef2f2' stroke='#dc2626' stroke-width='2.2'/><line x1='120' y1='90' x2='180' y2='66' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='3,3'/><line x1='120' y1='90' x2='135' y2='104' stroke='#dc2626' stroke-width='1.5'/><path d='M 182,76 A 64,64 0 0,0 164,42' fill='none' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch6-cc)'/><text x='152' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>R</text><text x='128' y='110' font-size='11' font-weight='bold' fill='#dc2626'>r</text><text x='176' y='44' font-size='11' font-weight='bold' fill='#dc2626'>I₂ (N₂)</text><text x='214' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Coplanar Coils (r &lt;&lt; R):</text><text x='214' y='78' font-size='11' font-weight='bold' fill='#1e3a8a'>B₂ = μ₀N₂I₂ / (2R)</text><text x='214' y='104' font-size='11' font-weight='bold' fill='#15803d'>Φ₁₂ = N₁(πr²)B₂</text><text x='214' y='134' font-size='12' font-weight='bold' fill='#dc2626'>M = μ₀π N₁N₂ r² / (2R)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বড় বাইরের কুণ্ডলীর কেন্দ্রে সুষম চুম্বকক্ষেত্র",
+          "math": "বড় বাইরের কুণ্ডলীতে (ব্যাসার্ধ $R$, পাক $N_2$) $I_2$ প্রবাহ পাঠালে কেন্দ্রে চুম্বকক্ষেত্র $B_2 = \\frac{\\mu_0 N_2 I_2}{2R}$। ভেতরের কুণ্ডলী অতি ক্ষুদ্র ($r \\ll R$) হওয়ায় এর ক্ষেত্রফল $\\pi r^2$ জুড়ে $B_2$ প্রায় **সুষম** ধরা যায়।"
+        },
+        {
+          "mark": "1M",
+          "label": "ভেতরের কুণ্ডলীর ($N_1$ পাক) মোট ফ্লাক্স ও $M$",
+          "math": "$$\\Phi_{12} = N_1 B_2 (\\pi r^2) = N_1\\left(\\frac{\\mu_0 N_2 I_2}{2R}\\right)(\\pi r^2) \\implies \\boxed{M = \\frac{\\mu_0 \\pi N_1 N_2 r^2}{2R}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "আবেশকে সঞ্চিত চুম্বকীয় স্থিতিশক্তি (½ LI²) ও শক্তি ঘনত্ব (B²/2μ₀)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বিপরীত EMF-এর বিরুদ্ধে ক্ষুদ্র কৃতকার্য",
+          "math": "$L$ আবেশকে প্রবাহ $0$ থেকে $I$-এ বৃদ্ধির সময় বিপরীত EMF $|\\mathcal{E}| = L\\frac{di}{dt}$ বাধা দেয়। কার্যের হার $\\frac{dW}{dt} = |\\mathcal{E}| i = L i\\frac{di}{dt} \\implies dW = L i\\,di$।"
+        },
+        {
+          "mark": "1M",
+          "label": "মোট সঞ্চিত শক্তি ($U$)",
+          "math": "$i = 0$ থেকে $I$ পর্যন্ত সমাকলন করে: $$U = \\int_0^I L i\\,di = \\boxed{\\frac{1}{2}LI^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "দীর্ঘ সলিনয়েডে চুম্বকীয় শক্তি ঘনত্ব ($u_B$)",
+          "math": "$L = \\mu_0 n^2 Al$, $I = \\frac{B}{\\mu_0 n}$ এবং আয়তন $V = Al$ বসিয়ে: $$u_B = \\frac{U}{Al} = \\frac{1}{2}\\frac{(\\mu_0 n^2 Al)}{Al}\\left(\\frac{B}{\\mu_0 n}\\right)^2 = \\boxed{\\frac{B^2}{2\\mu_0}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "সংযোজন গুণাঙ্ক (k) এবং আবেশকের শ্রেণি ও সমান্তরাল সমবায়",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 175' xmlns='http://www.w3.org/2000/svg'><rect width='410' height='175' fill='#ffffff'/><path d='M 24,52 L 50,52 Q 58,34 66,52 Q 74,34 82,52 Q 90,34 98,52 L 118,52 Q 126,34 134,52 Q 142,34 150,52 Q 158,34 166,52 L 190,52' fill='none' stroke='#1e3a8a' stroke-width='2.3'/><text x='64' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>L₁</text><text x='132' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>L₂</text><text x='24' y='108' font-size='11' font-weight='bold' fill='#0f172a'>Series (isolated): Leq = L₁ + L₂</text><text x='24' y='128' font-size='11' font-weight='bold' fill='#dc2626'>Coupled: Leq = L₁ + L₂ ± 2M</text><line x1='230' y1='52' x2='256' y2='52' stroke='#0f172a' stroke-width='2'/><line x1='256' y1='28' x2='256' y2='76' stroke='#0f172a' stroke-width='2'/><path d='M 256,28 L 272,28 Q 280,14 288,28 Q 296,14 304,28 Q 312,14 320,28 L 340,28' fill='none' stroke='#15803d' stroke-width='2.2'/><path d='M 256,76 L 272,76 Q 280,62 288,76 Q 296,62 304,76 Q 312,62 320,76 L 340,76' fill='none' stroke='#15803d' stroke-width='2.2'/><line x1='340' y1='28' x2='340' y2='76' stroke='#0f172a' stroke-width='2'/><line x1='340' y1='52' x2='375' y2='52' stroke='#0f172a' stroke-width='2'/><text x='290' y='44' font-size='10' font-weight='bold' fill='#15803d'>L₁</text><text x='290' y='92' font-size='10' font-weight='bold' fill='#15803d'>L₂</text><text x='232' y='118' font-size='11' font-weight='bold' fill='#15803d'>Parallel: 1/Leq = 1/L₁ + 1/L₂</text><text x='232' y='144' font-size='11' font-weight='bold' fill='#1e3a8a'>Coupling: k = M / √(L₁L₂) ≤ 1</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সংযোজন গুণাঙ্ক ($k$)",
+          "math": "$L_1, L_2$ স্বাবেশাঙ্ক ও $M$ পারস্পরিক আবেশাঙ্কের দুটি কুণ্ডলীর মধ্যে ফ্লাক্স সংযোগের ভগ্নাংশ $k \\le 1$ হলে: $$\\boxed{M = k\\sqrt{L_1 L_2}} \\quad (\\text{দৃঢ় সংযোজনে } k = 1)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "শ্রেণি সমবায় ($L_{\\text{eq}}$)",
+          "math": "সমান প্রবাহ $I$-এর জন্য $\\mathcal{E} = -(L_1 + L_2 \\pm 2M)\\frac{dI}{dt}$: $$\\boxed{L_{\\text{eq}} = L_1 + L_2 \\pm 2M} \\quad (\\text{বিচ্ছিন্ন হলে: } L_1 + L_2)$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "বিচ্ছিন্ন আবেশকের সমান্তরাল সমবায়",
+          "math": "সমান EMF ও $I = I_1 + I_2$ থেকে: $$\\boxed{\\frac{1}{L_{\\text{eq}}} = \\frac{1}{L_1} + \\frac{1}{L_2}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "AC জেনারেটর — মূলনীতি, ε = NBAω sin(ωt) প্রমাণ ও লেখচিত্র",
+      "marks": "3M-5M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ঘূর্ণায়মান আর্মেচার কুণ্ডলীর চুম্বক ফ্লাক্স",
+          "math": "সুষম ক্ষেত্র $\\vec{B}$-এ $N$ পাক ও $A$ ক্ষেত্রফলের কুণ্ডলী স্থির কৌণিক বেগ $\\omega = 2\\pi f$-এ ঘুরলে $t$ সময়ে অভিলম্বের কোণ $\\theta = \\omega t$ এবং ফ্লাক্স সংযোগ: $$\\Phi_B(t) = N B A \\cos(\\omega t)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "ফ্যারাডের সূত্রে তাৎক্ষণিক আবিষ্ট EMF",
+          "math": "$$\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = -\\frac{d}{dt}\\left[NBA\\cos(\\omega t)\\right] = \\boxed{NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(\\omega t)}$$ যেখানে শীর্ষ EMF $\\boxed{\\mathcal{E}_0 = NBA\\omega = 2\\pi f NBA}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিশেষ অবস্থান ও সাইন তরঙ্গ",
+          "math": "$\\theta = 0^\\circ, 180^\\circ$ (কুণ্ডলীর তল $\\perp \\vec{B}$): ফ্লাক্স **সর্বোচ্চ**, EMF **$0$**। $\\theta = 90^\\circ, 270^\\circ$ (তল $\\parallel \\vec{B}$): ফ্লাক্স **$0$**, EMF **সর্বোচ্চ ($\\pm\\mathcal{E}_0$)**; প্রতি অর্ধ-আবর্তনে অভিমুখ উল্টে যায়।"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "শক্তির সংরক্ষণ নীতির প্রত্যক্ষ ফল হিসেবে লেন্‌জের সূত্র",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "অগ্রসরমাণ ও অপসার্যমাণ দণ্ডচুম্বক",
+          "math": "দণ্ডচুম্বকের $N$-মেরুকে বদ্ধ কুণ্ডলীর দিকে আনলে সামনের তলে **$N$-মেরু** (বামাবর্তী প্রবাহ) সৃষ্টি হয়ে **বিকর্ষণ** করে। দূরে সরালে **$S$-মেরু** (দক্ষিণাবর্তী প্রবাহ) সৃষ্টি হয়ে **আকর্ষণ** করে।"
+        },
+        {
+          "mark": "1M",
+          "label": "শক্তির ভারসাম্য",
+          "math": "উভয় ক্ষেত্রেই বাধাদানকারী চুম্বকীয় বলের বিরুদ্ধে বাহ্যিক **ধনাত্মক যান্ত্রিক কার্য** করতে হয়, যা কুণ্ডলীতে জুলের তাপশক্তিতে ($I^2 Rt$) পরিণত হয়। লেন্‌জের সূত্র না মানলে শূন্য থেকেই অসীম শক্তি সৃষ্টি হত!"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "সুষম চুম্বকক্ষেত্র থেকে আয়তাকার কুণ্ডলী টেনে বার করা (ফ্লাক্স, EMF, বল ও ক্ষমতা)",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বেরোনোর সময় ফ্লাক্স ও আবিষ্ট EMF ($0 \\le x \\le a$)",
+          "math": "$b$ প্রস্থ, $a$ দৈর্ঘ্য ও $R$ রোধের কুণ্ডলীকে $v$ ধ্রুববেগে লম্ব ক্ষেত্র $B$ থেকে বার করলে ফ্লাক্স রৈখিকভাবে কমে ($\\Phi = Bb(a - vt)$) এবং স্থির EMF আবিষ্ট হয়: $$|\\mathcal{E}| = Bbv, \\qquad I = \\frac{Bbv}{R}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "টানার বল ও যান্ত্রিক ক্ষমতা",
+          "math": "ক্ষেত্রের ভেতরে থাকা $b$ বাহুতে বাধাদানকারী বল $F = IbB = \\frac{B^2 b^2 v}{R}$ এবং ক্ষমতা $= Fv = \\frac{B^2 b^2 v^2}{R} = I^2 R$।"
+        },
+        {
+          "mark": "1M",
+          "label": "সম্পূর্ণ বাইরে এলে ($x > a$)",
+          "math": "পুরো কুণ্ডলী বাইরে এলে $\\Phi = 0$ (ধ্রুবক), ফলে $\\mathcal{E} = 0$, $I = 0$, $F = 0$ এবং $P = 0$।"
+        }
+      ]
+    },
+    {
+      "id": "der-13",
+      "title": "ঘূর্ণিপ্রবাহ — উৎপত্তি, স্তরীভূত মজ্জা দ্বারা প্রশমন ও প্রয়োগ",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "উৎপত্তি ও অনভিপ্রেত তাপ-অপচয়",
+          "math": "নিরেট ধাতব পাত বা মজ্জায় চুম্বক ফ্লাক্স পরিবর্তিত হলে সমগ্র আয়তনে বৃত্তাকার **ঘূর্ণিপ্রবাহ** সৃষ্টি হয়। নিরেট ধাতুর রোধ খুব কম হওয়ায় বিপুল $I^2 R$ তাপে শক্তির অপচয় হয়।"
+        },
+        {
+          "mark": "1M",
+          "label": "স্তরীভূত মজ্জা দ্বারা হ্রাসকরণ",
+          "math": "নিরেট লোহার বদলে অন্তরক বার্নিশযুক্ত পাতলা পাত (**ল্যামিনেশন**) $\\vec{B}$-এর সমান্তরালে সাজালে বৃহৎ ঘূর্ণি-পথ ভেঙে যায়, রোধ অনেক বাড়ে এবং $I^2 R$ তাপ অপচয় তীব্রভাবে কমে।"
+        },
+        {
+          "mark": "0.5M",
+          "label": "ব্যবহারিক প্রয়োগ",
+          "math": "বৈদ্যুতিক ট্রেনের চুম্বকীয় ব্রেক, আবেশ চুল্লি, অকম্পমান গ্যালভানোমিটারে অবমন্দন ও বৈদ্যুতিক শক্তি মিটার।"
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "শ্রেণি L-R বর্তনীতে তড়িৎপ্রবাহের বৃদ্ধি ও হ্রাসের গাণিতিক প্রমাণ",
+      "marks": "3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "steps": [
+        {
+          "mark": "1.5M",
+          "label": "প্রবাহের বৃদ্ধি ($\\mathcal{E}$ DC উৎস যুক্ত করলে)",
+          "math": "কার্শফের লুপ সূত্রে $\\mathcal{E} - L\\frac{dI}{dt} - IR = 0 \\implies \\frac{dI}{I_0 - I} = \\frac{R}{L}\\,dt$ ($I_0 = \\mathcal{E}/R$)। $0$ থেকে $t$ সময়ে সমাকলন করে: $$-\\ln\\left(\\frac{I_0 - I}{I_0}\\right) = \\frac{R}{L}t \\implies \\boxed{I(t) = I_0\\left(1 - e^{-t/\\tau}\\right)} \\quad \\left(\\tau = \\frac{L}{R}\\right)$$"
+        },
+        {
+          "mark": "1.5M",
+          "label": "প্রবাহের হ্রাস (উৎস শর্ট-সার্কিট করলে)",
+          "math": "লুপ সমীকরণ $L\\frac{dI}{dt} + IR = 0 \\implies \\frac{dI}{I} = -\\frac{R}{L}\\,dt$। $I_0$ থেকে $I$ পর্যন্ত সমাকলন করে: $$\\boxed{I(t) = I_0 e^{-t/\\tau}}$$ $t = \\tau = L/R$ সময়ে বৃদ্ধিতে **$63.2\\%\\,I_0$** এবং হ্রাসে **$36.8\\%\\,I_0$** হয়।"
+        }
+      ]
+    },
+    {
+      "id": "der-15",
+      "title": "বৃত্তাকার কুণ্ডলী ও টরয়েডের স্বাবেশাঙ্ক (L)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বৃত্তাকার কুণ্ডলী ($N$ পাক, ব্যাসার্ধ $R$)",
+          "math": "কেন্দ্রে চুম্বকক্ষেত্র $B = \\frac{\\mu_0 N I}{2R}$। ক্ষেত্রফল $A = \\pi R^2$-এ $B$ প্রায় সুষম ধরলে মোট ফ্লাক্স $\\Phi = N B A = \\frac{\\mu_0 \\pi N^2 R}{2} I$, অতএব: $$\\boxed{L_{\\text{কুণ্ডলী}} = \\frac{\\mu_0 \\pi N^2 R}{2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "টরয়েড ($N$ পাক, গড় ব্যাসার্ধ $r$, প্রস্থচ্ছেদ $A$)",
+          "math": "মজ্জার ভেতরে চুম্বকক্ষেত্র $B = \\frac{\\mu_0 N I}{2\\pi r}$। মোট ফ্লাক্স $\\Phi = N B A = \\frac{\\mu_0 N^2 A}{2\\pi r} I$, অতএব: $$\\boxed{L_{\\text{টরয়েড}} = \\frac{\\mu_0 N^2 A}{2\\pi r}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-16",
+      "title": "সুষম চুম্বকক্ষেত্র অতিক্রমকারী বর্গাকার লুপের Φ-t ও ε-t লেখচিত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-g1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><line x1='30' y1='144' x2='202' y2='144' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><line x1='30' y1='144' x2='30' y2='24' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><polyline points='30,144 68,48 144,48 182,144' fill='rgba(30,58,138,0.08)' stroke='#1e3a8a' stroke-width='2.6'/><line x1='68' y1='144' x2='68' y2='48' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='144' y1='144' x2='144' y2='48' stroke='#94a3b8' stroke-width='1.2' stroke-dasharray='3,3'/><text x='36' y='34' font-size='11' font-weight='bold' fill='#1e3a8a'>ΦB</text><text x='194' y='158' font-size='11' font-weight='bold' fill='#0f172a'>t</text><text x='62' y='158' font-size='10' fill='#475569'>t₁</text><text x='138' y='158' font-size='10' fill='#475569'>t₂</text><text x='176' y='158' font-size='10' fill='#475569'>t₃</text><text x='78' y='42' font-size='10' font-weight='bold' fill='#1e3a8a'>Φmax = Ba²</text><text x='44' y='178' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Magnetic Flux vs. t</text><line x1='234' y1='90' x2='412' y2='90' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><line x1='234' y1='154' x2='234' y2='24' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-g1)'/><polyline points='234,132 272,132 272,90 348,90 348,48 386,48 386,90' fill='none' stroke='#dc2626' stroke-width='2.6'/><text x='240' y='34' font-size='11' font-weight='bold' fill='#dc2626'>ε</text><text x='404' y='105' font-size='11' font-weight='bold' fill='#0f172a'>t</text><text x='240' y='146' font-size='10' font-weight='bold' fill='#dc2626'>-Bav</text><text x='350' y='42' font-size='10' font-weight='bold' fill='#15803d'>+Bav</text><text x='294' y='83' font-size='10' font-weight='bold' fill='#64748b'>ε = 0</text><text x='254' y='178' font-size='11' font-weight='bold' fill='#dc2626'>(b) Induced EMF vs. t</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ধাপ ১: ক্ষেত্রে প্রবেশকাল ($0 \\le t \\le t_1$, $t_1 = a/v$)",
+          "math": "ভেতরের ক্ষেত্রফল রৈখিকভাবে বাড়ে ($A = avt$), ফলে $\\Phi_B = Bavt$ শূন্য থেকে $Ba^2$ পর্যন্ত রৈখিকভাবে বাড়ে এবং ধ্রুব ঋণাত্মক EMF আবিষ্ট হয়: $\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = \\boxed{-Bav}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "ধাপ ২: সম্পূর্ণ ভেতরে গমনকাল ($t_1 < t \\le t_2$)",
+          "math": "সমগ্র লুপ সুষম ক্ষেত্রের ($L > a$) ভেতরে থাকায় ফ্লাক্স **ধ্রুবক** ($\\Phi_{\\max} = Ba^2$) এবং আবিষ্ট EMF **$\\boxed{\\mathcal{E} = 0}$**।"
+        },
+        {
+          "mark": "1M",
+          "label": "ধাপ ৩: ক্ষেত্র থেকে নির্গমনকাল ($t_2 < t \\le t_3$)",
+          "math": "ফ্লাক্স $Ba^2$ থেকে রৈখিকভাবে কমে শূন্য হয়, ফলে বিপরীত অভিমুখে ধ্রুব EMF আবিষ্ট হয়: $\\boxed{\\mathcal{E} = +Bav}$।"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "ফ্যারাডের পরীক্ষা ও লেন্‌জের সূত্র (অগ্রসরমাণ বনাম অপসার্যমাণ চুম্বক)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) N-মেরু কাছে এলে সামনের তলে N-মেরু (বামাবর্তী প্রবাহ) বিকর্ষণ করে; (b) দূরে সরলে S-মেরু (দক্ষিণাবর্তী প্রবাহ) আকর্ষণ করে।",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch6-d1b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><ellipse cx='68' cy='86' rx='22' ry='46' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><path d='M 56,50 A 22,46 0 0,0 56,122' fill='none' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch6-d1r)'/><rect x='116' y='72' width='40' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='156' y='72' width='40' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='164' y1='52' x2='118' y2='52' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch6-d1r)'/><text x='130' y='91' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='170' y='91' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='132' y='44' font-size='11' font-weight='bold' fill='#dc2626'>← v</text><text x='62' y='90' font-size='13' font-weight='bold' fill='#dc2626'>N</text><text x='22' y='162' font-size='11' font-weight='bold' fill='#dc2626'>(a) Approaches → Repels (N)</text><ellipse cx='278' cy='86' rx='22' ry='46' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.4'/><path d='M 290,122 A 22,46 0 0,0 290,50' fill='none' stroke='#1e3a8a' stroke-width='2.4' marker-end='url(#arr-ch6-d1b)'/><rect x='326' y='72' width='40' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='366' y='72' width='40' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='334' y1='52' x2='384' y2='52' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch6-d1b)'/><text x='340' y='91' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='380' y='91' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='346' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>v →</text><text x='272' y='90' font-size='13' font-weight='bold' fill='#1d4ed8'>S</text><text x='238' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>(b) Recedes → Attracts (S)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "U-আকৃতির রেলে গতিশীল দণ্ডে গতীয় তড়িচ্চালক বল (ε = Blv ও বাধাদানকারী বল Fm)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: কাগজের ভেতরে লম্ব ক্ষেত্র B (×), দণ্ডের দৈর্ঘ্য l, বেগ v বামদিকে এবং বাধাদানকারী বল Fm বিপরীত দিকে।",
+      "svg": "<svg viewBox='0 0 410 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d2g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch6-d2r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='410' height='190' fill='#ffffff'/><rect x='26' y='18' width='358' height='138' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.4' rx='6'/><text x='42' y='40' font-size='12' fill='#94a3b8'>×      ×      ×      ×      ×      ×      ×</text><text x='42' y='146' font-size='12' fill='#94a3b8'>×      ×      ×      ×      ×      ×      ×</text><polyline points='340,46 72,46 72,130 340,130' fill='none' stroke='#1e3a8a' stroke-width='2.6'/><line x1='240' y1='40' x2='240' y2='136' stroke='#dc2626' stroke-width='4.5'/><line x1='240' y1='88' x2='184' y2='88' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch6-d2g)'/><line x1='240' y1='88' x2='296' y2='88' stroke='#dc2626' stroke-width='2.4' marker-end='url(#arr-ch6-d2r)'/><text x='234' y='34' font-size='12' font-weight='bold' fill='#dc2626'>P</text><text x='234' y='152' font-size='12' font-weight='bold' fill='#dc2626'>Q</text><text x='56' y='92' font-size='12' font-weight='bold' fill='#1e3a8a'>l</text><text x='152' y='74' font-size='11' font-weight='bold' fill='#15803d'>← v</text><text x='282' y='74' font-size='11' font-weight='bold' fill='#dc2626'>Fm →</text><text x='150' y='122' font-size='11' font-weight='bold' fill='#0f172a'>←── x ──→</text><text x='98' y='178' font-size='11' font-weight='bold' fill='#0f172a'>ε = Blv,   I = Blv/R,   P = B²l²v²/R</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "ঘূর্ণায়মান ধাতব দণ্ডে গতীয় তড়িচ্চালক বল (ε = ½ Bωl²)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: লম্ব ক্ষেত্র B (×), কেন্দ্র O-তে অক্ষ, r দূরত্বে dr অংশ ও স্পর্শকীয় বেগ v = rω।",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><circle cx='125' cy='92' r='68' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5' stroke-dasharray='5,3'/><text x='78' y='54' font-size='11' fill='#94a3b8'>×       ×</text><text x='78' y='136' font-size='11' fill='#94a3b8'>×       ×</text><line x1='125' y1='92' x2='184' y2='58' stroke='#1e3a8a' stroke-width='4' stroke-linecap='round'/><line x1='154' y1='75' x2='164' y2='69' stroke='#dc2626' stroke-width='5'/><circle cx='125' cy='92' r='4.5' fill='#0f172a'/><path d='M 188,66 A 68,68 0 0,0 162,36' fill='none' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch6-d3)'/><text x='110' y='100' font-size='11' font-weight='bold' fill='#0f172a'>O</text><text x='144' y='64' font-size='11' font-weight='bold' fill='#dc2626'>dr</text><text x='184' y='44' font-size='11' font-weight='bold' fill='#15803d'>ω (v = rω)</text><text x='222' y='52' font-size='11' font-weight='bold' fill='#0f172a'>Rotating Rod (B ⊗):</text><text x='222' y='78' font-size='11' font-weight='bold' fill='#dc2626'>dε = B (rω) dr</text><text x='222' y='108' font-size='12' font-weight='bold' fill='#1e3a8a'>ε = ½ Bωl² = Bf(πl²)</text><text x='222' y='136' font-size='10' font-weight='bold' fill='#15803d'>Independent of spoke count N!</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "দীর্ঘ সলিনয়েডে স্বাবেশ (L = μ₀n²Al ও বিপরীত EMF)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: দৈর্ঘ্য l, প্রস্থচ্ছেদ A, অভ্যন্তরীণ ক্ষেত্র B = μ₀nI এবং বর্ধমান প্রবাহের বিপরীতে আবিষ্ট ε = -L(dI/dt)।",
+      "svg": "<svg viewBox='0 0 410 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d4b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch6-d4r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker></defs><rect width='410' height='180' fill='#ffffff'/><rect x='65' y='44' width='240' height='64' fill='#eff6ff' stroke='#93c5fd' stroke-width='1.5' rx='6'/><path d='M 40,108 L 80,108 L 80,44 L 110,108 L 110,44 L 140,108 L 140,44 L 170,108 L 170,44 L 200,108 L 200,44 L 230,108 L 230,44 L 260,108 L 260,44 L 290,108 L 330,108' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><line x1='88' y1='76' x2='284' y2='76' stroke='#1e3a8a' stroke-width='2.2' marker-end='url(#arr-ch6-d4b)'/><line x1='150' y1='132' x2='215' y2='132' stroke='#15803d' stroke-width='2.2' marker-end='url(#arr-ch6-d4b)'/><line x1='215' y1='152' x2='150' y2='152' stroke='#dc2626' stroke-width='2.2' marker-end='url(#arr-ch6-d4r)'/><text x='314' y='74' font-size='11' font-weight='bold' fill='#1e3a8a'>B = μ₀nI</text><text x='158' y='34' font-size='11' font-weight='bold' fill='#0f172a'>←── Length l, Area A ──→</text><text x='224' y='136' font-size='11' font-weight='bold' fill='#15803d'>Rising I (dI/dt &gt; 0)</text><text x='224' y='156' font-size='11' font-weight='bold' fill='#dc2626'>Opposing Back EMF ε = -L dI/dt</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "দুটি দীর্ঘ সমাক্ষীয় সলিনয়েডের পারস্পরিক আবেশ (ভেতরের S₁, বাইরের S₂)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: ভেতরের সলিনয়েড S₁ (ব্যাসার্ধ r₁, n₁) বাইরের S₂ (r₂, n₂)-এর ভেতরে; ফ্লাক্স ক্ষেত্রফল সর্বদা A₁ = πr₁²।",
+      "svg": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='185' fill='#ffffff'/><rect x='50' y='34' width='260' height='104' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2' rx='8'/><rect x='74' y='58' width='212' height='56' fill='#fef2f2' stroke='#dc2626' stroke-width='2.2' rx='6'/><line x1='38' y1='86' x2='330' y2='86' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,3'/><line x1='178' y1='86' x2='178' y2='58' stroke='#dc2626' stroke-width='1.8'/><line x1='224' y1='86' x2='224' y2='34' stroke='#1e3a8a' stroke-width='1.8'/><text x='184' y='74' font-size='11' font-weight='bold' fill='#dc2626'>r₁ (S₁, n₁)</text><text x='230' y='52' font-size='11' font-weight='bold' fill='#1e3a8a'>r₂ (S₂, n₂)</text><text x='320' y='62' font-size='11' font-weight='bold' fill='#0f172a'>Flux Area:</text><text x='320' y='82' font-size='11' font-weight='bold' fill='#dc2626'>A₁ = πr₁²</text><text x='320' y='106' font-size='10' font-weight='bold' fill='#1e3a8a'>(Smaller core)</text><text x='86' y='164' font-size='12' font-weight='bold' fill='#0f172a'>M₁₂ = M₂₁ = μ₀ n₁ n₂ (πr₁²) l</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "AC জেনারেটর: আর্মেচার, স্লিপ রিং ও সাইনধর্মী আবিষ্ট EMF লেখচিত্র",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: N-S চুম্বক মেরু, ঘূর্ণায়মান আর্মেচার, দুটি পৃথক পূর্ণ স্লিপ রিং ও সাইন তরঙ্গ ε = ε₀ sin(ωt)।",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='195' fill='#ffffff'/><rect x='14' y='44' width='36' height='68' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='164' y='44' width='36' height='68' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><text x='26' y='84' font-size='15' font-weight='bold' fill='#dc2626'>N</text><text x='176' y='84' font-size='15' font-weight='bold' fill='#1d4ed8'>S</text><polygon points='76,46 138,34 138,110 76,122' fill='#f0fdf4' stroke='#15803d' stroke-width='2.4'/><line x1='98' y1='118' x2='98' y2='142' stroke='#15803d' stroke-width='2'/><line x1='118' y1='114' x2='118' y2='160' stroke='#15803d' stroke-width='2'/><ellipse cx='98' cy='142' rx='12' ry='4.5' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><ellipse cx='118' cy='160' rx='12' ry='4.5' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='136' y='154' font-size='10' font-weight='bold' fill='#b45309'>Slip Rings</text><text x='74' y='182' font-size='11' font-weight='bold' fill='#0f172a'>(a) Armature &amp; Rings</text><line x1='234' y1='102' x2='414' y2='102' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-d6)'/><line x1='244' y1='164' x2='244' y2='30' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch6-d6)'/><path d='M 244,102 Q 264,34 284,102 T 324,102 T 364,102 T 404,102' fill='none' stroke='#dc2626' stroke-width='2.5'/><text x='250' y='40' font-size='11' font-weight='bold' fill='#dc2626'>+ε₀</text><text x='250' y='162' font-size='11' font-weight='bold' fill='#1e3a8a'>-ε₀</text><text x='394' y='118' font-size='11' font-weight='bold' fill='#0f172a'>ωt</text><text x='260' y='182' font-size='11' font-weight='bold' fill='#dc2626'>(b) ε = NBAω sin(ωt)</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "নিরেট মজ্জা বনাম স্তরীভূত (ল্যামিনেটেড) মজ্জায় ঘূর্ণিপ্রবাহের পথ",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) নিরেট মজ্জায় বৃহৎ ঘূর্ণিপ্রবাহ লুপ (অধিক তাপ অপচয়); (b) স্তরীভূত পাতলা পাতে ক্ষুদ্র লুপ (নগণ্য অপচয়)।",
+      "svg": "<svg viewBox='0 0 420 185' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='185' fill='#ffffff'/><rect x='36' y='28' width='134' height='108' fill='#fee2e2' stroke='#dc2626' stroke-width='2' rx='4'/><ellipse cx='103' cy='82' rx='48' ry='36' fill='none' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='6,3'/><ellipse cx='103' cy='82' rx='26' ry='18' fill='none' stroke='#dc2626' stroke-width='2'/><text x='36' y='158' font-size='11' font-weight='bold' fill='#dc2626'>(a) Solid Core (High Heat Loss)</text><rect x='246' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='274' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='302' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='330' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><rect x='358' y='28' width='22' height='108' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><ellipse cx='257' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='285' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='313' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='341' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><ellipse cx='369' cy='82' rx='6' ry='30' fill='none' stroke='#15803d' stroke-width='1.6'/><text x='234' y='158' font-size='11' font-weight='bold' fill='#15803d'>(b) Laminated Core (Low Loss)</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "শ্রেণি L-R বর্তনীতে প্রবাহের বৃদ্ধি ও হ্রাস লেখচিত্র (সময় ধ্রুবক τ = L/R)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) বৃদ্ধিতে t = τ সময়ে 0.632 I₀; (b) হ্রাসে t = τ সময়ে 0.368 I₀ স্পষ্টভাবে চিহ্নিত।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch6-d8' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='38' y1='144' x2='196' y2='144' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><line x1='38' y1='144' x2='38' y2='24' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><line x1='38' y1='44' x2='186' y2='44' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='4,3'/><path d='M 38,144 Q 68,54 186,46' fill='none' stroke='#15803d' stroke-width='2.6'/><circle cx='82' cy='81' r='3.5' fill='#dc2626'/><line x1='82' y1='144' x2='82' y2='81' stroke='#dc2626' stroke-width='1.2' stroke-dasharray='3,3'/><text x='16' y='48' font-size='11' font-weight='bold' fill='#0f172a'>I₀</text><text x='86' y='84' font-size='10' font-weight='bold' fill='#dc2626'>0.632 I₀</text><text x='74' y='158' font-size='10' font-weight='bold' fill='#dc2626'>τ = L/R</text><text x='42' y='175' font-size='11' font-weight='bold' fill='#15803d'>(a) Current Growth</text><line x1='244' y1='144' x2='404' y2='144' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><line x1='244' y1='144' x2='244' y2='24' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch6-d8)'/><path d='M 244,44 Q 274,134 394,141' fill='none' stroke='#dc2626' stroke-width='2.6'/><circle cx='288' cy='107' r='3.5' fill='#1e3a8a'/><line x1='288' y1='144' x2='288' y2='107' stroke='#1e3a8a' stroke-width='1.2' stroke-dasharray='3,3'/><text x='222' y='48' font-size='11' font-weight='bold' fill='#0f172a'>I₀</text><text x='294' y='108' font-size='10' font-weight='bold' fill='#1e3a8a'>0.368 I₀</text><text x='280' y='158' font-size='10' font-weight='bold' fill='#1e3a8a'>τ = L/R</text><text x='254' y='175' font-size='11' font-weight='bold' fill='#dc2626'>(b) Current Decay</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "চুম্বক ফ্লাক্স ও ফ্যারাডে–লেন্‌জ সূত্র",
+      "expr": "$$\\Phi_B = \\vec{B}\\cdot\\vec{A} = BA\\cos\\theta$$\n$$\\mathcal{E} = -N\\frac{d\\Phi_B}{dt}, \\qquad \\mathcal{E}_{\\text{avg}} = -N\\frac{\\Delta\\Phi_B}{\\Delta t}$$",
+      "units": "$\\Phi_B$-এর SI একক: ওয়েবার ($1\\text{ Wb} = 1\\text{ T m}^2 = 10^8\\text{ Mx}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "আবিষ্ট প্রবাহ ও মোট আবিষ্ট আধান",
+      "expr": "$$I = \\frac{|\\mathcal{E}|}{R} = \\frac{N}{R}\\left|\\frac{d\\Phi_B}{dt}\\right|, \\qquad q = \\frac{N|\\Delta\\Phi_B|}{R}$$",
+      "units": "মোট আবিষ্ট আধান $q$ **সময় $\\Delta t$-এর ওপর অনির্ভরশীল**!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "গতীয় তড়িচ্চালক বল, বাধাদানকারী বল ও ক্ষমতা",
+      "expr": "$$\\mathcal{E} = Blv, \\qquad I = \\frac{Blv}{R}$$\n$$F_m = \\frac{B^2 l^2 v}{R}, \\qquad P = F_m v = I^2 R = \\frac{B^2 l^2 v^2}{R}$$",
+      "units": "প্রযোজ্য যখন $\\vec{v} \\perp \\vec{B} \\perp \\vec{l}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "ঘূর্ণায়মান দণ্ড / চাকার স্পোক / চাকতির গতীয় EMF",
+      "expr": "$$\\mathcal{E} = \\frac{1}{2}B\\omega l^2 = B f (\\pi l^2) = \\frac{B(\\pi l^2)}{T}$$",
+      "units": "স্পোকের সংখ্যা $N$-এর ওপর অনির্ভরশীল (সব সমান্তরালে)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "স্বাবেশ ও দীর্ঘ সলিনয়েডের স্বাবেশাঙ্ক",
+      "expr": "$$\\Phi_B = LI, \\qquad \\mathcal{E} = -L\\frac{dI}{dt}$$\n$$L_{\\text{সলিনয়েড}} = \\frac{\\mu_0 \\mu_r N^2 A}{l} = \\mu_0 \\mu_r n^2 A l$$",
+      "units": "$L$-এর SI একক: হেনরি ($1\\text{ H} = 1\\text{ V s A}^{-1} = 1\\,\\Omega\\text{ s}$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "পারস্পরিক আবেশ ও দুটি সমাক্ষীয় সলিনয়েড",
+      "expr": "$$\\Phi_2 = MI_1, \\qquad \\mathcal{E}_2 = -M\\frac{dI_1}{dt}$$\n$$M_{\\text{সমাক্ষীয়}} = \\mu_0 \\mu_r n_1 n_2 (\\pi r_1^2) l = \\frac{\\mu_0 \\mu_r N_1 N_2 A_{\\text{ভেতরের}}}{l}$$",
+      "units": "সর্বদা **ক্ষুদ্রতর (ভেতরের) ব্যাসার্ধ $r_1$** বসাবে!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "সমতলীয় সমকেন্দ্রিক দুটি বৃত্তাকার কুণ্ডলীর পারস্পরিক আবেশাঙ্ক",
+      "expr": "$$M = \\frac{\\mu_0 \\pi N_1 N_2 r^2}{2R} \\quad (r \\ll R)$$",
+      "units": "$r$ = ভেতরের ব্যাসার্ধ, $R$ = বাইরের ব্যাসার্ধ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "আবেশকে সঞ্চিত চুম্বকীয় শক্তি ও শক্তি ঘনত্ব",
+      "expr": "$$U = \\frac{1}{2}LI^2, \\qquad u_B = \\frac{B^2}{2\\mu_0}$$",
+      "units": "$u_B$-এর SI একক: $\\text{J m}^{-3}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "AC জেনারেটরের আবিষ্ট তড়িচ্চালক বল ও প্রবাহ",
+      "expr": "$$\\mathcal{E} = NBA\\omega\\sin(\\omega t) = \\mathcal{E}_0\\sin(2\\pi f t)$$\n$$\\mathcal{E}_0 = NBA\\omega, \\qquad I_0 = \\frac{\\mathcal{E}_0}{R}$$",
+      "units": "কুণ্ডলী $180^\\circ$ উল্টালে $\\Delta\\Phi = 2NBA$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "ভূ-চুম্বকক্ষেত্র ছেদন (বিমানের ডানা / পতনশীল দণ্ড)",
+      "expr": "$$\\text{অনুভূমিক গতি: } \\mathcal{E} = B_V l v = (B\\sin\\delta) l v$$\n$$\\text{উল্লম্ব পতন (পূর্ব-পশ্চিম দণ্ড): } \\mathcal{E} = B_H l v = (B\\cos\\delta) l v$$",
+      "units": "অনুভূমিক ডানা $B_V$ কাটে; পতনশীল পূর্ব-পশ্চিম দণ্ড $B_H$ কাটে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "সংযোজন গুণাঙ্ক ও আবেশকের সমবায়",
+      "expr": "$$M = k\\sqrt{L_1 L_2} \\; (0 \\le k \\le 1)$$\n$$\\text{শ্রেণি: } L_{\\text{eq}} = L_1 + L_2 \\pm 2M; \\quad \\text{সমান্তরাল: } \\frac{1}{L_{\\text{eq}}} = \\frac{1}{L_1} + \\frac{1}{L_2}$$",
+      "units": "WBCHSE ও ISC পাঠ্যক্রম",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "শ্রেণি L-R বর্তনীতে প্রবাহের বৃদ্ধি ও হ্রাস",
+      "expr": "$$I_{\\text{বৃদ্ধি}} = I_0\\left(1 - e^{-t/\\tau}\\right), \\qquad I_{\\text{হ্রাস}} = I_0 e^{-t/\\tau}$$\n$$\\tau = \\frac{L}{R}, \\qquad I_0 = \\frac{\\mathcal{E}}{R}$$",
+      "units": "$t = \\tau$-এ বৃদ্ধিতে $63.2\\%$, হ্রাসে $36.8\\%$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "বৃত্তাকার কুণ্ডলী, টরয়েড ও তার–বর্গাকার লুপের আবেশাঙ্ক",
+      "expr": "$$L_{\\text{কুণ্ডলী}} = \\frac{\\mu_0 \\pi N^2 R}{2}, \\qquad L_{\\text{টরয়েড}} = \\frac{\\mu_0 N^2 A}{2\\pi r}$$\n$$M_{\\text{তার-লুপ}} = \\frac{\\mu_0 a}{2\\pi}\\ln\\left(1 + \\frac{a}{d}\\right)$$",
+      "units": "নির্দিষ্ট দৈর্ঘ্যের তারে অর্ধেক ব্যাসার্ধ করলে ($R' = R/2, N' = 2N$): $L' = 2L$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "অধিক চুম্বক ফ্লাক্স মানেই অধিক আবিষ্ট EMF এই ভুল ধারণা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "চুম্বক ফ্লাক্স $\\Phi_B$ সর্বোচ্চ হলে আবিষ্ট EMF সর্বোচ্চ হয় লেখা।",
+      "fix": "আবিষ্ট EMF নির্ভর করে ফ্লাক্সের **পরিবর্তনের হারের** ($-\\frac{d\\Phi_B}{dt}$) ওপর, ফ্লাক্সের মানের ওপর নয়! AC জেনারেটরে ফ্লাক্স সর্বোচ্চ ($NBA$) হলে EMF **শূন্য**, আর ফ্লাক্স শূন্য হলে EMF **সর্বোচ্চ**!"
+    },
+    {
+      "id": "trp-2",
+      "title": "ঘূর্ণায়মান দণ্ডের সূত্রে 1/2 বাদ পড়া ও স্পোকের সংখ্যা গুণ করা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "এক প্রান্তে ঘূর্ণায়মান দণ্ডে $\\mathcal{E} = B\\omega l^2$ বসানো বা $10$ টি স্পোক থাকলে $10$ দিয়ে গুণ করা।",
+      "fix": "দণ্ডের গড় বেগ $\\frac{\\omega l}{2}$ হওয়ায় সঠিক সূত্র **$\\mathcal{E} = \\frac{1}{2}B\\omega l^2$**! আর চাকার সব স্পোক **সমান্তরালে** থাকায় কখনোই স্পোকের সংখ্যা দিয়ে গুণ করবে না!"
+    },
+    {
+      "id": "trp-3",
+      "title": "চুম্বক দ্রুত সরালে মোট আবিষ্ট আধান বাড়ে ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "চুম্বক দ্বিগুণ বেগে সরালে মোট আবিষ্ট আধান $q$ দ্বিগুণ হয় লেখা।",
+      "fix": "দ্বিগুণ বেগে সরালে **EMF ও প্রবাহ** দ্বিগুণ হয়, কিন্তু **সময় $\\Delta t$ অর্ধেক** হয়—ফলে মোট আবিষ্ট আধান **$q = \\frac{N|\\Delta\\Phi_B|}{R}$ সম্পূর্ণ অপরিবর্তিত** থাকে!"
+    },
+    {
+      "id": "trp-4",
+      "title": "সমাক্ষীয় সলিনয়েডে ভেতরের বদলে বাইরের ক্ষেত্রফল নেওয়া",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$M = \\mu_0 n_1 n_2 (\\pi r_2^2) l$-এ বড় বাইরের সলিনয়েডের ব্যাসার্ধ $r_2$ বসানো।",
+      "fix": "উভয় সলিনয়েডের সাধারণ ফ্লাক্স কেবল **ক্ষুদ্রতর (ভেতরের) প্রস্থচ্ছেদ $A_1 = \\pi r_1^2$** জুড়েই সীমাবদ্ধ! তাই সর্বদা $r_1$ বসাবে।"
+    },
+    {
+      "id": "trp-5",
+      "title": "চুম্বক ফ্লাক্সে তলের কোণ বনাম অভিলম্বের কোণ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "প্রশ্নে \"কুণ্ডলীর **তল** $\\vec{B}$-এর সাথে $30^\\circ$ কোণ করে\" থাকলে সরাসরি $\\cos 30^\\circ$ বসানো।",
+      "fix": "$\\Phi = BA\\cos\\theta$-তে $\\theta$ হল **তলের অভিলম্বের** কোণ! তলের কোণ $30^\\circ$ হলে অভিলম্বের কোণ $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$!"
+    },
+    {
+      "id": "trp-6",
+      "title": "অনুভূমিক বিমানের ডানা BH-এর বদলে BV কাটে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "অনুভূমিকভাবে উড়ন্ত বিমানের ডানায় EMF বের করতে ভূ-চুম্বকের অনুভূমিক উপাংশ $B_H$ ব্যবহার করা।",
+      "fix": "অনুভূমিক ডানা অনুভূমিক তলে চলার সময় কেবল **উল্লম্ব উপাংশ $B_V = B\\sin\\delta$** কাটে ($\\mathcal{E} = B_V l v$)! উল্লম্বভাবে পতনশীল পূর্ব-পশ্চিম দণ্ড $B_H$ কাটে!"
+    },
+    {
+      "id": "trp-7",
+      "title": "চুম্বকের ওপর ফেলা বদ্ধ তামার বলয় g ত্বরণে পড়ে ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "তামা অ-চুম্বকীয় বলে বদ্ধ তামার রিং চুম্বকের ওপর $a = g$ ত্বরণে পড়বে লেখা।",
+      "fix": "লেন্‌জের সূত্রে আবিষ্ট প্রবাহ ঊর্ধ্বমুখী বাধা দেওয়ায় **$a < g$** হয়! কেবল রিং-টি **কাটা (খণ্ডিত)** থাকলে প্রবাহ হয় না বলে $a = g$ ত্বরণে পড়ে।"
+    },
+    {
+      "id": "trp-8",
+      "title": "স্তরীভূত পাত (ল্যামিনেশন) সাজানোর অভিমুখ ভুল করা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "স্তরীভূত পাতগুলিকে $\\vec{B}$-এর লম্বভাবে সাজাতে হবে লেখা।",
+      "fix": "অন্তরিত পাতলা পাতগুলিকে **$\\vec{B}$-এর সমান্তরালে** (অর্থাৎ ঘূর্ণিপ্রবাহ লুপের **লম্বভাবে**) সাজাতে হয়, যাতে বার্নিশের স্তর ঘূর্ণিপ্রবাহের পথ আটকে দেয়!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
