@@ -1,0 +1,737 @@
+{
+  "id": "ch14-semiconductors",
+  "number": 14,
+  "title": "অর্ধপরিবাহী ইলেকট্রনিক্স",
+  "unit": "অধ্যায় ১৪: ইলেকট্রনিক যন্ত্রপাতি",
+  "weightage": {
+    "CBSE": 7,
+    "ISC": 7,
+    "WBCHSE": 8
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "কঠিন পদার্থের শক্তিপটি: পরিবাহী, অর্ধপরিবাহী ও অন্তরক",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "কেলাসের মধ্যে অত্যন্ত কাছাকাছি থাকা পারমাণবিক শক্তিস্তরগুলি ভেঙে নিরবচ্ছিন্ন **শক্তিপটি (energy bands)** গঠন করে: সর্বোচ্চ পূর্ণ **যোজ্যতা পটি (Valence Band, VB)** এবং সর্বনিম্ন শূন্য **পরিবহণ পটি (Conduction Band, CB)**, যাদের মধ্যবর্তী ব্যবধানকে **নিষিদ্ধ শক্তি ব্যবধান ($E_g$)** বলে।\n১. **পরিবাহী (ধাতু):** VB ও CB পরস্পরের ওপর **অধিক্রমণ (overlap)** করে ($E_g \\approx 0$), ফলে যে-কোনো উষ্ণতায় বিপুল মুক্ত ইলেকট্রন থাকে।\n২. **অন্তরক:** নিষিদ্ধ শক্তি ব্যবধান বিশাল (**$E_g > 3\\text{ eV}$**; হীরক $5.4\\text{ eV}$), তাই তাপীয় শক্তিতে ইলেকট্রন CB-তে উঠতে পারে না।\n৩. **অর্ধপরিবাহী:** নিষিদ্ধ শক্তি ব্যবধান ক্ষুদ্র (**$E_g < 3\\text{ eV}$**; Si: $1.1\\text{ eV}$, Ge: $0.7\\text{ eV}$); **$0\\text{ K}$** উষ্ণতায় অন্তরকের মতো আচরণ করে, কিন্তু সাধারণ উষ্ণতায় তাপীয় শক্তিতে ইলেকট্রন–হোল জোড় সৃষ্টি হয়ে তড়িৎ পরিবহণ করে।",
+      "note": "উষ্ণতা বাড়ালে অর্ধপরিবাহীর রোধ **কমে** (ঋণাত্মক রোধের উষ্ণতা গুণাঙ্ক $\\alpha < 0$), যা ধাতুর ঠিক বিপরীত!"
+    },
+    {
+      "id": "law-2",
+      "title": "বিশুদ্ধ (অন্তর্জাত) অর্ধপরিবাহী ও ভরক্রিয়া সূত্র (Mass-Action Law)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "রাসায়নিকভাবে সম্পূর্ণ বিশুদ্ধ অর্ধপরিবাহীকে (বিশুদ্ধ Si বা Ge, প্রতিটি চতুর্যোজী পরমাণু ৪টি সমযোজী বন্ধনে আবদ্ধ) **বিশুদ্ধ বা অন্তর্জাত অর্ধপরিবাহী** বলে।\n$T > 0\\text{ K}$ উষ্ণতায় একটি সমযোজী বন্ধন ভাঙলে CB-তে একটি মুক্ত **ইলেকট্রন** এবং VB-তে একটি শূন্যস্থান (**হোল**, কার্যকর আধান $+e$) সৃষ্টি হয়: $$n_e = n_h = n_i$$\n**ভরক্রিয়া সূত্র:** তাপীয় সাম্যাবস্থায় (বিশুদ্ধ এবং বহির্জাত উভয় অর্ধপরিবাহীর ক্ষেত্রেই): $$\\boxed{n_e n_h = n_i^2}$$ মোট প্রবাহ ইলেকট্রন ও হোলের তাড়ন প্রবাহের সমষ্টি: $I = I_e + I_h$।",
+      "note": "**হোল** কোনো বাস্তব কণা নয়—এটি যোজ্যতা পটির শূন্যস্থান পূরণে আবদ্ধ ইলেকট্রনের গতির ফলে সৃষ্ট আপাত ধনাত্মক আধান বাহক!"
+    },
+    {
+      "id": "law-3",
+      "title": "বহির্জাত অর্ধপরিবাহী: n-জাতীয় (দাতা) ও p-জাতীয় (গ্রহীতা)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**ডোপিং (অশুদ্ধি মেশানো):** পরিবাহিতা বহুগুণ বাড়াতে নিয়ন্ত্রিত অতি সামান্য অশুদ্ধি ($\\sim 1$ ppm) মেশানো হয়:\n১. **$n$-জাতীয় অর্ধপরিবাহী:** **পঞ্চযোজী (গ্রুপ-১৫) দাতা** মৌল (P, As, Sb) মেশানো হয়। চারটি ইলেকট্রন সমযোজী বন্ধন গড়ে; ৫ম আলগা ইলেকট্রনটি CB-এর ঠিক নিচে ($\\sim 0.01$–$0.05\\text{ eV}$) **দাতা স্তর ($E_D$)** তৈরি করে। **সংখ্যাগুরু বাহক:** ইলেকট্রন; **সংখ্যালঘু:** হোল ($n_e \\gg n_h$)।\n২. **$p$-জাতীয় অর্ধপরিবাহী:** **ত্রিযোজী (গ্রুপ-১৩) গ্রহীতা** মৌল (B, Al, In) মেশানো হয়। একটি বন্ধনে ইলেকট্রনের ঘাটতি থাকায় VB-এর ঠিক ওপরে ($\\sim 0.01$–$0.05\\text{ eV}$) **গ্রহীতা স্তরে ($E_A$)** হোল সৃষ্টি হয়। **সংখ্যাগুরু বাহক:** হোল; **সংখ্যালঘু:** ইলেকট্রন ($n_h \\gg n_e$)।",
+      "note": "গুরুত্বপূর্ণ সত্য: সামগ্রিকভাবে $n$-জাতীয় ও $p$-জাতীয় উভয় অর্ধপরিবাহীই সম্পূর্ণ **তড়িৎ-নিরপেক্ষ**—কারণ প্রতিটি অশুদ্ধি পরমাণু নিস্তড়িৎ!"
+    },
+    {
+      "id": "law-4",
+      "title": "p-n সংযোগের গঠন: ব্যাপন, তাড়ন, নিঃশেষিত অঞ্চল ও প্রাচীর বিভব",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "একটি অর্ধপরিবাহী কেলাসে $p$-অঞ্চল ও $n$-অঞ্চল পাশাপাশি গঠন করলে দুটি বিপরীত প্রক্রিয়ায় সাম্যাবস্থা আসে:\n১. **ব্যাপন (Diffusion):** ঘনত্ব-নতির কারণে হোল $p \\to n$ এবং ইলেকট্রন $n \\to p$ দিকে ব্যাপিত হয়ে সংযোগস্থলের কাছে পুনর্মিলিত হয়, ফলে **অচল আয়ন** উন্মুক্ত হয় ($p$-দিকে ঋণাত্মক গ্রহীতা আয়ন, $n$-দিকে ধনাত্মক দাতা আয়ন)।\n২. **নিঃশেষিত অঞ্চল ও প্রাচীর বিভব ($V_B$):** মুক্ত বাহকশূন্য এই অঞ্চল ($\\sim 10^{-6}\\text{ m}$) $n \\to p$ অভিমুখে একটি অভ্যন্তরীণ তড়িৎক্ষেত্র ও **প্রাচীর বিভব** ($V_B \\approx 0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge) সৃষ্টি করে, যা সংখ্যালঘু বাহকের **তাড়ন প্রবাহ** ($n \\to p$) চালায়; সাম্যাবস্থায় **$I_{\\text{ব্যাপন}} = I_{\\text{তাড়ন}}$** (নিট প্রবাহ $= 0$) হয়।",
+      "note": "নিঃশেষিত অঞ্চলের মেরুতা কখনোই ভুলবে না: **$n$-দিক ধনাত্মক** (দাতা আয়ন) এবং **$p$-দিক ঋণাত্মক** (গ্রহীতা আয়ন)!"
+    },
+    {
+      "id": "law-5",
+      "title": "p-n সংযোগ ডায়োডের সম্মুখ ও বিপরীত বায়াস এবং গতীয় রোধ",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **সম্মুখ বায়াস ($p$-কে $+$, $n$-কে $-$):** প্রযুক্ত বিভব $V$ প্রাচীর $V_B$-কে বাধা দেওয়ায় **কার্যকর প্রাচীর কমে $(V_B - V)$ হয়** এবং **নিঃশেষিত অঞ্চল সরু হয়**। **সূচনা/নি বিভবের ($V_k$)** ($0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge) ওপরে প্রবল **সংখ্যাগুরু ব্যাপন প্রবাহ** ($\\text{mA}$) চলে।\n২. **বিপরীত বায়াস ($p$-কে $-$, $n$-কে $+$):** প্রযুক্ত বিভব $V_B$-কে সাহায্য করায় **প্রাচীর বেড়ে $(V_B + V)$ হয়** এবং **নিঃশেষিত অঞ্চল চওড়া হয়**। সংখ্যাগুরু প্রবাহ বন্ধ হয়; হঠাৎ **বিনাশ বিভব ($V_{br}$)** না আসা পর্যন্ত কেবল অতি ক্ষুদ্র উষ্ণতা-নির্ভর **সংখ্যালঘু তাড়ন প্রবাহ** ($\\mu\\text{A}$) চলে।\n৩. **গতীয় রোধ:** $r_d = \\frac{\\Delta V}{\\Delta I}$ (সম্মুখ বায়াসে অতি কম $\\sim 10$–$50\\,\\Omega$; বিপরীত বায়াসে অতি বেশি $\\sim \\text{M}\\Omega$)।",
+      "note": "আদর্শ ডায়োডের ক্ষেত্রে: সম্মুখ বায়াসে **শর্ট সার্কিট ($R = 0$)** এবং বিপরীত বায়াসে **মুক্ত বর্তনী ($R = \\infty$)**!"
+    },
+    {
+      "id": "law-6",
+      "title": "অর্ধতরঙ্গ ও পূর্ণতরঙ্গ একমুখীকারক (Rectifier) রূপে p-n ডায়োড",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**একমুখীকরণ (Rectification):** $p$-$n$ সংযোগ ডায়োডের একমুখী পরিবহণ ধর্ম কাজে লাগিয়ে পরিবর্তী প্রবাহকে (AC) একমুখী স্পন্দনশীল সমপ্রবাহে (DC) রূপান্তর।\n- **অর্ধতরঙ্গ একমুখীকারক (১টি ডায়োড):** কেবল ধনাত্মক অর্ধচক্রে পরিবহণ করে (ঋণাত্মক অর্ধচক্র রোধ করে); আউটপুট ঊর্মি কম্পাঙ্ক ইনপুট কম্পাঙ্কের সমান ($f_{\\text{out}} = f_{\\text{in}}$)।\n- **পূর্ণতরঙ্গ একমুখীকারক (২টি ডায়োড + মধ্য-বিন্দু সংযুক্ত ট্রান্সফরমার):** ধনাত্মক অর্ধচক্রে $D_1$ এবং ঋণাত্মক অর্ধচক্রে $D_2$ পরিবহণ করে ভাররোধ $R_L$-এর মধ্য দিয়ে উভয় অর্ধচক্রে **একই অভিমুখে** প্রবাহ পাঠায়; আউটপুট ঊর্মি কম্পাঙ্ক **দ্বিগুণ** হয় ($f_{\\text{out}} = 2 f_{\\text{in}}$)।\n- **ধারক ফিল্টার:** স্পন্দনশীল DC-কে মসৃণ সমপ্রবাহে পরিণত করতে $R_L$-এর সাথে **সমান্তরালে** যুক্ত করা হয়।",
+      "note": "$50\\text{ Hz}$ AC ইনপুটে অর্ধতরঙ্গ একমুখীকারকের আউটপুট কম্পাঙ্ক **$50\\text{ Hz}$** এবং পূর্ণতরঙ্গের ক্ষেত্রে **$100\\text{ Hz}$**!"
+    },
+    {
+      "id": "law-7",
+      "title": "বিশেষ-উদ্দেশ্য ডায়োড: জেনার ডায়োড, ফটোডায়োড, LED ও সৌরকোষ",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "১. **জেনার ডায়োড (উচ্চমাত্রায় ডোপিত, বিপরীত বায়াস):** তীক্ষ্ণ **জেনার বিনাশ** অঞ্চলে নিরাপদে কাজ করে লোডের দুই প্রান্তে স্থির বিভব $V_Z$ বজায় রাখে (**DC ভোল্টেজ নিয়ন্ত্রক**)।\n২. **ফটোডায়োড (বিপরীত বায়াস):** নিঃশেষিত অঞ্চলে আলো ($h\\nu > E_g$) পড়ে ইলেকট্রন–হোল জোড় সৃষ্টি করে; **বিপরীত আলোক-প্রবাহ আলোর তীব্রতার সাথে রৈখিকভাবে বাড়ে**।\n৩. **LED (উচ্চ ডোপিত, সম্মুখ বায়াস):** ইলেকট্রন–হোল পুনর্মিলনে $h\\nu \\approx E_g$ শক্তির ফোটন নিঃসরণ করে (প্রত্যক্ষ ব্যান্ড-গ্যাপ অর্ধপরিবাহী GaAsP ব্যবহৃত হয়, Si/Ge নয়)।\n৪. **সৌরকোষ (বায়াসবিহীন, ৪র্থ পাদে $I$–$V$):** সৌরশক্তিকে সরাসরি তড়িৎশক্তিতে রূপান্তরিত করে ($V_{oc}, I_{sc}$); $E_g \\approx 1.0$–$1.8\\text{ eV}$ (Si, GaAs) শ্রেয়।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম (CBSE ২০২৬–২৭ থেকে বাদ)। বায়াস মনে রাখবে: জেনার = **বিপরীত**, ফটোডায়োড = **বিপরীত**, LED = **সম্মুখ**, সৌরকোষ = **বায়াসবিহীন**!"
+    },
+    {
+      "id": "law-8",
+      "title": "ডিজিটাল লজিক গেট (OR, AND, NOT, NAND, NOR) ও সার্বজনীন গেট",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "ডিজিটাল বর্তনী দুটি বাইনারি বিভব স্তরে কাজ করে ($0 =$ নিম্ন/LOW, $1 =$ উচ্চ/HIGH):\n- **OR:** $Y = A + B$ (যেকোনো একটি ইনপুট $1$ হলেই আউটপুট $1$)।\n- **AND:** $Y = A \\cdot B$ (সমস্ত ইনপুট $1$ হলে তবেই আউটপুট $1$)।\n- **NOT (ইনভার্টার):** $Y = \\bar{A}$ (ইনপুটকে উল্টে দেয়)।\n- **NAND:** $Y = \\overline{A \\cdot B}$ (AND + NOT) এবং **NOR:** $Y = \\overline{A + B}$ (OR + NOT)।\n**সার্বজনীন গেট (Universal Gates):** **NAND** এবং **NOR** গেটকে সার্বজনীন গেট বলে, কারণ কেবলমাত্র NAND গেট অথবা কেবলমাত্র NOR গেট ব্যবহার করে যে-কোনো মৌলিক গেট (NOT, AND, OR) বা জটিল ডিজিটাল বর্তনী তৈরি করা যায়।",
+      "note": "WBCHSE ও ISC পাঠ্যক্রম। ডি মর্গানের উপপাদ্য: $\\overline{A + B} = \\bar{A}\\cdot\\bar{B}$ এবং $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$ (\"বার ভাঙো, চিহ্ন বদলাও\")!"
+    },
+    {
+      "id": "law-9",
+      "title": "বাইপোলার জাংশন ট্রানজিস্টর (n-p-n / p-n-p) ও প্রবাহ বিবর্ধন গুণাঙ্ক (α, β)",
+      "marks": "2M-3M",
+      "boards": [
+        "WBCHSE"
+      ],
+      "statement": "**BJT** হল তিনটি প্রান্তবিশিষ্ট ($E, B, C$) অর্ধপরিবাহী যন্ত্র, যার **নিঃসারক ($E$) উচ্চ ডোপিত**, **ভূমি ($B$) অতি পাতলা ও স্বল্প ডোপিত** এবং **সংগ্রাহক ($C$) মাঝারি ডোপিত ও বৃহৎ ক্ষেত্রফলযুক্ত**। সক্রিয় দশায় $E$–$B$ সংযোগ **সম্মুখ বায়াসে** এবং $C$–$B$ সংযোগ **বিপরীত বায়াসে** থাকে: $$I_E = I_B + I_C \\qquad (I_B \\ll I_C \\approx I_E)$$\n- **সাধারণ ভূমি (CB) প্রবাহ বিবর্ধন গুণাঙ্ক ($\\alpha$):** $\\alpha = \\frac{I_C}{I_E}$ ($\\approx 0.95$–$0.99 < 1$)।\n- **সাধারণ নিঃসারক (CE) প্রবাহ বিবর্ধন গুণাঙ্ক ($\\beta$):** $\\beta = \\frac{I_C}{I_B}$ ($\\approx 20$–$200 \\gg 1$); $\\beta = \\frac{\\alpha}{1 - \\alpha}$।",
+      "note": "WBCHSE পাঠ্যক্রম (CBSE ও ISC থেকে বাদ)।"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "বিশুদ্ধ ও বহির্জাত অর্ধপরিবাহীর তড়িৎ পরিবাহিতার (σ) রাশিমালা",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ইলেকট্রন ও হোল উভয়ের কারণে মোট প্রবাহ ঘনত্ব",
+          "math": "প্রযুক্ত তড়িৎক্ষেত্র $E$-এর প্রভাবে মুক্ত ইলেকট্রন (ঘনত্ব $n_e$, সচলতা $\\mu_e$) $\\vec{E}$-এর বিপরীতে এবং হোল (ঘনত্ব $n_h$, সচলতা $\\mu_h$) $\\vec{E}$-এর অভিমুখে চলে। উভয়েই **একই দিকে** তড়িৎপ্রবাহ সৃষ্টি করে: $$J = J_e + J_h = n_e e v_{de} + n_h e v_{dh} = e\\left(n_e \\mu_e + n_h \\mu_h\\right)E$$"
+        },
+        {
+          "mark": "1M",
+          "label": "সাধারণ, বিশুদ্ধ ও বহির্জাত পরিবাহিতার সূত্র",
+          "math": "$J = \\sigma E$-এর সাথে তুলনা করে পাই: $$\\boxed{\\sigma = e\\left(n_e\\mu_e + n_h\\mu_h\\right)}, \\qquad \\rho = \\frac{1}{\\sigma}$$\n- **বিশুদ্ধ ($n_e = n_h = n_i$):** $\\sigma_i = e n_i(\\mu_e + \\mu_h)$।\n- **$n$-জাতীয় ($n_e \\gg n_h$):** $\\sigma_n \\approx e n_e \\mu_e$; **$p$-জাতীয় ($n_h \\gg n_e$):** $\\sigma_p \\approx e n_h \\mu_h$।"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "p-n সংযোগে নিঃশেষিত অঞ্চল ও প্রাচীর বিভব সৃষ্টির কৌশল",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ধাপ ১: সংযোগস্থল জুড়ে সংখ্যাগুরু বাহকের ব্যাপন",
+          "math": "$p$-$n$ সংযোগ গঠনের সাথে সাথে $p$-দিকে হোলের ও $n$-দিকে ইলেকট্রনের ঘনত্ব বেশি থাকায় হোল $p \\to n$ এবং ইলেকট্রন $n \\to p$ দিকে ব্যাপিত হয়, ফলে $p \\to n$ অভিমুখে **ব্যাপন প্রবাহ** সৃষ্টি হয়।"
+        },
+        {
+          "mark": "1M",
+          "label": "ধাপ ২: উন্মুক্ত অচল আয়ন ও অভ্যন্তরীণ প্রাচীর ক্ষেত্র",
+          "math": "সংযোগস্থলের কাছে পুনর্মিলনের ফলে মুক্ত বাহকশূন্য **নিঃশেষিত অঞ্চল** (বেধ $d \\sim 10^{-6}\\text{ m}$) গড়ে ওঠে, যাতে $p$-দিকে অচল ঋণাত্মক গ্রহীতা আয়ন ও $n$-দিকে অচল ধনাত্মক দাতা আয়ন থাকে; ফলে $n \\to p$ অভিমুখে অভ্যন্তরীণ তড়িৎক্ষেত্র $E_B = \\frac{V_B}{d}$ সৃষ্টি হয়।"
+        },
+        {
+          "mark": "1M",
+          "label": "ধাপ ৩: গতীয় সাম্যাবস্থা ($I_{\\text{ব্যাপন}} = I_{\\text{তাড়ন}}$)",
+          "math": "অভ্যন্তরীণ ক্ষেত্রটি আরও সংখ্যাগুরু ব্যাপনকে বাধা দেয় এবং সংখ্যালঘু বাহককে সংযোগ পার করিয়ে $n \\to p$ অভিমুখে **তাড়ন প্রবাহ** চালায়। $I_{\\text{ব্যাপন}} = I_{\\text{তাড়ন}}$ হলে সাম্যাবস্থা আসে ও প্রাচীর বিভব $V_B$ ($\\approx 0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge) স্থির হয়।"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "প্রাচীর উচ্চতা, নিঃশেষিত অঞ্চলের বেধ ও প্রবাহের ওপর সম্মুখ ও বিপরীত বায়াসের প্রভাব",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "সম্মুখ বায়াস ($p \\to +,\\; n \\to -$): প্রাচীর কমে, বেধ সরু হয়",
+          "math": "বহিঃস্থ বিভব $V$ অভ্যন্তরীণ প্রাচীর ক্ষেত্র $E_B$-এর বিপরীতে কাজ করে। কার্যকর প্রাচীর উচ্চতা কমে **$(V_B - V)$** হয় এবং নিঃশেষিত অঞ্চল **সরু** হয়। $V > V_k$ ($0.7\\text{ V}$ Si) হলে সংখ্যাগুরু ব্যাপন প্রবাহ সূচকীয়ভাবে বেড়ে ওঠে ($\\text{mA}$ পাল্লায়)।"
+        },
+        {
+          "mark": "1M",
+          "label": "বিপরীত বায়াস ($p \\to -,\\; n \\to +$): প্রাচীর বাড়ে, বেধ চওড়া হয়",
+          "math": "বহিঃস্থ বিভব $V$ অভ্যন্তরীণ ক্ষেত্র $E_B$-কে সাহায্য করে। কার্যকর প্রাচীর উচ্চতা বেড়ে **$(V_B + V)$** হয় এবং নিঃশেষিত অঞ্চল **চওড়া** হয়। সংখ্যাগুরু প্রবাহ সম্পূর্ণ বন্ধ হয়; বিনাশ বিভব $V_{br}$ না আসা পর্যন্ত কেবল অতি ক্ষুদ্র **সংখ্যালঘু তাড়ন প্রবাহ** ($\\mu\\text{A}$ পাল্লায়) চলে।"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "অর্ধতরঙ্গ একমুখীকারকের মূলনীতি, বর্তনী ও তরঙ্গচিত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বর্তনীর গঠন",
+          "math": "একটি অবরোহী (step-down) ট্রান্সফরমারের গৌণ কুণ্ডলী $AB$-এর সাথে একটি **একক $p$-$n$ সংযোগ ডায়োড $D$** এবং ভাররোধ $R_L$ শ্রেণি সমবায়ে যুক্ত থাকে।"
+        },
+        {
+          "mark": "1M",
+          "label": "উভয় AC অর্ধচক্রে কার্যপ্রণালী",
+          "math": "- **ধনাত্মক অর্ধচক্র ($A$ ধনাত্মক, $B$ ঋণাত্মক):** ডায়োড $D$ **সম্মুখ বায়াসে** থাকায় (কম রোধ) $R_L$-এর মধ্য দিয়ে প্রবাহ চলে ও ধনাত্মক আউটপুট স্পন্দন পাওয়া যায়।\n- **ঋণাত্মক অর্ধচক্র ($A$ ঋণাত্মক, $B$ ধনাত্মক):** ডায়োড $D$ **বিপরীত বায়াসে** থাকায় প্রবাহ রুদ্ধ হয় এবং $R_L$-এর প্রান্তে বিভব **শূন্য** থাকে।"
+        },
+        {
+          "mark": "1M",
+          "label": "আউটপুট তরঙ্গচিত্র ও ঊর্মি কম্পাঙ্ক",
+          "math": "আউটপুটে বিরতিযুক্ত একমুখী ধনাত্মক অর্ধতরঙ্গ স্পন্দন পাওয়া যায় যার ঊর্মি কম্পাঙ্ক **$\\boxed{f_{\\text{out}} = f_{\\text{in}}}$** ($50\\text{ Hz}$ মেইনসের জন্য $50\\text{ Hz}$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "মধ্য-বিন্দু সংযুক্ত পূর্ণতরঙ্গ একমুখীকারকের মূলনীতি, বর্তনী ও তরঙ্গচিত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বর্তনীর গঠন",
+          "math": "একটি **মধ্য-বিন্দু সংযুক্ত (centre-tapped) অবরোহী ট্রান্সফরমারের** গৌণ প্রান্ত $A, B$-তে দুটি অভিন্ন ডায়োড $D_1, D_2$ যুক্ত থাকে; এদের $n$-প্রান্ত একত্রে জুড়ে ভাররোধ $R_L$-এর মাধ্যমে মধ্য-বিন্দু $C$-তে ফেরত আসে।"
+        },
+        {
+          "mark": "1M",
+          "label": "উভয় AC অর্ধচক্রে কার্যপ্রণালী",
+          "math": "- **ধনাত্মক অর্ধচক্র ($C$-এর সাপেক্ষে $A$ ধনাত্মক, $B$ ঋণাত্মক):** $D_1$ **সম্মুখ বায়াসে** (চালু) ও $D_2$ **বিপরীত বায়াসে** (বন্ধ); $R_L$-এর মধ্য দিয়ে $X \\to Y$ অভিমুখে প্রবাহ চলে।\n- **ঋণাত্মক অর্ধচক্র ($C$-এর সাপেক্ষে $A$ ঋণাত্মক, $B$ ধনাত্মক):** $D_1$ **বিপরীত বায়াসে** (বন্ধ) ও $D_2$ **সম্মুখ বায়াসে** (চালু); $R_L$-এর মধ্য দিয়ে **ঠিক একই অভিমুখে ($X \\to Y$)** প্রবাহ চলে!"
+        },
+        {
+          "mark": "1M",
+          "label": "আউটপুট তরঙ্গচিত্র ও ঊর্মি কম্পাঙ্ক",
+          "math": "উভয় অর্ধচক্রেই নিরবচ্ছিন্ন একমুখী স্পন্দন মেলে এবং ঊর্মি কম্পাঙ্ক **দ্বিগুণ** হয়: **$\\boxed{f_{\\text{out}} = 2 f_{\\text{in}}}$** ($50\\text{ Hz}$ মেইনসের জন্য $100\\text{ Hz}$)।"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "সমান্তরাল ধারক ফিল্টারের সাহায্যে স্পন্দনশীল DC-কে মসৃণকরণ",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ঊর্ধ্বমুখী স্পন্দনে ধারকের আহিতকরণ",
+          "math": "ভাররোধ $R_L$-এর সাথে **সমান্তরালে (shunt)** একটি বৃহৎ মানের ধারক $C$ যুক্ত করা হয়। একমুখীকারকের বিভব শীর্ষমান $V_m$-এর দিকে ওঠার সময় ডায়োড পরিবহণ করে ধারক $C$-কে দ্রুত $V_m$ বিভবে আহিত করে।"
+        },
+        {
+          "mark": "1M",
+          "label": "$R_L$-এর মধ্য দিয়ে মন্থর অনাহিতকরণ ($\\tau = R_L C \\gg T$)",
+          "math": "আউটপুট স্পন্দন $V_m$-এর নিচে নামতেই ডায়োড বিপরীত বায়াসে চলে যায় এবং ধারক $C$ ভাররোধ $R_L$-এর মধ্য দিয়ে **অত্যন্ত ধীরে** ক্ষরণ করে (সময় ধ্রুবক $\\tau = R_L C$ পর্যায়কালের তুলনায় অনেক বড় রাখা হয়), ফলে আউটপুট বিভব প্রায় স্থির $V_m$-এর কাছাকাছি মসৃণ DC থাকে!"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "DC ভোল্টেজ নিয়ন্ত্রক (Voltage Regulator) রূপে জেনার ডায়োড",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বর্তনীর গঠন ও শ্রেণি রোধ ($R_S$)",
+          "math": "অনিয়ন্ত্রিত DC ইনপুট $V_{\\text{in}}$ ($> V_Z$) একটি শ্রেণি রোধ $R_S$-এর মধ্য দিয়ে ভাররোধ $R_L$-এর সাথে **সমান্তরালে** যুক্ত **বিপরীত-বায়াসযুক্ত জেনার ডায়োডে** পাঠানো হয়: $$I_S = I_Z + I_L, \\qquad V_{\\text{out}} = V_{\\text{in}} - I_S R_S = V_Z$$"
+        },
+        {
+          "mark": "1M",
+          "label": "লাইন নিয়ন্ত্রণ (ইনপুট বিভব পরিবর্তিত হলে)",
+          "math": "$V_{\\text{in}}$ বাড়লে $I_S$ ও জেনার প্রবাহ $I_Z$ দ্রুত বাড়ে কিন্তু জেনার বিভব $V_Z$ কার্যত স্থির থাকে—অতিরিক্ত সম্পূর্ণ বিভব $R_S$-এর দুই প্রান্তে পতিত হয় ($\\Delta V_{\\text{in}} = \\Delta I_S R_S$), ফলে $V_{\\text{out}} = V_Z$ স্থির থাকে!"
+        },
+        {
+          "mark": "1M",
+          "label": "লোড নিয়ন্ত্রণ (ভাররোধ পরিবর্তিত হলে)",
+          "math": "$R_L$ কমলে (ভারপ্রবাহ $I_L$ বাড়লে) $I_Z$ ঠিক সমপরিমাণ কমে গিয়ে মোট প্রবাহ $I_S = I_Z + I_L$ ও বিভবপতন $I_S R_S$ অপরিবর্তিত রাখে, ফলে আউটপুট $V_{\\text{out}} = V_Z$ স্থির থাকে!"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "ফটোডায়োড, LED এবং সৌরকোষের কার্যনীতি ও I–V লেখচিত্র",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "ফটোডায়োড (বিপরীত-বায়াসযুক্ত আলোক শনাক্তকারক)",
+          "math": "বিপরীত বায়াসে চালানো হয় যাতে ক্ষুদ্র সংখ্যালঘু প্রবাহের ভগ্নাংশ পরিবর্তন সহজে মাপা যায়। আলো ($h\\nu > E_g$) নিঃশেষিত অঞ্চলে ইলেকট্রন–হোল জোড় সৃষ্টি করে এবং প্রাচীর ক্ষেত্র এদের পৃথক করায় বিপরীত প্রবাহ আলোর তীব্রতার সাথে রৈখিকভাবে বাড়ে।"
+        },
+        {
+          "mark": "1M",
+          "label": "আলোক নিঃসারক ডায়োড / LED (সম্মুখ বায়াস)",
+          "math": "উচ্চমাত্রায় ডোপিত প্রত্যক্ষ ব্যান্ড-গ্যাপ ডায়োড (যেমন GaAsP)। সম্মুখ বায়াসে প্রবিষ্ট সংখ্যালঘু বাহক সংযোগস্থলের কাছে পুনর্মিলিত হয়ে সরাসরি $h\\nu \\approx E_g$ ($\\lambda = hc/E_g$) শক্তির ফোটন বিকিরণ করে।"
+        },
+        {
+          "mark": "1M",
+          "label": "সৌরকোষ (বায়াসবিহীন ৪র্থ-পাদের তড়িৎ উৎপাদক)",
+          "math": "কোনো বহিঃস্থ বায়াস দেওয়া হয় না। সূর্যালোক $e^-$–$h^+$ জোড় সৃষ্টি করলে প্রাচীর ক্ষেত্র ইলেকট্রনকে $n$-দিকে ও হোলকে $p$-দিকে ঠেলে দিয়ে **মুক্ত-বর্তনী বিভব $V_{oc}$** ও **শর্ট-সার্কিট প্রবাহ $I_{sc}$** তৈরি করে; এর $I$–$V$ লেখচিত্র **৪র্থ পাদে** থাকে (শক্তি সরবরাহ করে)।"
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "কেবলমাত্র সার্বজনীন NAND গেট দিয়ে NOT, AND ও OR গেট গঠন",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "১. NOT গেট (১টি NAND) এবং ২. AND গেট (২টি NAND)",
+          "math": "- **NOT:** একটি NAND গেটের দুটি ইনপুট একসাথে জুড়ে দিলে: $Y = \\overline{A \\cdot A} = \\boxed{\\bar{A}}$।\n- **AND:** একটি NAND গেটের আউটপুটকে একটি NAND-NOT গেটে পাঠালে: $Y = \\overline{\\overline{A \\cdot B}} = \\boxed{A \\cdot B}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "৩. OR গেট (ডি মর্গানের উপপাদ্যে ৩টি NAND)",
+          "math": "দুটি NAND-NOT গেট দিয়ে $A$ ও $B$-কে পৃথকভাবে উল্টে ($\\bar{A}, \\bar{B}$) তৃতীয় একটি NAND গেটে পাঠালে: $$Y = \\overline{\\bar{A} \\cdot \\bar{B}} = \\overline{\\bar{A}} + \\overline{\\bar{B}} = \\boxed{A + B}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "কেবলমাত্র সার্বজনীন NOR গেট দিয়ে NOT, OR ও AND গেট গঠন (ডি মর্গান)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "১. NOT গেট (১টি NOR) এবং ২. OR গেট (২টি NOR)",
+          "math": "- **NOT:** একটি NOR গেটের দুটি ইনপুট একসাথে জুড়ে দিলে: $Y = \\overline{A + A} = \\boxed{\\bar{A}}$।\n- **OR:** একটি NOR গেটের আউটপুটকে একটি NOR-NOT গেটে পাঠালে: $Y = \\overline{\\overline{A + B}} = \\boxed{A + B}$।"
+        },
+        {
+          "mark": "1M",
+          "label": "৩. AND গেট (ডি মর্গানের উপপাদ্যে ৩টি NOR)",
+          "math": "দুটি NOR-NOT গেট দিয়ে $A$ ও $B$-কে পৃথকভাবে উল্টে ($\\bar{A}, \\bar{B}$) তৃতীয় একটি NOR গেটে পাঠালে: $$Y = \\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\bar{B}} = \\boxed{A \\cdot B}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "ট্রানজিস্টরের প্রবাহ বিবর্ধন গুণাঙ্ক (α ও β)-এর সম্পর্ক ও CE বিবর্ধকের ভোল্টেজ বিবর্ধন",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "$\\alpha = I_C / I_E$ এবং $\\beta = I_C / I_B$-এর মধ্যে সম্পর্ক",
+          "math": "ট্রানজিস্টরের মূল প্রবাহ সূত্র $I_E = I_B + I_C$-এর প্রতিটি পদকে $I_C$ দিয়ে ভাগ করে পাই: $$\\frac{I_E}{I_C} = \\frac{I_B}{I_C} + 1 \\implies \\frac{1}{\\alpha} = \\frac{1}{\\beta} + 1 \\implies \\boxed{\\beta = \\frac{\\alpha}{1 - \\alpha}}, \\qquad \\boxed{\\alpha = \\frac{\\beta}{1 + \\beta}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "সাধারণ নিঃসারক (CE) বিবর্ধকের ভোল্টেজ ও ক্ষমতা বিবর্ধন",
+          "math": "AC ইনপুট $\\Delta V_i = \\Delta I_B R_i$ এবং সংগ্রাহক ভাররোধ $R_L$-এর প্রান্তে আউটপুট $\\Delta V_o = -\\Delta I_C R_L$ (**$180^\\circ$ দশা বিপর্যয়**) থেকে: $$\\boxed{A_v = -\\beta_{\\text{ac}}\\frac{R_L}{R_i}}, \\qquad \\boxed{A_p = \\beta_{\\text{ac}} |A_v| = \\beta_{\\text{ac}}^2 \\frac{R_L}{R_i}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-12",
+      "title": "বহির্জাত অর্ধপরিবাহীর শক্তিপটি চিত্র (n-জাতীয় ED বনাম p-জাতীয় EA) ও প্রান্ত-বিভব বায়াস নিয়ম",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-exg' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker><marker id='arr-ch14-exp' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#7e22ce'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><rect x='28' y='24' width='156' height='34' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='28' y='118' width='156' height='34' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='28' y1='74' x2='184' y2='74' stroke='#15803d' stroke-width='2.2' stroke-dasharray='5,3'/><line x1='106' y1='74' x2='106' y2='58' stroke='#15803d' stroke-width='2' marker-end='url(#arr-ch14-exg)'/><circle cx='78' cy='74' r='3.2' fill='#15803d'/><circle cx='134' cy='74' r='3.2' fill='#15803d'/><text x='92' y='45' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='92' y='139' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='114' y='69' font-size='9' font-weight='bold' fill='#15803d'>~0.05 eV</text><text x='32' y='92' font-size='10' font-weight='bold' fill='#15803d'>Donor Level (ED)</text><text x='44' y='174' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) n-Type (ne &gt;&gt; nh)</text><rect x='244' y='24' width='156' height='34' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='244' y='118' width='156' height='34' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='244' y1='102' x2='400' y2='102' stroke='#7e22ce' stroke-width='2.2' stroke-dasharray='5,3'/><line x1='322' y1='118' x2='322' y2='102' stroke='#7e22ce' stroke-width='2' marker-end='url(#arr-ch14-exp)'/><circle cx='294' cy='102' r='3.2' fill='#ffffff' stroke='#7e22ce' stroke-width='1.8'/><circle cx='350' cy='102' r='3.2' fill='#ffffff' stroke='#7e22ce' stroke-width='1.8'/><text x='308' y='45' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='308' y='139' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='330' y='114' font-size='9' font-weight='bold' fill='#7e22ce'>~0.05 eV</text><text x='248' y='92' font-size='10' font-weight='bold' fill='#7e22ce'>Acceptor Level (EA)</text><text x='262' y='174' font-size='11' font-weight='bold' fill='#dc2626'>(b) p-Type (nh &gt;&gt; ne)</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "বহির্জাত শক্তিপটি চিত্র ($T > 0\\text{ K}$)",
+          "math": "- **$n$-জাতীয়:** পঞ্চযোজী দাতা পরমাণু CB-এর ঠিক **$0.01$–$0.05\\text{ eV}$ নিচে** একটি বিচ্ছিন্ন **দাতা স্তর ($E_D$)** তৈরি করে; কক্ষ উষ্ণতার তাপীয় শক্তিতেই দাতা আয়নিত হয়ে CB-তে বিপুল মুক্ত ইলেকট্রন ($n_e \\gg n_h$) জোগায়।\n- **$p$-জাতীয়:** ত্রিযোজী গ্রহীতা পরমাণু VB-এর ঠিক **$0.01$–$0.05\\text{ eV}$ ওপরে** একটি বিচ্ছিন্ন **গ্রহীতা স্তর ($E_A$)** তৈরি করে; VB-এর ইলেকট্রন সহজেই $E_A$-তে উঠে গিয়ে VB-তে প্রচুর সচল হোল ($n_h \\gg n_e$) সৃষ্টি করে।"
+        },
+        {
+          "mark": "1M",
+          "label": "নির্ভুল বীজগাণিতিক বায়াস নির্ণয় সূত্র ($V_p - V_n$)",
+          "math": "কোনো একটি প্রান্তের চিহ্ন দেখে নয়—সর্বদা **$V_{pn} = V_p - V_n$** গণনা করবে:\n- **সম্মুখ বায়াস:** $\\boxed{V_p > V_n}$ (অর্থাৎ $V_p - V_n > 0$; $V_p - V_n > V_k$ হলে পরিবহণ করে)।\n- **বিপরীত বায়াস:** $\\boxed{V_p < V_n}$ (অর্থাৎ $V_p - V_n < 0$; প্রবাহ রুদ্ধ করে)। *(উদাহরণ: $V_p = -5\\text{ V}, V_n = -10\\text{ V} \\implies V_p - V_n = +5\\text{ V} > 0 \\implies$ **সম্মুখ বায়াস**!)*"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "শক্তিপটি চিত্র: (a) পরিবাহী, (b) অর্ধপরিবাহী (Eg < 3 eV) ও (c) অন্তরক (Eg > 3 eV)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) VB ও CB অধিক্রমণ (Eg = 0); (b) ক্ষুদ্র ব্যবধান Eg < 3 eV (Si 1.1 eV, Ge 0.7 eV); (c) বৃহৎ ব্যবধান Eg > 3 eV (শূন্য CB, পূর্ণ VB)।",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='190' fill='#ffffff'/><rect x='26' y='34' width='86' height='56' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='26' y='72' width='86' height='64' fill='rgba(220,38,38,0.16)' stroke='#dc2626' stroke-width='1.8'/><text x='54' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='42' y='84' font-size='9' font-weight='bold' fill='#7e22ce'>Overlap</text><text x='54' y='114' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='24' y='158' font-size='11' font-weight='bold' fill='#0f172a'>(a) Metal</text><text x='42' y='174' font-size='10' fill='#475569'>(Eg = 0)</text><rect x='170' y='28' width='88' height='46' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='170' y='98' width='88' height='46' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='214' y1='74' x2='214' y2='98' stroke='#15803d' stroke-width='2'/><text x='204' y='56' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='204' y='126' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='220' y='90' font-size='10' font-weight='bold' fill='#15803d'>Eg &lt; 3eV</text><text x='158' y='162' font-size='11' font-weight='bold' fill='#15803d'>(b) Semiconductor</text><text x='176' y='178' font-size='10' fill='#475569'>(Si: 1.1 eV)</text><rect x='316' y='20' width='88' height='36' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='316' y='112' width='88' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='360' y1='56' x2='360' y2='112' stroke='#dc2626' stroke-width='2'/><text x='350' y='42' font-size='11' font-weight='bold' fill='#1e3a8a'>CB</text><text x='350' y='135' font-size='11' font-weight='bold' fill='#dc2626'>VB</text><text x='366' y='88' font-size='10' font-weight='bold' fill='#dc2626'>Eg &gt; 3eV</text><text x='324' y='166' font-size='11' font-weight='bold' fill='#dc2626'>(c) Insulator</text><text x='324' y='182' font-size='10' fill='#475569'>(Diamond 5.4eV)</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "p-n সংযোগের গঠন: নিঃশেষিত অঞ্চল, অচল আয়ন ও প্রাচীর বিভব (VB)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: বামে p-অঞ্চল (সংখ্যাগুরু হোল), ডানে n-অঞ্চল (সংখ্যাগুরু ইলেকট্রন); মাঝের নিঃশেষিত অঞ্চলে p-দিকে (-) অচল আয়ন, n-দিকে (+) অচল আয়ন এবং n → p অভিমুখে প্রাচীর ক্ষেত্র E।",
+      "svg": "<svg viewBox='0 0 420 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-d2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='190' fill='#ffffff'/><rect x='30' y='26' width='134' height='84' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><rect x='164' y='26' width='92' height='84' fill='#f1f5f9' stroke='#0f172a' stroke-width='2' stroke-dasharray='4,3'/><rect x='256' y='26' width='134' height='84' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='210' y1='26' x2='210' y2='110' stroke='#0f172a' stroke-width='1.5'/><text x='62' y='62' font-size='12' font-weight='bold' fill='#dc2626'>p-region</text><text x='56' y='82' font-size='10' fill='#475569'>(Holes maj.)</text><text x='288' y='62' font-size='12' font-weight='bold' fill='#1e3a8a'>n-region</text><text x='278' y='82' font-size='10' fill='#475569'>(Electrons maj.)</text><text x='176' y='52' font-size='14' font-weight='bold' fill='#dc2626'>⊖ ⊖</text><text x='176' y='86' font-size='14' font-weight='bold' fill='#dc2626'>⊖ ⊖</text><text x='218' y='52' font-size='14' font-weight='bold' fill='#1e3a8a'>⊕ ⊕</text><text x='218' y='86' font-size='14' font-weight='bold' fill='#1e3a8a'>⊕ ⊕</text><line x1='246' y1='126' x2='174' y2='126' stroke='#15803d' stroke-width='2.4' marker-end='url(#arr-ch14-d2)'/><text x='174' y='144' font-size='10' font-weight='bold' fill='#15803d'>← Barrier Field EB</text><path d='M 44,174 L 164,174 L 256,154 L 376,154' fill='none' stroke='#1e3a8a' stroke-width='2.4'/><text x='158' y='184' font-size='10' font-weight='bold' fill='#0f172a'>Depletion Layer (VB ≈ 0.7 V Si)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "সিলিকন p-n সংযোগ ডায়োডের V–I বৈশিষ্ট্য লেখচিত্র (সম্মুখ ও বিপরীত বায়াস)",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: ১ম পাদে (সম্মুখ, mA স্কেল) Vk ≈ 0.7 V-এর পর খাড়া প্রবাহ বৃদ্ধি; ৩য় পাদে (বিপরীত, μA স্কেল) ক্ষুদ্র প্রবাহ ও -Vbr-এ আকস্মিক বিনাশ।",
+      "svg": "<svg viewBox='0 0 410 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-d3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='410' height='195' fill='#ffffff'/><line x1='28' y1='102' x2='384' y2='102' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch14-d3)'/><line x1='204' y1='182' x2='204' y2='16' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-ch14-d3)'/><path d='M 204,102 L 258,100 Q 282,96 296,64 Q 306,40 314,22' fill='none' stroke='#dc2626' stroke-width='2.8'/><path d='M 204,102 L 104,108 Q 92,110 88,138 L 84,174' fill='none' stroke='#1e3a8a' stroke-width='2.8'/><line x1='272' y1='102' x2='272' y2='86' stroke='#15803d' stroke-width='1.4' stroke-dasharray='3,2'/><line x1='92' y1='102' x2='92' y2='122' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='3,2'/><text x='212' y='26' font-size='11' font-weight='bold' fill='#dc2626'>If (mA)</text><text x='212' y='182' font-size='11' font-weight='bold' fill='#1e3a8a'>Ir (μA)</text><text x='352' y='118' font-size='11' font-weight='bold' fill='#0f172a'>+Vf (V)</text><text x='30' y='94' font-size='11' font-weight='bold' fill='#0f172a'>-Vr (V)</text><text x='254' y='118' font-size='10' font-weight='bold' fill='#15803d'>Vk ≈ 0.7V</text><text x='72' y='94' font-size='10' font-weight='bold' fill='#1e3a8a'>-Vbr</text><text x='314' y='52' font-size='10' font-weight='bold' fill='#dc2626'>Forward</text><text x='98' y='152' font-size='10' font-weight='bold' fill='#1e3a8a'>Breakdown</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "অর্ধতরঙ্গ একমুখীকারক: বর্তনী চিত্র এবং ইনপুট/আউটপুট বিভব তরঙ্গচিত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: অবরোহী ট্রান্সফরমার, ভাররোধ RL-এর সাথে শ্রেণিতে একক ডায়োড D; আউটপুটে কেবল ধনাত্মক অর্ধচক্র (ঊর্মি কম্পাঙ্ক = f)।",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='190' fill='#ffffff'/><circle cx='34' cy='96' r='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><text x='24' y='100' font-size='11' font-weight='bold' fill='#1e3a8a'>AC</text><line x1='50' y1='84' x2='76' y2='84' stroke='#0f172a' stroke-width='1.8'/><line x1='50' y1='108' x2='76' y2='108' stroke='#0f172a' stroke-width='1.8'/><rect x='76' y='56' width='14' height='80' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.6'/><line x1='96' y1='56' x2='96' y2='136' stroke='#0f172a' stroke-width='2'/><line x1='102' y1='56' x2='102' y2='136' stroke='#0f172a' stroke-width='2'/><rect x='108' y='56' width='14' height='80' fill='#fee2e2' stroke='#dc2626' stroke-width='1.6'/><line x1='122' y1='64' x2='156' y2='64' stroke='#0f172a' stroke-width='2'/><polygon points='156,52 156,76 176,64' fill='#dc2626'/><line x1='176' y1='52' x2='176' y2='76' stroke='#dc2626' stroke-width='2.6'/><polyline points='176,64 210,64 210,82' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='202' y='82' width='16' height='34' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><polyline points='210,116 210,130 122,130' fill='none' stroke='#0f172a' stroke-width='2'/><text x='158' y='44' font-size='10' font-weight='bold' fill='#dc2626'>D</text><text x='222' y='104' font-size='10' font-weight='bold' fill='#b45309'>RL</text><line x1='260' y1='60' x2='414' y2='60' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,60 Q 282,22 300,60 Q 318,98 336,60 Q 354,22 372,60 Q 390,98 408,60' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><text x='262' y='24' font-size='10' font-weight='bold' fill='#1e3a8a'>Input AC (f)</text><line x1='260' y1='144' x2='414' y2='144' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,144 Q 282,106 300,144 L 336,144 Q 354,106 372,144 L 408,144' fill='rgba(220,38,38,0.12)' stroke='#dc2626' stroke-width='2.4'/><text x='262' y='108' font-size='10' font-weight='bold' fill='#dc2626'>Half-Wave DC (f)</text><text x='46' y='174' font-size='11' font-weight='bold' fill='#0f172a'>Half-Wave Rectifier (1 Diode)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "মধ্য-বিন্দু সংযুক্ত পূর্ণতরঙ্গ একমুখীকারক: বর্তনী ও নিরবচ্ছিন্ন স্পন্দনশীল DC তরঙ্গচিত্র",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: মধ্য-বিন্দু সংযুক্ত গৌণ কুণ্ডলী (A, C, B), দুটি ডায়োড D₁ ও D₂ থেকে সাধারণ ভাররোধ RL হয়ে C-তে ফেরা; উভয় অর্ধচক্রে ধনাত্মক স্পন্দন (কম্পাঙ্ক = 2f)।",
+      "svg": "<svg viewBox='0 0 430 195' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='195' fill='#ffffff'/><rect x='26' y='44' width='14' height='96' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.6'/><line x1='46' y1='44' x2='46' y2='140' stroke='#0f172a' stroke-width='2'/><line x1='52' y1='44' x2='52' y2='140' stroke='#0f172a' stroke-width='2'/><rect x='58' y='44' width='14' height='96' fill='#fee2e2' stroke='#dc2626' stroke-width='1.6'/><line x1='72' y1='52' x2='116' y2='52' stroke='#0f172a' stroke-width='2'/><polygon points='116,42 116,62 134,52' fill='#dc2626'/><line x1='134' y1='42' x2='134' y2='62' stroke='#dc2626' stroke-width='2.4'/><line x1='72' y1='132' x2='116' y2='132' stroke='#0f172a' stroke-width='2'/><polygon points='116,122 116,142 134,132' fill='#1e3a8a'/><line x1='134' y1='122' x2='134' y2='142' stroke='#1e3a8a' stroke-width='2.4'/><polyline points='134,52 164,52 164,132 134,132' fill='none' stroke='#0f172a' stroke-width='2'/><line x1='72' y1='92' x2='186' y2='92' stroke='#15803d' stroke-width='2'/><line x1='164' y1='92' x2='186' y2='92' stroke='#0f172a' stroke-width='2'/><rect x='186' y='82' width='36' height='20' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><polyline points='222,92 232,92 232,154 72,154 72,92' fill='none' stroke='#15803d' stroke-width='1.6' stroke-dasharray='4,2'/><text x='116' y='36' font-size='10' font-weight='bold' fill='#dc2626'>D₁</text><text x='116' y='156' font-size='10' font-weight='bold' fill='#1e3a8a'>D₂</text><text x='194' y='76' font-size='10' font-weight='bold' fill='#b45309'>RL</text><text x='76' y='88' font-size='9' font-weight='bold' fill='#15803d'>C (Tap)</text><line x1='260' y1='60' x2='414' y2='60' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,60 Q 282,22 300,60 Q 318,98 336,60 Q 354,22 372,60 Q 390,98 408,60' fill='none' stroke='#1e3a8a' stroke-width='2.2'/><text x='262' y='24' font-size='10' font-weight='bold' fill='#1e3a8a'>Input AC (f)</text><line x1='260' y1='148' x2='414' y2='148' stroke='#0f172a' stroke-width='1.3'/><path d='M 264,148 Q 282,110 300,148 Q 318,110 336,148 Q 354,110 372,148 Q 390,110 408,148' fill='rgba(220,38,38,0.12)' stroke='#dc2626' stroke-width='2.4'/><text x='260' y='110' font-size='10' font-weight='bold' fill='#dc2626'>Full-Wave DC (2f)</text><text x='22' y='182' font-size='11' font-weight='bold' fill='#0f172a'>Full-Wave Rectifier (D₁ + D₂ + Centre Tap)</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "বিশেষ ডায়োড: (a) জেনার ভোল্টেজ নিয়ন্ত্রক ও (b) সৌরকোষের ৪র্থ-পাদের I–V লেখচিত্র",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: (a) শ্রেণি রোধ Rs, ভাররোধ RL-এর সমান্তরালে বিপরীত-বায়াস জেনার ডায়োড; (b) ৪র্থ পাদে Voc (+V অক্ষে) ও -Isc (-I অক্ষে) চিহ্নিত সৌরকোষের লেখচিত্র।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch14-d6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><text x='14' y='58' font-size='10' font-weight='bold' fill='#1e3a8a'>+Vin</text><line x1='40' y1='54' x2='62' y2='54' stroke='#0f172a' stroke-width='2'/><rect x='62' y='46' width='38' height='16' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='72' y='38' font-size='10' font-weight='bold' fill='#b45309'>Rs</text><line x1='100' y1='54' x2='184' y2='54' stroke='#0f172a' stroke-width='2'/><line x1='128' y1='54' x2='128' y2='134' stroke='#0f172a' stroke-width='2'/><polygon points='118,104 138,104 128,84' fill='#dc2626'/><polyline points='116,80 120,84 136,84 140,88' fill='none' stroke='#dc2626' stroke-width='2.4'/><line x1='184' y1='54' x2='184' y2='76' stroke='#0f172a' stroke-width='2'/><rect x='176' y='76' width='16' height='36' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><polyline points='184,112 184,134 40,134' fill='none' stroke='#0f172a' stroke-width='2'/><text x='100' y='98' font-size='10' font-weight='bold' fill='#dc2626'>VZ</text><text x='196' y='98' font-size='10' font-weight='bold' fill='#1e3a8a'>RL</text><text x='28' y='168' font-size='11' font-weight='bold' fill='#0f172a'>(a) Zener Regulator</text><line x1='256' y1='54' x2='408' y2='54' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch14-d6)'/><line x1='276' y1='26' x2='276' y2='156' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch14-d6)'/><path d='M 276,132 Q 354,130 374,54' fill='rgba(21,128,61,0.1)' stroke='#15803d' stroke-width='2.8'/><circle cx='374' cy='54' r='3.6' fill='#dc2626'/><circle cx='276' cy='132' r='3.6' fill='#1e3a8a'/><text x='362' y='44' font-size='10' font-weight='bold' fill='#dc2626'>Voc</text><text x='246' y='136' font-size='10' font-weight='bold' fill='#1e3a8a'>-Isc</text><text x='392' y='48' font-size='10' font-weight='bold' fill='#0f172a'>+V</text><text x='286' y='154' font-size='10' font-weight='bold' fill='#0f172a'>-I</text><text x='286' y='94' font-size='10' font-weight='bold' fill='#15803d'>4th Quadrant</text><text x='254' y='172' font-size='11' font-weight='bold' fill='#15803d'>(b) Solar Cell I–V</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "আদর্শ লজিক গেট প্রতীক ও বুলিয়ান রাশিমালা (OR, AND, NOT, NAND, NOR)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "লক্ষ্য রাখবে: বাঁকানো-ইনপুট OR, সোজা-ইনপুট D-আকৃতির AND, ত্রিভুজ+বৃত্ত NOT, AND+বৃত্ত NAND এবং OR+বৃত্ত NOR প্রতীক ও ডি মর্গানের সূত্র।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><path d='M 32,26 Q 48,48 32,70 Q 64,70 80,48 Q 64,26 32,26 Z' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='24' y='88' font-size='10' font-weight='bold' fill='#1e3a8a'>OR (A+B)</text><path d='M 134,26 L 160,26 A 22,22 0 0,1 160,70 L 134,70 Z' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='128' y='88' font-size='10' font-weight='bold' fill='#15803d'>AND (A·B)</text><polygon points='236,26 236,70 272,48' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><circle cx='277' cy='48' r='5' fill='#ffffff' stroke='#b45309' stroke-width='2'/><text x='234' y='88' font-size='10' font-weight='bold' fill='#b45309'>NOT (Ā)</text><path d='M 76,112 L 102,112 A 22,22 0 0,1 102,156 L 76,156 Z' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='129' cy='134' r='5' fill='#ffffff' stroke='#dc2626' stroke-width='2'/><text x='64' y='174' font-size='10' font-weight='bold' fill='#dc2626'>NAND (Universal)</text><path d='M 234,112 Q 250,134 234,156 Q 266,156 282,134 Q 266,112 234,112 Z' fill='#f3e8ff' stroke='#7e22ce' stroke-width='2'/><circle cx='287' cy='134' r='5' fill='#ffffff' stroke='#7e22ce' stroke-width='2'/><text x='228' y='174' font-size='10' font-weight='bold' fill='#7e22ce'>NOR (Universal)</text><text x='324' y='60' font-size='10' font-weight='bold' fill='#0f172a'>De Morgan's:</text><text x='324' y='86' font-size='10' font-weight='bold' fill='#dc2626'>(A+B)̄ = Ā · B̄</text><text x='324' y='112' font-size='10' font-weight='bold' fill='#1e3a8a'>(A·B)̄ = Ā + B̄</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "নিষিদ্ধ শক্তি ব্যবধানের মান ও আলোক শোষণ সীমা",
+      "expr": "$$E_g(\\text{Si}) = 1.1\\text{ eV}, \\quad E_g(\\text{Ge}) = 0.7\\text{ eV}, \\quad E_g(\\text{হীরক}) = 5.4\\text{ eV}$$\n$$\\lambda_{\\max} = \\frac{hc}{E_g} = \\frac{1240}{E_g\\text{ (eV)}}\\text{ nm}$$",
+      "units": "$\\lambda \\le \\lambda_{\\max}$ তরঙ্গদৈর্ঘ্যের ফোটন ইলেকট্রন–হোল জোড় সৃষ্টি করে",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "ভরক্রিয়া সূত্র (Mass-Action Law) ও তড়িৎ-নিরপেক্ষতা",
+      "expr": "$$\\text{বিশুদ্ধ: } n_e = n_h = n_i; \\qquad \\text{সাম্যাবস্থায় সর্বদা: } n_e n_h = n_i^2$$",
+      "units": "$n$-জাতীয়: $n_e \\approx N_D, \\; n_h = n_i^2/N_D$; $p$-জাতীয়: $n_h \\approx N_A, \\; n_e = n_i^2/N_A$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "অর্ধপরিবাহীর তড়িৎ পরিবাহিতা ও রোধাঙ্ক",
+      "expr": "$$\\sigma = e\\left(n_e\\mu_e + n_h\\mu_h\\right), \\qquad \\rho = \\frac{1}{\\sigma}$$",
+      "units": "$\\sigma$-এর SI একক: $\\text{S m}^{-1}$ (বা $\\Omega^{-1}\\text{ m}^{-1}$); সর্বদা $\\mu_e > \\mu_h$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "প্রাচীর তড়িৎক্ষেত্র ও ডায়োডের গতীয় রোধ",
+      "expr": "$$E_B = \\frac{V_B}{d}, \\qquad r_d = \\frac{\\Delta V}{\\Delta I}$$",
+      "units": "সিলিকন: $V_B \\approx 0.7\\text{ V}$; জার্মেনিয়াম: $V_B \\approx 0.3\\text{ V}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "সম্মুখ-বায়াস ডায়োড শ্রেণি বর্তনীর প্রবাহমাত্রা",
+      "expr": "$$I = \\frac{V_{\\text{উৎস}} - V_k}{R_{\\text{শ্রেণি}} + r_d}$$",
+      "units": "আদর্শ ডায়োডের ($V_k = 0, r_d = 0$) ক্ষেত্রে: $I = V / R$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "অর্ধতরঙ্গ বনাম পূর্ণতরঙ্গ একমুখীকারকের আউটপুট ঊর্মি কম্পাঙ্ক",
+      "expr": "$$\\text{অর্ধতরঙ্গ: } f_{\\text{ঊর্মি}} = f_{\\text{in}}; \\qquad \\text{পূর্ণতরঙ্গ: } f_{\\text{ঊর্মি}} = 2 f_{\\text{in}}$$",
+      "units": "$50\\text{ Hz}$ মেইনসে: অর্ধতরঙ্গ $= 50\\text{ Hz}$, পূর্ণতরঙ্গ $= 100\\text{ Hz}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "জেনার ডায়োড ভোল্টেজ নিয়ন্ত্রকের সমীকরণসমূহ",
+      "expr": "$$I_S = I_Z + I_L, \\qquad I_L = \\frac{V_Z}{R_L}, \\qquad R_S = \\frac{V_{\\text{in}} - V_Z}{I_S}, \\qquad P_Z = V_Z I_Z$$",
+      "units": "WBCHSE ও ISC; জেনার সর্বদা $R_L$-এর সমান্তরালে **বিপরীত বায়াসে** যুক্ত",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "শক্তি ব্যবধান থেকে LED-এর নিঃসৃত আলোর তরঙ্গদৈর্ঘ্য",
+      "expr": "$$\\lambda_{\\text{LED}} = \\frac{hc}{E_g} = \\frac{1240}{E_g\\text{ (eV)}}\\text{ nm}$$",
+      "units": "WBCHSE ও ISC; দৃশ্যমান LED-এর জন্য $E_g \\approx 1.8$–$3.1\\text{ eV}$ আবশ্যক",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "সৌরকোষের মুক্ত-বর্তনী বিভব, শর্ট-সার্কিট প্রবাহ ও ফিল ফ্যাক্টর",
+      "expr": "$$P_{\\max} = V_m I_m, \\qquad \\text{Fill Factor (FF)} = \\frac{V_m I_m}{V_{oc} I_{sc}}$$",
+      "units": "WBCHSE ও ISC; বায়াসবিহীন অবস্থায় **৪র্থ পাদে** কাজ করে",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "বুলিয়ান বীজগণিতের অভেদ ও ডি মর্গানের উপপাদ্যসমূহ",
+      "expr": "$$\\overline{A + B} = \\bar{A} \\cdot \\bar{B}, \\qquad \\overline{A \\cdot B} = \\bar{A} + \\bar{B}, \\qquad \\overline{\\bar{A}} = A$$\n$$A + 1 = 1, \\quad A \\cdot 0 = 0, \\quad A + \\bar{A} = 1, \\quad A \\cdot \\bar{A} = 0$$",
+      "units": "WBCHSE ও ISC ডিজিটাল লজিক সূত্রাবলি",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "সার্বজনীন গেট থেকে মৌলিক গেট তৈরির ন্যূনতম সংখ্যা",
+      "expr": "$$\\text{NAND থেকে: NOT (১টি), AND (২টি), OR (৩টি)}$$\n$$\\text{NOR থেকে: NOT (১টি), OR (২টি), AND (৩টি)}$$",
+      "units": "WBCHSE ও ISC; ন্যূনতম গেট সংখ্যার দ্রুত যাচাই",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "ট্রানজিস্টরের প্রবাহ সূত্র, বিবর্ধন গুণাঙ্ক (α, β) ও CE বিবর্ধক",
+      "expr": "$$I_E = I_B + I_C, \\qquad \\alpha = \\frac{I_C}{I_E}, \\qquad \\beta = \\frac{I_C}{I_B} = \\frac{\\alpha}{1 - \\alpha}$$\n$$A_v = -\\beta_{\\text{ac}}\\frac{R_L}{R_i}, \\qquad A_p = \\beta_{\\text{ac}}^2\\frac{R_L}{R_i}$$",
+      "units": "WBCHSE; CE বিবর্ধকে ইনপুট ও আউটপুটের মধ্যে **$180^\\circ$ দশা বিপর্যয়** ঘটে",
+      "boards": [
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-13",
+      "name": "মিশ্র ডোপিং, ডায়োড বায়াস শর্ত ও একমুখীকারকের দক্ষতা / ঊর্মি গুণাঙ্ক",
+      "expr": "$$\\text{মিশ্র ডোপিং: } n_e - n_h = N_D - N_A, \\qquad \\text{সম্মুখ বায়াস: } V_p - V_n > V_k$$\n$$\\text{অর্ধতরঙ্গ: } I_{dc} = \\frac{I_0}{\\pi}, \\; I_{\\text{rms}} = \\frac{I_0}{2}, \\; \\eta = 40.6\\%, \\; \\gamma = 1.21$$\n$$\\text{পূর্ণতরঙ্গ: } I_{dc} = \\frac{2I_0}{\\pi}, \\; I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}, \\; \\eta = 81.2\\%, \\; \\gamma = 0.48$$",
+      "units": "একমুখীকারকের দক্ষতা $\\eta$ ও ঊর্মি গুণাঙ্ক $\\gamma$ WBCHSE ও ISC পাঠ্যভুক্ত",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "n-জাতীয় অর্ধপরিবাহীকে ঋণাত্মক ও p-জাতীয়কে ধনাত্মক আহিত ভাবা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "ইলেকট্রন সংখ্যাগুরু হওয়ায় $n$-জাতীয় কেলাসটি ঋণাত্মক আহিত লেখা।",
+      "fix": "**বোর্ডের ১ নম্বর ফাঁদ!** $n$-জাতীয় এবং $p$-জাতীয় উভয় কেলাসই সামগ্রিকভাবে **সম্পূর্ণ তড়িৎ-নিরপেক্ষ**! প্রতিটি দাতা বা গ্রহীতা পরমাণু নিস্তড়িৎ; $n$ ও $p$ কেবল **সংখ্যাগুরু সচল আধান বাহকের** প্রকৃতি নির্দেশ করে!"
+    },
+    {
+      "id": "trp-2",
+      "title": "সম্মুখ ও বিপরীত বায়াসে নিঃশেষিত অঞ্চলের বেধের পরিবর্তন উল্টে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "সম্মুখ বায়াসে নিঃশেষিত অঞ্চল চওড়া হয় ও প্রাচীর উচ্চতা বাড়ে লেখা।",
+      "fix": "**সম্মুখ বায়াস** অভ্যন্তরীণ ক্ষেত্রকে বাধা দেয় $\\implies$ প্রাচীর কমে $(V_B - V)$ হয় ও বেধ **সরু হয়**। **বিপরীত বায়াস** অভ্যন্তরীণ ক্ষেত্রকে সাহায্য করে $\\implies$ প্রাচীর বেড়ে $(V_B + V)$ হয় ও বেধ **চওড়া হয়**!"
+    },
+    {
+      "id": "trp-3",
+      "title": "অর্ধতরঙ্গ ও পূর্ণতরঙ্গ একমুখীকারকের আউটপুট ঊর্মি কম্পাঙ্ক সমান লেখা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$50\\text{ Hz}$ পূর্ণতরঙ্গ একমুখীকারকের আউটপুট কম্পাঙ্ক $50\\text{ Hz}$ লেখা।",
+      "fix": "পূর্ণতরঙ্গ একমুখীকারকে প্রতি AC চক্রে দুটি ধনাত্মক স্পন্দন তৈরি হওয়ায় ঊর্মি কম্পাঙ্ক **দ্বিগুণ** হয়ে **$2f = 100\\text{ Hz}$** হয় (অর্ধতরঙ্গে $f = 50\\text{ Hz}$ থাকে)!"
+    },
+    {
+      "id": "trp-4",
+      "title": "সিলিকন ও জার্মেনিয়ামের নিষিদ্ধ শক্তি ব্যবধান এবং নি বিভব গুলিয়ে ফেলা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "জার্মেনিয়ামের জন্য $0.7\\text{ V}$ বা সিলিকনের জন্য $0.3\\text{ V}$ বসানো।",
+      "fix": "সঠিক জোড় মনে রাখবে: **সিলিকন (Si)** $\\to E_g = 1.1\\text{ eV},\\; V_k \\approx \\mathbf{0.7\\text{ V}}$; **জার্মেনিয়াম (Ge)** $\\to E_g = 0.7\\text{ eV},\\; V_k \\approx \\mathbf{0.3\\text{ V}}$!"
+    },
+    {
+      "id": "trp-5",
+      "title": "ধাতুর মতোই উষ্ণতা বাড়ালে অর্ধপরিবাহীর রোধ বাড়ে লেখা",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "সিলিকন উত্তপ্ত করলে এর তড়িৎ রোধ বাড়ে দাবি করা।",
+      "fix": "উষ্ণতা বাড়ালে সমযোজী বন্ধন ভেঙে সূচকীয় হারে প্রচুর ইলেকট্রন–হোল জোড় সৃষ্টি হয়, ফলে অর্ধপরিবাহীর **রোধাঙ্ক কমে** (পরিবাহিতা বাড়ে)!"
+    },
+    {
+      "id": "trp-6",
+      "title": "বিশেষ-উদ্দেশ্য ডায়োডগুলির বায়াসিং পদ্ধতি গুলিয়ে ফেলা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "জেনার নিয়ন্ত্রক বা ফটোডায়োডকে সম্মুখ বায়াসে, কিংবা LED-কে বিপরীত বায়াসে যুক্ত করা।",
+      "fix": "নির্ভুল তালিকা মনে রাখবে: **LED = সম্মুখ বায়াস**; **জেনার নিয়ন্ত্রক = বিপরীত বায়াস**; **ফটোডায়োড = বিপরীত বায়াস**; **সৌরকোষ = বায়াসবিহীন (৪র্থ পাদ)**!"
+    },
+    {
+      "id": "trp-7",
+      "title": "ডি মর্গানের উপপাদ্যে চিহ্ন পাল্টাতে ভুলে যাওয়া",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "$\\overline{A + B} = \\bar{A} + \\bar{B}$ লেখা (সঠিক $\\bar{A} \\cdot \\bar{B}$-এর বদলে)।",
+      "fix": "সুবর্ণ নিয়ম: **\"বার ভাঙো, চিহ্ন বদলাও!\"** $\\overline{A + B} = \\bar{A} \\cdot \\bar{B}$ এবং $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "সিলিকন বা জার্মেনিয়াম দিয়ে দৃশ্যমান LED তৈরি করা যায় বলা",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "লাল/সবুজ LED বিশুদ্ধ সিলিকন $p$-$n$ সংযোগে তৈরি লেখা।",
+      "fix": "Si ($1.1\\text{ eV}$) ও Ge ($0.7\\text{ eV}$) হল **পরোক্ষ ব্যান্ড-গ্যাপ** অর্ধপরিবাহী যাদের শক্তি অবলোহিত অঞ্চলে পড়ে ও মূলত তাপ রূপে নষ্ট হয়! দৃশ্যমান LED-র জন্য **প্রত্যক্ষ ব্যান্ড-গ্যাপ** যৌগিক অর্ধপরিবাহী যেমন **GaAsP** ($E_g \\approx 1.8$–$3.1\\text{ eV}$) আবশ্যক!"
+    }
+  ],
+  "questions": [],
+  "drills": []
+}
