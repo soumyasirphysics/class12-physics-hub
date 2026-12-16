@@ -1,0 +1,1434 @@
+{
+  "id": "ch05-magnetism-matter",
+  "number": 5,
+  "title": "Magnetism & Matter",
+  "unit": "Unit III: Magnetic Effects of Current & Magnetism",
+  "weightage": {
+    "CBSE": 4,
+    "ISC": 6,
+    "WBCHSE": 6
+  },
+  "laws": [
+    {
+      "id": "law-1",
+      "title": "Bar Magnet, Magnetic Dipole Moment & Field Line Properties",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A bar magnet of pole strength $q_m$ and magnetic length $2l$ has **magnetic dipole moment** $\\vec{m} = q_m(2\\vec{l})$ directed from **South to North pole** (SI unit: **$\\text{A m}^2$** or $\\text{J T}^{-1}$).\n**4 Properties of Magnetic Field Lines:** (1) Form **continuous closed loops** ($N \\to S$ outside, $S \\to N$ inside); (2) Tangent gives direction of $\\vec{B}$; (3) **Never intersect** each other; (4) Greater crowding indicates a **stronger magnetic field**.",
+      "note": "Magnetic length ($2l$) is slightly smaller than geometric length ($\\approx 0.84 \\times \\text{geometric length}$)."
+    },
+    {
+      "id": "law-2",
+      "title": "Gauss's Law for Magnetism",
+      "marks": "1M-2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "The net magnetic flux through any closed surface $S$ is always **strictly zero**: $$\\Phi_B = \\oint_S \\vec{B} \\cdot d\\vec{S} = 0$$ **Physical Significance:** It proves that **isolated magnetic monopoles do NOT exist**—magnetic poles always occur in equal and opposite pairs ($N$ and $S$), so as many field lines enter a closed surface as leave it.",
+      "note": "Contrast with Gauss's law in electrostatics ($\\oint \\vec{E}\\cdot d\\vec{S} = q/\\varepsilon_0$), where isolated point charges DO exist!"
+    },
+    {
+      "id": "law-3",
+      "title": "Bar Magnet as an Equivalent Solenoid",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A bar magnet and a finite current-carrying solenoid produce **identical magnetic field patterns** both outside and inside. Cutting a solenoid produces two smaller solenoids with weaker dipole moments—exactly like cutting a bar magnet into two magnets. At far axial points ($r \\gg l$), both yield: $$B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3} \\qquad (m = NIA)$$",
+      "note": "In CBSE 2026–27, qualitative treatment of bar magnet as an equivalent solenoid is prescribed; full derivation is tagged for ISC/WBCHSE."
+    },
+    {
+      "id": "law-4",
+      "title": "Magnetic Dipole in a Uniform Field (Torque & Potential Energy)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "A magnetic dipole $\\vec{m}$ at angle $\\theta$ to a uniform magnetic field $\\vec{B}$ experiences zero net translational force, a **restoring torque**: $$\\vec{\\tau} = \\vec{m} \\times \\vec{B} \\implies \\tau = mB\\sin\\theta$$ and **magnetic potential energy** (with zero reference at $\\theta = 90^\\circ$): $$U = -\\vec{m} \\cdot \\vec{B} = -mB\\cos\\theta$$",
+      "note": "$\\theta = 0^\\circ$: Stable equilibrium ($U_{\\min} = -mB$); $\\theta = 180^\\circ$: Unstable equilibrium ($U_{\\max} = +mB$)."
+    },
+    {
+      "id": "law-5",
+      "title": "Magnetisation (M), Magnetic Intensity (H), Susceptibility (χ) & Permeability",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Magnetisation ($\\vec{M}$):** Net magnetic dipole moment developed per unit volume ($\\vec{M} = \\vec{m}_{\\text{net}}/V$, unit: $\\text{A m}^{-1}$).\n2. **Magnetic Intensity ($\\vec{H}$):** External magnetising field due to free currents ($H = nI$, unit: $\\text{A m}^{-1}$).\n3. **Magnetic Susceptibility ($\\chi$):** Dimensionless measure of how easily a material magnetises: $\\chi = \\frac{M}{H}$.\n4. **Total Magnetic Field & Relative Permeability:** $$\\vec{B} = \\mu_0(\\vec{H} + \\vec{M}) = \\mu_0(1 + \\chi)\\vec{H} \\implies \\mu_r = 1 + \\chi$$",
+      "note": "Notice that $M$ and $H$ share the same SI unit ($\\text{A m}^{-1}$), making $\\chi$ and $\\mu_r$ purely dimensionless!"
+    },
+    {
+      "id": "law-6",
+      "title": "Diamagnetic, Paramagnetic & Ferromagnetic Materials",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Diamagnetic (Bi, Cu, Pb, Si, $\\text{H}_2\\text{O}$, NaCl):** Weakly **repelled** by magnets; move from stronger to weaker field; expel field lines; $-1 \\le \\chi < 0$ (small negative), $0 \\le \\mu_r < 1$; **independent of $T$**.\n2. **Paramagnetic (Al, Na, Ca, $\\text{O}_2$, $\\text{CuCl}_2$):** Weakly **attracted**; move from weaker to stronger field; slightly crowd field lines; $\\chi$ small positive, $\\mu_r > 1$; obeys Curie's law ($\\chi \\propto 1/T$).\n3. **Ferromagnetic (Fe, Co, Ni, Gadolinium, Alnico):** Strongly **attracted** (domain alignment); strongly concentrate field lines; $\\chi \\gg 1$ (thousands), $\\mu_r \\gg 1$; turns paramagnetic above Curie temperature $T_c$.",
+      "note": "Top-1 most repeated 3M comparison question in CBSE, ISC, and WBCHSE! Superconductors are perfect diamagnets ($\\chi = -1, \\mu_r = 0$, Meissner effect)."
+    },
+    {
+      "id": "law-7",
+      "title": "Curie's Law & Curie Temperature (Effect of Temperature)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Curie's Law (Paramagnets):** Magnetic susceptibility of a paramagnetic substance is inversely proportional to its absolute temperature $T$: $$\\chi = \\frac{C}{T} \\quad \\text{or} \\quad M = C\\frac{B_0}{T}$$ where $C$ is Curie's constant.\n2. **Curie Temperature ($T_c$, Ferromagnets):** The critical temperature above which thermal agitation breaks ferromagnetic domains and a ferromagnet transitions into a **paramagnet** (e.g., Iron: $T_c \\approx 1043\\text{ K}$). Above $T_c$, it obeys the Curie–Weiss law: $\\chi = \\frac{C}{T - T_c}$.",
+      "note": "Diamagnetism is **completely independent of temperature** because it originates from orbital electron induction!"
+    },
+    {
+      "id": "law-8",
+      "title": "Elements of Earth's Magnetic Field",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "Earth's magnetic field at any location is completely specified by three **magnetic elements**:\n1. **Magnetic Declination ($\\theta$):** Acute angle between the **geographic meridian** and **magnetic meridian**.\n2. **Angle of Dip / Inclination ($\\delta$):** Angle made by Earth's total magnetic field $\\vec{B}$ with the horizontal in the magnetic meridian ($\\delta = 0^\\circ$ at magnetic equator; $\\delta = 90^\\circ$ at magnetic poles).\n3. **Horizontal Component ($B_H$):** Component of $\\vec{B}$ along the horizontal in the magnetic meridian ($B_H = B\\cos\\delta$, $B_V = B\\sin\\delta$, $\\tan\\delta = B_V / B_H$).",
+      "note": "ISC & WBCHSE syllabus (deleted in CBSE 2026–27)."
+    },
+    {
+      "id": "law-9",
+      "title": "Magnetic Hysteresis, Retentivity & Coercivity",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "**Hysteresis** is the lagging of magnetic induction $B$ (or magnetisation $M$) behind the magnetising field $H$ when a ferromagnetic specimen is taken through a complete cycle of magnetisation and demagnetisation.\n- **Retentivity (Remanence, $B_r$):** Residual magnetic field left in the specimen when $H$ is reduced to zero.\n- **Coercivity ($H_c$):** Reverse magnetising field required to completely demagnetise the specimen ($B = 0$).\n- **Hysteresis Loss:** Area enclosed by the $B$-$H$ loop equals energy dissipated as heat per unit volume per cycle.",
+      "note": "ISC & WBCHSE syllabus. Only **ferromagnetic** materials exhibit hysteresis!"
+    },
+    {
+      "id": "law-10",
+      "title": "Selection of Materials: Electromagnets, Transformer Cores & Permanent Magnets",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "statement": "1. **Permanent Magnets (Steel, Alnico, Ticonal):** Require **high retentivity** (strong field) AND **high coercivity** (resist demagnetisation by stray fields/shocks) + high permeability.\n2. **Electromagnets & Transformer Cores (Soft Iron, Permalloy):** Require **high initial permeability**, **low coercivity** (easy demagnetisation), and **narrow hysteresis loop** (minimal energy loss per AC cycle).",
+      "note": "ISC & WBCHSE high-yield 2M/3M reasoning question!"
+    }
+  ],
+  "derivations": [
+    {
+      "id": "der-1",
+      "title": "Magnetic Field on the Axial Line (End-on Position) of a Bar Magnet",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Fields Due to North & South Poles",
+          "math": "Consider a bar magnet of pole strength $q_m$ and magnetic length $2l$ ($m = q_m \\cdot 2l$). For axial point $P$ at distance $r$ from centre $O$ on the $N$-pole side: $NP = r - l$ and $SP = r + l$."
+        },
+        {
+          "mark": "- Due to $N$-pole (away from $N$): $B_N = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{(r - l)^2}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- Due to $S$-pole (toward $S$): $B_S = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{(r + l)^2}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "1M",
+          "label": "Resultant Axial Magnetic Field",
+          "math": "Since $B_N > B_S$, net field points along $\\vec{m}$: $$B_{\\text{axial}} = B_N - B_S = \\frac{\\mu_0 q_m}{4\\pi}\\left[\\frac{1}{(r - l)^2} - \\frac{1}{(r + l)^2}\\right] = \\frac{\\mu_0 q_m}{4\\pi}\\frac{4rl}{(r^2 - l^2)^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Short Magnet Limit ($r \\gg l$)",
+          "math": "Substituting $m = 2q_m l$ gives $B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2mr}{(r^2 - l^2)^2}$. Neglecting $l^2$ compared to $r^2$: $$\\boxed{\\vec{B}_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2\\vec{m}}{r^3}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-2",
+      "title": "Magnetic Field on the Equatorial Line (Broadside-on Position) of a Bar Magnet",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Magnitudes of Fields Due to Both Poles",
+          "math": "Let $Q$ lie on the perpendicular bisector at distance $r$ from centre $O$. Distances $NQ = SQ = \\sqrt{r^2 + l^2}$. Magnitudes of fields at $Q$ are equal: $$B_N = B_S = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{r^2 + l^2}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Component Resolution",
+          "math": "Vertical components ($B_N\\sin\\theta$ and $B_S\\sin\\theta$) are equal and opposite $\\implies$ cancel out. Horizontal components both act **opposite to $\\vec{m}$** and add up: $$B_{\\text{eq}} = 2B_N\\cos\\theta = \\frac{\\mu_0}{4\\pi}\\frac{2q_m}{r^2 + l^2}\\left(\\frac{l}{\\sqrt{r^2 + l^2}}\\right)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Short Magnet Limit ($r \\gg l$)",
+          "math": "Substituting $m = 2q_m l$ and neglecting $l^2$ against $r^2$: $$\\boxed{\\vec{B}_{\\text{eq}} = -\\frac{\\mu_0}{4\\pi}\\frac{\\vec{m}}{r^3}} \\qquad \\left(\\text{Ratio: } \\frac{B_{\\text{axial}}}{B_{\\text{eq}}} = 2 : 1\\right)$$"
+        }
+      ]
+    },
+    {
+      "id": "der-3",
+      "title": "Bar Magnet as an Equivalent Solenoid (Far-Field Axial Proof)",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Field Due to Circular Element $dx$ of Solenoid",
+          "math": "Consider a solenoid of length $2l$, radius $a$, $n$ turns per unit length, carrying current $I$. Consider a thin circular slice of thickness $dx$ ($n\\,dx$ turns) at coordinate $x$ from centre $O$. Axial field at far point $P$ (distance $r \\gg a, l$) is: $$dB = \\frac{\\mu_0 (n\\,dx) I a^2}{2\\left[(r - x)^2 + a^2\\right]^{3/2}} \\approx \\frac{\\mu_0 n I a^2}{2 r^3}\\,dx$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Integrate Over Full Solenoid ($-l$ to $+l$)",
+          "math": "$$B = \\frac{\\mu_0 n I a^2}{2 r^3}\\int_{-l}^{+l} dx = \\frac{\\mu_0 n I a^2 (2l)}{2 r^3}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Express in Terms of Magnetic Moment $m = (2nl)I(\\pi a^2)$",
+          "math": "Multiplying numerator and denominator by $2\\pi$: $$B = \\frac{\\mu_0}{4\\pi}\\frac{2[(n\\cdot 2l)I(\\pi a^2)]}{r^3} = \\boxed{\\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}}$$ Identical to a short bar magnet—proving complete equivalence!"
+        }
+      ]
+    },
+    {
+      "id": "der-4",
+      "title": "Torque & Potential Energy of a Magnetic Dipole in a Uniform Magnetic Field",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Torque Acting on Dipole",
+          "math": "A bar magnet ($q_m, 2l$) at angle $\\theta$ to uniform field $\\vec{B}$ experiences forces $+q_m\\vec{B}$ (on $N$) and $-q_m\\vec{B}$ (on $S$). Net force $= 0$, while perpendicular lever arm is $2l\\sin\\theta$: $$\\tau = (q_m B)(2l\\sin\\theta) = mB\\sin\\theta \\implies \\boxed{\\vec{\\tau} = \\vec{m} \\times \\vec{B}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Work Done in Rotating from $\\theta_1$ to $\\theta_2$",
+          "math": "$$W = \\int_{\\theta_1}^{\\theta_2} \\tau\\,d\\theta = \\int_{\\theta_1}^{\\theta_2} mB\\sin\\theta\\,d\\theta = \\boxed{mB(\\cos\\theta_1 - \\cos\\theta_2)}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Potential Energy ($U = 0$ at $\\theta_1 = 90^\\circ$)",
+          "math": "Setting $\\theta_1 = 90^\\circ$ and $\\theta_2 = \\theta$: $$\\boxed{U(\\theta) = -mB\\cos\\theta = -\\vec{m} \\cdot \\vec{B}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-5",
+      "title": "Time Period of Small Oscillations of a Magnetic Dipole in a Uniform Field",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Equation of Rotational Motion",
+          "math": "Displace a freely suspended bar magnet (moment of inertia $I$, dipole moment $m$) by a small angle $\\theta$ from uniform field $\\vec{B}$. Restoring torque is $\\tau = -mB\\sin\\theta$."
+        },
+        {
+          "mark": "1M",
+          "label": "Small-Angle SHM Approximation ($\\sin\\theta \\approx \\theta$)",
+          "math": "$$I\\frac{d^2\\theta}{dt^2} = -mB\\theta \\implies \\frac{d^2\\theta}{dt^2} = -\\left(\\frac{mB}{I}\\right)\\theta = -\\omega^2\\theta$$"
+        },
+        {
+          "mark": "0.5M",
+          "label": "Time Period ($T = 2\\pi/\\omega$)",
+          "math": "Comparing with SHM gives $\\omega = \\sqrt{\\frac{mB}{I}}$, hence: $$\\boxed{T = 2\\pi\\sqrt{\\frac{I}{mB}}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-6",
+      "title": "Relation Between Relative Permeability (μᵣ) and Magnetic Susceptibility (χ)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Total Field Inside a Magnetised Material",
+          "math": "Inside a solenoid core filled with a linear magnetic material, total magnetic field $B$ is the sum of external field $B_0 = \\mu_0 H$ and material's magnetisation field $B_m = \\mu_0 M$: $$B = B_0 + B_m = \\mu_0(H + M)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Substitute $M = \\chi H$ and $B = \\mu H = \\mu_0 \\mu_r H$",
+          "math": "$$\\mu_0 \\mu_r H = \\mu_0(H + \\chi H) = \\mu_0(1 + \\chi)H \\implies \\boxed{\\mu_r = 1 + \\chi}, \\quad \\boxed{\\mu = \\mu_0(1 + \\chi)}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-7",
+      "title": "Effect of Cutting a Bar Magnet (Transverse vs. Longitudinal Cut)",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 410 175' xmlns='http://www.w3.org/2000/svg'><rect width='410' height='175' fill='#ffffff'/><rect x='24' y='28' width='80' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='104' y='28' width='80' height='36' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='104' y1='16' x2='104' y2='76' stroke='#15803d' stroke-width='2.2' stroke-dasharray='4,3'/><text x='36' y='51' font-size='12' font-weight='bold' fill='#dc2626'>S</text><text x='164' y='51' font-size='12' font-weight='bold' fill='#1d4ed8'>N</text><text x='22' y='100' font-size='11' font-weight='bold' fill='#15803d'>(a) Transverse Cut (⊥ length)</text><text x='22' y='120' font-size='11' font-weight='bold' fill='#0f172a'>qₘ′ = qₘ (same)</text><text x='22' y='138' font-size='11' font-weight='bold' fill='#0f172a'>l′ = l/2  ⇒  m′ = m/2</text><rect x='225' y='28' width='80' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><rect x='305' y='28' width='80' height='36' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><line x1='212' y1='46' x2='398' y2='46' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='4,3'/><text x='236' y='51' font-size='12' font-weight='bold' fill='#dc2626'>S</text><text x='366' y='51' font-size='12' font-weight='bold' fill='#1d4ed8'>N</text><text x='220' y='100' font-size='11' font-weight='bold' fill='#dc2626'>(b) Longitudinal Cut (∥ length)</text><text x='220' y='120' font-size='11' font-weight='bold' fill='#0f172a'>qₘ′ = qₘ/2 (area halves)</text><text x='220' y='138' font-size='11' font-weight='bold' fill='#0f172a'>l′ = l  ⇒  m′ = m/2</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Case 1: Transverse Cut (Perpendicular to Length into 2 Equal Halves)",
+          "math": "Cross-sectional area stays unchanged, so pole strength stays **$q_m' = q_m$**, while magnetic length halves ($2l' = l$): $$m' = q_m(l) = \\boxed{\\frac{m}{2}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Case 2: Longitudinal Cut (Along the Length into 2 Equal Halves)",
+          "math": "Cross-sectional area halves, so pole strength halves (**$q_m' = q_m/2$**), while magnetic length stays **$2l$**: $$m' = \\left(\\frac{q_m}{2}\\right)(2l) = \\boxed{\\frac{m}{2}}$$ *(In BOTH cuts, dipole moment halves—only pole strength behaves differently!)*"
+        }
+      ]
+    },
+    {
+      "id": "der-8",
+      "title": "Gauss's Law for Magnetism & Proof of Non-Existence of Monopoles",
+      "marks": "2M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Closed Surface in a Magnetic Field",
+          "math": "Divide any closed surface $S$ into tiny area elements $d\\vec{S}$. Magnetic flux through $d\\vec{S}$ is $d\\Phi_B = \\vec{B}\\cdot d\\vec{S}$. Because magnetic field lines always form **closed continuous loops**, every field line entering $S$ (negative flux) must also exit $S$ (positive flux)."
+        },
+        {
+          "mark": "1M",
+          "label": "Zero Net Flux & Monopole Impossibility",
+          "math": "Summing over the entire closed surface: $$\\boxed{\\Phi_B = \\oint_S \\vec{B}\\cdot d\\vec{S} = 0}$$ If an isolated North or South pole existed inside $S$, net outward or inward flux would be non-zero—proving magnetic monopoles do not exist."
+        }
+      ]
+    },
+    {
+      "id": "der-9",
+      "title": "Relations Among Elements of Earth's Magnetic Field (B, BH, BV, δ)",
+      "marks": "2M-3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Resolving Total Field $\\vec{B}$ in Magnetic Meridian",
+          "math": "At angle of dip $\\delta$ below the horizontal in the magnetic meridian: $$\\boxed{B_H = B\\cos\\delta}, \\qquad \\boxed{B_V = B\\sin\\delta}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Total Field Magnitude & Dip Angle Relation",
+          "math": "Squaring and adding: $B_H^2 + B_V^2 = B^2(\\cos^2\\delta + \\sin^2\\delta) \\implies \\boxed{B = \\sqrt{B_H^2 + B_V^2}}$. Dividing $B_V$ by $B_H$: $$\\boxed{\\tan\\delta = \\frac{B_V}{B_H}}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-10",
+      "title": "Apparent Angle of Dip (δ') in a Vertical Plane at Angle α to Magnetic Meridian",
+      "marks": "3M",
+      "priority": "Tier 1",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Effective Components in Rotated Vertical Plane",
+          "math": "When a dip circle lies in a vertical plane making angle $\\alpha$ with the magnetic meridian: vertical component $B_V$ stays **unchanged**, while the effective horizontal component reduces to $B_H' = B_H\\cos\\alpha$."
+        },
+        {
+          "mark": "1M",
+          "label": "Apparent Dip Formula",
+          "math": "$$\\tan\\delta' = \\frac{B_V}{B_H'} = \\frac{B_V}{B_H\\cos\\alpha} \\implies \\boxed{\\tan\\delta' = \\frac{\\tan\\delta}{\\cos\\alpha}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Two Perpendicular Vertical Planes Identity ($\\alpha$ and $90^\\circ - \\alpha$)",
+          "math": "$\\cot\\delta_1 = \\cot\\delta\\cos\\alpha$ and $\\cot\\delta_2 = \\cot\\delta\\sin\\alpha$. Squaring and adding gives the famous board identity: $$\\boxed{\\cot^2\\delta_1 + \\cot^2\\delta_2 = \\cot^2\\delta}$$"
+        }
+      ]
+    },
+    {
+      "id": "der-11",
+      "title": "Energy Loss Per Unit Volume Per Cycle in a Hysteresis Loop",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Work Done by Source in Changing Core Flux",
+          "math": "Consider a toroidal solenoid of length $L$, cross-section $A$, $n$ turns/m, filled with a ferromagnetic core ($B$ vs. $H$). Induced EMF when flux changes by $d\\Phi = A\\,dB$ is $\\mathcal{E} = N\\frac{d\\Phi}{dt} = (nL)A\\frac{dB}{dt}$."
+        },
+        {
+          "mark": "1M",
+          "label": "Energy Supplied Per Unit Volume ($V = AL$)",
+          "math": "Elementary work done $dW = \\mathcal{E}I\\,dt = (nI)(AL)\\,dB$. Since $H = nI$: $$\\frac{dW}{V} = H\\,dB \\implies \\boxed{w_{\\text{loss}} = \\oint H\\,dB = \\text{Area of } B\\text{-}H \\text{ loop}}$$"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "dia-1",
+      "title": "Magnetic Field Lines of (a) a Bar Magnet & (b) a Current-Carrying Solenoid",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Continuous closed loops (never terminate at poles); arrows go N → S outside and S → N inside; identical pattern for both bar magnet and solenoid.",
+      "svg": "<svg viewBox='0 0 430 190' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='190' fill='#ffffff'/><ellipse cx='108' cy='88' rx='82' ry='56' fill='none' stroke='#1e3a8a' stroke-width='1.5'/><ellipse cx='108' cy='88' rx='66' ry='36' fill='none' stroke='#1e3a8a' stroke-width='1.5'/><line x1='52' y1='88' x2='164' y2='88' stroke='#1e3a8a' stroke-width='1.5' marker-end='url(#arr-ch5-d1)'/><rect x='64' y='74' width='44' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.8'/><rect x='108' y='74' width='44' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><line x1='114' y1='32' x2='102' y2='32' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-ch5-d1)'/><line x1='114' y1='144' x2='102' y2='144' stroke='#1e3a8a' stroke-width='1.8' marker-end='url(#arr-ch5-d1)'/><text x='79' y='93' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='123' y='93' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='38' y='172' font-size='11' font-weight='bold' fill='#0f172a'>(a) Bar Magnet (Closed Loops)</text><ellipse cx='322' cy='88' rx='82' ry='56' fill='none' stroke='#15803d' stroke-width='1.5'/><ellipse cx='322' cy='88' rx='66' ry='36' fill='none' stroke='#15803d' stroke-width='1.5'/><rect x='278' y='72' width='88' height='32' fill='#f0fdf4' stroke='#15803d' stroke-width='1.8'/><line x1='290' y1='72' x2='290' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='306' y1='72' x2='306' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='322' y1='72' x2='322' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='338' y1='72' x2='338' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='354' y1='72' x2='354' y2='104' stroke='#dc2626' stroke-width='1.8'/><line x1='328' y1='32' x2='316' y2='32' stroke='#15803d' stroke-width='1.8' marker-end='url(#arr-ch5-d1)'/><text x='262' y='93' font-size='11' font-weight='bold' fill='#1d4ed8'>S</text><text x='372' y='93' font-size='11' font-weight='bold' fill='#dc2626'>N</text><text x='246' y='172' font-size='11' font-weight='bold' fill='#0f172a'>(b) Equivalent Solenoid</text></svg>"
+    },
+    {
+      "id": "dia-2",
+      "title": "Axial (End-on) & Equatorial (Broadside-on) Magnetic Fields of a Bar Magnet",
+      "marks": "2M-3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Dipole moment m points S → N; B_axial points ALONG m (2k m/r³); B_eq points OPPOSITE to m (k m/r³); ratio B_axial : B_eq = 2 : 1.",
+      "svg": "<svg viewBox='0 0 420 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d2r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch5-d2g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='195' fill='#ffffff'/><line x1='35' y1='132' x2='385' y2='132' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='145' y1='20' x2='145' y2='175' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4,3'/><rect x='95' y='118' width='50' height='28' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='145' y='118' width='50' height='28' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><circle cx='310' cy='132' r='4' fill='#0f172a'/><line x1='310' y1='132' x2='375' y2='132' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch5-d2r)'/><circle cx='145' cy='46' r='4' fill='#0f172a'/><line x1='145' y1='46' x2='92' y2='46' stroke='#15803d' stroke-width='2.6' marker-end='url(#arr-ch5-d2g)'/><line x1='95' y1='132' x2='145' y2='46' stroke='#cbd5e1' stroke-width='1.3' stroke-dasharray='3,3'/><line x1='195' y1='132' x2='145' y2='46' stroke='#cbd5e1' stroke-width='1.3' stroke-dasharray='3,3'/><text x='114' y='137' font-size='12' font-weight='bold' fill='#1d4ed8'>S</text><text x='164' y='137' font-size='12' font-weight='bold' fill='#dc2626'>N</text><text x='139' y='162' font-size='11' font-weight='bold' fill='#0f172a'>O (m →)</text><text x='304' y='122' font-size='11' font-weight='bold' fill='#0f172a'>P (Axial)</text><text x='275' y='154' font-size='11' font-weight='bold' fill='#dc2626'>B_axial = (μ₀/4π)(2m/r³)</text><text x='154' y='44' font-size='11' font-weight='bold' fill='#0f172a'>Q (Equatorial)</text><text x='18' y='36' font-size='11' font-weight='bold' fill='#15803d'>← B_eq = (μ₀/4π)(m/r³)</text></svg>"
+    },
+    {
+      "id": "dia-3",
+      "title": "Magnetic Dipole in a Uniform Magnetic Field (Torque τ = mB sin θ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Uniform horizontal B lines, bar magnet at angle θ, forces +qmB (right on N) and -qmB (left on S) forming couple with perpendicular arm 2l sin θ.",
+      "svg": "<svg viewBox='0 0 400 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d3b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#94a3b8'/></marker><marker id='arr-ch5-d3r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch5-d3bl' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1d4ed8'/></marker></defs><rect width='400' height='185' fill='#ffffff'/><line x1='28' y1='42' x2='372' y2='42' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch5-d3b)'/><line x1='28' y1='92' x2='372' y2='92' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch5-d3b)'/><line x1='28' y1='142' x2='372' y2='142' stroke='#cbd5e1' stroke-width='1.5' marker-end='url(#arr-ch5-d3b)'/><line x1='138' y1='132' x2='252' y2='52' stroke='#0f172a' stroke-width='7' stroke-linecap='round'/><circle cx='138' cy='132' r='6' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='252' cy='52' r='6' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><line x1='258' y1='52' x2='332' y2='52' stroke='#dc2626' stroke-width='2.3' marker-end='url(#arr-ch5-d3r)'/><line x1='132' y1='132' x2='58' y2='132' stroke='#1d4ed8' stroke-width='2.3' marker-end='url(#arr-ch5-d3bl)'/><line x1='138' y1='132' x2='252' y2='132' stroke='#64748b' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='252' y1='52' x2='252' y2='132' stroke='#15803d' stroke-width='1.6' stroke-dasharray='4,3'/><text x='352' y='34' font-size='12' font-weight='bold' fill='#475569'>B</text><text x='246' y='40' font-size='11' font-weight='bold' fill='#dc2626'>N</text><text x='132' y='152' font-size='11' font-weight='bold' fill='#1d4ed8'>S</text><text x='284' y='66' font-size='11' font-weight='bold' fill='#dc2626'>+qₘB</text><text x='64' y='124' font-size='11' font-weight='bold' fill='#1d4ed8'>-qₘB</text><text x='184' y='124' font-size='12' font-weight='bold' fill='#0f172a'>θ</text><text x='258' y='98' font-size='11' font-weight='bold' fill='#15803d'>2l sin θ</text><text x='98' y='172' font-size='11' font-weight='bold' fill='#0f172a'>τ = mB sin θ,   U = -mB cos θ</text></svg>"
+    },
+    {
+      "id": "dia-4",
+      "title": "Magnetic Field Lines Passing Through Diamagnetic, Paramagnetic & Ferromagnetic Specimens",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Diamagnetic expels field lines outward (μᵣ < 1); (b) Paramagnetic pulls lines gently inward (μᵣ > 1); (c) Ferromagnetic crowds lines strongly through the core (μᵣ >> 1).",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><circle cx='72' cy='86' r='30' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><path d='M 16,44 Q 72,30 128,44' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 16,66 Q 72,42 128,66' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 16,106 Q 72,130 128,106' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 16,128 Q 72,142 128,128' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='18' y='170' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Diamagnetic (expels)</text><circle cx='216' cy='86' r='30' fill='#f0fdf4' stroke='#15803d' stroke-width='2'/><path d='M 160,44 Q 216,54 272,44' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 160,68 Q 216,74 272,68' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 160,104 Q 216,98 272,104' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 160,128 Q 216,118 272,128' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='160' y='170' font-size='11' font-weight='bold' fill='#15803d'>(b) Paramagnetic (slight)</text><circle cx='358' cy='86' r='30' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><path d='M 302,40 Q 358,74 414,40' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 302,66 Q 358,82 414,66' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 302,106 Q 358,90 414,106' fill='none' stroke='#dc2626' stroke-width='1.6'/><path d='M 302,132 Q 358,98 414,132' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='294' y='170' font-size='11' font-weight='bold' fill='#b45309'>(c) Ferromagnetic (strong)</text></svg>"
+    },
+    {
+      "id": "dia-5",
+      "title": "Magnetic Susceptibility (χ) vs. Temperature (T) Graphs: Dia-, Para- & Ferromagnets",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: (a) Diamagnet: constant small negative χ below T-axis; (b) Paramagnet: rectangular hyperbola χ = C/T; (c) Ferromagnet: drops sharply above Curie temperature Tc.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='24' y1='84' x2='128' y2='84' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='24' y1='145' x2='24' y2='28' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='24' y1='114' x2='116' y2='114' stroke='#1e3a8a' stroke-width='2.5'/><text x='30' y='38' font-size='11' font-weight='bold' fill='#0f172a'>χ</text><text x='118' y='98' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='36' y='132' font-size='10' font-weight='bold' fill='#1e3a8a'>χ &lt; 0 (const)</text><text x='26' y='172' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Diamagnetic</text><line x1='164' y1='140' x2='268' y2='140' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='164' y1='140' x2='164' y2='28' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><path d='M 174,36 Q 192,110 260,130' fill='none' stroke='#15803d' stroke-width='2.5'/><text x='170' y='38' font-size='11' font-weight='bold' fill='#0f172a'>χ</text><text x='258' y='154' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='204' y='88' font-size='10' font-weight='bold' fill='#15803d'>χ = C/T</text><text x='164' y='172' font-size='11' font-weight='bold' fill='#15803d'>(b) Paramagnetic</text><line x1='304' y1='140' x2='408' y2='140' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='304' y1='140' x2='304' y2='28' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d5)'/><line x1='344' y1='140' x2='344' y2='36' stroke='#94a3b8' stroke-width='1.3' stroke-dasharray='4,3'/><path d='M 348,40 Q 362,112 402,132' fill='none' stroke='#dc2626' stroke-width='2.5'/><text x='310' y='38' font-size='11' font-weight='bold' fill='#0f172a'>χ</text><text x='338' y='154' font-size='10' font-weight='bold' fill='#dc2626'>Tc</text><text x='398' y='154' font-size='11' font-weight='bold' fill='#0f172a'>T</text><text x='300' y='172' font-size='11' font-weight='bold' fill='#dc2626'>(c) Ferromagnetic</text></svg>"
+    },
+    {
+      "id": "dia-6",
+      "title": "Elements of Earth's Magnetic Field (Declination θ, Dip δ, BH & BV)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Geographic meridian & Magnetic meridian separated by declination θ; inside Magnetic meridian, total field B dips below horizontal BH by angle δ; vertical component BV downward.",
+      "svg": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d6b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker><marker id='arr-ch5-d6r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#dc2626'/></marker><marker id='arr-ch5-d6g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#15803d'/></marker></defs><rect width='420' height='200' fill='#ffffff'/><polygon points='115,34 245,34 245,146 115,146' fill='#f8fafc' stroke='#94a3b8' stroke-width='1.5'/><polygon points='115,34 215,64 215,176 115,146' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><line x1='115' y1='34' x2='210' y2='62' stroke='#15803d' stroke-width='2.3' marker-end='url(#arr-ch5-d6g)'/><line x1='115' y1='34' x2='115' y2='142' stroke='#1e3a8a' stroke-width='2.3' marker-end='url(#arr-ch5-d6b)'/><line x1='115' y1='34' x2='208' y2='156' stroke='#dc2626' stroke-width='2.6' marker-end='url(#arr-ch5-d6r)'/><text x='250' y='44' font-size='11' font-weight='bold' fill='#475569'>Geographic Meridian</text><text x='224' y='172' font-size='11' font-weight='bold' fill='#1e3a8a'>Magnetic Meridian</text><text x='186' y='48' font-size='11' font-weight='bold' fill='#0f172a'>θ (Declination)</text><text x='220' y='70' font-size='12' font-weight='bold' fill='#15803d'>BH</text><text x='92' y='118' font-size='12' font-weight='bold' fill='#1e3a8a'>BV</text><text x='166' y='100' font-size='12' font-weight='bold' fill='#dc2626'>δ (Dip)</text><text x='180' y='140' font-size='12' font-weight='bold' fill='#dc2626'>B</text><text x='260' y='104' font-size='11' font-weight='bold' fill='#0f172a'>BH = B cos δ</text><text x='260' y='124' font-size='11' font-weight='bold' fill='#0f172a'>BV = B sin δ</text><text x='260' y='144' font-size='11' font-weight='bold' fill='#dc2626'>tan δ = BV / BH</text></svg>"
+    },
+    {
+      "id": "dia-7",
+      "title": "Hysteresis Loop (B-H Curve) Showing Retentivity (Br) & Coercivity (Hc)",
+      "marks": "2M-3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Symmetric closed B-H loop with directional arrows; mark Saturation point A, positive y-intercept Retentivity Br (at H = 0), and negative x-intercept Coercivity Hc (at B = 0).",
+      "svg": "<svg viewBox='0 0 400 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d7' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='195' fill='#ffffff'/><line x1='45' y1='98' x2='355' y2='98' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d7)'/><line x1='200' y1='178' x2='200' y2='18' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-ch5-d7)'/><path d='M 300,38 C 235,38 212,48 200,56 C 172,72 162,84 156,98 C 148,122 136,158 100,158 C 165,158 188,148 200,140 C 228,124 238,112 244,98 C 252,74 264,38 300,38 Z' fill='rgba(37,99,235,0.08)' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='200' cy='56' r='3.5' fill='#dc2626'/><circle cx='156' cy='98' r='3.5' fill='#15803d'/><circle cx='300' cy='38' r='3.5' fill='#1e3a8a'/><text x='208' y='28' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='346' y='114' font-size='12' font-weight='bold' fill='#0f172a'>H</text><text x='304' y='36' font-size='10' font-weight='bold' fill='#1e3a8a'>Saturation</text><text x='110' y='54' font-size='11' font-weight='bold' fill='#dc2626'>Retentivity (Br)</text><text x='74' y='115' font-size='11' font-weight='bold' fill='#15803d'>Coercivity (Hc)</text><text x='250' y='158' font-size='10' font-weight='bold' fill='#475569'>Area = Loss/vol/cycle</text></svg>"
+    },
+    {
+      "id": "dia-8",
+      "title": "Hysteresis Loop Comparison: Soft Iron (Tall & Narrow) vs. Steel (Wide)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "checklist": "Check: Soft iron loop is taller & much narrower (low coercivity, minimal hysteresis loss); Steel loop is wider (high coercivity, larger area) for permanent magnets.",
+      "svg": "<svg viewBox='0 0 400 195' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-ch5-d8' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='400' height='195' fill='#ffffff'/><line x1='45' y1='98' x2='355' y2='98' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch5-d8)'/><line x1='200' y1='178' x2='200' y2='18' stroke='#0f172a' stroke-width='1.5' marker-end='url(#arr-ch5-d8)'/><path d='M 310,48 C 230,48 205,58 190,66 C 158,80 144,88 136,98 C 126,122 115,148 90,148 C 170,148 195,138 210,130 C 242,116 256,108 264,98 C 274,74 285,48 310,48 Z' fill='rgba(220,38,38,0.08)' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='5,3'/><path d='M 290,32 C 228,32 208,42 200,50 C 188,66 184,82 182,98 C 178,124 166,164 110,164 C 172,164 192,154 200,146 C 212,130 216,114 218,98 C 222,72 234,32 290,32 Z' fill='rgba(30,58,138,0.1)' stroke='#1e3a8a' stroke-width='2.4'/><text x='208' y='28' font-size='12' font-weight='bold' fill='#0f172a'>B</text><text x='346' y='114' font-size='12' font-weight='bold' fill='#0f172a'>H</text><text x='46' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>— Soft Iron (Narrow)</text><text x='46' y='62' font-size='11' font-weight='bold' fill='#dc2626'>-- Steel (Wide)</text></svg>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "for-1",
+      "name": "Magnetic Dipole Moment & Cutting Magnet Shortcuts",
+      "expr": "$$m = q_m(2l) = NIA$$\n$$\\text{Transverse cut } (\\perp l): q_m' = q_m, \\; m' = m/2$$\n$$\\text{Longitudinal cut } (\\parallel l): q_m' = q_m/2, \\; m' = m/2$$",
+      "units": "SI unit of $m$: $\\text{A m}^2$ (or $\\text{J T}^{-1}$); pole strength $q_m$: $\\text{A m}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-2",
+      "name": "Magnetic Field of a Short Bar Magnet (r >> l)",
+      "expr": "$$B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}, \\qquad B_{\\text{eq}} = \\frac{\\mu_0}{4\\pi}\\frac{m}{r^3}$$\n$$B_{\\text{general}} = \\frac{\\mu_0}{4\\pi}\\frac{m}{r^3}\\sqrt{1 + 3\\cos^2\\theta}$$",
+      "units": "$B_{\\text{axial}} : B_{\\text{eq}} = 2 : 1$; $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-3",
+      "name": "Torque, Potential Energy & Work Done in Rotating Dipole",
+      "expr": "$$\\vec{\\tau} = \\vec{m} \\times \\vec{B}, \\qquad U = -\\vec{m}\\cdot\\vec{B} = -mB\\cos\\theta$$\n$$W_{\\theta_1 \\to \\theta_2} = mB(\\cos\\theta_1 - \\cos\\theta_2)$$",
+      "units": "Work from stable ($0^\\circ$) to unstable ($180^\\circ$): $W = 2mB$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-4",
+      "name": "Time Period of Oscillation of a Magnetic Needle in Uniform B",
+      "expr": "$$T = 2\\pi\\sqrt{\\frac{I}{mB}}$$",
+      "units": "$I$ = moment of inertia about axis of oscillation ($\\text{kg m}^2$)",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-5",
+      "name": "Gauss's Law for Magnetism & Electrostatics Analogy",
+      "expr": "$$\\oint_S \\vec{B} \\cdot d\\vec{S} = 0$$\n$$\\text{Analogy: } \\frac{1}{\\varepsilon_0} \\leftrightarrow \\mu_0, \\; \\vec{p} \\leftrightarrow \\vec{m}, \\; \\vec{E} \\leftrightarrow \\vec{B}$$",
+      "units": "Zero net flux proves magnetic monopoles do not exist",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-6",
+      "name": "Magnetisation (M), Magnetic Intensity (H) & Net Field (B)",
+      "expr": "$$M = \\frac{m_{\\text{net}}}{V}, \\qquad H = nI$$\n$$\\vec{B} = \\mu_0(\\vec{H} + \\vec{M})$$",
+      "units": "Both $M$ and $H$ have SI unit $\\text{A m}^{-1}$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-7",
+      "name": "Susceptibility (χ) & Relative Permeability (μᵣ)",
+      "expr": "$$\\chi = \\frac{M}{H}, \\qquad \\mu_r = \\frac{\\mu}{\\mu_0} = 1 + \\chi$$\n$$B = \\mu_0(1 + \\chi)H = \\mu_0 \\mu_r H$$",
+      "units": "$\\chi$ and $\\mu_r$ are purely dimensionless",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-8",
+      "name": "Curie's Law & Curie–Weiss Law",
+      "expr": "$$\\chi_{\\text{para}} = \\frac{C}{T}, \\qquad \\chi_{\\text{ferro } (T > T_c)} = \\frac{C}{T - T_c}$$",
+      "units": "$T$ MUST be in **kelvin ($\\text{K}$)**!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-9",
+      "name": "Susceptibility & Permeability Classification Ranges",
+      "expr": "$$\\text{Dia: } -1 \\le \\chi < 0, \\; 0 \\le \\mu_r < 1$$\n$$\\text{Para: } 0 < \\chi < \\varepsilon, \\; 1 < \\mu_r < 1 + \\varepsilon$$\n$$\\text{Ferro: } \\chi \\gg 1, \\; \\mu_r \\gg 1$$",
+      "units": "Superconductor (perfect diamagnet): $\\chi = -1, \\; \\mu_r = 0$",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-10",
+      "name": "Elements of Earth's Magnetic Field",
+      "expr": "$$B_H = B\\cos\\delta, \\qquad B_V = B\\sin\\delta$$\n$$B = \\sqrt{B_H^2 + B_V^2}, \\qquad \\tan\\delta = \\frac{B_V}{B_H}$$",
+      "units": "ISC & WBCHSE; equator: $\\delta = 0^\\circ$, poles: $\\delta = 90^\\circ$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-11",
+      "name": "Apparent Angle of Dip & Orthogonal Planes Identity",
+      "expr": "$$\\tan\\delta' = \\frac{\\tan\\delta}{\\cos\\alpha}$$\n$$\\cot^2\\delta_1 + \\cot^2\\delta_2 = \\cot^2\\delta$$",
+      "units": "ISC & WBCHSE; apparent dip is always $\\delta' \\ge \\delta$",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "for-12",
+      "name": "Tangent Law & Vibration Magnetometer Ratio",
+      "expr": "$$B = B_H \\tan\\theta \\quad (\\text{Tangent Law})$$\n$$\\frac{T_1}{T_2} = \\sqrt{\\frac{B_2}{B_1}} \\quad (\\text{same magnet})$$",
+      "units": "ISC & WBCHSE syllabus",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "trp-1",
+      "title": "Cutting a Bar Magnet — Pole Strength vs. Magnetic Moment",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Thinking cutting a magnet perpendicular to its length halves its pole strength $q_m$.",
+      "fix": "**Perpendicular (transverse) cut:** Area stays same, so **$q_m$ stays SAME**, length halves $\\implies m' = m/2$. **Parallel (longitudinal) cut:** Area halves, so **$q_m$ HALVES**, length stays same $\\implies m' = m/2$!"
+    },
+    {
+      "id": "trp-2",
+      "title": "Magnetic Field Lines Inside a Bar Magnet",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Drawing magnetic field lines going from North to South *inside* the magnet (or ending at the poles like electric charges).",
+      "fix": "Magnetic field lines are **continuous closed loops**: they go **$N \\to S$ OUTSIDE** the magnet and **$S \\to N$ INSIDE** the magnet!"
+    },
+    {
+      "id": "trp-3",
+      "title": "Zero Potential Energy Reference & Work to Flip a Magnet",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $U = 0$ at $\\theta = 0^\\circ$ or $W = mB$ for rotating a magnet from $0^\\circ$ to $180^\\circ$.",
+      "fix": "$U = -mB\\cos\\theta$ is zero at $\\theta = 90^\\circ$. Flipping a magnet from stable ($0^\\circ$) to unstable ($180^\\circ$) requires **$W = mB(\\cos 0^\\circ - \\cos 180^\\circ) = 2mB$**!"
+    },
+    {
+      "id": "trp-4",
+      "title": "Confusing Magnetising Field H with Magnetic Field B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Using tesla ($\\text{T}$) as the unit of $H$ or thinking $H$ changes when a soft iron core is inserted into a solenoid.",
+      "fix": "Unit of $B$ is **tesla ($\\text{T}$)**, whereas unit of $H = nI$ and $M$ is **$\\text{A m}^{-1}$**. Inserting a core increases **$B$** massively, while **$H = nI$ depends ONLY on free current** and stays unchanged!"
+    },
+    {
+      "id": "trp-5",
+      "title": "Temperature Dependence of Diamagnetic Substances",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Saying susceptibility of a diamagnetic material decreases as $1/T$ when heated.",
+      "fix": "Curie's law ($\\chi \\propto 1/T$) applies ONLY to **paramagnets**! **Diamagnetism is completely independent of temperature**!"
+    },
+    {
+      "id": "trp-6",
+      "title": "Soft Iron vs. Steel for Electromagnets & Transformer Cores",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Choosing steel for electromagnets or transformers because \"steel retains magnetism strongly\".",
+      "fix": "Electromagnets and AC transformers need **rapid magnetisation/demagnetisation with minimal heat loss**—so **SOFT IRON** (narrow hysteresis loop, low coercivity, high permeability) is used. **Steel/Alnico** (high coercivity) is for **permanent magnets**!"
+    },
+    {
+      "id": "trp-7",
+      "title": "Angle of Dip at Magnetic Equator vs. Magnetic Poles",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Swapping the values of dip $\\delta$ at the equator and poles.",
+      "fix": "At the **magnetic equator**, Earth's field is purely horizontal ($B_V = 0$) $\\implies \\mathbf{\\delta = 0^\\circ}$. At the **magnetic poles**, field is purely vertical ($B_H = 0$) $\\implies \\mathbf{\\delta = 90^\\circ}$!"
+    },
+    {
+      "id": "trp-8",
+      "title": "Apparent Dip Is Smaller Than True Dip Trap",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "mistake": "Writing $\\tan\\delta' = \\tan\\delta\\cos\\alpha$ instead of dividing by $\\cos\\alpha$.",
+      "fix": "Since $B_H' = B_H\\cos\\alpha < B_H$, $\\tan\\delta' = \\frac{B_V}{B_H\\cos\\alpha} = \\mathbf{\\frac{\\tan\\delta}{\\cos\\alpha}}$—so apparent dip $\\delta'$ is ALWAYS **greater than or equal to** true dip $\\delta$!"
+    }
+  ],
+  "drills": [
+    {
+      "id": "drl-1",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Gauss's law for magnetism ($\\oint \\vec{B}\\cdot d\\vec{S} = 0$) is a direct consequence of the fact that:",
+      "options": [
+        "Magnetic field is conservative",
+        "Isolated magnetic monopoles do not exist",
+        "Earth acts as a bar magnet",
+        "Currents produce circular magnetic fields"
+      ],
+      "ans": 1,
+      "exp": "Zero net magnetic flux through any closed surface confirms poles always exist in pairs ($N$-$S$) and field lines form closed loops."
+    },
+    {
+      "id": "drl-2",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A bar magnet of magnetic dipole moment $m$ and pole strength $q_m$ is cut **perpendicular to its length** into two equal halves. For each half:",
+      "options": [
+        "$q_m' = q_m/2,\\; m' = m/2$",
+        "$q_m' = q_m,\\; m' = m/2$",
+        "$q_m' = q_m/2,\\; m' = m$",
+        "$q_m' = q_m,\\; m' = m$"
+      ],
+      "ans": 1,
+      "exp": "A transverse cut leaves cross-sectional area unchanged ($q_m' = q_m$) while halving length ($l' = l/2$), so $m' = m/2$."
+    },
+    {
+      "id": "drl-3",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which of the following is a **diamagnetic** substance?",
+      "options": [
+        "Aluminium",
+        "Sodium",
+        "Bismuth",
+        "Cobalt"
+      ],
+      "ans": 2,
+      "exp": "Bismuth (Bi), Copper, Water, and Silicon are diamagnetic; Al and Na are paramagnetic; Co is ferromagnetic."
+    },
+    {
+      "id": "drl-4",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "For a **perfect diamagnet (superconductor)** exhibiting the Meissner effect, the values of susceptibility $\\chi$ and relative permeability $\\mu_r$ are:",
+      "options": [
+        "$\\chi = 0,\\; \\mu_r = 1$",
+        "$\\chi = -1,\\; \\mu_r = 0$",
+        "$\\chi = +1,\\; \\mu_r = 2$",
+        "$\\chi = \\infty,\\; \\mu_r = \\infty$"
+      ],
+      "ans": 1,
+      "exp": "Inside a superconductor $B = 0 \\implies \\mu_r = 0$, and since $\\mu_r = 1 + \\chi$, we get $\\chi = -1$."
+    },
+    {
+      "id": "drl-5",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The magnetic susceptibility of a **diamagnetic** material varies with absolute temperature $T$ as:",
+      "options": [
+        "$\\chi \\propto T$",
+        "$\\chi \\propto 1/T$",
+        "$\\chi \\propto 1/T^2$",
+        "Independent of $T$"
+      ],
+      "ans": 3,
+      "exp": "Diamagnetism arises from induced orbital motion of electrons and is completely independent of temperature."
+    },
+    {
+      "id": "drl-6",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "The SI unit of magnetic intensity $H$ and magnetisation $M$ is:",
+      "options": [
+        "$\\text{T}$",
+        "$\\text{A m}^{-1}$",
+        "$\\text{A m}^2$",
+        "$\\text{Wb m}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "Both $H = nI$ and $M = m/V$ have SI unit $\\text{A m}^{-1}$."
+    },
+    {
+      "id": "drl-7",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Work done in rotating a bar magnet of magnetic moment $m$ in a uniform magnetic field $B$ from stable equilibrium ($0^\\circ$) to unstable equilibrium ($180^\\circ$) is:",
+      "options": [
+        "$0$",
+        "$mB$",
+        "$2mB$",
+        "$-2mB$"
+      ],
+      "ans": 2,
+      "exp": "$W = mB(\\cos 0^\\circ - \\cos 180^\\circ) = mB(1 - (-1)) = 2mB$."
+    },
+    {
+      "id": "drl-8",
+      "type": "1M MCQ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If the magnetic susceptibility of a paramagnetic material is $\\chi = 2.0 \\times 10^{-5}$, its relative permeability $\\mu_r$ is:",
+      "options": [
+        "$2.0 \\times 10^{-5}$",
+        "$0.99998$",
+        "$1.00002$",
+        "$1.2$"
+      ],
+      "ans": 2,
+      "exp": "$\\mu_r = 1 + \\chi = 1 + 0.00002 = 1.00002$."
+    },
+    {
+      "id": "drl-9",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Magnetic field lines always form continuous closed loops. <b>Reason (R):</b> Isolated magnetic north or south poles do not exist in nature.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Because magnetic monopoles do not exist, field lines have no starting or ending points and must form closed loops."
+    },
+    {
+      "id": "drl-10",
+      "type": "1M Assertion-Reason",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "<b>Assertion (A):</b> Above the Curie temperature $T_c$, a ferromagnetic substance behaves like a paramagnetic substance. <b>Reason (R):</b> High thermal agitation destroys the aligned ferromagnetic domain structure above $T_c$.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "exp": "Thermal energy above $T_c$ randomises domain alignment, leaving individual atomic dipoles that respond paramagnetically."
+    },
+    {
+      "id": "drl-11",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "At the magnetic equator and magnetic poles of the Earth, the angles of dip $\\delta$ are respectively:",
+      "options": [
+        "$90^\\circ$ and $0^\\circ$",
+        "$0^\\circ$ and $90^\\circ$",
+        "$45^\\circ$ and $90^\\circ$",
+        "$0^\\circ$ and $45^\\circ$"
+      ],
+      "ans": 1,
+      "exp": "At the magnetic equator, field is horizontal ($\\delta = 0^\\circ$); at the magnetic poles, field is vertical ($\\delta = 90^\\circ$)."
+    },
+    {
+      "id": "drl-12",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "At a place on Earth, the horizontal and vertical components of Earth's magnetic field are equal ($B_H = B_V$). The angle of dip at that place is:",
+      "options": [
+        "$0^\\circ$",
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$"
+      ],
+      "ans": 2,
+      "exp": "$\\tan\\delta = B_V / B_H = 1 \\implies \\delta = 45^\\circ$."
+    },
+    {
+      "id": "drl-13",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which pair of hysteresis properties makes **soft iron** ideal for the core of an AC transformer?",
+      "options": [
+        "High coercivity and large loop area",
+        "Low coercivity and narrow loop area",
+        "Low permeability and high retentivity",
+        "Zero permeability and high coercivity"
+      ],
+      "ans": 1,
+      "exp": "Low coercivity and a narrow $B$-$H$ loop minimise hysteresis energy loss per AC cycle."
+    },
+    {
+      "id": "drl-14",
+      "type": "1M MCQ (ISC/WBCHSE)",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "A dip needle is placed in a vertical plane making angle $60^\\circ$ with the magnetic meridian. If the true angle of dip is $\\delta$, the apparent dip $\\delta'$ satisfies:",
+      "options": [
+        "$\\tan\\delta' = \\frac{1}{2}\\tan\\delta$",
+        "$\\tan\\delta' = 2\\tan\\delta$",
+        "$\\tan\\delta' = \\sqrt{3}\\tan\\delta$",
+        "$\\tan\\delta' = \\tan\\delta$"
+      ],
+      "ans": 1,
+      "exp": "$\\tan\\delta' = \\frac{\\tan\\delta}{\\cos 60^\\circ} = \\frac{\\tan\\delta}{1/2} = 2\\tan\\delta$."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq-1",
+      "topic": "Gauss's Law for Magnetism & Non-Existence of Monopoles (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "State **Gauss's law for magnetism** mathematically and write its most important physical significance.",
+      "ans": "[0.5M] **Mathematical Statement:** Net magnetic flux through any closed surface $S$ is strictly zero: $$\\boxed{\\Phi_B = \\oint_S \\vec{B} \\cdot d\\vec{S} = 0}$$\n[0.5M] **Physical Significance:** Isolated magnetic monopoles **do not exist**—magnetic poles always occur in equal and opposite pairs ($N$ and $S$), so magnetic field lines form closed continuous loops.",
+      "tip": "Direct 1M board favourite—always mention \"isolated magnetic monopoles do not exist\"!"
+    },
+    {
+      "id": "bq-2",
+      "topic": "Cutting a Bar Magnet Transversely vs. Longitudinally (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-7",
+      "q": "A bar magnet of magnetic dipole moment $m$ and pole strength $q_m$ is cut into two equal halves (i) **perpendicular** to its length, and (ii) **along** its length. State the new pole strength and magnetic moment of each piece.",
+      "ans": "[0.5M] **(i) Transverse Cut ($\\perp$ length):** Pole strength stays **unchanged ($q_m' = q_m$)**, length halves $\\implies \\boxed{m' = m/2}$.\n[0.5M] **(ii) Longitudinal Cut ($\\parallel$ length):** Cross-sectional area halves, so pole strength halves (**$q_m' = q_m/2$**), length unchanged $\\implies \\boxed{m' = m/2}$.",
+      "tip": "Magnetic moment halves in BOTH cuts; only pole strength distinguishes the two!"
+    },
+    {
+      "id": "bq-3",
+      "topic": "Why Magnetic Field Lines Never Intersect & Form Closed Loops (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "Why do two magnetic field lines never intersect each other, and why do they always form closed loops?",
+      "ans": "[0.5M] **Never Intersect:** If two field lines intersected, there would be **two different tangent directions** for $\\vec{B}$ at the same point, which is physically impossible.\n[0.5M] **Closed Loops:** Because isolated magnetic monopoles do not exist, field lines have no starting or ending points and run $N \\to S$ outside and $S \\to N$ inside the magnet.",
+      "tip": "Crisp 2-point answer secures full 1M instantly."
+    },
+    {
+      "id": "bq-4",
+      "topic": "Identifying Magnetic Materials from Susceptibility χ (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "The magnetic susceptibility of material $A$ is $\\chi_A = -1.5 \\times 10^{-5}$ and of material $B$ is $\\chi_B = +2.2 \\times 10^{-5}$. Identify the type of each material and state whether its relative permeability $\\mu_r$ is greater or less than $1$.",
+      "ans": "[0.5M] **Material $A$ ($\\chi_A < 0$, small negative):** **Diamagnetic**, with $\\mu_r = 1 + \\chi_A < 1$.\n[0.5M] **Material $B$ ($\\chi_B > 0$, small positive):** **Paramagnetic**, with $\\mu_r = 1 + \\chi_B > 1$.",
+      "tip": "If $\\chi$ is very large positive (e.g., $500$ or $2000$), identify it as **ferromagnetic**!"
+    },
+    {
+      "id": "bq-5",
+      "topic": "Effect of Temperature on Diamagnetic vs. Paramagnetic Materials (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "How does magnetic susceptibility $\\chi$ vary with temperature for (i) a diamagnetic substance, and (ii) a paramagnetic substance?",
+      "ans": "[0.5M] **(i) Diamagnetic:** Completely **independent of temperature**.\n[0.5M] **(ii) Paramagnetic:** **Inversely proportional** to absolute temperature $T$ (Curie's law: $\\chi = C/T$).",
+      "tip": "Never apply Curie's law to diamagnets!"
+    },
+    {
+      "id": "bq-6",
+      "topic": "Angle of Dip at Magnetic Equator & Magnetic Poles (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "What is the angle of dip $\\delta$ at (i) the magnetic equator, and (ii) the magnetic poles of the Earth? How does a freely suspended magnetic needle align at the magnetic poles?",
+      "ans": "[0.5M] **Angles of Dip:** At magnetic equator, $\\boxed{\\delta = 0^\\circ}$; at magnetic poles, $\\boxed{\\delta = 90^\\circ}$.\n[0.5M] **Needle Alignment at Poles:** A dip needle stands **strictly vertical** (while a compass needle pivoted in a horizontal plane can stay in any direction since $B_H = 0$).",
+      "tip": "ISC & WBCHSE classic 1M question."
+    },
+    {
+      "id": "bq-7",
+      "topic": "Why Soft Iron is Preferred for Electromagnets & Transformer Cores (ISC/WBCHSE)",
+      "marks": "1M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "Give two reasons why **soft iron** is preferred over steel for making cores of electromagnets and transformers.",
+      "ans": "[0.5M] **Reason 1:** High initial permeability and **low coercivity** allow rapid magnetisation and demagnetisation.\n[0.5M] **Reason 2:** Its **narrow hysteresis loop** minimizes energy lost as heat per AC cycle.",
+      "tip": "Keywords: \"low coercivity\", \"high permeability\", and \"narrow hysteresis loop\"."
+    },
+    {
+      "id": "bq-8",
+      "topic": "Diamagnetic vs. Paramagnetic Specimen in a Non-Uniform Field (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "How do (i) a **diamagnetic** rod and (ii) a **paramagnetic** rod behave when suspended freely in a **non-uniform** magnetic field? Draw the field line pattern through a diamagnetic sphere.",
+      "ans": "[1M] **Motion in Non-Uniform Field:**\n- **Diamagnetic rod:** Weakly repelled; moves from **stronger to weaker** field regions and aligns **perpendicular** to $\\vec{B}$.\n- **Paramagnetic rod:** Weakly attracted; moves from **weaker to stronger** field regions and aligns **parallel** to $\\vec{B}$.\n[1M] **Field Line Sketch:** Draw field lines bending **outward** (expelled) around the diamagnetic sphere ($\\mu_r < 1$).",
+      "tip": "Always state BOTH the translational tendency (strong $\\to$ weak vs weak $\\to$ strong) and alignment!"
+    },
+    {
+      "id": "bq-9",
+      "topic": "Potential Energy & Work Done Rotating a Bar Magnet (NCERT Ex 5.1)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A short bar magnet of magnetic moment $m = 0.32\\text{ J T}^{-1}$ is placed in a uniform magnetic field $B = 0.15\\text{ T}$. Calculate its potential energy in (i) stable equilibrium and (ii) unstable equilibrium, and find the work required to rotate it from stable to unstable equilibrium.",
+      "ans": "[1M] **Potential Energies ($U = -mB\\cos\\theta$):**\n- **Stable equilibrium ($\\theta = 0^\\circ$):** $U_{\\min} = -(0.32)(0.15)(1) = \\boxed{-0.048\\text{ J}}$.\n- **Unstable equilibrium ($\\theta = 180^\\circ$):** $U_{\\max} = -(0.32)(0.15)(-1) = \\boxed{+0.048\\text{ J}}$.\n[1M] **Work Done ($0^\\circ \\to 180^\\circ$):** $$W = U_{\\max} - U_{\\min} = 2mB = 2(0.048) = \\boxed{0.096\\text{ J}}$$",
+      "tip": "Direct NCERT Exercise 5.1—check signs carefully ($-0.048\\text{ J}$ for stable, $+0.048\\text{ J}$ for unstable)!"
+    },
+    {
+      "id": "bq-10",
+      "topic": "Axial & Equatorial Magnetic Field of a Short Bar Magnet (NCERT Ex 5.3)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "A short bar magnet has a magnetic moment of $0.48\\text{ J T}^{-1}$. Find the magnitude and direction of the magnetic field produced by the magnet at a distance of $10\\text{ cm}$ from its centre on (i) its **axial line**, and (ii) its **equatorial line**.",
+      "ans": "[1M] **(i) Axial Field ($r = 0.10\\text{ m}$):** $$B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3} = \\frac{10^{-7} \\times 2 \\times 0.48}{(0.10)^3} = \\boxed{9.6 \\times 10^{-5}\\text{ T} = 0.96\\text{ G}}$$ (directed **along $\\vec{m}$**, i.e., $S \\to N$).\n[1M] **(ii) Equatorial Field:** $$B_{\\text{eq}} = \\frac{B_{\\text{axial}}}{2} = \\boxed{4.8 \\times 10^{-5}\\text{ T} = 0.48\\text{ G}}$$ (directed **opposite to $\\vec{m}$**, i.e., $N \\to S$).",
+      "tip": "Direct NCERT Exercise 5.3—always specify direction along/opposite to $\\vec{m}$!"
+    },
+    {
+      "id": "bq-11",
+      "topic": "Solenoid Magnetic Moment & Torque in External Field (NCERT Ex 5.4)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A closely wound solenoid of $800$ turns and cross-sectional area $2.5 \\times 10^{-4}\\text{ m}^2$ carries a current of $3.0\\text{ A}$. Calculate (i) its associated magnetic dipole moment, and (ii) the magnitude of torque on it when placed at $30^\\circ$ to a uniform horizontal magnetic field of $0.25\\text{ T}$.",
+      "ans": "[1M] **(i) Magnetic Dipole Moment:** $$m = NIA = (800)(3.0)(2.5 \\times 10^{-4}) = \\boxed{0.60\\text{ A m}^2 \\;(\\text{or J T}^{-1})}$$\n[1M] **(ii) Torque ($\\theta = 30^\\circ$):** $$\\tau = mB\\sin\\theta = (0.60)(0.25)\\sin 30^\\circ = 0.15 \\times 0.5 = \\boxed{0.075\\text{ N m}}$$",
+      "tip": "Direct NCERT Exercise 5.4—remember $1\\text{ J T}^{-1} = 1\\text{ A m}^2$."
+    },
+    {
+      "id": "bq-12",
+      "topic": "Susceptibility, Relative Permeability & Magnetisation Numerical (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A ferromagnetic material of magnetic susceptibility $\\chi = 400$ is subjected to a magnetising field intensity $H = 500\\text{ A m}^{-1}$. Calculate (i) its relative permeability $\\mu_r$, (ii) magnetisation $M$, and (iii) total magnetic field $B$ inside it.",
+      "ans": "[1M] **(i) Relative Permeability & (ii) Magnetisation:**\n$\\mu_r = 1 + \\chi = 1 + 400 = \\boxed{401}$; $M = \\chi H = (400)(500) = \\boxed{2.0 \\times 10^5\\text{ A m}^{-1}}$.\n[1M] **(iii) Total Magnetic Field ($B$):** $$B = \\mu_0 \\mu_r H = (4\\pi \\times 10^{-7})(401)(500) \\approx \\boxed{0.252\\text{ T}}$$",
+      "tip": "Check units: $H$ and $M$ are in $\\text{A m}^{-1}$, $B$ is in tesla ($\\text{T}$), and $\\chi, \\mu_r$ are dimensionless!"
+    },
+    {
+      "id": "bq-13",
+      "topic": "Curie's Law Numerical for Paramagnetic Salt (NCERT Ex 5.13)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "A paramagnetic sample shows a net magnetisation of $6.0\\text{ A m}^{-1}$ when placed in an external magnetic field of $0.60\\text{ T}$ at a temperature of $4.0\\text{ K}$. What will be its magnetisation when placed in a field of $0.20\\text{ T}$ at $16.0\\text{ K}$?",
+      "ans": "[1M] **Curie's Law Relation:** For a paramagnet, $M = C\\frac{B}{T} \\implies \\frac{M_2}{M_1} = \\left(\\frac{B_2}{B_1}\\right)\\left(\\frac{T_1}{T_2}\\right)$.\n[1M] **Calculation:** $$M_2 = 6.0 \\times \\left(\\frac{0.20}{0.60}\\right)\\left(\\frac{4.0}{16.0}\\right) = 6.0 \\times \\frac{1}{3} \\times \\frac{1}{4} = \\boxed{0.50\\text{ A m}^{-1}}$$",
+      "tip": "Always convert Celsius to Kelvin if temperature is given in $^\\circ\\text{C}$!"
+    },
+    {
+      "id": "bq-14",
+      "topic": "Earth's Magnetic Field Components Numerical (ISC/WBCHSE PYQ)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "At a certain location, the horizontal component of Earth's magnetic field is $B_H = 0.30\\text{ G}$ and the angle of dip is $\\delta = 60^\\circ$. Calculate (i) Earth's total magnetic field $B$, and (ii) its vertical component $B_V$.",
+      "ans": "[1M] **(i) Total Magnetic Field ($B_H = B\\cos\\delta$):** $$B = \\frac{B_H}{\\cos 60^\\circ} = \\frac{0.30}{0.5} = \\boxed{0.60\\text{ G} = 6.0 \\times 10^{-5}\\text{ T}}$$\n[1M] **(ii) Vertical Component ($B_V = B_H\\tan\\delta$):** $$B_V = 0.30 \\times \\tan 60^\\circ = 0.30 \\times 1.732 \\approx \\boxed{0.52\\text{ G} = 5.2 \\times 10^{-5}\\text{ T}}$$",
+      "tip": "Remember $1\\text{ G} = 10^{-4}\\text{ T}$!"
+    },
+    {
+      "id": "bq-15",
+      "topic": "Retentivity vs. Coercivity & Permanent Magnet vs. Electromagnet (ISC/WBCHSE)",
+      "marks": "2M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "Define **retentivity** and **coercivity** of a ferromagnetic material. State the required retentivity and coercivity for (i) permanent magnets, and (ii) electromagnets.",
+      "ans": "[1M] **Definitions:** **Retentivity ($B_r$)** is the residual magnetic field remaining when magnetising field $H$ is reduced to zero; **coercivity ($H_c$)** is the reverse magnetising field needed to bring $B$ back to zero.\n[1M] **Selection:** (i) **Permanent magnets (Steel/Alnico):** **High retentivity** and **high coercivity**; (ii) **Electromagnets (Soft iron):** High permeability, **low coercivity**, and narrow hysteresis loop.",
+      "tip": "Do not confuse retentivity ($y$-intercept at $H=0$) with coercivity ($x$-intercept at $B=0$)!"
+    },
+    {
+      "id": "bq-16",
+      "topic": "Complete Comparison of Diamagnetic, Paramagnetic & Ferromagnetic Materials (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "Distinguish clearly among **diamagnetic**, **paramagnetic**, and **ferromagnetic** substances on the basis of six key properties: (i) behaviour in non-uniform field, (ii) magnetic susceptibility $\\chi$, (iii) relative permeability $\\mu_r$, (iv) effect of temperature, (v) atomic origin, and (vi) two examples each.",
+      "ans": "[1.5M] **1. Magnetic Response & Parameters:**\n- **Diamagnetic:** Weakly **repelled** (move from stronger to weaker field); expel field lines; susceptibility is small and negative ($-1 \\le \\chi < 0$); relative permeability $0 \\le \\mu_r < 1$.\n- **Paramagnetic:** Weakly **attracted** (move from weaker to stronger field); gently crowd field lines; susceptibility is small and positive ($0 < \\chi < \\varepsilon$); relative permeability $1 < \\mu_r < 1 + \\varepsilon$.\n- **Ferromagnetic:** Strongly **attracted** (move rapidly from weaker to stronger field); strongly concentrate field lines; susceptibility is very large positive ($\\chi \\gg 1$, thousands); relative permeability $\\mu_r \\gg 1$.\n[1.5M] **2. Temperature Dependence, Origin & Examples:**\n- **Temperature Effect:** Diamagnets are **independent of $T$**; paramagnets obey **Curie's law ($\\chi \\propto 1/T$)**; ferromagnets lose domain alignment and become **paramagnetic above Curie temperature $T_c$**.\n- **Origin:** Diamagnetism arises from paired electrons (induced opposing orbital moments); paramagnetism from permanent atomic dipoles; ferromagnetism from cooperative alignment of **magnetic domains**.\n- **Examples:** Diamagnetic — **Bismuth, Copper, Water**; Paramagnetic — **Aluminium, Sodium, Oxygen**; Ferromagnetic — **Iron, Cobalt, Nickel**.",
+      "tip": "Presenting all 6 points cleanly in a 3-column table in the board exam guarantees full 3/3 marks!"
+    },
+    {
+      "id": "bq-17",
+      "topic": "Solenoid with Ferromagnetic Core — H, M, B & Magnetising Current (NCERT Solved Ex 5.11)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A solenoid has a core of material with relative permeability $\\mu_r = 400$. The windings of the solenoid are insulated from the core and carry a current of $I = 2.0\\text{ A}$. If the number of turns is $n = 1000\\text{ per metre}$, calculate (i) magnetic intensity $H$, (ii) magnetisation $M$, (iii) total magnetic field $B$, and (iv) the magnetising current $I_M$ (additional free current required in absence of the core to produce the same $B$).",
+      "ans": "[0.5M] **Given (in SI Units):**\nRelative permeability $\\mu_r = 400$; turns per unit length $n = 1000\\text{ m}^{-1}$; free current $I = 2.0\\text{ A}$; $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$.\n[0.5M] **(i) Magnetic Intensity ($H$):**\nSince $H$ depends strictly on free current in the windings:\n$$H = nI = (1000)(2.0) = \\boxed{2.0 \\times 10^3\\text{ A m}^{-1}}$$\n[0.75M] **(ii) Magnetisation ($M$):**\nUsing $\\chi = \\mu_r - 1 = 400 - 1 = 399$:\n$$M = \\chi H = (399)(2.0 \\times 10^3) = 7.98 \\times 10^5\\text{ A m}^{-1} \\approx \\boxed{8.0 \\times 10^5\\text{ A m}^{-1}}$$\n[0.75M] **(iii) Total Magnetic Field ($B$):**\n$$B = \\mu_0 \\mu_r H = (4\\pi \\times 10^{-7})(400)(2.0 \\times 10^3) = 0.32\\pi \\approx \\boxed{1.0\\text{ T}}$$\n[0.5M] **(iv) Magnetising Current ($I_M$):**\nWithout the core, $B = \\mu_0 n(I + I_M) = \\mu_0 \\mu_r n I \\implies I_M = (\\mu_r - 1)I$:\n$$I_M = (400 - 1)(2.0) = \\boxed{798\\text{ A}}$$",
+      "tip": "Direct NCERT Solved Example 5.11—one of the highest-probability 3M CBSE numericals in Chapter 5!"
+    },
+    {
+      "id": "bq-18",
+      "topic": "Bar Magnet Bent into a Semicircular Arc — New Magnetic Moment (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A thin magnetised steel wire of length $L$ and magnetic dipole moment $m$ is bent into the shape of a **semicircular arc**. Derive the expression for its new magnetic dipole moment $m'$. Hence find $m'$ if the original dipole moment is $m = 3.14\\text{ A m}^2$.",
+      "ans": "[0.75M] **1. Original Magnetic Dipole Moment:**\nLet the pole strength of the straight magnetised wire of length $L$ be $q_m$. Its original magnetic dipole moment is:\n$$m = q_m L \\quad \\text{--- (1)}$$\n[1.25M] **2. Radius & Effective Pole Separation of Semicircular Arc:**\nWhen bent into a semicircular arc of radius $R$, the arc length equals the original length $L$:\n$$\\pi R = L \\implies R = \\frac{L}{\\pi}$$\nThe shortest straight-line distance between the North and South poles is now the **diameter ($2R$)** of the semicircle:\n$$d_{\\text{eff}} = 2R = \\frac{2L}{\\pi}$$\nSince pole strength $q_m$ remains unchanged, the new magnetic dipole moment is:\n$$m' = q_m d_{\\text{eff}} = q_m\\left(\\frac{2L}{\\pi}\\right) = \\frac{2}{\\pi}(q_m L) \\implies \\boxed{m' = \\frac{2m}{\\pi}}$$\n[1M] **3. Numerical Calculation ($m = 3.14\\text{ A m}^2$):**\n$$m' = \\frac{2 \\times 3.14}{3.14} = \\boxed{2.0\\text{ A m}^2}$$",
+      "tip": "Remember: bending a magnet NEVER changes $q_m$—it only changes the straight-line distance between poles!"
+    },
+    {
+      "id": "bq-19",
+      "topic": "Work Done & Torque on a Bar Magnet in Uniform Field (NCERT Ex 5.5)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "A bar magnet of magnetic moment $m = 1.5\\text{ J T}^{-1}$ lies aligned with the direction of a uniform magnetic field $B = 0.22\\text{ T}$.\n(i) Calculate the work required by an external torque to turn the magnet so as to align its magnetic moment (a) **normal** to the field ($90^\\circ$), and (b) **opposite** to the field ($180^\\circ$).\n(ii) What is the magnitude of the torque on the magnet in cases (a) and (b)?",
+      "ans": "[0.5M] **Given & Formulas:**\n$m = 1.5\\text{ J T}^{-1}$, $B = 0.22\\text{ T}$, initial angle $\\theta_1 = 0^\\circ$.\nWork done: $W = mB(\\cos\\theta_1 - \\cos\\theta_2)$; Torque: $\\tau = mB\\sin\\theta$.\nProduct $mB = (1.5)(0.22) = 0.33\\text{ J}$.\n[1.5M] **(i) Work Required:**\n- **(a) Normal to field ($\\theta_2 = 90^\\circ$):**\n$$W_a = mB(\\cos 0^\\circ - \\cos 90^\\circ) = 0.33(1 - 0) = \\boxed{0.33\\text{ J}}$$\n- **(b) Opposite to field ($\\theta_2 = 180^\\circ$):**\n$$W_b = mB(\\cos 0^\\circ - \\cos 180^\\circ) = 0.33(1 - (-1)) = 0.33 \\times 2 = \\boxed{0.66\\text{ J}}$$\n[1M] **(ii) Torque in Both Orientations:**\n- **(a) At $\\theta = 90^\\circ$:** $\\tau_a = mB\\sin 90^\\circ = 0.33(1) = \\boxed{0.33\\text{ N m}}$ (maximum torque).\n- **(b) At $\\theta = 180^\\circ$:** $\\tau_b = mB\\sin 180^\\circ = 0.33(0) = \\boxed{0}$ (unstable equilibrium).",
+      "tip": "Direct NCERT Exercise 5.5—notice that work is maximum at $180^\\circ$ even though torque at $180^\\circ$ is zero!"
+    },
+    {
+      "id": "bq-20",
+      "topic": "Effect of Cutting a Bar Magnet on Oscillation Time Period T (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:der-7",
+      "q": "A uniform bar magnet of mass $M$, length $L$, and magnetic moment $m$ oscillates in a uniform magnetic field $B$ with time period $T = 2.0\\text{ s}$. Calculate the new time period of each half if the magnet is cut into two equal parts: (i) **perpendicular** to its length, and (ii) **parallel** to its length.",
+      "ans": "[0.5M] **Formula for Time Period & Moment of Inertia:**\nFor a thin bar magnet of mass $M$ and length $L$ oscillating about its centre: $I = \\frac{ML^2}{12}$ and $T = 2\\pi\\sqrt{\\frac{I}{mB}} = 2.0\\text{ s}$.\n[1.25M] **(i) Cut Perpendicular to Length (Transverse Cut):**\nFor each equal half: mass $M' = \\frac{M}{2}$, length $L' = \\frac{L}{2}$, and magnetic moment $m' = \\frac{m}{2}$.\nNew moment of inertia:\n$$I' = \\frac{M' (L')^2}{12} = \\frac{(M/2)(L/2)^2}{12} = \\frac{1}{8}\\left(\\frac{ML^2}{12}\\right) = \\frac{I}{8}$$\nNew time period:\n$$T' = 2\\pi\\sqrt{\\frac{I'}{m' B}} = 2\\pi\\sqrt{\\frac{I / 8}{(m / 2)B}} = \\sqrt{\\frac{1}{4}}\\left(2\\pi\\sqrt{\\frac{I}{mB}}\\right) = \\frac{T}{2} = \\frac{2.0}{2} = \\boxed{1.0\\text{ s}}$$\n[1.25M] **(ii) Cut Parallel to Length (Longitudinal Cut):**\nFor each equal half: mass $M'' = \\frac{M}{2}$, length $L'' = L$ (unchanged), and magnetic moment $m'' = \\frac{m}{2}$.\nNew moment of inertia: $I'' = \\frac{(M/2)L^2}{12} = \\frac{I}{2}$.\nNew time period:\n$$T'' = 2\\pi\\sqrt{\\frac{I/2}{(m/2)B}} = 2\\pi\\sqrt{\\frac{I}{mB}} = T = \\boxed{2.0\\text{ s}}$$",
+      "tip": "Classic 3M concept-testing numerical—transverse cut halves $T$, while longitudinal cut leaves $T$ unchanged!"
+    },
+    {
+      "id": "bq-21",
+      "topic": "Two Identical Perpendicular Bar Magnets — Net Moment & Magnetic Field (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "Two identical short bar magnets, each of magnetic dipole moment $m = 2.0\\text{ A m}^2$, are placed fixed with their centres coinciding and their magnetic axes **perpendicular** to each other. Calculate (i) the resultant magnetic dipole moment of the system, and (ii) the magnitude of the resultant magnetic field at a point $P$ at distance $r = 20\\text{ cm}$ from the common centre lying on the axis of the first magnet.",
+      "ans": "[0.5M] **Given (in SI Units):**\n$m_1 = m_2 = m = 2.0\\text{ A m}^2$ (axes perpendicular, $\\theta = 90^\\circ$); distance $r = 20\\text{ cm} = 0.20\\text{ m}$; $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$.\n[1M] **(i) Resultant Magnetic Dipole Moment ($m_{\\text{net}}$):**\nSince $\\vec{m}_1 \\perp \\vec{m}_2$:\n$$m_{\\text{net}} = \\sqrt{m_1^2 + m_2^2} = \\sqrt{(2.0)^2 + (2.0)^2} = 2\\sqrt{2} \\approx \\boxed{2.83\\text{ A m}^2}$$ (at $45^\\circ$ to each magnet).\n[1.5M] **(ii) Resultant Magnetic Field at Point $P$ ($r = 0.20\\text{ m}$):**\nPoint $P$ lies on the **axial line** of magnet 1 and simultaneously on the **equatorial line** of magnet 2, so $\\vec{B}_1 \\perp \\vec{B}_2$:\n- Axial field due to magnet 1:\n$$B_1 = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3} = \\frac{10^{-7} \\times 2 \\times 2.0}{(0.20)^3} = \\frac{4 \\times 10^{-7}}{8 \\times 10^{-3}} = 5.0 \\times 10^{-5}\\text{ T}$$\n- Equatorial field due to magnet 2:\n$$B_2 = \\frac{B_1}{2} = 2.5 \\times 10^{-5}\\text{ T}$$\n- Magnitude of resultant field:\n$$B_{\\text{net}} = \\sqrt{B_1^2 + B_2^2} = \\sqrt{(5.0)^2 + (2.5)^2} \\times 10^{-5} = 2.5\\sqrt{5} \\times 10^{-5} \\approx \\boxed{5.59 \\times 10^{-5}\\text{ T}}$$",
+      "tip": "Shortcut check: $B_{\\text{net}} = \\frac{\\sqrt{5}}{2} B_1$ whenever a point is axial to one magnet and equatorial to an identical perpendicular magnet!"
+    },
+    {
+      "id": "bq-22",
+      "topic": "Apparent Dip in Two Perpendicular Vertical Planes (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "A dip circle shows apparent angles of dip $\\delta_1 = 30^\\circ$ and $\\delta_2 = 45^\\circ$ in two mutually perpendicular vertical planes. Derive the relation $\\cot^2\\delta = \\cot^2\\delta_1 + \\cot^2\\delta_2$ and calculate the **true angle of dip ($\\delta$)** at that place.",
+      "ans": "[1.5M] **1. Derivation of Orthogonal Planes Identity:**\nLet the first vertical plane make angle $\\alpha$ with the magnetic meridian; then the mutually perpendicular vertical plane makes angle $(90^\\circ - \\alpha)$ with the magnetic meridian.\nIn any vertical plane at angle $\\alpha$, $B_V$ stays unchanged while effective horizontal component is $B_H' = B_H\\cos\\alpha$:\n- Plane 1: $\\tan\\delta_1 = \\frac{B_V}{B_H\\cos\\alpha} = \\frac{\\tan\\delta}{\\cos\\alpha} \\implies \\cot\\delta_1 = \\cot\\delta\\cos\\alpha$ --- (1)\n- Plane 2: $\\tan\\delta_2 = \\frac{B_V}{B_H\\cos(90^\\circ - \\alpha)} = \\frac{\\tan\\delta}{\\sin\\alpha} \\implies \\cot\\delta_2 = \\cot\\delta\\sin\\alpha$ --- (2)\nSquaring and adding (1) and (2):\n$$\\cot^2\\delta_1 + \\cot^2\\delta_2 = \\cot^2\\delta(\\cos^2\\alpha + \\sin^2\\alpha) \\implies \\boxed{\\cot^2\\delta = \\cot^2\\delta_1 + \\cot^2\\delta_2}$$\n[1.5M] **2. Calculation of True Dip ($\\delta_1 = 30^\\circ,\\; \\delta_2 = 45^\\circ$):**\n$$\\cot^2\\delta = \\cot^2 30^\\circ + \\cot^2 45^\\circ = (\\sqrt{3})^2 + (1)^2 = 3 + 1 = 4$$\n$$\\cot\\delta = 2 \\implies \\tan\\delta = \\frac{1}{2} = 0.5 \\implies \\boxed{\\delta = \\tan^{-1}(0.5) \\approx 26.6^\\circ}$$",
+      "tip": "Check: True dip ($26.6^\\circ$) is ALWAYS smaller than both apparent dips ($30^\\circ, 45^\\circ$)!"
+    },
+    {
+      "id": "bq-23",
+      "topic": "Neutral Points of a Short Bar Magnet in Earth's Horizontal Field (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "A short bar magnet of magnetic moment $m = 3.2\\text{ A m}^2$ is placed horizontally in the magnetic meridian where Earth's horizontal field is $B_H = 0.40\\text{ G}$. Locate the **neutral points** when the North pole of the magnet points (i) **geographic North**, and (ii) **geographic South**.",
+      "ans": "[0.5M] **Given (in SI Units):**\n$m = 3.2\\text{ A m}^2$; $B_H = 0.40\\text{ G} = 4.0 \\times 10^{-5}\\text{ T}$; $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$.\nAt a neutral point, the magnet's horizontal field exactly cancels $B_H$.\n[1.25M] **(i) N-Pole Pointing North (Neutral Points on Equatorial Line):**\nOn the equatorial line, $\\vec{B}_{\\text{eq}}$ points South (opposite to $B_H$). Setting $B_{\\text{eq}} = B_H$:\n$$\\frac{\\mu_0}{4\\pi}\\frac{m}{r^3} = B_H \\implies r^3 = \\frac{10^{-7} \\times 3.2}{4.0 \\times 10^{-5}} = 8.0 \\times 10^{-3}\\text{ m}^3$$\nTaking cube root: $r = 0.20\\text{ m} = \\boxed{20\\text{ cm}}$ (two neutral points on the **equatorial line**, East & West of centre).\n[1.25M] **(ii) N-Pole Pointing South (Neutral Points on Axial Line):**\nOn the axial line, $\\vec{B}_{\\text{axial}}$ points South (opposite to $B_H$). Setting $B_{\\text{axial}} = B_H$:\n$$\\frac{\\mu_0}{4\\pi}\\frac{2m}{(r')^3} = B_H \\implies (r')^3 = 2r^3 = 16 \\times 10^{-3}\\text{ m}^3$$\n$$r' = 20 \\times 2^{1/3} \\approx 20 \\times 1.26 = \\boxed{25.2\\text{ cm}}$$ (two neutral points on the **axial line**, North & South of centre).",
+      "tip": "ISC & WBCHSE favourite—N-pole North gives equatorial neutral points; N-pole South gives axial neutral points!"
+    },
+    {
+      "id": "bq-24",
+      "topic": "Hysteresis Power & Energy Loss in a Transformer Core (ISC/WBCHSE PYQ)",
+      "marks": "3M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "An iron transformer core of mass $15\\text{ kg}$ and density $7.5 \\times 10^3\\text{ kg m}^{-3}$ has a hysteresis loop area corresponding to an energy loss of $250\\text{ J m}^{-3}$ per cycle. If it operates on a $50\\text{ Hz}$ AC supply, calculate (i) the volume of the core, (ii) the rate of hysteresis heat loss (in watts), and (iii) total energy wasted as heat in **1 hour**.",
+      "ans": "[0.5M] **Given (in SI Units):**\nMass $M = 15\\text{ kg}$; density $\\rho = 7.5 \\times 10^3\\text{ kg m}^{-3}$; hysteresis loss per unit volume per cycle $w = 250\\text{ J m}^{-3}$; AC frequency $f = 50\\text{ Hz}$; time $t = 1\\text{ hour} = 3600\\text{ s}$.\n[0.75M] **(i) Volume of the Iron Core ($V$):**\n$$V = \\frac{M}{\\rho} = \\frac{15}{7.5 \\times 10^3} = \\boxed{2.0 \\times 10^{-3}\\text{ m}^3}$$\n[1M] **(ii) Rate of Hysteresis Heat Loss (Power $P$):**\nSince the core completes $f = 50$ full hysteresis cycles every second:\n$$P = w \\times V \\times f = (250)(2.0 \\times 10^{-3})(50) = \\boxed{25\\text{ W} \\;(\\text{or } 25\\text{ J s}^{-1})}$$\n[0.75M] **(iii) Total Hysteresis Energy Loss in 1 Hour ($E$):**\n$$E = P \\times t = 25 \\times 3600 = 9.0 \\times 10^4\\text{ J} = \\boxed{90\\text{ kJ}}$$",
+      "tip": "Classic 3M ISC & WBCHSE numerical—always check units of loop area ($\\text{J m}^{-3}$ vs $\\text{erg cm}^{-3}$)!"
+    },
+    {
+      "id": "bq-25",
+      "topic": "Case Study 1: Magnetic Materials, Superconductors & Curie Temperature",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-4",
+      "q": "<b>Passage:</b> Every substance in nature responds to an external magnetic field and is classified as diamagnetic, paramagnetic, or ferromagnetic based on its susceptibility $\\chi$. Below a critical low temperature, certain metals become **superconductors**, completely expelling all magnetic field lines from their interior (Meissner effect).\n(i) What are the exact values of susceptibility $\\chi$ and relative permeability $\\mu_r$ for a perfect diamagnet (superconductor)? (1M)\n(ii) A sample has $\\chi = 3.5 \\times 10^{-4}$ at $300\\text{ K}$. Identify its class and find its susceptibility at $200\\text{ K}$. (1M)\n(iii) What happens to a ferromagnetic specimen when heated above its Curie temperature $T_c$? (1M)\n(iv) Why do diamagnetic substances show zero temperature dependence? (1M)",
+      "ans": "[1M] **(i)** Inside a superconductor $B = 0 \\implies \\boxed{\\mu_r = 0}$ and $\\chi = \\mu_r - 1 = \\boxed{-1}$.\n[1M] **(ii)** Small positive $\\chi \\implies$ **Paramagnetic**. By Curie's law ($\\chi \\propto 1/T$): $\\chi_2 = 3.5 \\times 10^{-4} \\times \\frac{300}{200} = \\boxed{5.25 \\times 10^{-4}}$.\n[1M] **(iii)** Thermal agitation breaks domain alignment and it transforms into a **paramagnetic** substance.\n[1M] **(iv)** Diamagnetism arises from induced orbital motion of paired electrons (Lenz's law at atomic scale), which is unaffected by thermal agitation.",
+      "tip": "High-probability CBSE Section D Case Study on magnetic materials!"
+    },
+    {
+      "id": "bq-26",
+      "topic": "Case Study 2: Bar Magnet as an Equivalent Solenoid & Gauss's Law",
+      "marks": "4M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "<b>Passage:</b> A closely wound solenoid of $500$ turns, cross-sectional area $4.0 \\times 10^{-4}\\text{ m}^2$, and length $20\\text{ cm}$ carries a steady current of $2.5\\text{ A}$. Its external magnetic field pattern closely resembles that of a short bar magnet.\n(i) Calculate the magnetic dipole moment $m$ of this current-carrying solenoid. (1M)\n(ii) How is the North pole end of the solenoid identified from the current direction? (1M)\n(iii) What is the net magnetic flux $\\oint \\vec{B}\\cdot d\\vec{S}$ through a closed spherical surface enclosing only the North end of the solenoid? (1M)\n(iv) If the solenoid is cut transversely into two identical halves (carrying the same current $2.5\\text{ A}$), what is the magnetic moment of each half? (1M)",
+      "ans": "[1M] **(i)** $m = NIA = (500)(2.5)(4.0 \\times 10^{-4}) = \\boxed{0.50\\text{ A m}^2}$.\n[1M] **(ii)** The end where current appears to flow **anti-clockwise** acts as the **North pole** (clockwise = South pole).\n[1M] **(iii)** **Zero ($0$)**—by Gauss's law for magnetism, as many field lines enter the closed sphere through the interior of the solenoid as leave through its North end.\n[1M] **(iv)** Turns halve ($N' = 250$), so $m' = m/2 = \\boxed{0.25\\text{ A m}^2}$.",
+      "tip": "Connects Chapter 4 solenoids cleanly to Chapter 5 bar magnets and Gauss's law!"
+    },
+    {
+      "id": "bq-27",
+      "topic": "Case Study 3: Earth's Magnetism & Dip Circle Lab (ISC/WBCHSE)",
+      "marks": "4M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-6",
+      "q": "<b>Passage:</b> A physicist measures Earth's magnetic field at a station in India using a vibration magnetometer and a dip circle. She records horizontal component $B_H = 0.35\\text{ G}$ and true angle of dip $\\delta = 45^\\circ$.\n(i) Find the vertical component $B_V$ and total Earth's magnetic field $B$ at this station. (1M)\n(ii) What angle of dip would she record if she travelled to Earth's magnetic equator? (1M)\n(iii) If she rotates the vertical plane of the dip circle by $\\alpha = 60^\\circ$ away from the magnetic meridian, find $\\tan\\delta'$ (apparent dip). (1M)\n(iv) Why do geographic North and magnetic North differ at most places on Earth? (1M)",
+      "ans": "[1M] **(i)** $B_V = B_H\\tan 45^\\circ = \\boxed{0.35\\text{ G}}$; $B = \\frac{B_H}{\\cos 45^\\circ} = 0.35\\sqrt{2} \\approx \\boxed{0.495\\text{ G}}$.\n[1M] **(ii)** $\\boxed{\\delta = 0^\\circ}$ (field is purely horizontal at the magnetic equator).\n[1M] **(iii)** $\\tan\\delta' = \\frac{\\tan 45^\\circ}{\\cos 60^\\circ} = \\frac{1}{0.5} = \\boxed{2}$ ($\\delta' \\approx 63.4^\\circ$).\n[1M] **(iv)** Earth's magnetic dipole axis is tilted by about $11.3^\\circ$ relative to its geographic rotation axis, creating a non-zero **magnetic declination $\\theta$**.",
+      "tip": "Complete ISC & WBCHSE Earth's Magnetism competency test!"
+    },
+    {
+      "id": "bq-28",
+      "topic": "Bar Magnet as Equivalent Solenoid Derivation + Dipole Field Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "q": "(a) Show mathematically that a finite current-carrying solenoid of length $2l$, radius $a$, and $n$ turns per unit length behaves as an **equivalent bar magnet** at large axial distances ($r \\gg a, l$). (3.5M)\n(b) A closely wound solenoid of $1000$ turns and cross-sectional area $2.0 \\times 10^{-4}\\text{ m}^2$ carries $2.0\\text{ A}$. Calculate its magnetic moment $m$ and the axial magnetic field at a far distance $r = 20\\text{ cm}$ from its centre. (1.5M)",
+      "ans": "[1M] **(a) Setup & Elementary Circular Slice $dx$:**\nConsider a solenoid of length $2l$ (from $x = -l$ to $x = +l$), radius $a$, $n$ turns per unit length, carrying steady current $I$. Take a thin circular slice of thickness $dx$ at distance $x$ from centre $O$; it contains $dN = n\\,dx$ circular turns.\nFor an axial point $P$ at distance $r$ from $O$, the distance of $P$ from this slice is $(r - x)$. By the axial circular-loop formula:\n$$dB = \\frac{\\mu_0 (n\\,dx) I a^2}{2\\left[(r - x)^2 + a^2\\right]^{3/2}}$$\n[1.5M] **Far-Field Approximation ($r \\gg a$ and $r \\gg l$) & Integration:**\nSince $r \\gg a, x$, we approximate $\\left[(r - x)^2 + a^2\\right]^{3/2} \\approx r^3$:\n$$B = \\int_{-l}^{+l} \\frac{\\mu_0 n I a^2}{2 r^3}\\,dx = \\frac{\\mu_0 n I a^2}{2 r^3}\\left[x\\right]_{-l}^{+l} = \\frac{\\mu_0 n I a^2 (2l)}{2 r^3}$$\n[1M] **Equivalence with a Short Bar Magnet:**\nMultiply numerator and denominator by $2\\pi$. Total turns $N = n(2l)$ and cross-sectional area $A = \\pi a^2$, so magnetic dipole moment is $m = NIA = (n\\cdot 2l)I(\\pi a^2)$:\n$$B = \\frac{\\mu_0}{4\\pi}\\frac{2[(n\\cdot 2l)I(\\pi a^2)]}{r^3} \\implies \\boxed{B = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}}$$\nThis matches the far-field axial expression of a short bar magnet identically—proving a bar magnet and a solenoid are magnetically equivalent.\n[1.5M] **(b) Numerical ($N = 1000,\\; A = 2.0 \\times 10^{-4}\\text{ m}^2,\\; I = 2.0\\text{ A},\\; r = 0.20\\text{ m}$):**\n- **Magnetic Moment:** $m = NIA = (1000)(2.0)(2.0 \\times 10^{-4}) = \\boxed{0.40\\text{ A m}^2}$.\n- **Axial Field at $r = 0.20\\text{ m}$:**\n$$B = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3} = \\frac{(10^{-7})(2)(0.40)}{(0.20)^3} = \\frac{8 \\times 10^{-8}}{8 \\times 10^{-3}} = \\boxed{1.0 \\times 10^{-5}\\text{ T}}$$",
+      "tip": "Direct NCERT Section 5.2.2 derivation—always explicitly state $r \\gg a, l$ before pulling $r^3$ outside the integral!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Dia-, Para-, Ferromagnetism + Field Lines + χ-T Graphs + Curie's Law (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-5",
+      "q": "(a) Explain the **atomic origin** of diamagnetism, paramagnetism, and ferromagnetism. Sketch (i) the modification of magnetic field lines passing through specimens of each type, and (ii) the variation of susceptibility $\\chi$ with temperature $T$ for each. (3.5M)\n(b) State **Curie's law**. The susceptibility of a paramagnetic substance at $300\\text{ K}$ is $1.2 \\times 10^{-5}$. At what temperature will its susceptibility become $2.4 \\times 10^{-5}$? (1.5M)",
+      "ans": "[1.5M] **(a) Atomic Origin of the Three Classes (0.5M each):**\n1. **Diamagnetism:** Atoms have paired electrons with **zero net permanent dipole moment**. An external field $\\vec{B}_0$ alters orbital speeds (Lenz's law), inducing a tiny opposing dipole moment—causing weak repulsion.\n2. **Paramagnetism:** Atoms possess **permanent magnetic dipole moments** due to unpaired electrons, randomly oriented by thermal agitation. An external $\\vec{B}_0$ partially aligns them along the field—causing weak attraction.\n3. **Ferromagnetism:** Strong quantum exchange coupling causes atomic dipoles to align spontaneously into macroscopic regions called **magnetic domains** ($\\sim 10^{11}$ atoms each). Even a weak $\\vec{B}_0$ aligns domains along $\\vec{B}_0$—producing huge magnetisation.\n[2M] **Field Line & $\\chi$-$T$ Diagrams:**\n- **Field Lines:** Diamagnet expels lines outward ($\\mu_r < 1$); Paramagnet pulls lines gently inward ($\\mu_r > 1$); Ferromagnet crowds lines intensely into the core ($\\mu_r \\gg 1$).\n- **$\\chi$ vs. $T$ Graphs:** Diamagnet: flat horizontal line below $T$-axis ($\\chi < 0$ constant); Paramagnet: rectangular hyperbola ($\\chi = C/T$); Ferromagnet: sharp drop above Curie temperature $T_c$ into paramagnetic tail ($\\chi = C/(T - T_c)$).\n[1.5M] **(b) Curie's Law & Numerical:**\n**Statement:** Susceptibility of a paramagnetic material is inversely proportional to its absolute temperature: $\\chi = \\frac{C}{T}$.\n**Given:** $\\chi_1 = 1.2 \\times 10^{-5}$ at $T_1 = 300\\text{ K}$; $\\chi_2 = 2.4 \\times 10^{-5}$.\n$$\\frac{\\chi_2}{\\chi_1} = \\frac{T_1}{T_2} \\implies T_2 = T_1\\frac{\\chi_1}{\\chi_2} = 300 \\times \\frac{1.2 \\times 10^{-5}}{2.4 \\times 10^{-5}} = \\boxed{150\\text{ K}}$$",
+      "tip": "Highest-scoring 5M theory + graph + numerical package for CBSE 2026–27!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "Magnetic Dipole Torque, Potential Energy & Oscillation Period + Numerical (5M PYQ)",
+      "marks": "5M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-3",
+      "q": "(a) Derive expressions for (i) the **torque**, (ii) the **potential energy**, and (iii) the **time period of small oscillations** of a magnetic dipole of moment $\\vec{m}$ and moment of inertia $I$ in a uniform magnetic field $\\vec{B}$. (3.5M)\n(b) A magnetic needle of magnetic moment $m = 6.7 \\times 10^{-2}\\text{ A m}^2$ and moment of inertia $I = 7.5 \\times 10^{-6}\\text{ kg m}^2$ completes $10$ complete oscillations in $6.70\\text{ s}$. Calculate the magnitude of the magnetic field $B$. (1.5M)",
+      "ans": "[1M] **(a)(i) Torque ($\\vec{\\tau}$):**\nA bar magnet ($q_m, 2l$) at angle $\\theta$ to uniform $\\vec{B}$ experiences forces $+q_m\\vec{B}$ and $-q_m\\vec{B}$ forming a couple with perpendicular lever arm $2l\\sin\\theta$:\n$$\\tau = (q_m B)(2l\\sin\\theta) = mB\\sin\\theta \\implies \\boxed{\\vec{\\tau} = \\vec{m} \\times \\vec{B}}$$\n[1M] **(ii) Potential Energy ($U$):**\nWork done rotating from reference $\\theta_1 = 90^\\circ$ ($U = 0$) to $\\theta_2 = \\theta$:\n$$U(\\theta) = \\int_{90^\\circ}^{\\theta} mB\\sin\\theta\\,d\\theta = mB\\left[-\\cos\\theta\\right]_{90^\\circ}^{\\theta} = \\boxed{-mB\\cos\\theta = -\\vec{m}\\cdot\\vec{B}}$$\n[1.5M] **(iii) Time Period of Small Oscillations ($T$):**\nFor small angular displacement $\\theta$ from equilibrium, restoring torque $\\tau = -mB\\sin\\theta \\approx -mB\\theta$:\n$$I\\frac{d^2\\theta}{dt^2} = -mB\\theta \\implies \\frac{d^2\\theta}{dt^2} = -\\left(\\frac{mB}{I}\\right)\\theta = -\\omega^2\\theta$$\nThis represents SHM with $\\omega = \\sqrt{\\frac{mB}{I}}$, giving time period:\n$$\\boxed{T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{I}{mB}}}$$\n[1.5M] **(b) Numerical (Direct NCERT Solved Ex 5.2):**\n**Given:** $m = 6.7 \\times 10^{-2}\\text{ A m}^2$, $I = 7.5 \\times 10^{-6}\\text{ kg m}^2$, time period $T = \\frac{6.70}{10} = 0.67\\text{ s}$.\nSquaring $T = 2\\pi\\sqrt{\\frac{I}{mB}}$ gives $B = \\frac{4\\pi^2 I}{m T^2}$:\n$$B = \\frac{4(3.1416)^2(7.5 \\times 10^{-6})}{(6.7 \\times 10^{-2})(0.67)^2} = \\frac{2.961 \\times 10^{-4}}{3.008 \\times 10^{-2}} \\approx \\boxed{9.84 \\times 10^{-3}\\text{ T} \\approx 0.01\\text{ T}}$$",
+      "tip": "Direct NCERT Solved Example 5.2 paired with the complete dipole dynamics derivation!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Axial & Equatorial Magnetic Fields of a Bar Magnet + Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-2",
+      "q": "(a) Derive expressions for the magnetic field of a short bar magnet ($m = 2q_m l$) at distance $r \\gg l$ on (i) its **axial line**, and (ii) its **equatorial line**, and deduce the ratio $B_{\\text{axial}} : B_{\\text{eq}}$. (3.5M)\n(b) A short bar magnet of dipole moment $m = 0.50\\text{ A m}^2$ is placed in vacuum. Calculate the magnetic fields at $10\\text{ cm}$ from its centre on both the axial and equatorial lines. (1.5M)",
+      "ans": "[1.5M] **(a)(i) Axial Line (End-on Position):**\nAt axial point $P$ (distance $r$ from centre $O$, $NP = r - l$, $SP = r + l$):\n$$B_{\\text{axial}} = B_N - B_S = \\frac{\\mu_0 q_m}{4\\pi}\\left[\\frac{1}{(r - l)^2} - \\frac{1}{(r + l)^2}\\right] = \\frac{\\mu_0 q_m}{4\\pi}\\frac{4rl}{(r^2 - l^2)^2} = \\frac{\\mu_0}{4\\pi}\\frac{2mr}{(r^2 - l^2)^2}$$\nFor a short magnet ($r \\gg l$, neglecting $l^2$): $\\boxed{\\vec{B}_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2\\vec{m}}{r^3}}$.\n[1.5M] **(ii) Equatorial Line (Broadside-on Position):**\nAt equatorial point $Q$ ($NQ = SQ = \\sqrt{r^2 + l^2}$), $B_N = B_S = \\frac{\\mu_0}{4\\pi}\\frac{q_m}{r^2 + l^2}$. Vertical components cancel; horizontal components add opposite to $\\vec{m}$:\n$$B_{\\text{eq}} = 2B_N\\cos\\theta = \\frac{\\mu_0}{4\\pi}\\frac{2q_m}{r^2 + l^2}\\frac{l}{\\sqrt{r^2 + l^2}} = \\frac{\\mu_0}{4\\pi}\\frac{m}{(r^2 + l^2)^{3/2}} \\xrightarrow{r \\gg l} \\boxed{\\vec{B}_{\\text{eq}} = -\\frac{\\mu_0}{4\\pi}\\frac{\\vec{m}}{r^3}}$$\n[0.5M] **Ratio:** At the same distance $r \\gg l$, $\\frac{B_{\\text{axial}}}{B_{\\text{eq}}} = \\boxed{2 : 1}$.\n[1.5M] **(b) Numerical ($m = 0.50\\text{ A m}^2,\\; r = 0.10\\text{ m}$):**\n- **Axial:** $B_{\\text{axial}} = \\frac{10^{-7} \\times 2 \\times 0.50}{(0.10)^3} = \\boxed{1.0 \\times 10^{-4}\\text{ T}}$ (along $\\vec{m}$).\n- **Equatorial:** $B_{\\text{eq}} = \\frac{B_{\\text{axial}}}{2} = \\boxed{5.0 \\times 10^{-5}\\text{ T}}$ (opposite to $\\vec{m}$).",
+      "tip": "Flagship 5M ISC & WBCHSE bar magnet derivation!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Hysteresis Loop (Soft Iron vs. Steel) + Earth's Elements Numerical (5M ISC/WBCHSE)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-8",
+      "q": "(a) Draw a labelled **hysteresis loop ($B$-$H$ curve)** for a ferromagnetic material, marking saturation, **retentivity**, and **coercivity**. Using the hysteresis loops of **soft iron** and **steel**, justify which material is suited for (i) permanent magnets and (ii) transformer cores. (3.5M)\n(b) At a place, $B_H = 0.36\\text{ G}$ and angle of dip $\\delta = 30^\\circ$. Calculate Earth's total magnetic field $B$ and vertical component $B_V$. (1.5M)",
+      "ans": "[1.5M] **(a) Hysteresis Loop, Retentivity & Coercivity:**\nWhen magnetising field $H$ is increased from $0$, $B$ rises to **saturation**. Reducing $H$ to $0$ leaves residual induction $B_r$ (**retentivity**). Applying reverse field $-H_c$ (**coercivity**) reduces $B$ to $0$. Completing the cycle traces a closed loop whose **enclosed area equals hysteresis heat loss per unit volume per cycle**.\n[2M] **Soft Iron vs. Steel Selection (1M each):**\n- **(i) Permanent Magnets $\\to$ Steel / Alnico:** Steel has a **wide loop** with **very high coercivity** (resists demagnetisation from mechanical shocks, temperature, or stray fields) and high retentivity.\n- **(ii) Transformer Cores & Electromagnets $\\to$ Soft Iron:** Soft iron has a **tall, narrow loop** with **high permeability**, **low coercivity** (easy magnetisation/demagnetisation), and **minimum loop area** (minimal hysteresis heat loss at $50\\text{ Hz}$ AC).\n[1.5M] **(b) Earth's Elements Numerical ($B_H = 0.36\\text{ G},\\; \\delta = 30^\\circ$):**\n- **Total Field ($B = B_H / \\cos\\delta$):**\n$$B = \\frac{0.36}{\\cos 30^\\circ} = \\frac{0.36}{0.866} \\approx \\boxed{0.416\\text{ G} = 4.16 \\times 10^{-5}\\text{ T}}$$\n- **Vertical Component ($B_V = B_H \\tan\\delta$):**\n$$B_V = 0.36 \\times \\tan 30^\\circ = \\frac{0.36}{1.732} \\approx \\boxed{0.208\\text{ G} = 2.08 \\times 10^{-5}\\text{ T}}$$",
+      "tip": "Complete 5M ISC & WBCHSE Hysteresis + Earth's Magnetism master answer!"
+    }
+  ]
+}
