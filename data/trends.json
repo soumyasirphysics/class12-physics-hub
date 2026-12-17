@@ -353,7 +353,7 @@
           "avg": 4,
           "marksLabel": "4M",
           "roi": "quick",
-          "trendNote": "Einstein photoelectric numericals + de Broglie wavelength ($12.27/\\sqrt{V}\\text{ \\AA}$)."
+          "trendNote": "Einstein photoelectric numericals + de Broglie wavelength ($12.27/\\sqrt{V}\\text{ Å}$)."
         },
         {
           "id": "ch12-atoms",
@@ -737,7 +737,7 @@
     {
       "chNum": "CH 1",
       "chId": "ch01-charges-fields",
-      "topic": "Gauss's Law — Electric field of infinite line charge / plane sheet / spherical shell",
+      "topic": "**Gauss's Law Applications** — Field of infinite line charge, infinite plane sheet & spherical shell ($E$ vs. $r$ graph)",
       "marks": "5M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -749,7 +749,19 @@
     {
       "chNum": "CH 1",
       "chId": "ch01-charges-fields",
-      "topic": "Electric dipole: Axial / Equatorial field & Torque in uniform field ($\\tau = pE\\sin\\theta$)",
+      "topic": "**Electric Dipole** — Axial & equatorial field derivation + Torque ($\\tau = pE\\sin\\theta$) in uniform electric field",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 1",
+      "chId": "ch01-charges-fields",
+      "topic": "**Electric Flux & Superposition** — Flux through cube/cylinder enclosing charge ($q/\\varepsilon_0$) + 3-charge equilibrium numerical",
       "marks": "3M",
       "freq": "4/5 Yrs",
       "boards": [
@@ -761,7 +773,55 @@
     {
       "chNum": "CH 2",
       "chId": "ch02-potential-cap",
-      "topic": "Parallel-plate capacitor with dielectric slab (battery connected vs. disconnected)",
+      "topic": "**Parallel-Plate Capacitor with Dielectric** — $C = \\frac{\\varepsilon_0 A}{d - t + t/K}$ & Battery Connected vs. Disconnected ($Q, V, C, E, U$)",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 2",
+      "chId": "ch02-potential-cap",
+      "topic": "**Equipotential Surfaces & $E = -dV/dr$** — Sketch for dipole, two like charges & uniform field + properties",
+      "marks": "2M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 2",
+      "chId": "ch02-potential-cap",
+      "topic": "**Dipole Potential & Potential Energy** — General/axial potential + Work done rotating dipole $W = pE(\\cos\\theta_1 - \\cos\\theta_2)$",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 2",
+      "chId": "ch02-potential-cap",
+      "topic": "**Capacitor Networks & Charge Sharing** — Equivalent $C$, common potential $V_c$ & energy lost $\\Delta U = \\frac{1}{2}\\frac{C_1C_2}{C_1+C_2}(V_1-V_2)^2$",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 3",
+      "chId": "ch03-current-elec",
+      "topic": "**Drift Velocity & Resistivity Graphs** — $v_d = \\frac{eE\\tau}{m}$, $I = neAv_d$, $\\rho = \\frac{m}{ne^2\\tau}$ & $\\rho$–$T$ curves (Cu, nichrome, Si)",
       "marks": "3M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -773,7 +833,7 @@
     {
       "chNum": "CH 3",
       "chId": "ch03-current-elec",
-      "topic": "Drift velocity, $I = neAv_d$, & Kirchhoff loop numericals (cells in parallel/series)",
+      "topic": "**Kirchhoff's Rules & Wheatstone Bridge** — Multi-loop current numericals + Balanced bridge condition derivation",
       "marks": "3M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -785,9 +845,32 @@
     {
       "chNum": "CH 3",
       "chId": "ch03-current-elec",
-      "topic": "Potentiometer: EMF comparison ($E_1/E_2 = l_1/l_2$) & Internal resistance ($r$)",
+      "topic": "**Cells in Parallel & $V$–$I$ Graph** — $E_{\\text{eq}}, r_{\\text{eq}}$ derivation + Terminal voltage $V = E - Ir$ (intercept $E$, slope $-r$)",
       "marks": "3M",
       "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 3",
+      "chId": "ch03-current-elec",
+      "topic": "**Potentiometer (ISC/WBCHSE)** — EMF comparison ($E_1/E_2 = l_1/l_2$), internal resistance ($r = R\\frac{l_1-l_2}{l_2}$) & sensitivity",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 3",
+      "chId": "ch03-current-elec",
+      "topic": "**Meter Bridge (ISC/WBCHSE)** — Principle, thick copper strips, $50\\text{ cm}$ accuracy & balance-shift numerical",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
       "boards": [
         "ISC",
         "WBCHSE"
@@ -796,7 +879,7 @@
     {
       "chNum": "CH 4",
       "chId": "ch04-moving-charges",
-      "topic": "Moving-Coil Galvanometer (principle, radial field, conversion to Ammeter & Voltmeter)",
+      "topic": "**Moving-Coil Galvanometer** — Principle, radial field, current/voltage sensitivity & Ammeter/Voltmeter conversion ($S, R$)",
       "marks": "5M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -808,9 +891,80 @@
     {
       "chNum": "CH 4",
       "chId": "ch04-moving-charges",
-      "topic": "Force per unit length between two parallel current-carrying conductors & 1 Ampere",
+      "topic": "**Biot–Savart Law: Circular Loop** — Axial magnetic field $B = \\frac{\\mu_0 IR^2}{2(R^2+x^2)^{3/2}}$ & concentric/perpendicular coils numerical",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 4",
+      "chId": "ch04-moving-charges",
+      "topic": "**Parallel Current Conductors & Loop Torque** — $F/L = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$, 1 Ampere definition & $\\tau = NIAB\\sin\\theta$",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 4",
+      "chId": "ch04-moving-charges",
+      "topic": "**Ampere's Law (Solenoid) & Lorentz Motion** — $B = \\mu_0 n I$ + Radius ($r = mv/qB$), Time period & Helical pitch",
       "marks": "3M",
       "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 5",
+      "chId": "ch05-magnetism-matter",
+      "topic": "**Dia-, Para- & Ferromagnetic Materials** — Field line diagrams, $\\chi$ & $\\mu_r$ table + Temperature (Curie's Law) behavior",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 5",
+      "chId": "ch05-magnetism-matter",
+      "topic": "**Magnetic Dipole & Bar Magnet** — Dipole moment $m = NIA$, Torque $\\tau = mB\\sin\\theta$ & stable/unstable equilibrium energy",
+      "marks": "2M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 5",
+      "chId": "ch05-magnetism-matter",
+      "topic": "**Hysteresis Loop (ISC/WBCHSE)** — Retentivity & coercivity; Soft Iron (electromagnet/transformer) vs. Steel (permanent magnet)",
+      "marks": "2M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 6",
+      "chId": "ch06-emi",
+      "topic": "**AC Generator** — Labelled diagram, principle, derivation $\\varepsilon = NBA\\omega\\sin\\omega t$ & sinusoidal EMF graph",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
       "boards": [
         "CBSE",
         "ISC",
@@ -820,7 +974,19 @@
     {
       "chNum": "CH 6",
       "chId": "ch06-emi",
-      "topic": "Mutual inductance of two long coaxial solenoids & AC Generator ($\\varepsilon = NBA\\omega\\sin\\omega t$)",
+      "topic": "**Lenz's Law & Motional EMF** — Conservation of energy, induced current direction + $e = Blv$ / rotating rod ($e = \\frac{1}{2}B\\omega L^2$)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 6",
+      "chId": "ch06-emi",
+      "topic": "**Self & Mutual Inductance** — Coaxial solenoids ($M = \\mu_0 n_1 n_2 A l$), self-inductance $L$ & magnetic energy $U = \\frac{1}{2}LI^2$",
       "marks": "3M",
       "freq": "4/5 Yrs",
       "boards": [
@@ -832,7 +998,7 @@
     {
       "chNum": "CH 7",
       "chId": "ch07-ac",
-      "topic": "Series LCR circuit: Phasor impedance $Z$, Resonance ($\\omega_0 = 1/\\sqrt{LC}$) & Power factor",
+      "topic": "**Series LCR Circuit & Resonance** — Phasor impedance $Z$, phase $\\phi$, resonance ($\\omega_0 = 1/\\sqrt{LC}$) & $I$ vs. $\\omega$ curve",
       "marks": "5M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -844,7 +1010,19 @@
     {
       "chNum": "CH 7",
       "chId": "ch07-ac",
-      "topic": "Transformer: Principle, turns ratio, four energy losses & numerical",
+      "topic": "**Transformer** — Principle, turns ratio ($V_s/V_p = N_s/N_p$), 4 energy losses (copper, eddy, hysteresis, flux) & numerical",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 7",
+      "chId": "ch07-ac",
+      "topic": "**AC Power, Power Factor & Pure L/C Phase** — $P = V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi$, wattless current & $X_L, X_C$ vs. $f$ graphs",
       "marks": "3M",
       "freq": "4/5 Yrs",
       "boards": [
@@ -854,9 +1032,33 @@
       ]
     },
     {
+      "chNum": "CH 8",
+      "chId": "ch08-em-waves",
+      "topic": "**Displacement Current & Ampere–Maxwell Law** — $I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$ & continuity inside charging capacitor ($I_c = I_d$)",
+      "marks": "2M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 8",
+      "chId": "ch08-em-waves",
+      "topic": "**EM Spectrum & Wave Properties** — Wavelength order, sources & uses (X-rays, UV, IR, Microwaves) + $E_0/B_0 = c$ & $\\vec{E}\\times\\vec{B}$",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
       "chNum": "CH 9",
       "chId": "ch09-ray-optics",
-      "topic": "Lens Maker's Formula + Refraction at spherical surface ($\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2-n_1}{R}$)",
+      "topic": "**Spherical Refraction & Lens Maker's Formula** — $\\frac{n_2}{v}-\\frac{n_1}{u}=\\frac{n_2-n_1}{R}$ & $\\frac{1}{f}=(\\mu-1)(\\frac{1}{R_1}-\\frac{1}{R_2})$",
       "marks": "5M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -868,7 +1070,19 @@
     {
       "chNum": "CH 9",
       "chId": "ch09-ray-optics",
-      "topic": "Prism minimum deviation ($\\mu = \\frac{\\sin[(A+\\delta_m)/2]}{\\sin(A/2)}$) & TIR / Optical fibre",
+      "topic": "**Astronomical Telescope & Compound Microscope** — Ray diagrams ($\\infty$ & $D$), magnifying power $M$ & reflecting vs. refracting",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 9",
+      "chId": "ch09-ray-optics",
+      "topic": "**Prism Minimum Deviation & TIR** — $\\mu = \\frac{\\sin[(A+\\delta_m)/2]}{\\sin(A/2)}$, $i$–$\\delta$ curve, critical angle & optical fibre / $90^\\circ$ prism",
       "marks": "3M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -880,7 +1094,42 @@
     {
       "chNum": "CH 9",
       "chId": "ch09-ray-optics",
-      "topic": "Astronomical Telescope (refracting/reflecting) & Compound Microscope ray diagram + $M$",
+      "topic": "**Thin Lenses in Contact & Liquid Immersion** — $1/F = 1/f_1 + 1/f_2$, lens-cutting cases & immersion in medium ($\\mu_m <, =, > \\mu_g$)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 9",
+      "chId": "ch09-ray-optics",
+      "topic": "**Dispersion & Achromatic Doublet (ISC/WBCHSE)** — Angular dispersion, dispersive power $\\omega$ & $\\frac{\\omega_1}{f_1}+\\frac{\\omega_2}{f_2}=0$",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 10",
+      "chId": "ch10-wave-optics",
+      "topic": "**Huygens Wavefront Proofs** — Laws of Reflection & Refraction (Snell's Law) using plane wavefront + wavefront shapes",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 10",
+      "chId": "ch10-wave-optics",
+      "topic": "**YDSE Interference & Coherent Sources** — Path/phase conditions, fringe width $\\beta = \\lambda D/d$, $I_{\\max}/I_{\\min}$ & water immersion",
       "marks": "5M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -892,9 +1141,9 @@
     {
       "chNum": "CH 10",
       "chId": "ch10-wave-optics",
-      "topic": "Huygens wave proof of Snell's Law + YDSE coherent interference & fringe width ($\\beta = \\lambda D/d$)",
-      "marks": "5M",
-      "freq": "5/5 Yrs",
+      "topic": "**Single-Slit Diffraction vs. Interference** — Central max angular/linear width ($2\\lambda D/a$), intensity curve & 3 differences",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
       "boards": [
         "CBSE",
         "ISC",
@@ -904,9 +1153,20 @@
     {
       "chNum": "CH 10",
       "chId": "ch10-wave-optics",
-      "topic": "Single-slit diffraction central maximum width vs. YDSE intensity pattern",
+      "topic": "**Polarization: Brewster's & Malus's Law (ISC/WBCHSE)** — $\\mu = \\tan i_p$ (reflected $\\perp$ refracted) & 3-Polaroid $I = I_0\\cos^2\\theta$",
       "marks": "3M",
-      "freq": "4/5 Yrs",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 11",
+      "chId": "ch11-dual-nature",
+      "topic": "**Photoelectric Graphs & Einstein's Equation** — $K_{\\max} = h\\nu - \\phi_0$, $I$ vs. $V$ & $V_0$ vs. $\\nu$ (slope $h/e$) + wave-theory failure",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
       "boards": [
         "CBSE",
         "ISC",
@@ -916,7 +1176,19 @@
     {
       "chNum": "CH 11",
       "chId": "ch11-dual-nature",
-      "topic": "Einstein's Photoelectric Equation, $V_0$ vs. $\\nu$ graph & de Broglie wavelength ($\\lambda = h/p$)",
+      "topic": "**de Broglie Matter Waves** — $\\lambda = \\frac{h}{\\sqrt{2mqV}} = \\frac{12.27}{\\sqrt{V}}\\text{ Å}$, proton/$\\alpha$/electron ratios & $\\lambda$ vs. $1/\\sqrt{V}$ graph",
+      "marks": "2M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 12",
+      "chId": "ch12-atoms",
+      "topic": "**Bohr Model & Hydrogen Spectrum** — $r_n \\propto n^2$, $E_n = -13.6/n^2\\text{ eV}$, $K=-E, U=2E$ & Lyman/Balmer wavelength ratios",
       "marks": "3M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -928,7 +1200,19 @@
     {
       "chNum": "CH 12",
       "chId": "ch12-atoms",
-      "topic": "Bohr's postulates, $r_n \\propto n^2$, $E_n = -13.6/n^2\\text{ eV}$ & Hydrogen spectral lines",
+      "topic": "**Rutherford Scattering & de Broglie Quantisation** — Closest approach ($r_0$), impact parameter & $2\\pi r = n\\lambda$ proof",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 13",
+      "chId": "ch13-nuclei",
+      "topic": "**Binding Energy Curve, Fission & Fusion** — $BE/A$ vs. $A$ plot, mass defect ($1\\text{ u} = 931.5\\text{ MeV}$) & Q-value numerical",
       "marks": "3M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -940,9 +1224,9 @@
     {
       "chNum": "CH 13",
       "chId": "ch13-nuclei",
-      "topic": "Binding Energy per Nucleon vs. Mass Number ($A$) curve explaining fission & fusion",
-      "marks": "3M",
-      "freq": "4/5 Yrs",
+      "topic": "**Nuclear Density & Nuclear Force Curve** — Proof $\\rho$ is independent of $A$ ($R = R_0 A^{1/3}$) + PE vs. separation graph",
+      "marks": "2M",
+      "freq": "5/5 Yrs",
       "boards": [
         "CBSE",
         "ISC",
@@ -952,7 +1236,31 @@
     {
       "chNum": "CH 14",
       "chId": "ch14-semiconductors",
-      "topic": "p-n Junction depletion/barrier potential + Full-Wave Rectifier circuit & waveforms",
+      "topic": "**Energy Bands & Intrinsic vs. Extrinsic Semiconductors** — Band diagrams (metal/insulator/$n$-type/$p$-type) & $n_e n_h = n_i^2$",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 14",
+      "chId": "ch14-semiconductors",
+      "topic": "**p-n Junction & $I$–$V$ Characteristics** — Diffusion/drift, depletion width & barrier potential in forward vs. reverse bias",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 14",
+      "chId": "ch14-semiconductors",
+      "topic": "**Half-Wave & Full-Wave Rectifier** — Centre-tap circuit, working, input–output waveforms & ripple frequency ($f$ vs. $2f$)",
       "marks": "5M",
       "freq": "5/5 Yrs",
       "boards": [
@@ -964,7 +1272,7 @@
     {
       "chNum": "CH 14",
       "chId": "ch14-semiconductors",
-      "topic": "Zener Diode as a Voltage Regulator + Logic Gates (NAND/NOR universal gates)",
+      "topic": "**Zener Regulator, Optoelectronic Diodes & Logic Gates (ISC/WBCHSE)** — Zener circuit, LED/Photodiode/Solar cell & NAND/NOR gates",
       "marks": "3M",
       "freq": "5/5 Yrs",
       "boards": [
