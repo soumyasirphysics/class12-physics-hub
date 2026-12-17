@@ -1,0 +1,501 @@
+{
+  "title": "দ্বাদশ শ্রেণি পদার্থবিদ্যা — ৩০ নম্বরের প্র্যাকটিক্যাল ও ভাইভা (Viva Voce) ভল্ট",
+  "subtitle": "৩০ নম্বরের প্র্যাকটিক্যাল ও ভাইভা ভল্ট (WBCHSE | CBSE | ISC)",
+  "experiments": [
+    {
+      "id": "exp-a1",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "V–I লেখচিত্র অঙ্কন করে প্রদত্ত তারের রোধাঙ্ক (আপেক্ষিক রোধ) নির্ণয় (ওহমের সূত্র)",
+      "aim": "বিভবপ্রভেদ ($V$) ও তড়িৎপ্রবাহ ($I$)-এর লেখচিত্র এঁকে প্রদত্ত রোধতারের **রোধাঙ্ক বা আপেক্ষিক রোধ ($\\rho$)** নির্ণয় করা।",
+      "apparatus": "রোধতার (কনস্ট্যান্টান/ম্যাঙ্গানিন), DC ব্যাটারি এলিমিনেটর ($0$–$4\\text{ V}$), ভোল্টমিটার ($0$–$3\\text{ V}$), অ্যামিটার ($0$–$1\\text{ A}$), রিওস্ট্যাট, একমুখী চাবি ($K$), সংযোগী তার, মিটার স্কেল ও স্ক্রু-গেজ।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pa1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker><marker id='a-pa1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='28,136 28,44 68,44' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='84' cy='44' r='15' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='79' y='49' font-size='12' font-weight='bold' fill='#1e3a8a'>A</text><text x='61' y='37' font-size='9' font-weight='bold' fill='#dc2626'>+</text><text x='101' y='37' font-size='10' font-weight='bold' fill='#0f172a'>-</text><line x1='99' y1='44' x2='130' y2='44' stroke='#0f172a' stroke-width='2'/><path d='M130,44 l5,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l5,-7' fill='none' stroke='#b45309' stroke-width='2.2' stroke-linejoin='round'/><text x='136' y='28' font-size='10' font-weight='bold' fill='#b45309'>Wire (R)</text><line x1='175' y1='44' x2='220' y2='44' stroke='#0f172a' stroke-width='2'/><circle cx='122' cy='44' r='2.8' fill='#15803d'/><circle cx='184' cy='44' r='2.8' fill='#15803d'/><polyline points='122,44 122,86 138,86' fill='none' stroke='#15803d' stroke-width='1.8'/><circle cx='153' cy='86' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='148' y='91' font-size='12' font-weight='bold' fill='#15803d'>V</text><text x='128' y='79' font-size='9' font-weight='bold' fill='#dc2626'>+</text><text x='170' y='79' font-size='10' font-weight='bold' fill='#0f172a'>-</text><polyline points='167,86 184,86 184,44' fill='none' stroke='#15803d' stroke-width='1.8'/><polyline points='220,44 220,116 172,116 172,126' fill='none' stroke='#dc2626' stroke-width='1.9' marker-end='url(#a-pa1r)'/><path d='M140,136 l5,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l5,-7' fill='none' stroke='#0f172a' stroke-width='2' stroke-linejoin='round'/><text x='150' y='158' font-size='10' font-weight='bold' fill='#0f172a'>Rh</text><line x1='140' y1='136' x2='116' y2='136' stroke='#0f172a' stroke-width='2'/><path d='M100,128 Q94,136 100,144' fill='none' stroke='#0f172a' stroke-width='1.8'/><circle cx='106' cy='136' r='2.5' fill='#dc2626'/><path d='M112,128 Q118,136 112,144' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='101' y='158' font-size='10' font-weight='bold' fill='#dc2626'>K</text><line x1='96' y1='136' x2='72' y2='136' stroke='#0f172a' stroke-width='2'/><line x1='72' y1='124' x2='72' y2='148' stroke='#dc2626' stroke-width='2'/><line x1='64' y1='130' x2='64' y2='142' stroke='#0f172a' stroke-width='3.4'/><line x1='56' y1='124' x2='56' y2='148' stroke='#dc2626' stroke-width='2'/><line x1='48' y1='130' x2='48' y2='142' stroke='#0f172a' stroke-width='3.4'/><line x1='48' y1='136' x2='28' y2='136' stroke='#0f172a' stroke-width='2'/><text x='46' y='160' font-size='9' font-weight='bold' fill='#dc2626'>- E +</text><line x1='262' y1='148' x2='408' y2='148' stroke='#0f172a' stroke-width='1.7' marker-end='url(#a-pa1)'/><line x1='270' y1='154' x2='270' y2='22' stroke='#0f172a' stroke-width='1.7' marker-end='url(#a-pa1)'/><line x1='270' y1='148' x2='392' y2='38' stroke='#dc2626' stroke-width='2.6'/><polyline points='316,106 364,106 364,63' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><text x='278' y='32' font-size='11' font-weight='bold' fill='#0f172a'>V (V)</text><text x='380' y='164' font-size='11' font-weight='bold' fill='#0f172a'>I (A)</text><text x='334' y='120' font-size='10' font-weight='bold' fill='#1e3a8a'>ΔI</text><text x='370' y='89' font-size='10' font-weight='bold' fill='#1e3a8a'>ΔV</text><text x='282' y='56' font-size='10' font-weight='bold' fill='#dc2626'>Slope = ΔV/ΔI = R</text></svg>",
+      "svgCaption": "ওহমের সূত্রের বর্তনী (অ্যামিটার শ্রেণিতে, ভোল্টমিটার সমান্তরালে) ও মূলবিন্দুগামী V–I সরলরেখা",
+      "formula": "$V$ বনাম $I$ লেখচিত্র থেকে: $$R = \\text{নতি} = \\frac{\\Delta V}{\\Delta I}$$ $L$ দৈর্ঘ্য ও $r = D/2$ ব্যাসার্ধবিশিষ্ট তারের আপেক্ষিক রোধ: $$\\rho = \\frac{R A}{L} = \\frac{\\pi r^2 R}{L} = \\frac{\\pi D^2 R}{4 L} \\quad (\\Omega\\text{ m})$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "অ্যামিটার $I$ (A)",
+          "ভোল্টমিটার $V$ (V)",
+          "$R = V/I$ ($\\Omega$)",
+          "তারের ব্যাস $D$ (mm)"
+        ],
+        "rows": [
+          [
+            "১",
+            "0.10",
+            "0.45",
+            "4.50",
+            "স্ক্রু-গেজ $LC = 0.01\\text{ mm}$"
+          ],
+          [
+            "২",
+            "0.20",
+            "0.90",
+            "4.50",
+            "৩টি স্থানে পরস্পর লম্ব"
+          ],
+          [
+            "৩",
+            "0.30",
+            "1.35",
+            "4.50",
+            "দুটি দিকে ব্যাস মাপবে"
+          ],
+          [
+            "গড়",
+            "$V$ বনাম $I$ আঁকো",
+            "সরলরেখা",
+            "$R = \\Delta V/\\Delta I$",
+            "শূন্য ত্রুটি সংশোধিত গড় $D$"
+          ]
+        ]
+      },
+      "precautions": "১. শিরীষ কাগজ দিয়ে তারের প্রান্ত পরিষ্কার করে সমস্ত সংযোগ দৃঢ় রাখবে।\n২. **জুলের তাপীয় ক্রিয়া** এড়াতে প্রবাহমাত্রা কম রাখবে এবং পাঠ নেওয়ার ফাঁকে চাবি $K$ খুলে রাখবে।\n৩. অ্যামিটার, ভোল্টমিটার ও স্ক্রু-গেজের **শূন্য ত্রুটি (zero error)** অবশ্যই সংশোধন করবে।",
+      "errors": "১. ঢিলেঢালা সংযোগের ফলে অতিরিক্ত স্পর্শ-রোধ।\n২. তারের প্রস্থচ্ছেদের অসমতা বা ভাঁজ।\n৩. দীর্ঘক্ষণ প্রবাহ চলায় তারের উষ্ণতা বৃদ্ধি।",
+      "viva": [
+        {
+          "q": "প্রমাণ রোধতার তৈরিতে তামার বদলে কনস্ট্যান্টান বা ম্যাঙ্গানিন ব্যবহার করা হয় কেন?",
+          "a": "এদের **রোধাঙ্ক অনেক বেশি** (কম দৈর্ঘ্যে বেশি রোধ মেলে) এবং **রোধের উষ্ণতা গুণাঙ্ক ($\\alpha$) অতি নগণ্য**, তাই উষ্ণতা সামান্য বাড়লেও রোধ প্রায় স্থির থাকে।"
+        },
+        {
+          "q": "বর্তনীতে অ্যামিটার শ্রেণি সমবায়ে ও ভোল্টমিটার সমান্তরাল সমবায়ে যুক্ত করা হয় কেন?",
+          "a": "অ্যামিটারের রোধ **খুব কম** বলে শ্রেণিতে রাখলে মূল প্রবাহ বদলায় না; ভোল্টমিটারের রোধ **খুব বেশি** বলে সমান্তরালে রাখলে তা অতি নগণ্য প্রবাহ টেনে সঠিক বিভবপ্রভেদ মাপে।"
+        },
+        {
+          "q": "স্ক্রু-গেজের লঘিষ্ঠ ধ্রুবক (Least Count) কীভাবে নির্ণয় করা হয়?",
+          "a": "$\\text{LC} = \\frac{\\text{পিচ}}{\\text{বৃত্তাকার স্কেলের মোট ভাগসংখ্যা}} = \\frac{1\\text{ mm}}{100} = 0.01\\text{ mm} = 0.001\\text{ cm}$।"
+        }
+      ]
+    },
+    {
+      "id": "exp-a2",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "মিটার ব্রিজের সাহায্যে অজ্ঞাত রোধ ও আপেক্ষিক রোধ নির্ণয়",
+      "aim": "**মিটার ব্রিজের** সাহায্যে প্রদত্ত রোধতারের অজ্ঞাত রোধ ($X$) এবং তার উপাদানের **আপেক্ষিক রোধ ($\\rho$)** নির্ণয় করা।",
+      "apparatus": "মিটার ব্রিজ ($100\\text{ cm}$ সুষম কনস্ট্যান্টান/ম্যাঙ্গানিন তার), লেকল্যান্স কোষ/ব্যাটারি ($2\\text{ V}$), রোধ বাক্স ($R$), অজ্ঞাত রোধতার ($X$), মধ্য-শূন্য গ্যালভানোমিটার, জকি, একমুখী চাবি ও স্ক্রু-গেজ।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pa2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><path d='M36,112 L36,36 L82,36 L82,46 L46,46 L46,112 Z' fill='#cbd5e1' stroke='#475569' stroke-width='1.4'/><rect x='146' y='36' width='138' height='10' fill='#cbd5e1' stroke='#475569' stroke-width='1.4'/><path d='M394,112 L394,36 L348,36 L348,46 L384,46 L384,112 Z' fill='#cbd5e1' stroke='#475569' stroke-width='1.4'/><path d='M82,41 h6 l5,-8 l7,16 l7,-16 l7,16 l7,-16 l7,16 l5,-8 h7' fill='none' stroke='#1e3a8a' stroke-width='2.2' stroke-linejoin='round'/><text x='92' y='24' font-size='10' font-weight='bold' fill='#1e3a8a'>R (RB)</text><path d='M284,41 h6 l5,-8 l7,16 l7,-16 l7,16 l7,-16 l7,16 l5,-8 h7' fill='none' stroke='#b45309' stroke-width='2.2' stroke-linejoin='round'/><text x='300' y='24' font-size='10' font-weight='bold' fill='#b45309'>X (?)</text><line x1='41' y1='112' x2='389' y2='112' stroke='#dc2626' stroke-width='2.8'/><line x1='41' y1='118' x2='389' y2='118' stroke='#64748b' stroke-width='1' stroke-dasharray='4,4'/><circle cx='215' cy='41' r='3' fill='#0f172a'/><line x1='215' y1='41' x2='215' y2='62' stroke='#0f172a' stroke-width='2'/><circle cx='215' cy='76' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='209' y='81' font-size='12' font-weight='bold' fill='#15803d'>G</text><polyline points='215,90 215,98 186,98 186,108' fill='none' stroke='#15803d' stroke-width='2' marker-end='url(#a-pa2)'/><text x='168' y='133' font-size='10' font-weight='bold' fill='#15803d'>D (Null)</text><text x='94' y='133' font-size='10' font-weight='bold' fill='#1e3a8a'>l cm</text><text x='272' y='133' font-size='10' font-weight='bold' fill='#b45309'>(100 - l) cm</text><text x='24' y='116' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='398' y='116' font-size='11' font-weight='bold' fill='#0f172a'>C</text><polyline points='41,112 41,156 176,156' fill='none' stroke='#0f172a' stroke-width='1.8'/><line x1='176' y1='144' x2='176' y2='168' stroke='#dc2626' stroke-width='2'/><line x1='184' y1='150' x2='184' y2='162' stroke='#0f172a' stroke-width='3.4'/><text x='166' y='140' font-size='9' font-weight='bold' fill='#dc2626'>+ E -</text><line x1='184' y1='156' x2='244' y2='156' stroke='#0f172a' stroke-width='1.8'/><path d='M248,148 Q242,156 248,164' fill='none' stroke='#0f172a' stroke-width='1.8'/><circle cx='254' cy='156' r='2.5' fill='#dc2626'/><path d='M260,148 Q266,156 260,164' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='249' y='176' font-size='10' font-weight='bold' fill='#dc2626'>K</text><polyline points='264,156 389,156 389,112' fill='none' stroke='#0f172a' stroke-width='1.8'/></svg>",
+      "svgCaption": "প্রতিমিত হুইটস্টোন ব্রিজের নীতিতে কার্যরত মিটার ব্রিজ (বাম ফাঁকে R, ডান ফাঁকে X)",
+      "formula": "নিঃস্পন্দ বিন্দুতে ($I_g = 0$) বাম ফাঁকে জ্ঞাত রোধ $R$ ও ডান ফাঁকে অজ্ঞাত রোধ $X$ থাকলে: $$\\frac{R}{X} = \\frac{l}{100 - l} \\implies \\boxed{X = R\\left(\\frac{100 - l}{l}\\right)}$$\nতারের দৈর্ঘ্য $L$ ও গড় ব্যাসার্ধ $r$ হলে আপেক্ষিক রোধ: $$\\boxed{\\rho = \\frac{\\pi r^2 X}{L}}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "জ্ঞাত রোধ $R$ ($\\Omega$)",
+          "নিঃস্পন্দ $l$ (cm)",
+          "$(100 - l)$ (cm)",
+          "$X = R\\frac{100-l}{l}$ ($\\Omega$)"
+        ],
+        "rows": [
+          [
+            "১",
+            "2.0",
+            "44.5",
+            "55.5",
+            "2.49"
+          ],
+          [
+            "২",
+            "3.0",
+            "54.6",
+            "45.4",
+            "2.49"
+          ],
+          [
+            "৩",
+            "4.0",
+            "61.5",
+            "38.5",
+            "2.50"
+          ],
+          [
+            "বদল",
+            "$R$ ও $X$ বদলে নাও",
+            "প্রান্তীয় ত্রুটি দূর হয়",
+            "উভয় গড় নাও",
+            "গড় $X = 2.49\\,\\Omega$"
+          ]
+        ]
+      },
+      "precautions": "১. শতকরা ত্রুটি কমাতে $R$ এমনভাবে বেছে নেবে যাতে নিঃস্পন্দ বিন্দু **$30\\text{ cm}$ থেকে $70\\text{ cm}$**-এর মধ্যে (আদর্শত $50\\text{ cm}$-এর কাছে) থাকে।\n২. তারের ওপর জকি কখনোই ঘষে টানবে না—আলতো করে স্পর্শ করবে।\n৩. **প্রান্তীয় ত্রুটি** দূর করতে $R$ ও $X$ অদল-বদল করে পাঠ নিয়ে গড় করবে।",
+      "errors": "১. মোটা তামার পাতের সংযোগে **প্রান্তীয় রোধ**।\n২. $1\\text{ m}$ ব্রিজ তারের প্রস্থচ্ছেদের অসমতা।\n৩. রোধ বাক্সের প্লাগ ঢিলে থাকা।",
+      "viva": [
+        {
+          "q": "মিটার ব্রিজে মোটা তামার পাত ব্যবহার করা হয় কেন?",
+          "a": "মোটা তামার পাতের প্রস্থচ্ছেদ বড় ও রোধাঙ্ক কম হওয়ায় এদের নিজস্ব রোধ **অতি নগণ্য** ($R = \\rho l/A$) থাকে।"
+        },
+        {
+          "q": "নিঃস্পন্দ বিন্দু তারের মাঝামাঝি ($50\\text{ cm}$) রাখা শ্রেয় কেন?",
+          "a": "$l = 50\\text{ cm}$-এ শতকরা ত্রুটি $\\frac{\\Delta X}{X} = \\frac{100\\,\\Delta l}{l(100 - l)}$ **সর্বনিম্ন** হয় এবং ব্রিজটির **সুবেদিতা সর্বাধিক** হয়।"
+        },
+        {
+          "q": "ব্যাটারি ও গ্যালভানোমিটারের অবস্থান পরস্পর বদলে দিলে নিঃস্পন্দ বিন্দুর কী পরিবর্তন হয়?",
+          "a": "নিঃস্পন্দ বিন্দু **সম্পূর্ণ অপরিবর্তিত** থাকে, কারণ প্রতিমিত হুইটস্টোন শর্ত $P/Q = R/S$ একই থাকে।"
+        }
+      ]
+    },
+    {
+      "id": "exp-a3",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "মিটার ব্রিজের সাহায্যে রোধের শ্রেণি ও সমান্তরাল সমবায়ের সূত্র যাচাই",
+      "aim": "মিটার ব্রিজ ব্যবহার করে দুটি রোধকুণ্ডলীর **শ্রেণি ($R_s = r_1 + r_2$)** এবং **সমান্তরাল ($R_p = \\frac{r_1 r_2}{r_1 + r_2}$)** সমবায়ের সূত্র যাচাই করা।",
+      "apparatus": "মিটার ব্রিজ, দুটি অজ্ঞাত রোধকুণ্ডলী $r_1$ ও $r_2$, রোধ বাক্স ($R$), গ্যালভানোমিটার, জকি, ব্যাটারি, চাবি ও সংযোগী তার।",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><rect x='20' y='20' width='186' height='140' rx='8' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><text x='46' y='40' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Series in Right Gap</text><circle cx='34' cy='88' r='3' fill='#0f172a'/><line x1='34' y1='88' x2='50' y2='88' stroke='#0f172a' stroke-width='2'/><path d='M50,88 l4,-8 l7,16 l7,-16 l7,16 l7,-16 l7,16 l4,-8' fill='none' stroke='#b45309' stroke-width='2.3' stroke-linejoin='round'/><text x='66' y='72' font-size='11' font-weight='bold' fill='#b45309'>r₁</text><line x1='93' y1='88' x2='118' y2='88' stroke='#0f172a' stroke-width='2'/><path d='M118,88 l4,-8 l7,16 l7,-16 l7,16 l7,-16 l7,16 l4,-8' fill='none' stroke='#15803d' stroke-width='2.3' stroke-linejoin='round'/><text x='134' y='72' font-size='11' font-weight='bold' fill='#15803d'>r₂</text><line x1='161' y1='88' x2='190' y2='88' stroke='#0f172a' stroke-width='2'/><circle cx='190' cy='88' r='3' fill='#0f172a'/><text x='68' y='136' font-size='12' font-weight='bold' fill='#dc2626'>Rs = r₁ + r₂</text><rect x='224' y='20' width='186' height='140' rx='8' fill='#f0fdf4' stroke='#15803d' stroke-width='1.8'/><text x='244' y='40' font-size='11' font-weight='bold' fill='#15803d'>(b) Parallel in Right Gap</text><circle cx='238' cy='88' r='3' fill='#0f172a'/><line x1='238' y1='88' x2='264' y2='88' stroke='#0f172a' stroke-width='2'/><circle cx='264' cy='88' r='2.8' fill='#0f172a'/><polyline points='264,88 264,64 288,64' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M288,64 l4,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l4,-7' fill='none' stroke='#b45309' stroke-width='2.2' stroke-linejoin='round'/><text x='306' y='52' font-size='10' font-weight='bold' fill='#b45309'>r₁</text><polyline points='331,64 366,64 366,88' fill='none' stroke='#0f172a' stroke-width='2'/><polyline points='264,88 264,112 288,112' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M288,112 l4,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l4,-7' fill='none' stroke='#1e3a8a' stroke-width='2.2' stroke-linejoin='round'/><text x='306' y='130' font-size='10' font-weight='bold' fill='#1e3a8a'>r₂</text><polyline points='331,112 366,112 366,88' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='366' cy='88' r='2.8' fill='#0f172a'/><line x1='366' y1='88' x2='396' y2='88' stroke='#0f172a' stroke-width='2'/><circle cx='396' cy='88' r='3' fill='#0f172a'/><text x='248' y='150' font-size='11' font-weight='bold' fill='#dc2626'>Rp = r₁r₂ / (r₁ + r₂)</text></svg>",
+      "svgCaption": "মিটার ব্রিজের ডান ফাঁকে দুটি রোধকুণ্ডলী r₁ ও r₂-এর শ্রেণি এবং সমান্তরাল সংযোগ",
+      "formula": "প্রথমে $X = R\\left(\\frac{100 - l}{l}\\right)$ সূত্রে পৃথকভাবে $r_1$ ও $r_2$ মেপে নাও:\n- **শ্রেণি সমবায়:** $$R_{s,\\text{তাত্ত্বিক}} = r_1 + r_2 \\quad \\text{বনাম} \\quad R_{s,\\text{পরীক্ষালব্ধ}}$$\n- **সমান্তরাল সমবায়:** $$R_{p,\\text{তাত্ত্বিক}} = \\frac{r_1 r_2}{r_1 + r_2} \\quad \\text{বনাম} \\quad R_{p,\\text{পরীক্ষালব্ধ}}$$",
+      "table": {
+        "headers": [
+          "সমবায়",
+          "জ্ঞাত $R$ ($\\Omega$)",
+          "নিঃস্পন্দ $l$ (cm)",
+          "পরীক্ষালব্ধ মান ($\\Omega$)",
+          "তাত্ত্বিক মান ($\\Omega$)"
+        ],
+        "rows": [
+          [
+            "কেবল $r_1$",
+            "2.0",
+            "50.0",
+            "2.00",
+            "—"
+          ],
+          [
+            "কেবল $r_2$",
+            "3.0",
+            "50.0",
+            "3.00",
+            "—"
+          ],
+          [
+            "শ্রেণি ($r_1 + r_2$)",
+            "5.0",
+            "50.1",
+            "4.98",
+            "$2.00 + 3.00 = 5.00$"
+          ],
+          [
+            "সমান্তরাল ($r_1 \\parallel r_2$)",
+            "1.0",
+            "45.5",
+            "1.20",
+            "$\\frac{6.0}{5.0} = 1.20$"
+          ]
+        ]
+      },
+      "precautions": "১. $r_1$ ও $r_2$-এর প্রান্তের তারগুলি ছোট রেখে স্ক্রু-তে দৃঢ়ভাবে আটকাবে।\n২. নিঃস্পন্দ বিন্দু খোঁজার আগে $0\\text{ cm}$ ও $100\\text{ cm}$ প্রান্তে গ্যালভানোমিটারের **বিপরীতমুখী বিক্ষেপ** যাচাই করবে।\n৩. প্রতিটি সমবায়ে নিঃস্পন্দ বিন্দু $30$–$70\\text{ cm}$-এর মধ্যে রাখবে।",
+      "errors": "১. সমান্তরাল সংযোগে দুটি তার একত্রে পেঁচালে অতিরিক্ত স্পর্শ-রোধ।\n২. স্কেল পাঠে লম্বন ত্রুটি।\n৩. মিটার ব্রিজের প্রান্তীয় রোধ।",
+      "viva": [
+        {
+          "q": "$2\\,\\Omega$ ও $100\\,\\Omega$ সমান্তরালে যুক্ত করলে তুল্য রোধ কি $2\\,\\Omega$-এর কম না বেশি হবে?",
+          "a": "সর্বদা **ক্ষুদ্রতম রোধটির চেয়েও কম** ($R_p = \\frac{200}{102} \\approx 1.96\\,\\Omega < 2\\,\\Omega$) হবে।"
+        },
+        {
+          "q": "পরীক্ষা শুরুর আগে $0\\text{ cm}$ ও $100\\text{ cm}$ দুই প্রান্তেই জকি ছুঁইয়ে দেখা হয় কেন?",
+          "a": "গ্যালভানোমিটারের **বিপরীতমুখী বিক্ষেপ** নিশ্চিত করতে—যাতে বোঝা যায় সংযোগ ঠিক আছে এবং নিঃস্পন্দ বিন্দু তারটির মধ্যেই রয়েছে।"
+        },
+        {
+          "q": "রোধ বাক্সের মধ্য দিয়ে উচ্চ প্রবাহ পাঠানো উচিত নয় কেন?",
+          "a": "রোধ বাক্সের ভেতরের পাতলা ম্যাঙ্গানিন কুণ্ডলী অত্যধিক তাপে গরম হয়ে রোধ বদলে যেতে বা পুড়ে যেতে পারে।"
+        }
+      ]
+    },
+    {
+      "id": "exp-a4",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "অর্ধ-বিক্ষেপ পদ্ধতিতে গ্যালভানোমিটারের রোধ (G) ও দক্ষতাঙ্ক (k) নির্ণয়",
+      "aim": "**অর্ধ-বিক্ষেপ পদ্ধতিতে** চলকুণ্ডলী গ্যালভানোমিটারের অভ্যন্তরীণ রোধ ($G$) এবং এর **দক্ষতাঙ্ক বা ফিগার অফ মেরিট ($k$)** নির্ণয় করা।",
+      "apparatus": "ওয়েস্টন চলকুণ্ডলী গ্যালভানোমিটার, উচ্চ রোধ বাক্স ($R$, $0$–$10{,}000\\,\\Omega$), নিম্ন রোধ বাক্স ($S$, $0$–$200\\,\\Omega$), DC কোষ ($E = 2\\text{ V}$), দুটি একমুখী চাবি ($K_1, K_2$) ও ভোল্টমিটার।",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><polyline points='40,130 40,42 96,42' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M96,42 l5,-8 l7,16 l7,-16 l7,16 l7,-16 l7,16 l7,-16 l5,8' fill='none' stroke='#1e3a8a' stroke-width='2.2' stroke-linejoin='round'/><text x='98' y='26' font-size='10' font-weight='bold' fill='#1e3a8a'>High R (RB)</text><line x1='148' y1='42' x2='244' y2='42' stroke='#0f172a' stroke-width='2'/><circle cx='262' cy='42' r='16' fill='#dcfce7' stroke='#15803d' stroke-width='2.2'/><text x='256' y='47' font-size='13' font-weight='bold' fill='#15803d'>G</text><polyline points='278,42 368,42 368,130 236,130' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='214' cy='42' r='2.8' fill='#dc2626'/><circle cx='348' cy='42' r='2.8' fill='#dc2626'/><polyline points='214,42 214,94 234,94' fill='none' stroke='#dc2626' stroke-width='1.9'/><path d='M234,94 l4,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l4,-7' fill='none' stroke='#dc2626' stroke-width='2.1' stroke-linejoin='round'/><text x='236' y='116' font-size='10' font-weight='bold' fill='#dc2626'>Shunt S</text><line x1='277' y1='94' x2='306' y2='94' stroke='#dc2626' stroke-width='1.9'/><path d='M310,86 Q304,94 310,102' fill='none' stroke='#dc2626' stroke-width='1.8'/><circle cx='316' cy='94' r='2.4' fill='#dc2626'/><path d='M322,86 Q328,94 322,102' fill='none' stroke='#dc2626' stroke-width='1.8'/><text x='309' y='115' font-size='9' font-weight='bold' fill='#dc2626'>K₂</text><polyline points='326,94 348,94 348,42' fill='none' stroke='#dc2626' stroke-width='1.9'/><path d='M220,122 Q214,130 220,138' fill='none' stroke='#0f172a' stroke-width='1.8'/><circle cx='226' cy='130' r='2.5' fill='#1e3a8a'/><path d='M232,122 Q238,130 232,138' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='219' y='150' font-size='9' font-weight='bold' fill='#1e3a8a'>K₁</text><line x1='216' y1='130' x2='136' y2='130' stroke='#0f172a' stroke-width='2'/><line x1='136' y1='118' x2='136' y2='142' stroke='#dc2626' stroke-width='2'/><line x1='128' y1='124' x2='128' y2='136' stroke='#0f172a' stroke-width='3.4'/><line x1='128' y1='130' x2='40' y2='130' stroke='#0f172a' stroke-width='2'/><text x='116' y='154' font-size='10' font-weight='bold' fill='#dc2626'>- E +</text><text x='150' y='170' font-size='11' font-weight='bold' fill='#0f172a'>G = RS / (R - S)  |  k = E / [(R + G)θ]</text></svg>",
+      "svgCaption": "অর্ধ-বিক্ষেপ বর্তনী: কেবল K₁ বন্ধে বিক্ষেপ θ; শান্ট S-সহ K₂ বন্ধ করলে বিক্ষেপ θ/2 হয়",
+      "formula": "১. **গ্যালভানোমিটারের রোধ ($G$):** $$\\boxed{G = \\frac{R S}{R - S}} \\quad (R \\gg S \\text{ হলে } G \\approx S)$$\n২. **দক্ষতাঙ্ক ($k$, প্রতি ঘর বিক্ষেপের প্রবাহমাত্রা):** $$\\boxed{k = \\frac{E}{(R + G)\\theta}} \\quad (\\text{A div}^{-1})$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "উচ্চ $R$ ($\\Omega$)",
+          "বিক্ষেপ $\\theta$ (ঘর)",
+          "$\\theta/2$-এর জন্য $S$ ($\\Omega$)",
+          "$G = \\frac{RS}{R-S}$ ($\\Omega$)",
+          "$k$ ($\\mu\\text{A/div}$)"
+        ],
+        "rows": [
+          [
+            "১",
+            "4500",
+            "20",
+            "100",
+            "102.3",
+            "21.7"
+          ],
+          [
+            "২",
+            "5600",
+            "16",
+            "100",
+            "101.8",
+            "21.9"
+          ],
+          [
+            "৩",
+            "7600",
+            "12",
+            "100",
+            "101.3",
+            "21.6"
+          ],
+          [
+            "গড়",
+            "$R \\gg G$ রাখবে",
+            "জোড় $\\theta$ নাও",
+            "$R$ বসিয়ে $K_2$ দাও",
+            "$G \\approx 101.8\\,\\Omega$",
+            "$k \\approx 21.7\\,\\mu\\text{A/div}$"
+          ]
+        ]
+      },
+      "precautions": "১. কুণ্ডলী পুড়ে যাওয়া রোধে $K_1$ চাবি দেওয়ার আগেই বাক্স থেকে **উচ্চ রোধ $R$** ($\\sim 5000\\,\\Omega$) তুলবে।\n২. **জোড় সংখ্যার বিক্ষেপ** ($\\theta = 20, 16, 12$) নেবে যাতে $\\theta/2$ ঠিক পূর্ণসংখ্যার দাগে পড়ে।\n৩. কোষের তড়িৎচালক বল $E$ যেন স্থির থাকে।",
+      "errors": "১. পরীক্ষার মাঝে কোষের তড়িৎচালক বল কমে যাওয়া।\n২. $G$-এর তুলনায় $R$ যথেষ্ট বড় না হওয়া।\n৩. গ্যালভানোমিটার স্কেলের ঘরগুলি সমান না হওয়া।",
+      "viva": [
+        {
+          "q": "অর্ধ-বিক্ষেপ পদ্ধতিতে শ্রেণি রোধ $R$-এর মান $G$-এর তুলনায় অনেক বড় রাখা হয় কেন?",
+          "a": "যাতে শান্ট $S$ সমান্তরালে যুক্ত করলেও বর্তনীর মোট রোধ ($\\approx R$) ও মূল প্রবাহমাত্রা প্রায় অপরিবর্তিত থাকে—ফলে মূল প্রবাহ সমান দু-ভাগে $G$ ও $S$-এর মধ্য দিয়ে যায়।"
+        },
+        {
+          "q": "গ্যালভানোমিটারের দক্ষতাঙ্ক (Figure of Merit, $k$) কাকে বলে ও এর একক কী?",
+          "a": "গ্যালভানোমিটারের স্কেলে **এক ঘর বিক্ষেপ** সৃষ্টি করতে যে পরিমাণ তড়িৎপ্রবাহের প্রয়োজন হয় তাকে দক্ষতাঙ্ক বলে; একক **$\\text{A div}^{-1}$**।"
+        },
+        {
+          "q": "স্কেলের একদিকে $30$ টি ঘর থাকলে পূর্ণ-বিক্ষেপ প্রবাহ $I_g$ কত?",
+          "a": "$I_g = n k = 30 \\times k$।"
+        }
+      ]
+    },
+    {
+      "id": "exp-a5",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "গ্যালভানোমিটারকে নির্দিষ্ট পাল্লার ভোল্টমিটার ও অ্যামিটারে রূপান্তর",
+      "aim": "জ্ঞাত রোধ ($G$) ও দক্ষতাঙ্ক ($k$)-যুক্ত একটি গ্যালভানোমিটারকে নির্দিষ্ট পাল্লার (a) **ভোল্টমিটার ($0$–$V$)** ও (b) **অ্যামিটার ($0$–$I$)**-এ রূপান্তর ও প্রমাণ যন্ত্রের সাথে যাচাই করা।",
+      "apparatus": "গ্যালভানোমিটার (জ্ঞাত $G, k, n$), উচ্চ রোধ বাক্স ($R$) বা ম্যাঙ্গানিন শান্ট তার ($S$), প্রমাণ ভোল্টমিটার/অ্যামিটার, ব্যাটারি ($3\\text{ V}$), রিওস্ট্যাট, চাবি ও সংযোগী তার।",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><rect x='18' y='20' width='188' height='142' rx='8' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><text x='32' y='40' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Voltmeter (Series R)</text><circle cx='30' cy='86' r='3' fill='#0f172a'/><line x1='30' y1='86' x2='50' y2='86' stroke='#0f172a' stroke-width='2'/><circle cx='66' cy='86' r='15' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='61' y='91' font-size='12' font-weight='bold' fill='#15803d'>G</text><line x1='81' y1='86' x2='106' y2='86' stroke='#0f172a' stroke-width='2'/><path d='M106,86 l5,-8 l7,16 l7,-16 l7,16 l7,-16 l7,16 l5,-8' fill='none' stroke='#b45309' stroke-width='2.2' stroke-linejoin='round'/><text x='110' y='69' font-size='10' font-weight='bold' fill='#b45309'>High R</text><line x1='151' y1='86' x2='194' y2='86' stroke='#0f172a' stroke-width='2'/><circle cx='194' cy='86' r='3' fill='#0f172a'/><text x='46' y='130' font-size='11' font-weight='bold' fill='#dc2626'>R = (V / Ig) - G</text><text x='42' y='148' font-size='9' fill='#475569'>Total RV = G + R (High)</text><rect x='224' y='20' width='188' height='142' rx='8' fill='#f0fdf4' stroke='#15803d' stroke-width='1.8'/><text x='236' y='40' font-size='11' font-weight='bold' fill='#15803d'>(b) Ammeter (Shunt S)</text><circle cx='236' cy='86' r='3' fill='#0f172a'/><line x1='236' y1='86' x2='262' y2='86' stroke='#0f172a' stroke-width='2'/><circle cx='262' cy='86' r='2.8' fill='#0f172a'/><polyline points='262,86 262,62 298,62' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='314' cy='62' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='309' y='67' font-size='11' font-weight='bold' fill='#15803d'>G</text><polyline points='328,62 368,62 368,86' fill='none' stroke='#0f172a' stroke-width='2'/><polyline points='262,86 262,108 290,108' fill='none' stroke='#dc2626' stroke-width='2'/><path d='M290,108 l4,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l4,-7' fill='none' stroke='#dc2626' stroke-width='2.1' stroke-linejoin='round'/><text x='294' y='128' font-size='10' font-weight='bold' fill='#dc2626'>Shunt S</text><polyline points='333,108 368,108 368,86' fill='none' stroke='#dc2626' stroke-width='2'/><circle cx='368' cy='86' r='2.8' fill='#0f172a'/><line x1='368' y1='86' x2='398' y2='86' stroke='#0f172a' stroke-width='2'/><circle cx='398' cy='86' r='3' fill='#0f172a'/><text x='246' y='148' font-size='11' font-weight='bold' fill='#dc2626'>S = Ig G / (I - Ig)</text></svg>",
+      "svgCaption": "ভোল্টমিটার রূপান্তর (শ্রেণিতে উচ্চ রোধ R) বনাম অ্যামিটার রূপান্তর (সমান্তরালে ক্ষুদ্র শান্ট S)",
+      "formula": "পূর্ণ-বিক্ষেপ প্রবাহ: $I_g = n k$।\n১. **ভোল্টমিটার ($0$–$V$ পাল্লা):** শ্রেণিতে উচ্চ রোধ **$R$**: $$\\boxed{R = \\frac{V}{I_g} - G}$$\n২. **অ্যামিটার ($0$–$I$ পাল্লা):** সমান্তরালে ক্ষুদ্র শান্ট **$S$**: $$\\boxed{S = \\frac{I_g G}{I - I_g}}, \\qquad l_{\\text{শান্ট}} = \\frac{S \\pi r^2}{\\rho}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "রূপান্তরিত যন্ত্রের $\\theta$ (ঘর)",
+          "রূপান্তরিত পাঠ ($\\theta \\times \\text{LC}$)",
+          "প্রমাণ যন্ত্রের পাঠ",
+          "ত্রুটি ($V_2 - V_1$)"
+        ],
+        "rows": [
+          [
+            "১",
+            "5",
+            "$0.50\\text{ V}$",
+            "$0.50\\text{ V}$",
+            "$0.00\\text{ V}$"
+          ],
+          [
+            "২",
+            "10",
+            "$1.00\\text{ V}$",
+            "$1.02\\text{ V}$",
+            "$+0.02\\text{ V}$"
+          ],
+          [
+            "৩",
+            "15",
+            "$1.50\\text{ V}$",
+            "$1.50\\text{ V}$",
+            "$0.00\\text{ V}$"
+          ],
+          [
+            "৪",
+            "20",
+            "$2.00\\text{ V}$",
+            "$1.98\\text{ V}$",
+            "$-0.02\\text{ V}$"
+          ]
+        ]
+      },
+      "precautions": "১. ব্যাটারি যুক্ত করার আগেই $R$ বা $S$ নির্ভুলভাবে হিসাব করে নেবে।\n২. যাচাইয়ের সময় **রূপান্তরিত ভোল্টমিটারকে প্রমাণ ভোল্টমিটারের সমান্তরালে** এবং **রূপান্তরিত অ্যামিটারকে প্রমাণ অ্যামিটারের শ্রেণিতে** যুক্ত করবে।\n৩. উভয় যন্ত্রের `+` ও `-` মেরু সঠিকভাবে মেলাবে।",
+      "errors": "১. পূর্বে মাপা $G$ বা $k$-এর মানের ত্রুটি।\n২. শান্ট তারের সঠিক দৈর্ঘ্য কাটতে ত্রুটি।\n৩. প্রমাণ যন্ত্রের শূন্য ত্রুটি।",
+      "viva": [
+        {
+          "q": "আদর্শ অ্যামিটার ও আদর্শ ভোল্টমিটারের রোধ কত?",
+          "a": "আদর্শ অ্যামিটারের রোধ **শূন্য ($0\\,\\Omega$)** এবং আদর্শ ভোল্টমিটারের রোধ **অসীম ($\\infty$)**।"
+        },
+        {
+          "q": "$0$–$1\\text{ A}$ অ্যামিটার ও $0$–$10\\text{ A}$ অ্যামিটারের মধ্যে কার রোধ বেশি?",
+          "a": "**$0$–$1\\text{ A}$ অ্যামিটারের** রোধ বেশি—বেশি পাল্লার অ্যামিটারে *ক্ষুদ্রতর* শান্ট $S$ লাগে, তাই এর তুল্য রোধ কম হয়।"
+        },
+        {
+          "q": "চলকুণ্ডলী গ্যালভানোমিটার দিয়ে সরাসরি AC মাপা যায় না কেন?",
+          "a": "$50\\text{ Hz}$ AC প্রতি সেকেন্ডে $100$ বার দিক বদলায়; কুণ্ডলীর জাড্যের কারণে সূচক দ্রুত দিক পরিবর্তন অনুসরণ করতে পারে না ও শূন্যের কাছেই স্থির থাকে (গড় টর্ক $= 0$)।"
+        }
+      ]
+    },
+    {
+      "id": "exp-a6",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "সোনোমিটার ও তড়িৎচুম্বকের সাহায্যে AC মেইনসের কম্পাঙ্ক নির্ণয়",
+      "aim": "**সোনোমিটার** এবং **তড়িৎচুম্বকের** সাহায্যে পরিবর্তী সরবরাহ (**AC মেইনস**)-এর কম্পাঙ্ক ($f_{\\text{AC}}$) নির্ণয় করা।",
+      "apparatus": "**কাঁচা লোহার (চৌম্বক)** তারযুক্ত সোনোমিটার, অবরোহী ট্রান্সফরমার ($6\\text{ V}$ AC), তড়িৎচুম্বক, হ্যাঙ্গারসহ বাটখারা ($0.5\\text{ kg}$ করে), দুটি ছুরির-ধারযুক্ত সেতু, কাগজের সওয়ার, মিটার স্কেল ও স্ক্রু-গেজ।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><rect x='26' y='122' width='318' height='32' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='128' y='143' font-size='11' font-weight='bold' fill='#b45309'>Wooden Sonometer Box</text><polygon points='84,122 96,122 90,96' fill='#0f172a'/><polygon points='266,122 278,122 272,96' fill='#0f172a'/><line x1='34' y1='112' x2='90' y2='96' stroke='#1e3a8a' stroke-width='2'/><path d='M90,96 Q181,70 272,96' fill='none' stroke='#dc2626' stroke-width='2.2'/><path d='M90,96 Q181,122 272,96' fill='none' stroke='#dc2626' stroke-width='1.8' stroke-dasharray='4,3'/><line x1='272' y1='96' x2='356' y2='96' stroke='#1e3a8a' stroke-width='2'/><circle cx='358' cy='106' r='10' fill='#cbd5e1' stroke='#0f172a' stroke-width='1.8'/><line x1='368' y1='106' x2='368' y2='138' stroke='#1e3a8a' stroke-width='2'/><rect x='354' y='138' width='28' height='22' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><text x='358' y='153' font-size='10' font-weight='bold' fill='#1e3a8a'>Mg</text><rect x='174' y='24' width='14' height='44' fill='#cbd5e1' stroke='#475569' stroke-width='1.6'/><path d='M168,30 Q181,24 194,30 M168,38 Q181,32 194,38 M168,46 Q181,40 194,46 M168,54 Q181,48 194,54' fill='none' stroke='#dc2626' stroke-width='2'/><polyline points='194,30 226,30 226,42' fill='none' stroke='#0f172a' stroke-width='1.6'/><polyline points='194,54 226,54 226,42' fill='none' stroke='#0f172a' stroke-width='1.6'/><circle cx='242' cy='42' r='13' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><path d='M234,42 Q238,35 242,42 T250,42' fill='none' stroke='#dc2626' stroke-width='2'/><text x='260' y='46' font-size='10' font-weight='bold' fill='#dc2626'>6V AC</text><text x='110' y='20' font-size='10' font-weight='bold' fill='#0f172a'>Electromagnet</text><text x='162' y='100' font-size='10' font-weight='bold' fill='#15803d'>l (1 loop)</text><text x='86' y='175' font-size='10' font-weight='bold' fill='#0f172a'>f_wire = 2 f_AC  ⇒  f_AC = (1 / 4l) √(T / m)</text></svg>",
+      "svgCaption": "সোনোমিটার অনুনাদ ব্যবস্থা: প্রতি AC চক্রে কাঁচা লোহার তার দুবার আকৃষ্ট হয় (f_wire = 2 f_AC)",
+      "formula": "প্রতি AC চক্রে তড়িৎচুম্বক দুবার (ধনাত্মক ও ঋণাত্মক অর্ধচক্রে) কাঁচা লোহার তারটিকে আকর্ষণ করে বলে তারের অনুনাদী কম্পাঙ্ক **$2 f_{\\text{AC}}$** হয়: $$2 f_{\\text{AC}} = \\frac{1}{2 l}\\sqrt{\\frac{T}{m}} \\implies \\boxed{f_{\\text{AC}} = \\frac{1}{4 l}\\sqrt{\\frac{T}{m}}}$$\nযেখানে $T = Mg$ (টান, N) এবং $m = \\pi r^2 \\rho_{\\text{লোহা}}$ (একক দৈর্ঘ্যের ভর, $\\text{kg m}^{-1}$)।",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "ভর $M$ (kg)",
+          "টান $T = Mg$ (N)",
+          "অনুনাদী দৈর্ঘ্য $l$ (m)",
+          "$f_{\\text{AC}} = \\frac{1}{4l}\\sqrt{\\frac{T}{m}}$ (Hz)"
+        ],
+        "rows": [
+          [
+            "১",
+            "1.0",
+            "9.8",
+            "0.285",
+            "49.8"
+          ],
+          [
+            "২",
+            "1.5",
+            "14.7",
+            "0.349",
+            "50.1"
+          ],
+          [
+            "৩",
+            "2.0",
+            "19.6",
+            "0.402",
+            "50.0"
+          ],
+          [
+            "গড়",
+            "$l^2$ বনাম $T$ আঁকো",
+            "সরলরেখা",
+            "$m = \\pi r^2 \\rho$",
+            "গড় $f_{\\text{AC}} \\approx 50.0\\text{ Hz}$"
+          ]
+        ]
+      },
+      "precautions": "১. অবশ্যই **কাঁচা লোহার (অয়শ্চৌম্বক)** তার ব্যবহার করবে—পিতল বা তামার তারে তড়িৎচুম্বক বল প্রয়োগ করতে পারে না।\n২. তড়িৎচুম্বকের মেরু তারের মধ্যবিন্দুর **$2$–$3\\text{ mm}$ ওপরে** স্পর্শ না করিয়ে রাখবে।\n৩. কপিকল ঘর্ষণহীন ও বাটখারা অবাধে ঝুলন্ত রাখবে।",
+      "errors": "১. কপিকলের ঘর্ষণের ফলে প্রকৃত টান $Mg$-এর চেয়ে সামান্য কম হওয়া।\n২. তারের ব্যাসের অসমতার কারণে $m$-এর ত্রুটি।\n৩. সেতু দুটি তারের সাথে ঠিক লম্ব না হওয়া।",
+      "viva": [
+        {
+          "q": "সোনোমিটারের তার AC কম্পাঙ্কের দ্বিগুণ কম্পাঙ্কে ($100\\text{ Hz}$) কাঁপে কেন?",
+          "a": "প্রতি পূর্ণ AC চক্রে তড়িৎচুম্বক দুবার চুম্বকিত হয় (একবার N-মেরু, একবার S-মেরু) ও উভয়বারই লোহার তারকে টানে—ফলে $f_{\\text{তার}} = 2 f_{\\text{AC}} = 100\\text{ Hz}$।"
+        },
+        {
+          "q": "লোহার তারের বদলে পিতল বা তামার তার নিলে কী হবে?",
+          "a": "পিতল/তামা **অ-চৌম্বক** হওয়ায় তড়িৎচুম্বকের প্রভাবে তারটি মোটেই কাঁপবে না (তবে স্থির অশ্বক্ষুরাকৃতি চুম্বকের মাঝে তারের মধ্য দিয়ে AC পাঠালে তারটি $f_{\\text{AC}} = 50\\text{ Hz}$-এ কাঁপবে!)।"
+        },
+        {
+          "q": "ফাঁপা কাঠের সোনোমিটার বাক্সের কাজ কী?",
+          "a": "এটি **অনুনাদী শব্দ-বাক্স** হিসেবে কাজ করে—ভেতরের বায়ুস্তম্ভের পরবশ কম্পনে তারের ক্ষীণ শব্দ বিবর্ধিত হয়।"
+        }
+      ]
+    },
+    {
+      "id": "exp-a7",
+      "section": "A",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "পোটেনশিওমিটার: বিভব নতিমাত্রা (V বনাম l), দুটি কোষের EMF তুলনা ও অভ্যন্তরীণ রোধ নির্ণয়",
+      "aim": "**পোটেনশিওমিটারের** সাহায্যে (i) বিভব নতিমাত্রা $k$ নির্ণয়, (ii) দুটি প্রাথমিক কোষের তড়িৎচালক বলের অনুপাত ($E_1/E_2$) নির্ণয় এবং (iii) প্রদত্ত কোষের **অভ্যন্তরীণ রোধ ($r$)** নির্ণয় করা।",
+      "apparatus": "পোটেনশিওমিটার ($4$–$10\\text{ m}$ সুষম কনস্ট্যান্টান তার), চালক ব্যাটারি ($E > E_1, E_2$), রিওস্ট্যাট, অ্যামিটার, একমুখী চাবি ($K_1, K_2$), দ্বিমুখী চাবি, লেকল্যান্স ও ড্যানিয়েল কোষ, রোধ বাক্স ($R$), গ্যালভানোমিটার ও জকি।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pa7' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker><marker id='a-pa7r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='34,88 34,34 102,34' fill='none' stroke='#0f172a' stroke-width='2'/><line x1='102' y1='22' x2='102' y2='46' stroke='#dc2626' stroke-width='2'/><line x1='110' y1='28' x2='110' y2='40' stroke='#0f172a' stroke-width='3.4'/><text x='92' y='18' font-size='10' font-weight='bold' fill='#dc2626'>+ E -</text><line x1='110' y1='34' x2='160' y2='34' stroke='#0f172a' stroke-width='2'/><path d='M164,26 Q158,34 164,42' fill='none' stroke='#0f172a' stroke-width='1.8'/><circle cx='170' cy='34' r='2.4' fill='#1e3a8a'/><path d='M176,26 Q182,34 176,42' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='163' y='19' font-size='9' font-weight='bold' fill='#1e3a8a'>K₁</text><line x1='180' y1='34' x2='232' y2='34' stroke='#0f172a' stroke-width='2'/><path d='M232,34 l4,-7 l7,14 l7,-14 l7,14 l7,-14 l7,14 l4,-7' fill='none' stroke='#0f172a' stroke-width='2' stroke-linejoin='round'/><polyline points='254,14 254,24' fill='none' stroke='#dc2626' stroke-width='1.8' marker-end='url(#a-pa7r)'/><polyline points='254,14 394,14 394,88' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='272' y='52' font-size='9' font-weight='bold' fill='#0f172a'>Rh</text><line x1='34' y1='88' x2='394' y2='88' stroke='#dc2626' stroke-width='3'/><text x='20' y='92' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='400' y='92' font-size='11' font-weight='bold' fill='#0f172a'>B</text><polyline points='34,88 34,146 92,146' fill='none' stroke='#1e3a8a' stroke-width='2'/><line x1='92' y1='134' x2='92' y2='158' stroke='#1e3a8a' stroke-width='2'/><line x1='100' y1='140' x2='100' y2='152' stroke='#0f172a' stroke-width='3.4'/><text x='84' y='172' font-size='10' font-weight='bold' fill='#1e3a8a'>+ E₁ -</text><polyline points='66,146 66,114 82,114' fill='none' stroke='#b45309' stroke-width='1.7'/><path d='M82,114 l4,-6 l6,12 l6,-12 l6,12 l6,-12 l6,12 l4,-6' fill='none' stroke='#b45309' stroke-width='1.9' stroke-linejoin='round'/><text x='92' y='105' font-size='9' font-weight='bold' fill='#b45309'>R</text><line x1='122' y1='114' x2='142' y2='114' stroke='#b45309' stroke-width='1.7'/><path d='M145,107 Q140,114 145,121' fill='none' stroke='#b45309' stroke-width='1.6'/><circle cx='150' cy='114' r='2' fill='#b45309'/><path d='M155,107 Q160,114 155,121' fill='none' stroke='#b45309' stroke-width='1.6'/><text x='145' y='104' font-size='8' font-weight='bold' fill='#b45309'>K₂</text><polyline points='159,114 172,114 172,146' fill='none' stroke='#b45309' stroke-width='1.7'/><line x1='100' y1='146' x2='208' y2='146' stroke='#1e3a8a' stroke-width='2'/><circle cx='222' cy='146' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='216' y='151' font-size='12' font-weight='bold' fill='#15803d'>G</text><polyline points='236,146 270,146 270,92' fill='none' stroke='#15803d' stroke-width='2' marker-end='url(#a-pa7)'/><text x='256' y='78' font-size='10' font-weight='bold' fill='#15803d'>J (Null l)</text><text x='284' y='172' font-size='10' font-weight='bold' fill='#0f172a'>r = R (l₁ - l₂) / l₂</text></svg>",
+      "svgCaption": "পোটেনশিওমিটার বর্তনী (চালক কোষ E ও পরীক্ষ্য কোষ E₁ উভয়ের ধনাত্মক মেরু A প্রান্তে যুক্ত)",
+      "formula": "১. **বিভব নতিমাত্রা ($k$):** স্থির প্রবাহ $I$-তে $V = k l \\implies \\boxed{k = \\frac{\\Delta V}{\\Delta l} = \\frac{I \\rho}{A}}$ ($\\text{V cm}^{-1}$)।\n২. **EMF তুলনা:** $$\\boxed{\\frac{E_1}{E_2} = \\frac{l_1}{l_2}}$$\n৩. **অভ্যন্তরীণ রোধ ($r$):** $K_2$ খোলা অবস্থায় ($l_1$) ও শান্ট $R$-সহ $K_2$ বন্ধ অবস্থায় ($l_2$): $$\\boxed{r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "শান্ট $R$ ($\\Omega$)",
+          "$l_1$ ($K_2$ খোলা, cm)",
+          "$l_2$ ($K_2$ বন্ধ, cm)",
+          "$r = R\\frac{l_1-l_2}{l_2}$ ($\\Omega$)"
+        ],
+        "rows": [
+          [
+            "১",
+            "2.0",
+            "310.0",
+            "205.0",
+            "1.02"
+          ],
+          [
+            "২",
+            "3.0",
+            "310.0",
+            "231.0",
+            "1.03"
+          ],
+          [
+            "৩",
+            "5.0",
+            "310.0",
+            "257.5",
+            "1.02"
+          ],
+          [
+            "গড়",
+            "প্রাথমিক প্রবাহ $I$",
+            "স্থির রাখবে",
+            "$E > E_1$ যাচাই",
+            "গড় $r = 1.02\\,\\Omega$"
+          ]
+        ]
+      },
+      "precautions": "১. চালক কোষের EMF **$E$ অবশ্যই $E_1, E_2$-এর চেয়ে বেশি** হতে হবে এবং সকল কোষের **ধনাত্মক মেরু** একই শূন্য প্রান্ত $A$-তে যুক্ত করতে হবে।\n২. পরীক্ষার মাঝে রিওস্ট্যাট নাড়বে না (প্রবাহ $I$ স্থির থাকা আবশ্যক)।\n৩. কোষের মেরুবর্তন এড়াতে কেবল $l_2$ নেওয়ার সময়ই $K_2$ বন্ধ করবে।",
+      "errors": "১. পোটেনশিওমিটার তারের প্রস্থচ্ছেদের অসমতা।\n২. পরীক্ষার মাঝে চালক ব্যাটারির EMF কমে যাওয়া।\n৩. দীর্ঘক্ষণ প্রবাহ চলায় তার গরম হওয়া।",
+      "viva": [
+        {
+          "q": "EMF মাপার ক্ষেত্রে পোটেনশিওমিটারকে আদর্শ ভোল্টমিটার বলা হয় কেন?",
+          "a": "নিঃস্পন্দ বিন্দুতে এটি পরীক্ষ্য কোষ থেকে **শূন্য প্রবাহ** টানে (কার্যকর রোধ **অসীম**), ফলে প্রান্তীয় বিভব $V = E - Ir$-এর বদলে প্রকৃত EMF $E$ মাপে।"
+        },
+        {
+          "q": "সব সংযোগ ঠিক থাকা সত্ত্বেও গ্যালভানোমিটার কেবল একদিকে বিক্ষেপ দেখায় কেন?",
+          "a": "হয় **চালক ব্যাটারির EMF $E$ পরীক্ষ্য কোষ $E_1$-এর চেয়ে কম**, নতুবা **উভয় কোষের ধনাত্মক মেরু একই প্রান্ত $A$-তে যুক্ত হয়নি**।"
+        },
+        {
+          "q": "পোটেনশিওমিটারের সুবেদিতা কীভাবে বাড়ানো যায়?",
+          "a": "**বিভব নতিমাত্রা $k = V/L$ কমিয়ে**—অর্থাৎ দীর্ঘতর তার ব্যবহার করে বা রিওস্ট্যাটের রোধ বাড়িয়ে প্রাথমিক প্রবাহ কমিয়ে।"
+        }
+      ]
+    }
+  ],
+  "viva": []
+}
