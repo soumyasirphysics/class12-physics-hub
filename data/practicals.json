@@ -494,7 +494,7 @@
         },
         {
           "q": "What is index correction?",
-          "a": "$\\text{Index correction} = \\text{Actual distance (knitting needle)} - \\text{Observed bench scale reading}$; it accounts for the offset between the optical pole/needle tip and the upright index mark."
+          "a": "**Index correction** = Actual distance (knitting needle) − Observed bench scale reading; it accounts for the offset between the optical pole/needle tip and the upright index mark."
         },
         {
           "q": "Why must the object needle be placed beyond the focus ($|u| > |f|$)?",
@@ -853,6 +853,363 @@
           "a": "**No**—its $V$–$I$ graph is non-linear and asymmetric, so it is a **non-ohmic** unidirectional device."
         }
       ]
+    },
+    {
+      "id": "exp-a7",
+      "section": "A",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Potentiometer: Potential Gradient (V vs. l), Comparing EMFs & Internal Resistance of a Cell",
+      "aim": "Using a **Potentiometer**, to (i) study potential drop vs. length ($V$ vs. $l$) and find potential gradient $k$, (ii) compare EMFs ($E_1/E_2$) of two primary cells, and (iii) determine the **internal resistance ($r$)** of a given primary cell.",
+      "apparatus": "Potentiometer ($4$–$10\\text{ m}$ uniform constantan wire), driver battery ($E > E_1, E_2$), rheostat, ammeter, one-way keys ($K_1, K_2$), two-way key, Leclanché & Daniell cells, resistance box ($R$), centre-zero galvanometer, and jockey.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><polyline points='38,88 38,34 114,34' fill='none' stroke='#0f172a' stroke-width='2'/><line x1='114' y1='22' x2='114' y2='46' stroke='#dc2626' stroke-width='2.6'/><line x1='122' y1='28' x2='122' y2='40' stroke='#0f172a' stroke-width='2.6'/><text x='104' y='18' font-size='10' font-weight='bold' fill='#dc2626'>Driver E</text><line x1='122' y1='34' x2='174' y2='34' stroke='#0f172a' stroke-width='2'/><text x='176' y='38' font-size='10' font-weight='bold' fill='#1e3a8a'>(K₁)</text><line x1='198' y1='34' x2='244' y2='34' stroke='#0f172a' stroke-width='2'/><rect x='244' y='26' width='64' height='16' fill='#f1f5f9' stroke='#0f172a' stroke-width='1.8'/><text x='254' y='20' font-size='10' font-weight='bold' fill='#0f172a'>Rheostat</text><polyline points='308,34 392,34 392,88' fill='none' stroke='#0f172a' stroke-width='2'/><line x1='38' y1='88' x2='392' y2='88' stroke='#dc2626' stroke-width='3.2'/><text x='24' y='92' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='398' y='92' font-size='11' font-weight='bold' fill='#0f172a'>B</text><polyline points='38,88 38,142 96,142' fill='none' stroke='#1e3a8a' stroke-width='2'/><line x1='96' y1='130' x2='96' y2='154' stroke='#1e3a8a' stroke-width='2.6'/><line x1='104' y1='136' x2='104' y2='148' stroke='#0f172a' stroke-width='2.6'/><text x='86' y='168' font-size='10' font-weight='bold' fill='#1e3a8a'>Cell E₁</text><polyline points='70,142 70,114 96,114' fill='none' stroke='#b45309' stroke-width='1.6'/><rect x='96' y='106' width='46' height='16' fill='#fef3c7' stroke='#b45309' stroke-width='1.6'/><text x='108' y='118' font-size='9' font-weight='bold' fill='#b45309'>R (K₂)</text><polyline points='142,114 166,114 166,142' fill='none' stroke='#b45309' stroke-width='1.6'/><line x1='104' y1='142' x2='208' y2='142' stroke='#1e3a8a' stroke-width='2'/><circle cx='222' cy='142' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='216' y='147' font-size='12' font-weight='bold' fill='#15803d'>G</text><polyline points='236,142 268,142 268,88' fill='none' stroke='#15803d' stroke-width='2'/><circle cx='268' cy='88' r='3.6' fill='#15803d'/><text x='254' y='78' font-size='10' font-weight='bold' fill='#15803d'>J (Null l)</text><text x='128' y='78' font-size='10' font-weight='bold' fill='#dc2626'>V = k l (k = V/L)</text><text x='280' y='168' font-size='10' font-weight='bold' fill='#0f172a'>r = R (l₁ - l₂) / l₂</text></svg>",
+      "svgCaption": "Potentiometer Circuit (Positive Terminals of Both Driver E & Test Cell E₁ Must Meet at End A)",
+      "formula": "1. **Potential Gradient ($k$):** With steady current $I$, $V = k l \\implies \\boxed{k = \\frac{\\Delta V}{\\Delta l} = \\frac{I \\rho}{A}}$ ($\\text{V cm}^{-1}$).\n2. **Comparing EMFs:** $$\\boxed{\\frac{E_1}{E_2} = \\frac{l_1}{l_2}}$$\n3. **Internal Resistance ($r$):** With shunt key $K_2$ open ($l_1$) and closed with resistance $R$ ($l_2$): $$\\boxed{r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Shunt $R$ ($\\Omega$)",
+          "Null $l_1$ ($K_2$ open, cm)",
+          "Null $l_2$ ($K_2$ closed, cm)",
+          "$r = R\\frac{l_1-l_2}{l_2}$ ($\\Omega$)"
+        ],
+        "rows": [
+          [
+            "1",
+            "2.0",
+            "310.0",
+            "205.0",
+            "1.02"
+          ],
+          [
+            "2",
+            "3.0",
+            "310.0",
+            "231.0",
+            "1.03"
+          ],
+          [
+            "3",
+            "5.0",
+            "310.0",
+            "257.5",
+            "1.02"
+          ],
+          [
+            "Mean",
+            "Keep $I$ strictly",
+            "constant via Rh",
+            "Check $E > E_1$",
+            "Mean $r = 1.02\\,\\Omega$"
+          ]
+        ]
+      },
+      "precautions": "1. Driver cell EMF **$E$ MUST exceed** $E_1$ and $E_2$, and all **positive terminals** must meet at the same zero end $A$.\n2. Keep primary current strictly constant (do NOT disturb the rheostat mid-experiment).\n3. Close shunt key $K_2$ only while taking $l_2$ so the test cell does not polarise.",
+      "errors": "1. Non-uniform thickness of the potentiometer wire.\n2. Drift in driver battery EMF during the experiment.\n3. Heating of wire due to prolonged current flow.",
+      "viva": [
+        {
+          "q": "Why is a potentiometer called an ideal voltmeter for measuring EMF?",
+          "a": "At the null point it draws **zero current** from the test cell (effectively **infinite resistance**), measuring true EMF $E$ rather than terminal voltage $V = E - Ir$."
+        },
+        {
+          "q": "Why do we get one-sided deflection even when all connections are tight?",
+          "a": "Either the **driver EMF $E$ is smaller than test cell $E_1$**, or the **positive terminals are not connected to the same end $A$**."
+        },
+        {
+          "q": "How can you increase the sensitivity of a potentiometer?",
+          "a": "By **reducing the potential gradient $k = V/L$**—either by using a longer potentiometer wire or by increasing series rheostat resistance to lower the primary current."
+        }
+      ]
+    },
+    {
+      "id": "exp-b7",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Focal Length of a Convex Mirror Using an Auxiliary Convex Lens",
+      "aim": "To find the **focal length ($f$)** of a **convex mirror** using an auxiliary **convex lens** on an optical bench.",
+      "apparatus": "Optical bench with four uprights, convex mirror, auxiliary convex lens ($f_L \\approx 15$–$20\\text{ cm}$), two optical needles ($O, I$), knitting needle, and spirit level.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><line x1='20' y1='94' x2='410' y2='94' stroke='#0f172a' stroke-width='1.5'/><line x1='50' y1='94' x2='50' y2='54' stroke='#dc2626' stroke-width='2.6'/><text x='42' y='46' font-size='10' font-weight='bold' fill='#dc2626'>O (I)</text><path d='M 156,34 Q 170,94 156,154 Q 142,94 156,34 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='144' y='26' font-size='10' font-weight='bold' fill='#1e3a8a'>Lens L</text><path d='M 262,48 Q 244,94 262,140' fill='none' stroke='#15803d' stroke-width='3'/><text x='246' y='38' font-size='10' font-weight='bold' fill='#15803d'>Mirror M</text><line x1='50' y1='54' x2='156' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='156' y1='54' x2='254' y2='75' stroke='#dc2626' stroke-width='1.6'/><line x1='254' y1='75' x2='350' y2='94' stroke='#15803d' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='50' y1='54' x2='254' y2='116' stroke='#dc2626' stroke-width='1.5'/><line x1='254' y1='116' x2='350' y2='94' stroke='#15803d' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='350' y1='94' x2='350' y2='132' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='350' cy='94' r='3.5' fill='#1e3a8a'/><text x='338' y='84' font-size='10' font-weight='bold' fill='#1e3a8a'>C (I')</text><line x1='254' y1='156' x2='350' y2='156' stroke='#dc2626' stroke-width='2'/><text x='282' y='172' font-size='11' font-weight='bold' fill='#dc2626'>R = MC  ⇒  f = R/2</text></svg>",
+      "svgCaption": "Normal-Incidence Retracing Setup: Rays Aimed at Centre of Curvature C Retrace Back to O; Remove M to Locate C",
+      "formula": "With convex mirror $M$ placed between convex lens $L$ and its real image $I'$, adjust $M$ until the inverted image coincides with object pin $O$ (rays strike $M$ **normally**, aimed at its centre of curvature $C$).\nRemoving mirror $M$ and locating image $I'$ ($= C$) with the second pin gives radius of curvature $R$:\n$$R = (\\text{Position of } I') - (\\text{Position of } M), \\qquad \\boxed{f = +\\frac{R}{2}}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Object $O$ (cm)",
+          "Lens $L$ (cm)",
+          "Mirror $M$ (cm)",
+          "Image $I'$ w/o $M$ (cm)",
+          "$R = I' - M$ (cm)",
+          "$f = R/2$ (cm)"
+        ],
+        "rows": [
+          [
+            "1",
+            "10.0",
+            "40.0",
+            "55.0",
+            "85.0",
+            "30.0",
+            "$+15.0$"
+          ],
+          [
+            "2",
+            "10.0",
+            "42.0",
+            "53.0",
+            "82.8",
+            "29.8",
+            "$+14.9$"
+          ],
+          [
+            "3",
+            "10.0",
+            "45.0",
+            "51.5",
+            "81.7",
+            "30.2",
+            "$+15.1$"
+          ],
+          [
+            "Mean",
+            "Apply index",
+            "correction to $R$",
+            "Rays hit $M$ at $90^\\circ$",
+            "Do NOT move $O, L$",
+            "Mean $R = 30.0$",
+            "$f = +15.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "1. Focal length of the auxiliary convex lens must be **large enough** so its real image $I'$ forms well beyond mirror $M$ ($OL > f_L$).\n2. **Do NOT disturb** object needle $O$ or lens $L$ after removing convex mirror $M$ to locate $I'$.\n3. Apply index correction between mirror upright $M$ and image needle $I'$.",
+      "errors": "1. Disturbing lens $L$ or object pin $O$ while removing mirror $M$.\n2. Index error between mirror pole and image needle.\n3. Incomplete tip-to-tip parallax removal.",
+      "viva": [
+        {
+          "q": "Why cannot we find the focal length of a convex mirror directly on an optical bench without a convex lens?",
+          "a": "A convex mirror alone always forms a **virtual, erect image** behind the mirror that cannot be caught on a screen or located directly by parallax."
+        },
+        {
+          "q": "Why do rays retrace their exact path back to object needle $O$ when the image coincides with $O$?",
+          "a": "Because converging rays from the lens strike the convex mirror **normally (along its radii)**—meaning they are directed precisely toward the mirror's **centre of curvature $C$**."
+        },
+        {
+          "q": "What is the sign of the focal length of a convex mirror in Cartesian convention?",
+          "a": "**Positive ($f > 0$)**, because its focus and centre of curvature lie behind the reflecting surface (in the direction of incident light)."
+        }
+      ]
+    },
+    {
+      "id": "exp-b8",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Focal Length of a Concave Lens Using a Convex Lens (Not in Contact)",
+      "aim": "To find the **focal length ($f$)** of a diverging **concave lens** using an auxiliary **convex lens** placed not in contact on an optical bench.",
+      "apparatus": "Optical bench with four uprights, concave lens ($L_2$), convex lens ($L_1$, shorter focal length than $|f_2|$), two sharp optical needles ($O, I$), knitting needle, and metre scale.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><line x1='16' y1='94' x2='414' y2='94' stroke='#0f172a' stroke-width='1.5'/><line x1='40' y1='94' x2='40' y2='54' stroke='#dc2626' stroke-width='2.6'/><text x='34' y='46' font-size='10' font-weight='bold' fill='#dc2626'>O</text><path d='M 134,34 Q 148,94 134,154 Q 120,94 134,34 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='124' y='26' font-size='10' font-weight='bold' fill='#1e3a8a'>L₁</text><path d='M 218,40 Q 228,94 218,148 L 234,148 Q 224,94 234,40 Z' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='218' y='30' font-size='10' font-weight='bold' fill='#dc2626'>L₂</text><line x1='40' y1='54' x2='134' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='134' y1='54' x2='226' y2='90' stroke='#dc2626' stroke-width='1.6'/><line x1='226' y1='90' x2='288' y2='116' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='226' y1='90' x2='376' y2='128' stroke='#15803d' stroke-width='2'/><line x1='288' y1='94' x2='288' y2='116' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='3,2'/><line x1='376' y1='94' x2='376' y2='128' stroke='#15803d' stroke-width='2.6'/><text x='282' y='84' font-size='10' font-weight='bold' fill='#1e3a8a'>I₁ (+u)</text><text x='364' y='84' font-size='10' font-weight='bold' fill='#15803d'>I₂ (+v)</text><text x='228' y='168' font-size='11' font-weight='bold' fill='#dc2626'>Both u, v &gt; 0  ⇒  f = uv / (u - v) &lt; 0</text></svg>",
+      "svgCaption": "Real Image I₁ of Convex Lens L₁ Acts as Virtual Object (+u) for Concave Lens L₂, Shifting Final Image to I₂ (+v)",
+      "formula": "1. Convex lens $L_1$ alone forms a real image at $I_1$.\n2. Inserting concave lens $L_2$ between $L_1$ and $I_1$ makes $I_1$ a **virtual object** at **$u = +(I_1 - L_2)$**; diverging $L_2$ shifts the real image farther away to $I_2$ at **$v = +(I_2 - L_2)$** ($v > u > 0$):\n$$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} \\implies \\boxed{f = \\frac{uv}{u - v}} \\quad (\\text{Negative, since } u < v!)$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Concave $L_2$ (cm)",
+          "Image $I_1$ (cm)",
+          "Image $I_2$ (cm)",
+          "$u = +(I_1 - L_2)$",
+          "$v = +(I_2 - L_2)$",
+          "$f = \\frac{uv}{u - v}$ (cm)"
+        ],
+        "rows": [
+          [
+            "1",
+            "55.0",
+            "65.0",
+            "75.0",
+            "$+10.0$",
+            "$+20.0$",
+            "$-20.0$"
+          ],
+          [
+            "2",
+            "53.0",
+            "65.0",
+            "83.0",
+            "$+12.0$",
+            "$+30.0$",
+            "$-20.0$"
+          ],
+          [
+            "3",
+            "51.0",
+            "65.0",
+            "97.7",
+            "$+14.0$",
+            "$+46.7$",
+            "$-20.0$"
+          ],
+          [
+            "Mean",
+            "Keep $u < |f|$",
+            "Fixed $O, L_1$",
+            "Real shifted $I_2$",
+            "Apply index corr.",
+            "Both $u, v > 0$",
+            "Mean $f = -20.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "1. Keep distance $u = L_2 I_1$ **strictly less than $|f_2|$**, otherwise the concave lens diverges the beam too strongly and no real final image $I_2$ will form!\n2. The auxiliary convex lens $L_1$ should be **more converging** (smaller focal length) than the concave lens $L_2$.\n3. Do not disturb $O$ or $L_1$ after recording $I_1$.",
+      "errors": "1. Choosing $u \\ge |f_2|$ so final image becomes virtual.\n2. Index error for $u$ and $v$.\n3. Optical centres of $L_1$ and $L_2$ not coaxial.",
+      "viva": [
+        {
+          "q": "Why are BOTH $u$ and $v$ positive in this concave-lens experiment?",
+          "a": "Because $I_1$ lies on the **right (emergence) side** of $L_2$ (acting as a **virtual object**, so $u > 0$), and the final real image $I_2$ also forms on the right side ($v > 0$, with $v > u$)."
+        },
+        {
+          "q": "What happens if the distance $L_2 I_1$ ($u$) is made greater than $|f_2|$?",
+          "a": "From $\\frac{1}{v} = \\frac{1}{u} - \\frac{1}{|f_2|} < 0$, the emergent rays become divergent and the final image $I_2$ turns **virtual** (cannot be located on the optical bench!)."
+        },
+        {
+          "q": "Can you use the contact-combination method ($1/F = 1/f_1 + 1/f_2$) instead? What condition is needed?",
+          "a": "Yes, provided the convex lens has **higher power** ($f_1 < |f_2|$) so the combined system remains **converging ($F > 0$)**."
+        }
+      ]
+    },
+    {
+      "id": "exp-b9",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "WBCHSE"
+      ],
+      "title": "Refractive Index of a Liquid Using a Concave Mirror",
+      "aim": "To determine the **refractive index ($\\mu$)** of a transparent liquid (water) using a **concave mirror**.",
+      "apparatus": "Concave mirror of large focal length ($f \\approx 15$–$20\\text{ cm}$), vertical retort stand with clamp, sharp optical needle, dropper with experimental liquid (water), plumb line, and metre scale.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><path d='M 46,136 Q 108,154 170,136' fill='none' stroke='#1e3a8a' stroke-width='3'/><line x1='108' y1='32' x2='108' y2='145' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='74' y1='34' x2='112' y2='34' stroke='#dc2626' stroke-width='2.6'/><polyline points='108,34 62,140' fill='none' stroke='#dc2626' stroke-width='1.5'/><polyline points='108,34 154,140' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='116' y='38' font-size='10' font-weight='bold' fill='#dc2626'>Pin at C (R)</text><text x='42' y='172' font-size='10' font-weight='bold' fill='#1e3a8a'>(a) Empty Mirror: R_real</text><path d='M 256,136 Q 318,154 380,136 L 380,136 Z' fill='#dcfce7' stroke='#15803d' stroke-width='1.4'/><path d='M 256,136 Q 318,154 380,136' fill='none' stroke='#1e3a8a' stroke-width='3'/><line x1='318' y1='58' x2='318' y2='145' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='284' y1='64' x2='322' y2='64' stroke='#15803d' stroke-width='2.6'/><polyline points='318,64 282,136 274,141' fill='none' stroke='#15803d' stroke-width='1.6'/><polyline points='318,64 354,136 362,141' fill='none' stroke='#15803d' stroke-width='1.6'/><text x='326' y='68' font-size='10' font-weight='bold' fill='#15803d'>Pin at C' (R')</text><text x='234' y='172' font-size='10' font-weight='bold' fill='#15803d'>(b) With Liquid: μ = R / R'</text></svg>",
+      "svgCaption": "Empty Concave Mirror Retraces Rays from C (R); Adding Thin Liquid Refracts Rays So New No-Parallax Point Drops to C' (R' < R)",
+      "formula": "1. With empty concave mirror, locate the no-parallax point where needle tip and its inverted image coincide: distance from mirror pole $= R$ (real radius of curvature).\n2. Pour a small quantity of liquid into the mirror; refraction bends rays toward the normal so the new no-parallax point drops to $R'$ (apparent radius of curvature):\n$$\\boxed{\\mu = \\frac{\\text{Real Radius of Curvature}}{\\text{Apparent Radius of Curvature}} = \\frac{R}{R'}}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Empty Mirror $R$ (cm)",
+          "With Liquid $R'$ (cm)",
+          "$\\mu = R / R'$"
+        ],
+        "rows": [
+          [
+            "1",
+            "36.0",
+            "27.0",
+            "1.333"
+          ],
+          [
+            "2",
+            "36.2",
+            "27.2",
+            "1.331"
+          ],
+          [
+            "3",
+            "35.8",
+            "26.9",
+            "1.331"
+          ],
+          [
+            "Mean",
+            "Measure from pole",
+            "Thin liquid layer",
+            "Mean $\\mu = 1.33$"
+          ]
+        ]
+      },
+      "precautions": "1. Pour only a **thin layer** of clear liquid (a few drops covering the central aperture) so mirror pole and liquid surface distances are practically identical.\n2. Keep the concave mirror strictly **horizontal** on the table.\n3. Remove parallax with one eye kept vertically above the needle tip at least $30\\text{ cm}$ away.",
+      "errors": "1. Liquid layer too thick (causing error between mirror pole and liquid surface).\n2. Mirror tilted slightly off horizontal.\n3. Parallax not fully removed.",
+      "viva": [
+        {
+          "q": "Why does the no-parallax point move DOWNWARD ($R' < R$) after pouring water into the concave mirror?",
+          "a": "Rays entering water bend **toward the normal**, striking the concave mirror normally as if originating from $C$, so the refracted rays retrace back to a lower point $C'$ at distance $R' = R/\\mu$."
+        },
+        {
+          "q": "Why should only a very small quantity (thin layer) of liquid be poured into the mirror?",
+          "a": "The simplified formula $\\mu = R/R'$ assumes negligible liquid depth $d$ ($d \\ll R$); for a thick layer of depth $d$, the exact relation is $\\mu = \\frac{R - d}{R' - d}$."
+        },
+        {
+          "q": "Does this method require a spherometer or knowing the glass refractive index?",
+          "a": "**No!** That is its biggest advantage—it gives $\\mu$ directly from just two vertical distance measurements ($R$ and $R'$)."
+        }
+      ]
+    },
+    {
+      "id": "exp-b10",
+      "section": "B",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Zener Diode Reverse Characteristic Curve & Determination of Breakdown Voltage (VZ)",
+      "aim": "To draw the **reverse $I$–$V$ characteristic curve** of a **Zener diode** and determine its **reverse breakdown voltage ($V_Z$)**.",
+      "apparatus": "Zener diode ($V_Z \\approx 5.1\\text{ V}$ or $6.2\\text{ V}$), variable DC power supply ($0$–$15\\text{ V}$), voltmeter ($0$–$10\\text{ V}$), milliammeter ($0$–$50\\text{ mA}$), protective current-limiting resistor ($200\\,\\Omega$), and connecting leads.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb10' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='26,134 26,44 60,44' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='60' y='36' width='36' height='16' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='70' y='30' font-size='9' font-weight='bold' fill='#b45309'>Rs</text><line x1='96' y1='44' x2='114' y2='44' stroke='#0f172a' stroke-width='2'/><circle cx='128' cy='44' r='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='117' y='48' font-size='9' font-weight='bold' fill='#1e3a8a'>mA</text><polyline points='142,44 178,44 178,134 118,134' fill='none' stroke='#0f172a' stroke-width='2'/><polygon points='168,100 188,100 178,80' fill='#dc2626'/><polyline points='166,76 170,80 186,80 190,84' fill='none' stroke='#dc2626' stroke-width='2.4'/><polyline points='178,60 206,60 206,120 178,120' fill='none' stroke='#15803d' stroke-width='1.6'/><circle cx='206' cy='90' r='13' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='201' y='94' font-size='11' font-weight='bold' fill='#15803d'>V</text><line x1='118' y1='122' x2='118' y2='146' stroke='#dc2626' stroke-width='2.4'/><line x1='110' y1='128' x2='110' y2='140' stroke='#0f172a' stroke-width='2.4'/><line x1='110' y1='134' x2='26' y2='134' stroke='#0f172a' stroke-width='2'/><text x='26' y='168' font-size='10' font-weight='bold' fill='#dc2626'>Reverse Bias (+ to n-cathode)</text><line x1='246' y1='44' x2='408' y2='44' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb10)'/><line x1='388' y1='22' x2='388' y2='168' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb10)'/><path d='M 388,44 L 306,48 Q 294,50 292,72 L 290,154' fill='none' stroke='#dc2626' stroke-width='2.8'/><line x1='292' y1='44' x2='292' y2='72' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='3,2'/><text x='246' y='34' font-size='10' font-weight='bold' fill='#0f172a'>-Vr (V)</text><text x='352' y='168' font-size='10' font-weight='bold' fill='#0f172a'>-Ir (mA)</text><text x='278' y='34' font-size='10' font-weight='bold' fill='#1e3a8a'>-VZ</text><text x='298' y='118' font-size='10' font-weight='bold' fill='#dc2626'>Sharp Zener</text><text x='298' y='132' font-size='10' font-weight='bold' fill='#dc2626'>Breakdown</text></svg>",
+      "svgCaption": "Reverse-Biased Zener Diode Circuit with Protective Series Resistor Rs & Sharp 3rd-Quadrant Breakdown Curve",
+      "formula": "In reverse bias, current stays near zero until applied voltage reaches **Zener breakdown voltage ($V_Z$)**, where reverse current rises almost vertically at constant voltage $V_Z$:\n$$\\text{Dynamic Zener resistance in breakdown: } r_Z = \\frac{\\Delta V_Z}{\\Delta I_Z} \\; (\\text{very small}), \\qquad P_{\\max} = V_Z I_{Z,\\max}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Reverse Voltage $V_r$ (V)",
+          "Reverse Current $I_r$ (mA)",
+          "Region"
+        ],
+        "rows": [
+          [
+            "1",
+            "2.0",
+            "0.0",
+            "Cut-off"
+          ],
+          [
+            "2",
+            "4.5",
+            "0.2",
+            "Pre-breakdown"
+          ],
+          [
+            "3",
+            "5.1 ($V_Z$)",
+            "5.0",
+            "Zener Knee"
+          ],
+          [
+            "4",
+            "5.15",
+            "25.0",
+            "Constant-voltage regulation"
+          ]
+        ]
+      },
+      "precautions": "1. ALWAYS keep the protective **series resistor $R_S$** in circuit so current does not burn the Zener junction at breakdown.\n2. Increase $V_r$ slowly in **$0.1\\text{ V}$ steps** near $V_Z$—current jumps rapidly once breakdown starts.\n3. Connect the cathode ring ($n$-side) to the positive battery terminal for reverse bias.",
+      "errors": "1. Exceeding maximum Zener power rating ($V_Z I_Z > P_{\\max}$).\n2. Wrong polarity (forward-biasing gives an ordinary $0.7\\text{ V}$ diode curve instead of $V_Z$!).\n3. Voltmeter/milliammeter zero error.",
+      "viva": [
+        {
+          "q": "What happens if a Zener diode is connected in forward bias by mistake?",
+          "a": "It behaves just like an **ordinary silicon diode**, turning ON at **$0.7\\text{ V}$** and failing to regulate at $V_Z$."
+        },
+        {
+          "q": "Why is a series resistor $R_S$ strictly mandatory in every Zener diode circuit?",
+          "a": "Once reverse breakdown occurs, Zener resistance drops sharply; without $R_S$ to limit current, excessive power dissipation ($V_Z I_Z$) would immediately burn the diode."
+        },
+        {
+          "q": "What is the primary practical application of the vertical portion of the Zener curve?",
+          "a": "As a **DC voltage regulator (stabiliser)**—holding output voltage constant at $V_Z$ despite input voltage or load current fluctuations."
+        }
+      ]
     }
   ],
   "viva": [
@@ -878,7 +1235,7 @@
         "WBCHSE"
       ],
       "q": "What is the relation between **zero error** and **zero correction**? How do you apply positive zero error?",
-      "ans": "$\\text{Zero correction} = -(\\text{Zero error})$, and $\\text{True reading} = \\text{Observed reading} - (\\text{Zero error with sign})$. Thus a **positive** zero error is **subtracted** and a **negative** zero error is **added**."
+      "ans": "**Zero correction** $= -(\\text{Zero error})$, and **True reading** = Observed reading − (Zero error with sign). Thus a **positive** zero error is **subtracted** and a **negative** zero error is **added**."
     },
     {
       "id": "viva-3",
@@ -1190,6 +1547,265 @@
       ],
       "q": "How can you distinguish a **plane mirror**, **concave mirror**, and **convex mirror** simply by holding your face close to each?",
       "ans": "**Plane mirror:** erect, **same-size** image; **Concave mirror:** erect, **magnified** image; **Convex mirror:** erect, **diminished** image with a wider field of view."
+    },
+    {
+      "id": "viva-29",
+      "topic": "Activity: Identifying Diode, LED, Resistor & Capacitor with a Multimeter",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "From a mixed box of two-terminal components, how do you identify a **resistor, diode, LED, and capacitor** using a multimeter on resistance mode?",
+      "ans": "- **Resistor:** Shows equal finite resistance in both polarities.\n- **Diode:** Conducts (low $R$) in one polarity and blocks ($\\infty$) when leads are swapped (no light).\n- **LED:** Conducts in one polarity AND **glows faintly** (longer leg is anode $+$, flat rim is cathode $-$).\n- **Capacitor:** Reading kicks briefly to low $R$ (charging surge) and swiftly rises back to **infinity** (blocks steady DC)!"
+    },
+    {
+      "id": "viva-30",
+      "topic": "Activity: Household Circuit — Parallel Wiring, Live-Wire Switch & Fuse",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the household circuit activity, why are all bulbs connected in **parallel**, and why must both the **switch** and **safety fuse** be placed strictly on the **live wire**?",
+      "ans": "**Parallel wiring** gives every appliance full $220\\text{ V}$ mains voltage and independent ON/OFF control. Placing the **switch and fuse on the live wire** ensures that when switched OFF or blown, the appliance is completely disconnected from high potential ($220\\text{ V}$), preventing lethal electric shock!"
+    },
+    {
+      "id": "viva-31",
+      "topic": "Activity: Resistance & Impedance of an Inductor With vs. Without Iron Core",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "An AC bulb is connected in series with an air-core solenoid. What happens to the bulb's brightness when a **soft-iron core** is inserted inside the coil—and what if the AC source is replaced by DC?",
+      "ans": "- **With AC:** Inserting soft iron raises permeability $\\mu_r$, sharply increasing inductance $L$ and inductive reactance $X_L = 2\\pi f L \\implies$ impedance $Z = \\sqrt{R^2 + X_L^2}$ rises, current drops, and the **bulb dims**!\n- **With DC ($f = 0$):** $X_L = 0$ regardless of core, so **brightness stays unchanged**."
+    },
+    {
+      "id": "viva-32",
+      "topic": "Activity: Lateral Displacement in a Rectangular Glass Slab",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "What is **lateral shift (displacement)** in a glass slab, and on which factors does it depend?",
+      "ans": "The perpendicular distance $d$ between the emergent ray and the extended path of the incident ray: $$d = \\frac{t \\sin(i - r)}{\\cos r}$$ It increases with **slab thickness $t$**, **angle of incidence $i$**, and **refractive index $\\mu$** (zero at normal incidence $i = 0^\\circ$)."
+    },
+    {
+      "id": "viva-33",
+      "topic": "Activity: Observing Diffraction Through a Thin Slit (Two Razor Blades)",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the single-slit diffraction activity using two razor blades, how does the **width of the central bright maximum** change when the slit gap is narrowed?",
+      "ans": "Angular width $\\theta = \\frac{2\\lambda}{a}$ is **inversely proportional to slit width $a$**—narrowing the slit causes the central bright band to **spread wider**!"
+    },
+    {
+      "id": "viva-34",
+      "topic": "Activity: Polarization Using Two Polaroids (Malus's Law)",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "When viewing light through two Polaroid sheets, at what relative angle $\\theta$ between their pass-axes does transmitted light become (i) maximum, and (ii) completely dark?",
+      "ans": "By **Malus's Law** ($I = I_0 \\cos^2\\theta$): (i) **Maximum ($I_0$)** when parallel ($\\theta = 0^\\circ$ or $180^\\circ$); (ii) **Completely dark ($0$)** when crossed perpendicular ($\\theta = 90^\\circ$)."
+    },
+    {
+      "id": "viva-35",
+      "topic": "Activity: Correcting a Faulty Open Circuit Diagram",
+      "tag": "Activity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "What are the **four most common wiring errors** examiners hide in a faulty open-circuit correction activity?",
+      "ans": "1. **Ammeter** wrongly wired in parallel (should be in series).\n2. **Voltmeter** wrongly wired in series (should be in parallel).\n3. **Reversed `+`/`-` polarity** on ammeter or voltmeter.\n4. Both wires connected to the **two fixed lower terminals** of the rheostat (making it a fixed resistor instead of variable!)."
+    },
+    {
+      "id": "viva-36",
+      "topic": "Graph Rule: Why Slope Is NEVER Taken as tan θ with a Protractor",
+      "tag": "Graphs & Errors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "While finding resistance $R$ from a $V$–$I$ graph, why must you compute slope as $\\frac{y_2 - y_1}{x_2 - x_1}$ from two widely spaced points on the line rather than measuring $\\tan\\theta$ with a protractor?",
+      "ans": "Because the $x$-axis and $y$-axis almost always have **different numerical scales and physical units** (e.g., $1\\text{ cm} = 0.5\\text{ V}$ vs. $0.1\\text{ A}$), so geometric $\\tan\\theta$ does NOT equal the physical ratio $\\Delta V / \\Delta I$!"
+    },
+    {
+      "id": "viva-37",
+      "topic": "Optics Calculation Trap: Why You Cannot Use Mean u and Mean v to Find f",
+      "tag": "Graphs & Errors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the concave mirror or convex lens experiment, why is it **wrong** to average all $u$ values and all $v$ values first and plug $\\bar{u}, \\bar{v}$ into $f = \\frac{uv}{u+v}$?",
+      "ans": "Because the mirror/lens formula is **non-linear (reciprocal)** in $u$ and $v$! You must compute **$f$ individually for every $(u, v)$ pair** and THEN take the arithmetic mean of those $f$ values."
+    },
+    {
+      "id": "viva-38",
+      "topic": "ISC Graph Technique: Plotting Magnification m (= v/u) Against v",
+      "tag": "Graphs & Errors",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the ISC convex-lens experiment, what straight-line graph is obtained when plotting **magnification $m = v/|u|$** against **$v$**, and how do you extract focal length $f$ from it?",
+      "ans": "From $\\frac{1}{v} + \\frac{1}{|u|} = \\frac{1}{f}$, multiplying by $v$ gives $1 + m = \\frac{v}{f} \\implies \\boxed{m = \\frac{1}{f}v - 1}$. It is a straight line with **slope $= 1/f$**, **$v$-axis intercept $= f$** (at $m = 0$), and **$m$-axis intercept $= -1$**!"
+    },
+    {
+      "id": "viva-39",
+      "topic": "Spherometer: Pitch, Least Count & Radius of Curvature Formula",
+      "tag": "Instruments",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "State the formula used to find the **radius of curvature ($R$)** of a convex lens surface using a **spherometer**, defining every symbol.",
+      "ans": "$$R = \\frac{l^2}{6h} + \\frac{h}{2}$$ where **$l$** is the mean distance between two consecutive outer legs of the spherometer (equilateral triangle) and **$h$** is the sagitta (vertical height difference between the curved glass surface and a flat glass plate); standard $LC = 0.01\\text{ mm}$."
+    },
+    {
+      "id": "viva-40",
+      "topic": "Significant Figures & Least Count Recording Rule in Lab Tables",
+      "tag": "Graphs & Errors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why does an examiner cut marks if you write **$40\\text{ cm}$** instead of **$40.0\\text{ cm}$** on a metre scale, or **$0.3\\text{ mm}$** instead of **$0.30\\text{ mm}$** on a screw gauge?",
+      "ans": "Every recorded measurement must reflect the **exact precision (decimal places) of the instrument's least count**: metre scale ($LC = 0.1\\text{ cm} \\to 1$ decimal place) and screw gauge ($LC = 0.01\\text{ mm} \\to 2$ decimal places)."
+    },
+    {
+      "id": "viva-41",
+      "topic": "Systematic Error vs. Random Error in Physics Practicals",
+      "tag": "Graphs & Errors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Distinguish between **systematic error** and **random error**, giving one laboratory example of each.",
+      "ans": "- **Systematic error:** Consistent bias in one direction (e.g., **zero error** of a screw gauge or **index error** on an optical bench); eliminated by calibration/correction.\n- **Random error:** Unpredictable fluctuations around the true value (e.g., slight human judgment variation in reading null point or parallax); minimised by taking **multiple readings and averaging**."
+    },
+    {
+      "id": "viva-42",
+      "topic": "Potentiometer: Principle & Why Steady Current Is Essential",
+      "tag": "Electricity",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "State the working principle of a **potentiometer**. Why must the current in the potentiometer wire remain strictly **constant**?",
+      "ans": "For a uniform wire carrying a **steady current $I$**, the potential drop $V$ across any length $l$ is directly proportional to $l$ ($V = k l$, where $k = I\\rho/A$). If $I$ fluctuates, potential gradient $k$ changes and $V \\propto l$ breaks down."
+    },
+    {
+      "id": "viva-43",
+      "topic": "Potentiometer: Why a Long Wire (4 m–10 m) Is Preferred Over 1 m",
+      "tag": "Electricity",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why does a laboratory potentiometer use a **$4\\text{ m}$ to $10\\text{ m}$ long wire** instead of a $1\\text{ m}$ wire?",
+      "ans": "A longer wire $L$ gives a **smaller potential gradient ($k = V/L$)**, increasing the balancing length $l$ for a given EMF—which sharply boosts **sensitivity** and reduces percentage length-measurement error!"
+    },
+    {
+      "id": "viva-44",
+      "topic": "Potentiometer: Why Driver Cell EMF Must Exceed Unknown Cell EMF",
+      "tag": "Electricity",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "What happens if the driver battery EMF $E$ is **less** than the unknown cell EMF $E_1$ being measured on a potentiometer?",
+      "ans": "The maximum potential drop available across the entire potentiometer wire is less than $E_1$, so **no balance (null) point can be obtained anywhere on the wire** (galvanometer deflects to one side at both ends $A$ and $B$)."
+    },
+    {
+      "id": "viva-45",
+      "topic": "Potentiometer: Why High Resistance Is Used in Series with Galvanometer Initially",
+      "tag": "Electricity",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why is a protective **high resistance** connected in series with the galvanometer while searching for the approximate null point, and then shorted out near balance?",
+      "ans": "Far from null, large unbalanced current could damage the galvanometer coil; near the exact null point, shorting out the protective resistor restores **maximum galvanometer sensitivity** to pinpoint $l$ accurately."
+    },
+    {
+      "id": "viva-46",
+      "topic": "Prism Immersed in Water: Effect on Angle of Minimum Deviation (δm)",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How does the **angle of minimum deviation ($\\delta_m$)** of a glass prism change if the entire prism is immersed in water?",
+      "ans": "Relative refractive index drops from $\\mu_g = 1.5$ to $\\mu_{gw} = \\frac{1.5}{1.33} \\approx 1.125$, so bending decreases and **$\\delta_m$ decreases significantly**!"
+    },
+    {
+      "id": "viva-47",
+      "topic": "Sonometer Viva: AC Through Wire in Steady Magnet vs. AC in Electromagnet",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Compare the wire vibration frequency in a sonometer when (i) **AC flows through an electromagnet** above a soft-iron wire vs. (ii) **AC flows directly through a brass wire** placed between poles of a steady horseshoe magnet.",
+      "ans": "- **(i) AC in Electromagnet + Iron Wire:** Wire is pulled twice per cycle $\\implies f_{\\text{wire}} = \\mathbf{2 f_{\\text{AC}} = 100\\text{ Hz}}$.\n- **(ii) AC in Brass Wire + Steady Horseshoe Magnet:** Lorentz force $F = I L B$ reverses once per half-cycle $\\implies f_{\\text{wire}} = \\mathbf{f_{\\text{AC}} = 50\\text{ Hz}}$!"
+    },
+    {
+      "id": "viva-48",
+      "topic": "Lens Combination Activity: Equivalent Focal Length & Power",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Two thin lenses of focal lengths $+20\\text{ cm}$ and $-40\\text{ cm}$ are placed in contact. What is the **equivalent power** and **nature** of the combination?",
+      "ans": "$P_1 = \\frac{100}{+20} = +5.0\\text{ D}$, $P_2 = \\frac{100}{-40} = -2.5\\text{ D} \\implies P = P_1 + P_2 = \\mathbf{+2.5\\text{ D}}$ ($F = +40\\text{ cm}$), so the combination behaves as a **converging (convex) lens**."
+    },
+    {
+      "id": "viva-49",
+      "topic": "Investigatory Project Viva: Factors Affecting Internal Resistance of a Cell",
+      "tag": "Project Viva",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Name the **four physical factors** on which the **internal resistance ($r$)** of a primary electrochemical cell depends (top investigatory project question!).",
+      "ans": "1. **Separation ($d$) between electrodes:** $r \\propto d$ (increases with distance).\n2. **Immersed area ($A$) of electrodes:** $r \\propto 1/A$ (decreases as area increases).\n3. **Concentration & nature of electrolyte:** Higher concentration increases ionic crowding ($r$ rises).\n4. **Temperature ($T$):** Higher temperature lowers viscosity and increases ionic mobility, so **$r$ decreases**."
+    },
+    {
+      "id": "viva-50",
+      "topic": "Investigatory Project Viva: Four Energy Losses in a Step-Down Transformer",
+      "tag": "Project Viva",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If your investigatory project is on a **Transformer**, name the **four main energy losses** and how each is minimised.",
+      "ans": "1. **Copper ($I^2 R$) loss:** Minimised using thick low-resistance copper wire.\n2. **Eddy current loss:** Minimised using a **laminated** iron core.\n3. **Hysteresis loss:** Minimised using **soft iron** (narrow hysteresis loop).\n4. **Flux leakage:** Minimised by winding primary and secondary coils tightly over the same closed soft-iron core."
     }
   ]
 }
