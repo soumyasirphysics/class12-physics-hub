@@ -456,6 +456,54 @@
           "math": "$$R' = \\rho\\frac{l'}{A'} = \\rho\\frac{nl}{A/n} = n^2\\left(\\rho\\frac{l}{A}\\right) \\implies \\boxed{R' = n^2 R}$$ (In terms of radius $r' = r/k$: $R' = k^4 R$!)"
         }
       ]
+    },
+    {
+      "id": "der-13",
+      "title": "Joule's Law of Heating & Electrical Power Expressions",
+      "marks": "2M",
+      "priority": "Tier 1",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-1",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Work Done by Steady Current & Heat Dissipated ($H$)",
+          "math": "When a steady current $I$ flows through a resistor $R$ across potential difference $V$ for time $t$, charge $q = It$ moves through potential drop $V$. Work done by the source converts into heat:\n$$W = H = qV = VIt$$\nUsing Ohm's law ($V = IR$ and $I = V/R$):\n$$\\boxed{H = VIt = I^2 R t = \\frac{V^2}{R}t} \\quad (\\text{Joule's Law: } H \\propto I^2 R t)$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Electrical Power ($P$) & Series vs. Parallel Rule",
+          "math": "Rate of electrical energy dissipation (power $P = W/t$):\n$$\\boxed{P = VI = I^2 R = \\frac{V^2}{R}} \\quad (\\text{SI unit: watt, W})$$\n- **Series ($I$ same):** Use $P = I^2 R \\implies P \\propto R$ (higher resistance glows brighter).\n- **Parallel ($V$ same):** Use $P = \\frac{V^2}{R} \\implies P \\propto \\frac{1}{R}$ (lower resistance glows brighter)."
+        }
+      ]
+    },
+    {
+      "id": "der-14",
+      "title": "Variation of Terminal Potential Difference (V) with External Resistance (R) & Graph",
+      "marks": "2M-3M",
+      "priority": "Tier 2",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "<svg viewBox='0 0 420 180' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-ch3vr' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker></defs><rect width='420' height='180' fill='#ffffff'/><line x1='52' y1='148' x2='388' y2='148' stroke='#0f172a' stroke-width='1.8' marker-end='url(#a-ch3vr)'/><line x1='60' y1='156' x2='60' y2='22' stroke='#0f172a' stroke-width='1.8' marker-end='url(#a-ch3vr)'/><line x1='60' y1='42' x2='372' y2='42' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='5,4'/><path d='M60,148 Q115,58 370,45' fill='none' stroke='#dc2626' stroke-width='2.6'/><line x1='60' y1='95' x2='142' y2='95' stroke='#15803d' stroke-width='1.4' stroke-dasharray='3,3'/><line x1='142' y1='148' x2='142' y2='95' stroke='#15803d' stroke-width='1.4' stroke-dasharray='3,3'/><circle cx='142' cy='95' r='3.6' fill='#15803d'/><text x='24' y='46' font-size='11' font-weight='bold' fill='#1e3a8a'>E</text><text x='18' y='99' font-size='10' font-weight='bold' fill='#15803d'>E/2</text><text x='136' y='164' font-size='11' font-weight='bold' fill='#15803d'>r</text><text x='352' y='166' font-size='11' font-weight='bold' fill='#0f172a'>R (Ω)</text><text x='68' y='28' font-size='11' font-weight='bold' fill='#0f172a'>Terminal Voltage V</text><text x='176' y='84' font-size='10' font-weight='bold' fill='#dc2626'>V = E / (1 + r/R) → E as R → ∞</text></svg>",
+      "steps": [
+        {
+          "mark": "1M",
+          "label": "Expression for Terminal Voltage $V$ as a Function of Load $R$",
+          "math": "For a cell of EMF $E$ and internal resistance $r$ connected across external load resistance $R$, circuit current is $I = \\frac{E}{R + r}$. Hence terminal potential difference across $R$ is:\n$$V = IR = \\frac{ER}{R + r} = \\boxed{\\frac{E}{1 + r/R}}$$"
+        },
+        {
+          "mark": "1M",
+          "label": "Limiting Cases & Nature of $V$ vs. $R$ Curve",
+          "math": "- **At $R = 0$ (short circuit):** $V = 0$ and maximum current $I_{\\max} = E/r$.\n- **At $R = r$ (maximum power transfer):** $V = \\frac{E}{2}$.\n- **As $R \\to \\infty$ (open circuit):** $r/R \\to 0 \\implies \\boxed{V \\to E}$ asymptotically.\nThus the $V$–$R$ curve starts at $(0, 0)$, passes through $(r, E/2)$, and approaches the horizontal line $V = E$ as $R$ becomes large."
+        }
+      ]
     }
   ],
   "diagrams": [
@@ -1409,6 +1457,89 @@
       "q": "(a) $mn$ identical cells (each $\\mathcal{E}, r$) are arranged in $m$ parallel rows of $n$ cells in series across external load $R$. Derive the condition for maximum current through $R$. (3M)\n(b) Find the best grouping of $24$ identical cells ($\\mathcal{E} = 1.5\\text{ V}, r = 0.5\\,\\Omega$) to send maximum current through $R = 3\\,\\Omega$, and calculate $I_{\\max}$. (2M)",
       "ans": "[1M] **(a) Equivalent EMF & Internal Resistance of Mixed Grouping:**\nConsider $mn$ identical cells (each of EMF $\\mathcal{E}$ and internal resistance $r$) arranged in $m$ parallel rows, each row containing $n$ cells in series, connected across an external resistor $R$.\n- Each series row has EMF $= n\\mathcal{E}$ and internal resistance $= nr$.\n- Since $m$ identical rows are in parallel: $\\mathcal{E}_{\\text{eq}} = n\\mathcal{E}$ and $r_{\\text{eq}} = \\frac{nr}{m}$.\n[2M] **Condition for Maximum Current:**\nCurrent through external resistor $R$ is:\n$$I = \\frac{\\mathcal{E}_{\\text{eq}}}{R + r_{\\text{eq}}} = \\frac{n\\mathcal{E}}{R + \\frac{nr}{m}} = \\frac{mn\\mathcal{E}}{mR + nr}$$\nRewrite the denominator as: $mR + nr = (\\sqrt{mR} - \\sqrt{nr})^2 + 2\\sqrt{mnRr}$.\nFor $I$ to be **maximum**, the denominator must be minimum, which occurs when the squared term is zero:\n$$\\sqrt{mR} - \\sqrt{nr} = 0 \\implies mR = nr \\implies \\boxed{R = \\frac{nr}{m} = r_{\\text{eq}}}$$\n[2M] **(b) Numerical:**\n**Given:** Total cells $mn = 24$; $\\mathcal{E} = 1.5\\text{ V}$; $r = 0.5\\,\\Omega$; $R = 3\\,\\Omega$.\nApplying maximum current condition $R = \\frac{nr}{m}$:\n$$3 = \\frac{n(0.5)}{m} \\implies n = 6m$$\nSubstituting $n = 6m$ into $mn = 24$: $6m^2 = 24 \\implies m^2 = 4 \\implies \\boxed{m = 2\\text{ rows}}$ and $\\boxed{n = 12\\text{ cells per row}}$.\nMaximum current:\n$$I_{\\max} = \\frac{n\\mathcal{E}}{R + r_{\\text{eq}}} = \\frac{12 \\times 1.5}{3 + 3} = \\frac{18}{6} = \\boxed{3\\text{ A}}$$",
       "tip": "Classic 5M ISC & WBCHSE problem!"
+    },
+    {
+      "id": "bq-29",
+      "topic": "Steady Current in a Conductor of Non-Uniform Cross-Section (PYQ)",
+      "marks": "1M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A steady electric current flows through a metallic conductor of **non-uniform cross-section**. State which of the following quantities remain **constant** along the conductor and which **vary** with cross-sectional area $A$: (i) current $I$, (ii) current density $J$, (iii) drift velocity $v_d$, and (iv) electric field $E$.",
+      "ans": "[0.5M] **Constant:** Only **electric current ($I$)** remains strictly constant across every cross-section (by conservation of charge).\n[0.5M] **Vary ($\\propto 1/A$):** Current density $J = \\frac{I}{A}$, drift speed $v_d = \\frac{I}{neA}$, and electric field $E = \\rho J = \\frac{\\rho I}{A}$ all **increase** at narrower cross-sections and decrease at wider ones.",
+      "tip": "Classic 1M board conceptual question—ONLY current $I$ is constant; $J, v_d, E$ all scale as $1/A$!"
+    },
+    {
+      "id": "bq-30",
+      "topic": "I–V Graph of a Metallic Conductor at Two Temperatures T₁ and T₂ (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "The **$I$–$V$ graph** ($I$ along the $y$-axis, $V$ along the $x$-axis) for a metallic conductor at two different temperatures $T_1$ and $T_2$ consists of two straight lines through the origin, with the line for **$T_1$ being steeper** (larger slope) than the line for **$T_2$**. Identify which temperature is higher and justify mathematically.",
+      "ans": "[1M] **Slope Comparison:** From Ohm's law $I = \\frac{1}{R}V$, the slope of an **$I$–$V$ graph** equals conductance $\\frac{1}{R}$. Since line $T_1$ is steeper than line $T_2$:\n$$\\text{slope}(T_1) > \\text{slope}(T_2) \\implies \\frac{1}{R_1} > \\frac{1}{R_2} \\implies \\boxed{R_2 > R_1}$$\n[1M] **Temperature Deduction:** For a metal, resistance increases with temperature ($R_T = R_0[1 + \\alpha(T - T_0)]$, $\\alpha > 0$) because frequent ion collisions reduce relaxation time $\\tau$. Since $R_2 > R_1$, we conclude **$\\boxed{T_2 > T_1}$**.",
+      "tip": "Always check which axis carries $I$ and which carries $V$—on an $I$–$V$ graph slope $= 1/R$, whereas on a $V$–$I$ graph slope $= R$!"
+    },
+    {
+      "id": "bq-31",
+      "topic": "Terminal Potential Difference of Two Cells Connected in Opposition in Series (PYQ)",
+      "marks": "2M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "Two cells of EMFs **$E_1 = 6.0\\text{ V}$** ($r_1 = 1.0\\,\\Omega$) and **$E_2 = 2.0\\text{ V}$** ($r_2 = 1.0\\,\\Omega$) are connected in **series in opposition** (positive terminal to positive terminal) across an external resistor $R = 6.0\\,\\Omega$. Calculate:\n(i) the current $I$ in the circuit, and\n(ii) the **terminal potential difference** across each cell ($V_1$ and $V_2$).",
+      "ans": "[1M] **(i) Circuit Current ($I$):**\nNet EMF in opposition: $E_{\\text{net}} = E_1 - E_2 = 6.0 - 2.0 = 4.0\\text{ V}$; total resistance: $R_{\\text{tot}} = R + r_1 + r_2 = 6.0 + 1.0 + 1.0 = 8.0\\,\\Omega$.\n$$I = \\frac{E_{\\text{net}}}{R_{\\text{tot}}} = \\frac{4.0}{8.0} = \\boxed{0.50\\text{ A}}$$\n[1M] **(ii) Terminal Potential Differences ($V_1$ discharging, $V_2$ charging):**\n- Larger cell $E_1$ delivers current (**discharging**): $V_1 = E_1 - I r_1 = 6.0 - (0.50)(1.0) = \\boxed{5.5\\text{ V}}$ ($< E_1$).\n- Smaller cell $E_2$ receives current into its $+$ terminal (**charging**): $V_2 = E_2 + I r_2 = 2.0 + (0.50)(1.0) = \\boxed{2.5\\text{ V}}$ ($> E_2$).\n*(Check: $V_1 - V_2 = 5.5 - 2.5 = 3.0\\text{ V} = IR = 0.50 \\times 6.0\\text{ V}$!)*",
+      "tip": "Crucial sign rule: **Discharging cell** $\\to V = E - Ir$; **Charging cell** $\\to V = E + Ir$!"
+    },
+    {
+      "id": "bq-32",
+      "topic": "Finding Potential Difference VA - VB Across an Open-Circuit Branch (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "A steady current of **$I = 2.0\\text{ A}$** flows from point **$A$ to point $B$** along a branch containing, in series: resistor $R_1 = 2.0\\,\\Omega$, cell $E_1 = 6.0\\text{ V}$ ($r_1 = 0.5\\,\\Omega$, positive plate facing $A$), resistor $R_2 = 3.0\\,\\Omega$, and cell $E_2 = 2.0\\text{ V}$ ($r_2 = 0.5\\,\\Omega$, negative plate facing $A$).\n(i) Apply Kirchhoff's rule along path $A \\to B$ to find **$V_A - V_B$**.\n(ii) What will **$V_A - V_B$** be if the $2.0\\text{ A}$ current is reversed (flowing from $B$ to $A$)?\n(iii) For what value and direction of current $I$ will **$V_A - V_B = 0$**?",
+      "ans": "[1.25M] **(i) Traversing $A \\to B$ with $I = 2.0\\text{ A}$ ($A \\to B$):**\nTotal series resistance in the branch: $R_{\\text{tot}} = R_1 + r_1 + R_2 + r_2 = 2.0 + 0.5 + 3.0 + 0.5 = 6.0\\,\\Omega$.\nWalking $A \\to B$: potential drops across resistances ($-I R_{\\text{tot}}$), drops across $E_1$ ($+$ to $-$, $-6.0\\text{ V}$), and rises across $E_2$ ($-$ to $+$, $+2.0\\text{ V}$):\n$$V_A - I R_{\\text{tot}} - E_1 + E_2 = V_B \\implies V_A - V_B = I R_{\\text{tot}} + E_1 - E_2 = (2.0)(6.0) + 6.0 - 2.0 = \\boxed{+16.0\\text{ V}}$$\n[1M] **(ii) Reversed Current $I = 2.0\\text{ A}$ ($B \\to A$):**\nTraversing $A \\to B$ now goes *against* the current (potential rises by $+I R_{\\text{tot}}$):\n$$V_A + I R_{\\text{tot}} - E_1 + E_2 = V_B \\implies V_A - V_B = E_1 - E_2 - I R_{\\text{tot}} = 4.0 - 12.0 = \\boxed{-8.0\\text{ V}}$$\n[0.75M] **(iii) Condition for $V_A - V_B = 0$:**\nCurrent must flow from **$B$ to $A$** such that $I R_{\\text{tot}} = E_1 - E_2 = 4.0\\text{ V}$:\n$$I = \\frac{4.0}{6.0} = \\boxed{0.67\\text{ A}} \\quad (\\text{from } B \\text{ to } A)$$",
+      "tip": "Never guess signs—start at $V_A$, walk element-by-element to $B$, and equate the sum to $V_B$!"
+    },
+    {
+      "id": "bq-33",
+      "topic": "Cutting a Heater Coil & Connecting Pieces in Parallel (PYQ)",
+      "marks": "3M",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "",
+      "q": "An electric heater coil rated **$1000\\text{ W}, 220\\text{ V}$** is cut into **two equal halves**, and both halves are connected in **parallel** across the same **$220\\text{ V}$** mains supply.\n(i) Calculate the resistance $R$ of the original coil and the resistance of each half.\n(ii) Find the equivalent resistance $R_{\\text{eq}}$ and the **new power output ($P'$)** of the parallel combination.\n(iii) If the original coil boils a fixed mass of water in **$20\\text{ minutes}$**, how long will the parallel-connected halves take to boil the same mass of water?",
+      "ans": "[1M] **(i) Original Resistance & Half-Coil Resistance:**\nUsing $P = \\frac{V^2}{R}$:\n$$R = \\frac{V^2}{P} = \\frac{220^2}{1000} = \\frac{48{,}400}{1000} = \\boxed{48.4\\,\\Omega}$$\nSince $R \\propto L$, cutting into two equal halves gives $R_{\\text{half}} = \\frac{R}{2} = \\boxed{24.2\\,\\Omega}$ each.\n[1M] **(ii) Parallel Equivalent Resistance & New Power ($P'$):**\nConnecting the two $24.2\\,\\Omega$ halves in parallel:\n$$R_{\\text{eq}} = \\frac{R_{\\text{half}}}{2} = \\frac{R}{4} = \\boxed{12.1\\,\\Omega}$$\nAt the same supply voltage $V = 220\\text{ V}$:\n$$P' = \\frac{V^2}{R_{\\text{eq}}} = \\frac{V^2}{R/4} = 4P = 4 \\times 1000 = \\boxed{4000\\text{ W} = 4\\text{ kW}}$$\n[1M] **(iii) Time Taken to Boil the Same Water ($t'$):**\nRequired heat $H = Pt = P't'$ is constant:\n$$t' = \\frac{P}{P'}t = \\frac{1000}{4000} \\times 20\\text{ min} = \\boxed{5\\text{ minutes}}$$",
+      "tip": "Quick shortcut: cutting a coil into **$n$ equal parts** and joining them in parallel makes $R' = R/n^2$, **$P' = n^2 P$**, and **$t' = t/n^2$**!"
+    },
+    {
+      "id": "bq-34",
+      "topic": "Meter Bridge Principle + Thick Copper Strips + Balance-Shift Numerical (5M WBCHSE/ISC)",
+      "marks": "5M",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "diagram": "REF:dia-7",
+      "q": "(a) State the working principle of a **Meter Bridge** and derive the formula for an unknown resistance $X$ with a neat labelled circuit diagram. Explain why: (i) **thick copper strips** are used for connections, and (ii) the null point is preferred near **$50\\text{ cm}$**. (3.5M)\n(b) In a Meter Bridge, the null point is found at **$l_1 = 40\\text{ cm}$** from end $A$ with resistances $R$ (left gap) and $S$ (right gap). When a **$12\\,\\Omega$** resistor is connected in **parallel** with $S$, the null point shifts to **$l_2 = 50\\text{ cm}$**. Determine **$R$** and **$S$**. (1.5M)",
+      "ans": "[2M] **(a) Principle & Derivation (Balanced Wheatstone Bridge):**\nA Meter Bridge consists of a $100\\text{ cm}$ uniform constantan/manganin wire $AC$ of resistance $\\lambda$ per unit length. With known resistance $R$ in the left gap and unknown resistance $X$ in the right gap, when jockey touches null point $D$ at distance $l\\text{ cm}$ from $A$ ($I_g = 0$):\n$$P = \\lambda l, \\quad Q = \\lambda(100 - l) \\implies \\frac{R}{X} = \\frac{P}{Q} = \\frac{l}{100 - l} \\implies \\boxed{X = R\\left(\\frac{100 - l}{l}\\right)}$$\n[1.5M] **Two Experimental Justifications:**\n- **(i) Thick copper strips:** Thick copper has large cross-sectional area $A$ and low resistivity $\\rho$, keeping unwanted connecting resistance ($R = \\rho l/A$) negligible.\n- **(ii) Null point near $50\\text{ cm}$:** At $l = 50\\text{ cm}$, fractional error $\\frac{\\Delta X}{X} = \\frac{100\\,\\Delta l}{l(100 - l)}$ is **minimum** and all four bridge resistances are of the same order, giving **maximum sensitivity**.\n[1.5M] **(b) Numerical ($l_1 = 40\\text{ cm},\\; l_2 = 50\\text{ cm}$ with $12\\,\\Omega \\parallel S$):**\n- Case 1 ($l_1 = 40\\text{ cm}$): $$\\frac{R}{S} = \\frac{40}{100 - 40} = \\frac{40}{60} = \\frac{2}{3} \\implies R = \\frac{2}{3}S$$\n- Case 2 ($S' = \\frac{12S}{S + 12}$, $l_2 = 50\\text{ cm}$): $$\\frac{R}{S'} = \\frac{50}{100 - 50} = 1 \\implies R = \\frac{12S}{S + 12}$$\nEquating both expressions for $R$ ($S \\ne 0$):\n$$\\frac{2}{3}S = \\frac{12S}{S + 12} \\implies 2(S + 12) = 36 \\implies S + 12 = 18 \\implies \\boxed{S = 6.0\\,\\Omega}$$\n$$R = \\frac{2}{3}(6.0) = \\boxed{4.0\\,\\Omega}$$",
+      "tip": "WBCHSE & ISC 5M staple (NCERT Ex 3.10)—always verify your final $R$ and $S$ back in both balance equations!"
     }
   ]
 }
