@@ -495,6 +495,721 @@
           "a": "**বিভব নতিমাত্রা $k = V/L$ কমিয়ে**—অর্থাৎ দীর্ঘতর তার ব্যবহার করে বা রিওস্ট্যাটের রোধ বাড়িয়ে প্রাথমিক প্রবাহ কমিয়ে।"
         }
       ]
+    },
+    {
+      "id": "exp-b1",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "অবতল দর্পণের ফোকাস দূরত্ব নির্ণয় (u–v ও 1/u–1/v লেখচিত্র পদ্ধতি)",
+      "aim": "বিভিন্ন বস্তু দূরত্বের ($u$) জন্য **অবতল দর্পণে** গঠিত সদ্‌বিম্বের দূরত্ব ($v$) নির্ণয় করে লেখচিত্রের সাহায্যে এর **ফোকাস দূরত্ব ($f$)** নির্ণয় করা।",
+      "apparatus": "তিনটি স্ট্যান্ডসহ আলোকীয় বেঞ্চ, অবতল দর্পণ ($f \\approx 15$–$20\\text{ cm}$), দুটি সূক্ষ্ম আলোক পিন (বস্তু পিন $O$ ও প্রতিবিম্ব পিন $I$), সূচক ত্রুটির কাঠি ও স্পিরিট লেভেল।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker><marker id='a-pb1r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker><marker id='a-pb1g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='20' y1='96' x2='212' y2='96' stroke='#0f172a' stroke-width='1.5'/><path d='M186,34 Q212,96 186,158' fill='none' stroke='#1e3a8a' stroke-width='2.8'/><path d='M191,42 l7,-5 M195,55 l7,-5 M199,69 l7,-5 M201,83 l7,-5 M202,97 l7,-5 M201,111 l7,-5 M198,125 l7,-5 M194,139 l7,-5 M190,151 l7,-5' stroke='#64748b' stroke-width='1.3'/><line x1='68' y1='96' x2='68' y2='54' stroke='#dc2626' stroke-width='2.4' marker-end='url(#a-pb1r)'/><line x1='68' y1='54' x2='142' y2='54' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb1r)'/><line x1='142' y1='54' x2='196' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='196' y1='54' x2='156' y2='97' stroke='#15803d' stroke-width='1.6' marker-end='url(#a-pb1g)'/><line x1='156' y1='97' x2='124' y2='132' stroke='#15803d' stroke-width='1.6'/><line x1='68' y1='54' x2='196' y2='124' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='4,2'/><line x1='124' y1='96' x2='124' y2='132' stroke='#15803d' stroke-width='2.4' marker-end='url(#a-pb1g)'/><circle cx='144' cy='96' r='2.6' fill='#1e3a8a'/><circle cx='96' cy='96' r='2.6' fill='#1e3a8a'/><text x='62' y='46' font-size='10' font-weight='bold' fill='#dc2626'>O</text><text x='120' y='148' font-size='10' font-weight='bold' fill='#15803d'>I</text><text x='140' y='88' font-size='10' font-weight='bold' fill='#1e3a8a'>F</text><text x='92' y='88' font-size='10' font-weight='bold' fill='#1e3a8a'>C</text><text x='188' y='88' font-size='10' font-weight='bold' fill='#0f172a'>P</text><line x1='248' y1='148' x2='408' y2='148' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb1)'/><line x1='256' y1='154' x2='256' y2='22' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb1)'/><line x1='256' y1='42' x2='376' y2='148' stroke='#dc2626' stroke-width='2.5'/><circle cx='256' cy='42' r='3.5' fill='#1e3a8a'/><circle cx='376' cy='148' r='3.5' fill='#1e3a8a'/><text x='264' y='32' font-size='10' font-weight='bold' fill='#0f172a'>1/|v|</text><text x='382' y='164' font-size='10' font-weight='bold' fill='#0f172a'>1/|u|</text><text x='264' y='52' font-size='10' font-weight='bold' fill='#1e3a8a'>1/|f|</text><text x='358' y='138' font-size='10' font-weight='bold' fill='#1e3a8a'>1/|f|</text></svg>",
+      "svgCaption": "অবতল দর্পণে সদ্‌ ও অবশীর্ষ প্রতিবিম্ব গঠন এবং 1/|v| বনাম 1/|u| সরলরৈখিক লেখচিত্র",
+      "formula": "দর্পণের সমীকরণ (কার্তেসীয় চিহ্ন প্রথা: $u < 0, v < 0, f < 0$): $$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u} \\implies \\boxed{f = \\frac{uv}{u + v}}$$\n**$1/|v|$ বনাম $1/|u|$ লেখচিত্র:** উভয় ছেদিতাংশই $1/|f| \\implies |f| = \\frac{2}{\\text{OA} + \\text{OB}}$। **$u$ বনাম $v$ পরাবৃত্তে** $45^\\circ$ সমদ্বিখণ্ডক **$(2f, 2f)$** বিন্দুতে ছেদ করে।",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "বস্তু দূরত্ব $u$ (cm)",
+          "প্রতিবিম্ব $v$ (cm)",
+          "$1/|u|$ ($\\text{cm}^{-1}$)",
+          "$1/|v|$ ($\\text{cm}^{-1}$)",
+          "$f = \\frac{uv}{u+v}$ (cm)"
+        ],
+        "rows": [
+          [
+            "১",
+            "$-25.0$",
+            "$-37.5$",
+            "0.040",
+            "0.027",
+            "$-15.0$"
+          ],
+          [
+            "২",
+            "$-30.0$",
+            "$-30.0$",
+            "0.033",
+            "0.033",
+            "$-15.0$"
+          ],
+          [
+            "৩",
+            "$-40.0$",
+            "$-24.0$",
+            "0.025",
+            "0.042",
+            "$-15.0$"
+          ],
+          [
+            "গড়",
+            "সূচক সংশোধন",
+            "প্রয়োগ করবে",
+            "$1/|v|$ বনাম $1/|u|$",
+            "ছেদিতাংশ $= 1/|f|$",
+            "গড় $f = -15.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "১. প্রথমে দূরের কোনো বস্তুর (গাছ/জানালা) প্রতিবিম্ব দেয়ালে ফেলে **স্থূল ফোকাস দূরত্ব** মেপে নেবে এবং বস্তু পিন ফোকাসের বাইরে ($|u| > |f|$) রাখবে।\n২. বস্তু পিন, প্রতিবিম্ব পিন ও দর্পণের মেরুকে ঠিক **একই অনুভূমিক সরলরেখায়** রাখবে।\n৩. প্রতিবিম্ব পিনের অন্তত $30\\text{ cm}$ পেছন থেকে এক চোখে **আগামুখী লম্বন ত্রুটি** সম্পূর্ণ দূর করবে।",
+      "errors": "১. **সূচক ত্রুটি** (প্রকৃত দূরত্ব ও বেঞ্চের স্কেল পাঠের পার্থক্য)।\n২. লম্বন ত্রুটি সম্পূর্ণ দূর না হওয়া।\n৩. স্ট্যান্ডগুলি ঠিক উল্লম্ব না থাকা।",
+      "viva": [
+        {
+          "q": "লম্বন ত্রুটি (Parallax) কাকে বলে এবং এটি দূর হয়েছে কীভাবে বুঝবে?",
+          "a": "চোখ পাশাপাশি সরালে দুটি বস্তুর মধ্যে আপাত সরণকে লম্বন বলে; চোখ ডানে-বামে সরালে **উল্টানো সদ্‌বিম্বের অগ্রভাগ ও প্রতিবিম্ব পিনের অগ্রভাগ একসাথে লেগে থেকে নড়লে** লম্বন সম্পূর্ণ দূর হয়েছে বোঝা যায়।"
+        },
+        {
+          "q": "সূচক সংশোধন (Index Correction) কাকে বলে?",
+          "a": "**সূচক সংশোধন** = প্রকৃত দূরত্ব (কাঠির দৈর্ঘ্য) − বেঞ্চ স্কেলে পর্যবেক্ষিত দূরত্ব; পিনের অগ্রভাগ বা দর্পণ মেরুর সাথে স্ট্যান্ডের সূচক দাগের বিচ্যুতি সংশোধনে এটি লাগে।"
+        },
+        {
+          "q": "বস্তু পিনকে অবশ্যই ফোকাসের বাইরে ($|u| > |f|$) রাখতে হয় কেন?",
+          "a": "কেবল $|u| > |f|$ হলেই অবতল দর্পণ **সদ্‌ ও অবশীর্ষ প্রতিবিম্ব** গঠন করে, যা লম্বন পদ্ধতিতে শনাক্ত করা যায়।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b2",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "উত্তল লেন্সের ফোকাস দূরত্ব নির্ণয় (u–v, 1/u–1/v ও সরণ পদ্ধতি)",
+      "aim": "(i) $u$ বনাম $v$ অথবা $1/u$ বনাম $1/v$ লেখচিত্র এঁকে **উত্তল লেন্সের ফোকাস দূরত্ব ($f$)** নির্ণয় করা (এবং WBCHSE/ISC-র জন্য **সরণ পদ্ধতিতে** যাচাই করা)।",
+      "apparatus": "তিনটি স্ট্যান্ডসহ আলোকীয় বেঞ্চ, পাতলা উত্তল লেন্স ($f \\approx 15$–$20\\text{ cm}$), দুটি আলোক পিন ($O, I$), সূচক কাঠি ও মিটার স্কেল।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker><marker id='a-pb2r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker><marker id='a-pb2g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='16' y1='96' x2='226' y2='96' stroke='#0f172a' stroke-width='1.5'/><path d='M116,32 Q130,96 116,160 Q102,96 116,32 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='116' y1='32' x2='116' y2='160' stroke='#1e3a8a' stroke-width='1' stroke-dasharray='3,3'/><line x1='40' y1='96' x2='40' y2='54' stroke='#dc2626' stroke-width='2.4' marker-end='url(#a-pb2r)'/><line x1='40' y1='54' x2='84' y2='54' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb2r)'/><line x1='84' y1='54' x2='116' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='116' y1='54' x2='160' y2='99' stroke='#15803d' stroke-width='1.6' marker-end='url(#a-pb2g)'/><line x1='160' y1='99' x2='196' y2='136' stroke='#15803d' stroke-width='1.6'/><line x1='40' y1='54' x2='196' y2='136' stroke='#dc2626' stroke-width='1.4'/><line x1='196' y1='96' x2='196' y2='136' stroke='#15803d' stroke-width='2.4' marker-end='url(#a-pb2g)'/><text x='32' y='46' font-size='10' font-weight='bold' fill='#dc2626'>O</text><text x='194' y='152' font-size='10' font-weight='bold' fill='#15803d'>I</text><text x='64' y='112' font-size='9' font-weight='bold' fill='#dc2626'>-u</text><text x='150' y='112' font-size='9' font-weight='bold' fill='#15803d'>+v</text><line x1='248' y1='148' x2='408' y2='148' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb2)'/><line x1='256' y1='154' x2='256' y2='22' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb2)'/><path d='M274,32 Q290,118 394,132' fill='none' stroke='#dc2626' stroke-width='2.5'/><line x1='256' y1='148' x2='354' y2='50' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='306' cy='98' r='3.6' fill='#15803d'/><text x='262' y='30' font-size='10' font-weight='bold' fill='#0f172a'>v (cm)</text><text x='376' y='164' font-size='10' font-weight='bold' fill='#0f172a'>|u| (cm)</text><text x='314' y='96' font-size='10' font-weight='bold' fill='#15803d'>(2f, 2f)</text><text x='338' y='44' font-size='9' font-weight='bold' fill='#1e3a8a'>45° line</text></svg>",
+      "svgCaption": "উত্তল লেন্সে সদ্‌বিম্ব গঠন ও আয়তাকার পরাবৃত্তাকার u–v লেখচিত্র (45° রেখা 2f, 2f বিন্দুতে)",
+      "formula": "১. **লেন্সের সমীকরণ ($u < 0, v > 0, f > 0$):** $$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} \\implies \\boxed{f = \\frac{|u|v}{|u| + v}}$$\n২. **সরণ পদ্ধতি (WBCHSE/ISC, স্থির বস্তু–পর্দা দূরত্ব $D > 4f$):** লেন্সের দুটি স্পষ্ট অবস্থানের মধ্যবর্তী সরণ $d$ হলে: $$\\boxed{f = \\frac{D^2 - d^2}{4 D}}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "$u$ (cm)",
+          "$v$ (cm)",
+          "$1/|u|$ ($\\text{cm}^{-1}$)",
+          "$1/v$ ($\\text{cm}^{-1}$)",
+          "$f = \\frac{|u|v}{|u|+v}$ (cm)"
+        ],
+        "rows": [
+          [
+            "১",
+            "$-25.0$",
+            "$+62.5$",
+            "0.040",
+            "0.016",
+            "$+17.9$"
+          ],
+          [
+            "২",
+            "$-36.0$",
+            "$+36.0$",
+            "0.028",
+            "0.028",
+            "$+18.0$"
+          ],
+          [
+            "৩",
+            "$-50.0$",
+            "$+28.1$",
+            "0.020",
+            "0.036",
+            "$+18.0$"
+          ],
+          [
+            "গড়",
+            "সর্বদা $|u| > f$",
+            "সদ্‌বিম্ব",
+            "সরলরেখা",
+            "ছেদিতাংশ $= 1/f$",
+            "গড় $f = +18.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "১. উভয় পিনের অগ্রভাগ ঠিক উত্তল লেন্সের **আলোককেন্দ্রের** সমান উচ্চতায় রাখবে।\n২. সুষম $u$–$v$ বক্ররেখার জন্য $2f$-এর উভয় পাশে ($|u| < 2f$ ও $|u| > 2f$) পাঠ নেবে।\n৩. $u$ ও $v$ উভয় ক্ষেত্রেই সূচক সংশোধন প্রয়োগ করবে (সরণ পদ্ধতিতে সূচক ত্রুটি নিজেই বাদ পড়ে!)।",
+      "errors": "১. মোটা লেন্সের ক্ষেত্রে গোলীয় অপেরণ।\n২. সূচক ত্রুটি ও লম্বন ত্রুটি।\n৩. লেন্সের প্রধান অক্ষ আলোকীয় বেঞ্চের ঠিক সমান্তরাল না হওয়া।",
+      "viva": [
+        {
+          "q": "উত্তল লেন্সে সদ্‌বস্তু ও সদ্‌বিম্বের মধ্যে ন্যূনতম দূরত্ব কত?",
+          "a": "**$4f$** (যখন বস্তু $2f$-এ ও প্রতিবিম্ব অপর পাশে $2f$-এ গঠিত হয়)।"
+        },
+        {
+          "q": "উত্তল লেন্সের নিচের অর্ধেক কালো কাগজ দিয়ে ঢেকে দিলে প্রতিবিম্বের কী পরিবর্তন হবে?",
+          "a": "একই স্থানে **সম্পূর্ণ প্রতিবিম্বই** গঠিত হবে, কারণ উপরের অর্ধেক দিয়ে সব বিন্দুর রশ্মিই যাবে—কেবল **প্রতিবিম্বের উজ্জ্বলতা অর্ধেক** হয়ে যাবে!"
+        },
+        {
+          "q": "সরণ পদ্ধতির ($f = \\frac{D^2 - d^2}{4D}$) বিশেষ সুবিধা কী?",
+          "a": "এতে **সূচক ত্রুটি সম্পূর্ণ দূর হয়** এবং লেন্সের আলোককেন্দ্রের সঠিক অবস্থান জানার দরকার পড়ে না।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b3",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "কাচের প্রিজমের ন্যূনতম চ্যুতিকোণ (δm) ও প্রতিসরাঙ্ক নির্ণয় (i–δ লেখচিত্র)",
+      "aim": "**$i$–$\\delta$ লেখচিত্র** অঙ্কন করে সমবাহু কাচের প্রিজমের **ন্যূনতম চ্যুতিকোণ ($\\delta_m$)** ও কাচের **প্রতিসরাঙ্ক ($\\mu$)** নির্ণয় করা।",
+      "apparatus": "ড্রয়িং বোর্ড, সাদা কাগজ, সমবাহু কাচের প্রিজম ($A = 60^\\circ$), চারটি সূক্ষ্ম পিন ($P_1, P_2, P_3, P_4$), চাঁদা, স্কেল ও সূক্ষ্ম পেন্সিল।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker><marker id='a-pb3r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker><marker id='a-pb3g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polygon points='118,32 42,150 194,150' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><text x='113' y='24' font-size='11' font-weight='bold' fill='#1e3a8a'>A</text><text x='30' y='156' font-size='10' font-weight='bold' fill='#1e3a8a'>B</text><text x='198' y='156' font-size='10' font-weight='bold' fill='#1e3a8a'>C</text><line x1='52' y1='72' x2='116' y2='113' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='184' y1='72' x2='120' y2='113' stroke='#64748b' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='26' y1='124' x2='58' y2='104' stroke='#dc2626' stroke-width='2.1' marker-end='url(#a-pb3r)'/><line x1='58' y1='104' x2='80' y2='90' stroke='#dc2626' stroke-width='2.1'/><line x1='80' y1='90' x2='124' y2='90' stroke='#15803d' stroke-width='2.1' marker-end='url(#a-pb3g)'/><line x1='124' y1='90' x2='156' y2='90' stroke='#15803d' stroke-width='2.1'/><line x1='156' y1='90' x2='188' y2='110' stroke='#dc2626' stroke-width='2.1' marker-end='url(#a-pb3r)'/><line x1='188' y1='110' x2='210' y2='124' stroke='#dc2626' stroke-width='2.1'/><line x1='80' y1='90' x2='142' y2='52' stroke='#dc2626' stroke-width='1.2' stroke-dasharray='3,3'/><line x1='156' y1='90' x2='104' y2='58' stroke='#dc2626' stroke-width='1.2' stroke-dasharray='3,3'/><text x='122' y='62' font-size='11' font-weight='bold' fill='#dc2626'>δm</text><text x='46' y='100' font-size='10' font-weight='bold' fill='#0f172a'>i₁</text><text x='178' y='100' font-size='10' font-weight='bold' fill='#0f172a'>i₂</text><text x='72' y='170' font-size='10' font-weight='bold' fill='#15803d'>Parallel to base at δm</text><line x1='248' y1='148' x2='410' y2='148' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb3)'/><line x1='256' y1='154' x2='256' y2='22' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb3)'/><path d='M272,42 Q316,138 392,58' fill='none' stroke='#dc2626' stroke-width='2.6'/><line x1='256' y1='102' x2='324' y2='102' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='324' y1='148' x2='324' y2='102' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><circle cx='324' cy='102' r='3.6' fill='#15803d'/><text x='262' y='32' font-size='10' font-weight='bold' fill='#0f172a'>δ (°)</text><text x='382' y='164' font-size='10' font-weight='bold' fill='#0f172a'>i (°)</text><text x='262' y='96' font-size='10' font-weight='bold' fill='#15803d'>δm ≈ 38°</text><text x='314' y='164' font-size='10' font-weight='bold' fill='#1e3a8a'>i₀</text></svg>",
+      "svgCaption": "ন্যূনতম চ্যুতির প্রতিসম আলোকপথ (ভেতরের রশ্মি ভূমির সমান্তরাল) ও অপ্রতিসম i–δ লেখচিত্র",
+      "formula": "সমবাহু প্রিজমের প্রতিসারক কোণ $A = 60^\\circ$। মসৃণ $i$ বনাম $\\delta$ লেখচিত্রের সর্বনিম্ন বিন্দু থেকে $\\delta_m$ নিয়ে:\n$$\\boxed{\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}}$$ *(ক্রাউন কাচের $\\mu \\approx 1.50$, $A = 60^\\circ$-এ $\\delta_m \\approx 37.2^\\circ$–$38^\\circ$।)*",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "আপতন কোণ $i$ ($^\\circ$)",
+          "চ্যুতিকোণ $\\delta$ ($^\\circ$)",
+          "মন্তব্য"
+        ],
+        "rows": [
+          [
+            "১",
+            "$35^\\circ$",
+            "$43.0^\\circ$",
+            "নিম্নমুখী শাখা"
+          ],
+          [
+            "২",
+            "$40^\\circ$",
+            "$39.5^\\circ$",
+            "ন্যূনতমের দিকে"
+          ],
+          [
+            "৩",
+            "$45^\\circ$",
+            "$38.0^\\circ$",
+            "$\\delta_m$-এর নিকটে"
+          ],
+          [
+            "৪",
+            "$50^\\circ$",
+            "$38.0^\\circ$",
+            "$\\delta_m$-এর নিকটে ($i_1 = i_2$)"
+          ],
+          [
+            "৫",
+            "$55^\\circ$",
+            "$40.0^\\circ$",
+            "ঊর্ধ্বমুখী শাখা"
+          ],
+          [
+            "৬",
+            "$60^\\circ$",
+            "$43.5^\\circ$",
+            "মসৃণ বক্ররেখা আঁকো"
+          ]
+        ]
+      },
+      "precautions": "১. আপতন কোণ $i$ অবশ্যই **$35^\\circ$ থেকে $60^\\circ$**-এর মধ্যে নেবে।\n২. বস্তু পিন $P_1, P_2$-কে অন্তত **$5$–$8\\text{ cm}$ দূরে** ও খাড়াভাবে পুঁতবে।\n৩. চারটি পিনের মাথা নয়, সর্বদা **পাদদেশ (গোড়া)** একই সরলরেখায় মেলাবে।",
+      "errors": "১. পিন হেলানো থাকা বা খুব কাছাকাছি বসানো।\n২. চাঁদায় কোণ মাপার ত্রুটি ($\\pm 0.5^\\circ$)।\n৩. আঁকা সীমারেখা থেকে প্রিজম সামান্য সরে যাওয়া।",
+      "viva": [
+        {
+          "q": "ন্যূনতম চ্যুতিকোণ ($\\delta = \\delta_m$) অবস্থার দুটি বিশেষ শর্ত লেখো।",
+          "a": "(১) **$i_1 = i_2 = i$** (এবং $r_1 = r_2 = A/2$); (২) সমদ্বিবাহু/সমবাহু প্রিজমের ভেতরে প্রতিসৃত রশ্মি **ভূমির সমান্তরাল** হয়।"
+        },
+        {
+          "q": "$i$–$\\delta$ লেখচিত্র অপ্রতিসম (বাম দিকে খাড়া, ডান দিকে ঢালু) হয় কেন?",
+          "a": "যেকোনো $\\delta > \\delta_m$-এর জন্য দুটি আপতন কোণ ($i_1 + i_2 = A + \\delta$) থাকে এবং $i_0$-এর নিচে আপতন কোণের অনুমোদিত পাল্লা (অভ্যন্তরীণ পূর্ণ প্রতিফলনের সীমার কারণে) $i_0$-এর ওপরের পাল্লার ($90^\\circ$ পর্যন্ত) চেয়ে সংকীর্ণ।"
+        },
+        {
+          "q": "প্রিজমে কোন বর্ণের চ্যুতি সর্বাধিক ও কোন বর্ণের সর্বনিম্ন?",
+          "a": "**বেগুনি** বর্ণের চ্যুতি সর্বাধিক (সর্বোচ্চ $\\mu$, ক্ষুদ্রতম $\\lambda$); **লাল** বর্ণের চ্যুতি সর্বনিম্ন (সর্বনিম্ন $\\mu$, বৃহত্তম $\\lambda$)।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b4",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "চলমান অণুবীক্ষণ যন্ত্রের সাহায্যে কাচের ফলকের প্রতিসরাঙ্ক নির্ণয়",
+      "aim": "**চলমান অণুবীক্ষণ যন্ত্রের (Travelling Microscope)** সাহায্যে আয়তাকার কাচের ফলকের **প্রতিসরাঙ্ক ($\\mu$)** নির্ণয় করা (প্রকৃত গভীরতা / আপাত গভীরতা পদ্ধতি)।",
+      "apparatus": "চলমান অণুবীক্ষণ যন্ত্র (উল্লম্ব ভার্নিয়ার স্কেল, $LC = 0.001\\text{ cm}$), আয়তাকার কাচের ফলক, কালির সূক্ষ্ম ক্রস-চিহ্নযুক্ত সাদা কাগজ ও লাইকোপোডিয়াম গুঁড়ো (বা সূক্ষ্ম চকের গুঁড়ো)।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><rect x='22' y='138' width='110' height='10' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><text x='64' y='133' font-size='13' font-weight='bold' fill='#dc2626'>×</text><line x1='70' y1='64' x2='70' y2='120' stroke='#1e3a8a' stroke-width='2' marker-end='url(#a-pb4)'/><rect x='58' y='32' width='24' height='32' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><rect x='62' y='24' width='16' height='8' fill='#93c5fd' stroke='#1e3a8a' stroke-width='1.4'/><text x='34' y='168' font-size='10' font-weight='bold' fill='#0f172a'>(1) R₁: Mark</text><rect x='158' y='138' width='112' height='10' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><rect x='170' y='88' width='88' height='50' fill='rgba(37,99,235,0.14)' stroke='#1e3a8a' stroke-width='2'/><text x='208' y='134' font-size='11' fill='#94a3b8'>×</text><text x='208' y='118' font-size='13' font-weight='bold' fill='#dc2626'>×</text><line x1='214' y1='54' x2='214' y2='104' stroke='#15803d' stroke-width='2' marker-end='url(#a-pb4)'/><rect x='202' y='22' width='24' height='32' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><rect x='206' y='14' width='16' height='8' fill='#86efac' stroke='#15803d' stroke-width='1.4'/><text x='156' y='168' font-size='10' font-weight='bold' fill='#15803d'>(2) R₂: Raised Mark</text><rect x='296' y='138' width='112' height='10' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><rect x='308' y='88' width='88' height='50' fill='rgba(37,99,235,0.14)' stroke='#1e3a8a' stroke-width='2'/><circle cx='344' cy='85' r='2' fill='#dc2626'/><circle cx='352' cy='85' r='2' fill='#dc2626'/><circle cx='360' cy='85' r='2' fill='#dc2626'/><line x1='352' y1='42' x2='352' y2='76' stroke='#b45309' stroke-width='2' marker-end='url(#a-pb4)'/><rect x='340' y='14' width='24' height='28' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><rect x='344' y='7' width='16' height='7' fill='#fde68a' stroke='#b45309' stroke-width='1.4'/><text x='296' y='168' font-size='10' font-weight='bold' fill='#b45309'>(3) R₃: Top Dust</text></svg>",
+      "svgCaption": "অণুবীক্ষণ যন্ত্রের তিনটি উল্লম্ব ফোকাস পাঠ: R₁ (নিচের চিহ্ন), R₂ (উত্থিত আপাত চিহ্ন), R₃ (উপরিতলের গুঁড়ো)",
+      "formula": "কাচের ফলকের প্রকৃত বেধ $= R_3 - R_1$; আপাত বেধ $= R_3 - R_2$:\n$$\\boxed{\\mu = \\frac{\\text{প্রকৃত গভীরতা}}{\\text{আপাত গভীরতা}} = \\frac{R_3 - R_1}{R_3 - R_2}}$$ *(লম্ব সরণ $= R_2 - R_1 = t\\left(1 - \\frac{1}{\\mu}\\right)$।)*",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "$R_1$: ফলক ছাড়া চিহ্ন (cm)",
+          "$R_2$: ফলকের মধ্যে চিহ্ন (cm)",
+          "$R_3$: উপরিতলের গুঁড়ো (cm)",
+          "$\\mu = \\frac{R_3 - R_1}{R_3 - R_2}$"
+        ],
+        "rows": [
+          [
+            "১",
+            "2.104",
+            "2.824",
+            "4.264",
+            "$2.160 / 1.440 = 1.50$"
+          ],
+          [
+            "২",
+            "2.150",
+            "2.868",
+            "4.308",
+            "$2.158 / 1.440 = 1.50$"
+          ],
+          [
+            "৩",
+            "2.200",
+            "2.922",
+            "4.362",
+            "$2.162 / 1.440 = 1.50$"
+          ],
+          [
+            "গড়",
+            "ভার্নিয়ার $LC = 0.001\\text{ cm}$",
+            "স্ক্রু কেবল ওপরে ঘোরাবে",
+            "পিছট ত্রুটি বর্জন",
+            "গড় $\\mu = 1.50$"
+          ]
+        ]
+      },
+      "precautions": "১. বস্তু ফোকাস করার আগেই অভিনেত্র ঘুরিয়ে ক্রস-তার স্পষ্ট করে নেবে।\n২. **পিছট ত্রুটি (Backlash Error)** সম্পূর্ণ দূর করতে $R_1, R_2, R_3$ নেওয়ার সময় স্ক্রু **কেবল একই অভিমুখে (ওপরের দিকে)** ঘোরাবে।\n৩. ফলকের ওপরে খুব সামান্য সূক্ষ্ম চকের গুঁড়ো ছড়াবে।",
+      "errors": "১. স্ক্রু বিপরীত দিকে ঘোরানোর ফলে **পিছট ত্রুটি**।\n২. অণুবীক্ষণের ভূমি অনুভূমিক না থাকা।\n৩. আতশ কাচ ছাড়া ভার্নিয়ার পাঠে ত্রুটি।",
+      "viva": [
+        {
+          "q": "চলমান অণুবীক্ষণ যন্ত্রের লঘিষ্ঠ ধ্রুবক কীভাবে বের করা হয়?",
+          "a": "সাধারণত $1\\text{ MSD} = 0.05\\text{ cm}$ ($0.5\\text{ mm}$) এবং $50\\text{ VSD} = 49\\text{ MSD} \\implies \\text{LC} = \\frac{0.05\\text{ cm}}{50} = \\mathbf{0.001\\text{ cm}}$।"
+        },
+        {
+          "q": "পিছট ত্রুটি (Backlash Error) কাকে বলে এবং কীভাবে এড়ানো যায়?",
+          "a": "স্ক্রুর ঘূর্ণনের দিক হঠাৎ উল্টোলে খাঁজের ফাঁকের কারণে রৈখিক গতির বিলম্বকে পিছট ত্রুটি বলে; সমস্ত পাঠ নেওয়ার সময় স্ক্রু **একই দিকে (ঊর্ধ্বমুখী)** ঘুরিয়ে এটি এড়ানো হয়।"
+        },
+        {
+          "q": "একই কাচের আরও মোটা ফলক নিলে লম্ব সরণ ($R_2 - R_1$)-এর কী পরিবর্তন হবে?",
+          "a": "লম্ব সরণ $= t(1 - 1/\\mu) \\propto t$ হওয়ায় **মোটা ফলকে সরণ বাড়বে**, তবে প্রতিসরাঙ্ক $\\mu$ একই থাকবে।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b5",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "উত্তল লেন্স ও সমতল দর্পণের সাহায্যে তরলের প্রতিসরাঙ্ক নির্ণয়",
+      "aim": "**উত্তল লেন্স** ও **সমতল দর্পণের** সাহায্যে স্বচ্ছ তরলের (জল/গ্লিসারিন) **প্রতিসরাঙ্ক ($\\mu_l$)** নির্ণয় করা।",
+      "apparatus": "পাতলা সমোত্তল কাচের লেন্স ($f_g \\approx 15$–$20\\text{ cm}$), সমতল দর্পণ, ক্ল্যাম্পসহ উল্লম্ব স্ট্যান্ড, সূক্ষ্ম আলোক পিন, ড্রপারসহ জল, ওলনদড়ি, মিটার স্কেল ও স্ফেরোমিটার।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb5r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker><marker id='a-pb5g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='26' y1='144' x2='190' y2='144' stroke='#0f172a' stroke-width='2.4'/><path d='M32,144 l-6,8 M48,144 l-6,8 M64,144 l-6,8 M80,144 l-6,8 M96,144 l-6,8 M112,144 l-6,8 M128,144 l-6,8 M144,144 l-6,8 M160,144 l-6,8 M176,144 l-6,8' stroke='#64748b' stroke-width='1.3'/><path d='M64,132 Q108,118 152,132 Q108,144 64,132 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='108' y1='42' x2='108' y2='144' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='74' y1='44' x2='112' y2='44' stroke='#dc2626' stroke-width='2.4'/><line x1='108' y1='44' x2='90' y2='90' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb5r)'/><polyline points='90,90 74,132 74,144' fill='none' stroke='#dc2626' stroke-width='1.6'/><polyline points='108,44 142,132 142,144' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='116' y='48' font-size='10' font-weight='bold' fill='#dc2626'>Pin at fg</text><text x='44' y='172' font-size='10' font-weight='bold' fill='#1e3a8a'>(a) Convex Lens Alone (fg)</text><line x1='236' y1='144' x2='400' y2='144' stroke='#0f172a' stroke-width='2.4'/><path d='M242,144 l-6,8 M258,144 l-6,8 M274,144 l-6,8 M290,144 l-6,8 M306,144 l-6,8 M322,144 l-6,8 M338,144 l-6,8 M354,144 l-6,8 M370,144 l-6,8 M386,144 l-6,8' stroke='#64748b' stroke-width='1.3'/><path d='M274,130 Q318,142 362,130 L362,144 L274,144 Z' fill='#dcfce7' stroke='#15803d' stroke-width='1.4'/><path d='M274,130 Q318,116 362,130 Q318,142 274,130 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='318' y1='22' x2='318' y2='144' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='284' y1='26' x2='322' y2='26' stroke='#15803d' stroke-width='2.4'/><line x1='318' y1='26' x2='300' y2='80' stroke='#15803d' stroke-width='1.6' marker-end='url(#a-pb5g)'/><polyline points='300,80 284,130 284,144' fill='none' stroke='#15803d' stroke-width='1.6'/><polyline points='318,26 352,130 352,144' fill='none' stroke='#15803d' stroke-width='1.6'/><text x='326' y='30' font-size='10' font-weight='bold' fill='#15803d'>Pin at F (&gt; fg)</text><text x='234' y='172' font-size='10' font-weight='bold' fill='#15803d'>(b) Lens + Liquid Film (F)</text></svg>",
+      "svgCaption": "লম্ব-আপতন পদ্ধতি: (a) কেবল উত্তল লেন্স (fg) বনাম (b) কাচ + সমতল-অবতল তরল লেন্স সমবায় (F > fg)",
+      "formula": "১. কাচের লেন্স ও সমতল দর্পণের মাঝে তরলটি একটি **সমতল-অবতল লেন্স** ($f_l < 0$) গঠন করে: $$\\frac{1}{F} = \\frac{1}{f_g} + \\frac{1}{f_l} \\implies \\boxed{f_l = \\frac{f_g F}{f_g - F}}$$\n২. লেন্সের নিচের তলের বক্রতা ব্যাসার্ধ $R$ (স্ফেরোমিটারে $R = \\frac{l^2}{6h} + \\frac{h}{2}$, বা $\\mu_g = 1.5$ সমোত্তল কাচে $R = f_g$) হলে: $$\\boxed{\\mu_l = 1 + \\frac{R}{|f_l|}} \\quad \\left(R = f_g \\text{ হলে } \\mu_l = 2 - \\frac{f_g}{F}\\right)$$",
+      "table": {
+        "headers": [
+          "ব্যবস্থা",
+          "লেন্সের ওপর থেকে $x_1$ (cm)",
+          "দর্পণ থেকে $x_2$ (cm)",
+          "গড় ফোকাস দূরত্ব $\\frac{x_1+x_2}{2}$ (cm)"
+        ],
+        "rows": [
+          [
+            "কেবল লেন্স ($f_g$)",
+            "19.6",
+            "20.4",
+            "$f_g = 20.0\\text{ cm}$"
+          ],
+          [
+            "লেন্স + জল ($F$)",
+            "29.6",
+            "30.4",
+            "$F = 30.0\\text{ cm}$"
+          ],
+          [
+            "তরল লেন্স ($f_l$)",
+            "$f_l = \\frac{(20)(30)}{20 - 30}$",
+            "$= -60.0\\text{ cm}$",
+            "অপসারী সমতল-অবতল"
+          ],
+          [
+            "ফলাফল ($\\mu_w$)",
+            "$R = 20.0\\text{ cm}$",
+            "$\\mu_w = 1 + \\frac{20}{60}$",
+            "$\\mu_w = 1.33$"
+          ]
+        ]
+      },
+      "precautions": "১. লেন্সের নিচে মাত্র **কয়েক ফোঁটা** স্বচ্ছ জল দেবে যাতে কোনো বায়ু বুদ্বুদ না থাকে।\n২. আলোককেন্দ্র সঠিকভাবে ধরতে লেন্সের উপরিভাগ ($x_1$) ও সমতল দর্পণ ($x_2$) উভয় থেকে দূরত্ব মেপে গড় করবে।\n৩. তরলের প্রতিসরাঙ্ক কাচের চেয়ে কম ($\\mu_l < \\mu_g$) হতে হবে।",
+      "errors": "১. তরল স্তরে বায়ু বুদ্বুদ আটকে থাকা।\n২. চোখ ঠিক উল্লম্ব ওপরে না রেখে লম্বন দূর করা।\n৩. বক্রতা ব্যাসার্ধ $R$ পরিমাপে ত্রুটি।",
+      "viva": [
+        {
+          "q": "উত্তল লেন্স ও সমতল দর্পণের মাঝে গঠিত তরল লেন্সটির আকৃতি ও প্রকৃতি কী?",
+          "a": "এটি একটি **সমতল-অবতল (অপসারী) লেন্স** ($f_l < 0$), তাই সমবায়ের ফোকাস দূরত্ব $F$ সর্বদা $f_g$-এর চেয়ে **বড়** হয়।"
+        },
+        {
+          "q": "পিনটিকে ঠিক ফোকাসে রাখলে প্রতিবিম্ব পিনের অগ্রভাগের সাথে মিলে যায় কেন?",
+          "a": "ফোকাস থেকে অপসৃত রশ্মি লেন্স পার হয়ে **সমান্তরাল** হয়, সমতল দর্পণে **লম্বভাবে ($i = 0$)** পড়ে একই পথে ফিরে এসে পুনরায় পিনের অগ্রভাগেই মিলিত হয়।"
+        },
+        {
+          "q": "লেন্সের ওপরের তল ও দর্পণ থেকে মাপা দুটি দূরত্বের গড় নেওয়া হয় কেন?",
+          "a": "প্রতিসম লেন্সের **আলোককেন্দ্র** তার উপরিভাগ ও নিচের দর্পণতলের ঠিক মাঝখানে অবস্থিত।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b6",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "p-n সংযোগ ডায়োডের V–I বৈশিষ্ট্য লেখচিত্র (সম্মুখ ও বিপরীত বায়াস)",
+      "aim": "সিলিকন $p$-$n$ সংযোগ ডায়োডের **সম্মুখ বায়াস** ও **বিপরীত বায়াসে** **$I$–$V$ বৈশিষ্ট্য লেখচিত্র** এঁকে **নি বিভব ($V_k$)** ও **সম্মুখ গতীয় রোধ ($r_d$)** নির্ণয় করা।",
+      "apparatus": "অর্ধপরিবাহী $p$-$n$ ডায়োড কিট (সিলিকন ডায়োড 1N4007), পরিবর্তনশীল DC উৎস ($0$–$3\\text{ V}$ ও $0$–$30\\text{ V}$), দ্বৈত-পাল্লা ভোল্টমিটার, মিলিঅ্যামিটার ($0$–$50\\text{ mA}$), মাইক্রোঅ্যামিটার ($0$–$100\\,\\mu\\text{A}$) ও সুরক্ষা শ্রেণি রোধ ($R_p$)।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='22,136 22,42 46,42' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M46,42 l3,-6 l5,12 l5,-12 l5,12 l5,-12 l3,6' fill='none' stroke='#b45309' stroke-width='1.9' stroke-linejoin='round'/><text x='50' y='28' font-size='9' font-weight='bold' fill='#b45309'>Rp</text><line x1='77' y1='42' x2='90' y2='42' stroke='#0f172a' stroke-width='2'/><circle cx='104' cy='42' r='13' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='94' y='46' font-size='9' font-weight='bold' fill='#1e3a8a'>mA</text><line x1='117' y1='42' x2='142' y2='42' stroke='#0f172a' stroke-width='2'/><polygon points='142,32 142,52 160,42' fill='#dc2626' stroke='#dc2626' stroke-width='1.5'/><line x1='160' y1='31' x2='160' y2='53' stroke='#dc2626' stroke-width='2.8'/><text x='139' y='26' font-size='9' font-weight='bold' fill='#dc2626'>p  n</text><polyline points='160,42 190,42 190,136 122,136' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='130' cy='42' r='2.5' fill='#15803d'/><circle cx='176' cy='42' r='2.5' fill='#15803d'/><polyline points='130,42 130,86 140,86' fill='none' stroke='#15803d' stroke-width='1.7'/><circle cx='153' cy='86' r='13' fill='#dcfce7' stroke='#15803d' stroke-width='1.9'/><text x='148' y='90' font-size='11' font-weight='bold' fill='#15803d'>V</text><polyline points='166,86 176,86 176,42' fill='none' stroke='#15803d' stroke-width='1.7'/><line x1='122' y1='124' x2='122' y2='148' stroke='#dc2626' stroke-width='2'/><line x1='114' y1='130' x2='114' y2='142' stroke='#0f172a' stroke-width='3.4'/><line x1='106' y1='148' x2='130' y2='124' stroke='#1e3a8a' stroke-width='1.4' marker-end='url(#a-pb6)'/><line x1='114' y1='136' x2='22' y2='136' stroke='#0f172a' stroke-width='2'/><text x='32' y='168' font-size='10' font-weight='bold' fill='#dc2626'>Forward: p→+, n→- (mA)</text><line x1='224' y1='102' x2='408' y2='102' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb6)'/><line x1='316' y1='172' x2='316' y2='18' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb6)'/><path d='M316,102 L350,100 Q366,96 378,56 L388,24' fill='none' stroke='#dc2626' stroke-width='2.6'/><path d='M316,102 L248,108 Q240,112 236,158' fill='none' stroke='#1e3a8a' stroke-width='2.6'/><text x='324' y='28' font-size='10' font-weight='bold' fill='#dc2626'>If (mA)</text><text x='322' y='170' font-size='10' font-weight='bold' fill='#1e3a8a'>Ir (μA)</text><text x='382' y='116' font-size='10' font-weight='bold' fill='#0f172a'>+Vf</text><text x='226' y='94' font-size='10' font-weight='bold' fill='#0f172a'>-Vr</text><text x='346' y='118' font-size='9' font-weight='bold' fill='#15803d'>0.7V</text></svg>",
+      "svgCaption": "সম্মুখ বায়াস ডায়োড বর্তনী (শ্রেণিতে সুরক্ষা রোধ ও mA) এবং সিলিকনের পূর্ণাঙ্গ V–I লেখচিত্র",
+      "formula": "১. **নি বা সূচনা বিভব ($V_k$):** যে বিভবের ওপরে সম্মুখ প্রবাহ হঠাৎ খাড়াভাবে বাড়ে (Si: $\\approx 0.7\\text{ V}$, Ge: $\\approx 0.3\\text{ V}$)।\n২. **সম্মুখ গতীয় রোধ ($r_d$):** $$\\boxed{r_d = \\frac{\\Delta V_f}{\\Delta I_f}} \\quad (\\text{সাধারণত } 5\\text{–}30\\,\\Omega)$$",
+      "table": {
+        "headers": [
+          "সম্মুখ $V_f$ (V)",
+          "সম্মুখ $I_f$ (mA)",
+          "বিপরীত $V_r$ (V)",
+          "বিপরীত $I_r$ ($\\mu\\text{A}$)"
+        ],
+        "rows": [
+          [
+            "0.20",
+            "0.0",
+            "2.0",
+            "1.0"
+          ],
+          [
+            "0.50",
+            "0.5",
+            "5.0",
+            "1.5"
+          ],
+          [
+            "0.70 ($V_k$)",
+            "4.0",
+            "10.0",
+            "2.0"
+          ],
+          [
+            "0.80",
+            "18.0",
+            "15.0",
+            "2.5"
+          ]
+        ]
+      },
+      "precautions": "১. ডায়োডের নিরাপদ প্রবাহসীমা যেন না ছাড়ায় সেজন্য শ্রেণিতে সুরক্ষা রোধ রাখবে।\n২. নি বিভবের ($0.6$–$0.8\\text{ V}$) কাছে বিভব **অতি ক্ষুদ্র ধাপে ($0.05$–$0.1\\text{ V}$)** বাড়াবে।\n৩. সাধারণ ডায়োডকে কখনোই বিপরীত বিনাশ বিভব পর্যন্ত তুলবে না—নইলে পুড়ে যাবে।",
+      "errors": "১. কিটের প্যাচ-কর্ড সংযোগ ঢিলে থাকা।\n২. ভুল পাল্লার স্কেল ($3\\text{ V}$ বনাম $30\\text{ V}$) পড়া।\n৩. অ্যানালগ মিটারের শূন্য ত্রুটি।",
+      "viva": [
+        {
+          "q": "সম্মুখ বায়াসে মিলিঅ্যামিটার এবং বিপরীত বায়াসে মাইক্রোঅ্যামিটার ব্যবহার করা হয় কেন?",
+          "a": "সম্মুখ প্রবাহ চলে **সংখ্যাগুরু বাহকের** দ্বারা (বড়, $\\text{mA}$ পাল্লা), কিন্তু বিপরীত সম্পৃক্ত প্রবাহ চলে কেবল তাপীয় **সংখ্যালঘু বাহকের** দ্বারা (অতি ক্ষুদ্র, $\\mu\\text{A}$ পাল্লা)।"
+        },
+        {
+          "q": "সিলিকন ডায়োডে $0.7\\text{ V}$ পর্যন্ত সম্মুখ প্রবাহ প্রায় শূন্য থাকে কেন?",
+          "a": "প্রযুক্ত বিভব অভ্যন্তরীণ **প্রাচীর বিভব ($V_B \\approx 0.7\\text{ V}$)** অতিক্রম না করা পর্যন্ত সংখ্যাগুরু বাহক নিঃশেষিত অঞ্চল পেরোতে পারে না।"
+        },
+        {
+          "q": "$p$-$n$ সংযোগ ডায়োড কি ওহমীয় পরিবাহী?",
+          "a": "**না**—এর $V$–$I$ লেখচিত্র অরৈখিক ও অপ্রতিসম হওয়ায় এটি একটি **অ-ওহমীয়** একমুখী যন্ত্র।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b7",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "সহায়ক উত্তল লেন্সের সাহায্যে উত্তল দর্পণের ফোকাস দূরত্ব নির্ণয়",
+      "aim": "আলোকীয় বেঞ্চে একটি সহায়ক **উত্তল লেন্সের** সাহায্যে **উত্তল দর্পণের ফোকাস দূরত্ব ($f$)** নির্ণয় করা।",
+      "apparatus": "চারটি স্ট্যান্ডসহ আলোকীয় বেঞ্চ, উত্তল দর্পণ ($M$), সহায়ক উত্তল লেন্স ($f_L \\approx 15$–$20\\text{ cm}$), দুটি আলোক পিন ($O, I$), সূচক কাঠি ও স্পিরিট লেভেল।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb7r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='20' y1='94' x2='410' y2='94' stroke='#0f172a' stroke-width='1.5'/><line x1='50' y1='94' x2='50' y2='54' stroke='#dc2626' stroke-width='2.4' marker-end='url(#a-pb7r)'/><text x='40' y='46' font-size='10' font-weight='bold' fill='#dc2626'>O (I)</text><path d='M156,34 Q170,94 156,154 Q142,94 156,34 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='142' y='26' font-size='10' font-weight='bold' fill='#1e3a8a'>Lens L</text><path d='M262,48 Q244,94 262,140' fill='none' stroke='#15803d' stroke-width='2.8'/><path d='M261,56 l7,-4 M257,68 l7,-4 M254,81 l7,-4 M253,94 l7,-4 M254,107 l7,-4 M257,120 l7,-4 M261,132 l7,-4' stroke='#64748b' stroke-width='1.3'/><text x='246' y='38' font-size='10' font-weight='bold' fill='#15803d'>Mirror M</text><line x1='50' y1='54' x2='106' y2='54' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb7r)'/><line x1='106' y1='54' x2='156' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='156' y1='54' x2='210' y2='66' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb7r)'/><line x1='210' y1='66' x2='254' y2='75' stroke='#dc2626' stroke-width='1.6'/><line x1='254' y1='75' x2='350' y2='94' stroke='#15803d' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='50' y1='54' x2='254' y2='116' stroke='#dc2626' stroke-width='1.5'/><line x1='254' y1='116' x2='350' y2='94' stroke='#15803d' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='350' y1='94' x2='350' y2='132' stroke='#1e3a8a' stroke-width='2.4'/><circle cx='350' cy='94' r='3.5' fill='#1e3a8a'/><text x='336' y='84' font-size='10' font-weight='bold' fill='#1e3a8a'>C (I')</text><line x1='254' y1='156' x2='350' y2='156' stroke='#dc2626' stroke-width='2'/><text x='282' y='172' font-size='11' font-weight='bold' fill='#dc2626'>R = MC  ⇒  f = R/2</text></svg>",
+      "svgCaption": "লম্ব-আপতন প্রত্যাবর্তন ব্যবস্থা: বক্রতা কেন্দ্র C অভিমুখী রশ্মি O-তে ফিরে আসে; M সরিয়ে C মাপতে হয়",
+      "formula": "লেন্স $L$ ও তার সদ্‌বিম্ব $I'$-এর মাঝে উত্তল দর্পণ $M$ বসিয়ে এমনভাবে সাজাও যাতে অবশীর্ষ প্রতিবিম্ব বস্তু পিন $O$-এর ওপর মিলে যায় (রশ্মি দর্পণে **লম্বভাবে** পড়ে অর্থাৎ $C$-এর দিকে এগোয়)।\nদর্পণ $M$ সরিয়ে দ্বিতীয় পিন দিয়ে প্রতিবিম্ব $I'$ ($= C$) নির্ণয় করলে বক্রতা ব্যাসার্ধ:\n$$R = (I'\\text{-এর অবস্থান}) - (M\\text{-এর অবস্থান}), \\qquad \\boxed{f = +\\frac{R}{2}}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "বস্তু $O$ (cm)",
+          "লেন্স $L$ (cm)",
+          "দর্পণ $M$ (cm)",
+          "$M$ ছাড়া $I'$ (cm)",
+          "$R = I' - M$ (cm)",
+          "$f = R/2$ (cm)"
+        ],
+        "rows": [
+          [
+            "১",
+            "10.0",
+            "40.0",
+            "55.0",
+            "85.0",
+            "30.0",
+            "$+15.0$"
+          ],
+          [
+            "২",
+            "10.0",
+            "42.0",
+            "53.0",
+            "82.8",
+            "29.8",
+            "$+14.9$"
+          ],
+          [
+            "৩",
+            "10.0",
+            "45.0",
+            "51.5",
+            "81.7",
+            "30.2",
+            "$+15.1$"
+          ],
+          [
+            "গড়",
+            "$R$-এ সূচক",
+            "সংশোধন দাও",
+            "$M$-এ $90^\\circ$ আপতন",
+            "$O, L$ সরাবে না",
+            "গড় $R = 30.0$",
+            "$f = +15.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "১. সহায়ক উত্তল লেন্সের ফোকাস দূরত্ব যথেষ্ট বড় নেবে যাতে তার সদ্‌বিম্ব $I'$ দর্পণ $M$-এর বেশ পেছনে তৈরি হয়।\n২. দর্পণ $M$ সরিয়ে $I'$ মাপার সময় বস্তু পিন $O$ বা লেন্স $L$ **একদমই সরাবে না**।\n৩. দর্পণ $M$ ও প্রতিবিম্ব পিন $I'$-এর মধ্যে সূচক সংশোধন প্রয়োগ করবে।",
+      "errors": "১. দর্পণ সরানোর সময় $O$ বা $L$ নড়ে যাওয়া।\n২. দর্পণ মেরু ও প্রতিবিম্ব পিনের মধ্যে সূচক ত্রুটি।\n৩. লম্বন ত্রুটি সম্পূর্ণ দূর না হওয়া।",
+      "viva": [
+        {
+          "q": "উত্তল লেন্স ছাড়া সরাসরি আলোকীয় বেঞ্চে উত্তল দর্পণের ফোকাস দূরত্ব মাপা যায় না কেন?",
+          "a": "উত্তল দর্পণ সর্বদা দর্পণের পেছনে **অসদ্‌ ও সমশীর্ষ প্রতিবিম্ব** গঠন করে, যা পর্দায় ফেলা বা সরাসরি লম্বন পদ্ধতিতে মাপা যায় না।"
+        },
+        {
+          "q": "প্রতিবিম্ব পিন $O$-এর ওপর মিলে গেলে রশ্মি ঠিক একই পথে ফিরে আসে কেন?",
+          "a": "লেন্স থেকে আগত অভিসারী রশ্মি উত্তল দর্পণে **লম্বভাবে (ব্যাসার্ধ বরাবর)** আপতিত হয়—অর্থাৎ তারা দর্পণের **বক্রতা কেন্দ্র $C$** অভিমুখী হয়।"
+        },
+        {
+          "q": "কার্তেসীয় চিহ্ন প্রথায় উত্তল দর্পণের ফোকাস দূরত্বের চিহ্ন কী?",
+          "a": "**ধনাত্মক ($f > 0$)**, কারণ এর ফোকাস ও বক্রতা কেন্দ্র আপতিত আলোর অভিমুখে দর্পণের পেছনে থাকে।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b8",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "অসংলগ্ন উত্তল লেন্সের সাহায্যে অবতল লেন্সের ফোকাস দূরত্ব নির্ণয়",
+      "aim": "আলোকীয় বেঞ্চে একটি সহায়ক **উত্তল লেন্সের** (অসংলগ্ন অবস্থায়) সাহায্যে অপসারী **অবতল লেন্সের ফোকাস দূরত্ব ($f$)** নির্ণয় করা।",
+      "apparatus": "চারটি স্ট্যান্ডসহ আলোকীয় বেঞ্চ, অবতল লেন্স ($L_2$), সহায়ক উত্তল লেন্স ($L_1$, ক্ষুদ্রতর ফোকাস দূরত্ব), দুটি আলোক পিন ($O, I$), সূচক কাঠি ও মিটার স্কেল।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb8r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker><marker id='a-pb8g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='16' y1='94' x2='414' y2='94' stroke='#0f172a' stroke-width='1.5'/><line x1='40' y1='94' x2='40' y2='54' stroke='#dc2626' stroke-width='2.4' marker-end='url(#a-pb8r)'/><text x='34' y='46' font-size='10' font-weight='bold' fill='#dc2626'>O</text><path d='M134,34 Q148,94 134,154 Q120,94 134,34 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='124' y='26' font-size='10' font-weight='bold' fill='#1e3a8a'>L₁</text><path d='M218,40 Q228,94 218,148 L234,148 Q224,94 234,40 Z' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='218' y='30' font-size='10' font-weight='bold' fill='#dc2626'>L₂</text><line x1='40' y1='54' x2='92' y2='54' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb8r)'/><line x1='92' y1='54' x2='134' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='134' y1='54' x2='184' y2='74' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb8r)'/><line x1='184' y1='74' x2='226' y2='90' stroke='#dc2626' stroke-width='1.6'/><line x1='226' y1='90' x2='288' y2='116' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='226' y1='90' x2='318' y2='113' stroke='#15803d' stroke-width='2' marker-end='url(#a-pb8g)'/><line x1='318' y1='113' x2='376' y2='128' stroke='#15803d' stroke-width='2'/><line x1='288' y1='94' x2='288' y2='116' stroke='#1e3a8a' stroke-width='2' stroke-dasharray='3,2'/><line x1='376' y1='94' x2='376' y2='128' stroke='#15803d' stroke-width='2.4' marker-end='url(#a-pb8g)'/><text x='280' y='84' font-size='10' font-weight='bold' fill='#1e3a8a'>I₁ (+u)</text><text x='362' y='84' font-size='10' font-weight='bold' fill='#15803d'>I₂ (+v)</text><text x='224' y='168' font-size='11' font-weight='bold' fill='#dc2626'>Both u, v &gt; 0  ⇒  f = uv / (u - v) &lt; 0</text></svg>",
+      "svgCaption": "উত্তল লেন্স L₁-এর সদ্‌বিম্ব I₁ অবতল লেন্স L₂-এর অসদ্‌বস্তু (+u) হয়ে চূড়ান্ত সদ্‌বিম্ব I₂ (+v)-এ সরে যায়",
+      "formula": "১. কেবল উত্তল লেন্স $L_1$ বিন্দু $I_1$-এ সদ্‌বিম্ব গঠন করে।\n২. $L_1$ ও $I_1$-এর মাঝে অবতল লেন্স $L_2$ বসালে $I_1$ এর জন্য **অসদ্‌বস্তু** হয় (**$u = +(I_1 - L_2)$**); $L_2$ রশ্মিকে কিছুটা অপসৃত করে দূরে $I_2$-তে চূড়ান্ত সদ্‌বিম্ব (**$v = +(I_2 - L_2)$**, $v > u > 0$) গড়ে:\n$$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} \\implies \\boxed{f = \\frac{uv}{u - v}} \\quad (u < v \\text{ হওয়ায় ঋণাত্মক!})$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "অবতল $L_2$ (cm)",
+          "প্রতিবিম্ব $I_1$ (cm)",
+          "প্রতিবিম্ব $I_2$ (cm)",
+          "$u = +(I_1 - L_2)$",
+          "$v = +(I_2 - L_2)$",
+          "$f = \\frac{uv}{u - v}$ (cm)"
+        ],
+        "rows": [
+          [
+            "১",
+            "55.0",
+            "65.0",
+            "75.0",
+            "$+10.0$",
+            "$+20.0$",
+            "$-20.0$"
+          ],
+          [
+            "২",
+            "53.0",
+            "65.0",
+            "83.0",
+            "$+12.0$",
+            "$+30.0$",
+            "$-20.0$"
+          ],
+          [
+            "৩",
+            "51.0",
+            "65.0",
+            "97.7",
+            "$+14.0$",
+            "$+46.7$",
+            "$-20.0$"
+          ],
+          [
+            "গড়",
+            "$u < |f|$ রাখবে",
+            "$O, L_1$ স্থির",
+            "সরে যাওয়া $I_2$",
+            "সূচক সংশোধন",
+            "উভয় $u, v > 0$",
+            "গড় $f = -20.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "১. দূরত্ব $u = L_2 I_1$ অবশ্যই **$|f_2|$-এর চেয়ে কম** রাখবে, নইলে নির্গত রশ্মি অপসারী হয়ে কোনো সদ্‌বিম্ব $I_2$ গঠিত হবে না!\n২. সহায়ক উত্তল লেন্স $L_1$-এর ক্ষমতা অবতল লেন্স $L_2$-এর চেয়ে বেশি (কম ফোকাস দূরত্ব) নেবে।\n৩. $I_1$ মাপার পর $O$ বা $L_1$ সরাবে না।",
+      "errors": "১. $u \\ge |f_2|$ নিয়ে ফেলায় প্রতিবিম্ব অসদ্‌ হয়ে যাওয়া।\n২. $u$ ও $v$-এর সূচক ত্রুটি।\n৩. $L_1$ ও $L_2$-এর আলোককেন্দ্র সমাক্ষ না থাকা।",
+      "viva": [
+        {
+          "q": "অবতল লেন্সের এই পরীক্ষায় $u$ এবং $v$ উভয়ই ধনাত্মক হয় কেন?",
+          "a": "কারণ $I_1$ লেন্স $L_2$-এর **ডান (নির্গমন) পাশে** থাকায় তা **অসদ্‌বস্তু ($u > 0$)** এবং চূড়ান্ত সদ্‌বিম্ব $I_2$-ও ডান পাশেই গঠিত হয় ($v > 0$, এবং $v > u$)।"
+        },
+        {
+          "q": "যদি $u = L_2 I_1$-এর মান $|f_2|$-এর চেয়ে বেশি রাখা হয় তবে কী ঘটবে?",
+          "a": "$\\frac{1}{v} = \\frac{1}{u} - \\frac{1}{|f_2|} < 0$ হওয়ায় নির্গত রশ্মি অপসারী হয়ে যাবে এবং চূড়ান্ত প্রতিবিম্ব $I_2$ **অসদ্‌** হয়ে যাবে (বেঞ্চে মাপা যাবে না!)।"
+        },
+        {
+          "q": "দুটি লেন্স পরস্পর সংলগ্ন রেখে ($1/F = 1/f_1 + 1/f_2$) এই পরীক্ষা করার শর্ত কী?",
+          "a": "উত্তল লেন্সের ক্ষমতা বেশি ($f_1 < |f_2|$) হতে হবে যাতে সংলগ্ন সমবায়টি সামগ্রিকভাবে **অভিসারী ($F > 0$)** থাকে।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b9",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "WBCHSE"
+      ],
+      "title": "অবতল দর্পণের সাহায্যে তরলের প্রতিসরাঙ্ক নির্ণয়",
+      "aim": "একটি **অবতল দর্পণের** সাহায্যে স্বচ্ছ তরলের (জলের) **প্রতিসরাঙ্ক ($\\mu$)** নির্ণয় করা।",
+      "apparatus": "বৃহৎ ফোকাস দূরত্বের অবতল দর্পণ ($f \\approx 15$–$20\\text{ cm}$), ক্ল্যাম্পসহ উল্লম্ব স্ট্যান্ড, সূক্ষ্ম আলোক পিন, ড্রপারসহ জল, ওলনদড়ি ও মিটার স্কেল।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb9r' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#dc2626'/></marker><marker id='a-pb9g' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#15803d'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><path d='M46,136 Q108,156 170,136' fill='none' stroke='#1e3a8a' stroke-width='2.8'/><path d='M54,140 l-4,7 M70,144 l-4,7 M86,147 l-4,7 M102,148 l-4,7 M118,148 l-4,7 M134,146 l-4,7 M150,143 l-4,7 M164,139 l-4,7' stroke='#64748b' stroke-width='1.3'/><line x1='108' y1='32' x2='108' y2='146' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='74' y1='34' x2='112' y2='34' stroke='#dc2626' stroke-width='2.4'/><line x1='108' y1='34' x2='85' y2='88' stroke='#dc2626' stroke-width='1.6' marker-end='url(#a-pb9r)'/><line x1='85' y1='88' x2='62' y2='141' stroke='#dc2626' stroke-width='1.6'/><line x1='108' y1='34' x2='154' y2='141' stroke='#dc2626' stroke-width='1.5'/><text x='116' y='38' font-size='10' font-weight='bold' fill='#dc2626'>Pin at C (R)</text><text x='42' y='172' font-size='10' font-weight='bold' fill='#1e3a8a'>(a) Empty Mirror: R</text><path d='M256,136 Q318,156 380,136 L256,136 Z' fill='#dcfce7' stroke='#15803d' stroke-width='1.4'/><path d='M256,136 Q318,156 380,136' fill='none' stroke='#1e3a8a' stroke-width='2.8'/><path d='M264,140 l-4,7 M280,144 l-4,7 M296,147 l-4,7 M312,148 l-4,7 M328,148 l-4,7 M344,146 l-4,7 M360,143 l-4,7 M374,139 l-4,7' stroke='#64748b' stroke-width='1.3'/><line x1='318' y1='58' x2='318' y2='146' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='284' y1='64' x2='322' y2='64' stroke='#15803d' stroke-width='2.4'/><line x1='318' y1='64' x2='298' y2='104' stroke='#15803d' stroke-width='1.6' marker-end='url(#a-pb9g)'/><polyline points='298,104 282,136 274,142' fill='none' stroke='#15803d' stroke-width='1.6'/><polyline points='318,64 354,136 362,142' fill='none' stroke='#15803d' stroke-width='1.6'/><text x='326' y='68' font-size='10' font-weight='bold' fill='#15803d'>Pin at C' (R')</text><text x='234' y='172' font-size='10' font-weight='bold' fill='#15803d'>(b) With Liquid: μ = R / R'</text></svg>",
+      "svgCaption": "খালি অবতল দর্পণে C (R) থেকে রশ্মি ফেরে; পাতলা তরল ঢাললে প্রতিসরণের ফলে লম্বনহীন বিন্দু নিচে C' (R')-এ নামে",
+      "formula": "১. খালি অবতল দর্পণের ওপরে পিনের অগ্রভাগ ও অবশীর্ষ প্রতিবিম্বের লম্বনহীন বিন্দুর দূরত্ব $= R$ (প্রকৃত বক্রতা ব্যাসার্ধ)।\n২. দর্পণে সামান্য জল ঢাললে প্রতিসরণের ফলে রশ্মি অভিলম্বের দিকে বাঁকে, তাই নতুন লম্বনহীন বিন্দু নিচে $R'$ (আপাত বক্রতা ব্যাসার্ধ) উচ্চতায় নামে:\n$$\\boxed{\\mu = \\frac{\\text{প্রকৃত বক্রতা ব্যাসার্ধ}}{\\text{আপাত বক্রতা ব্যাসার্ধ}} = \\frac{R}{R'}}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "খালি দর্পণ $R$ (cm)",
+          "জলসহ দর্পণ $R'$ (cm)",
+          "$\\mu = R / R'$"
+        ],
+        "rows": [
+          [
+            "১",
+            "36.0",
+            "27.0",
+            "1.333"
+          ],
+          [
+            "২",
+            "36.2",
+            "27.2",
+            "1.331"
+          ],
+          [
+            "৩",
+            "35.8",
+            "26.9",
+            "1.331"
+          ],
+          [
+            "গড়",
+            "মেরু থেকে মাপবে",
+            "পাতলা তরল স্তর",
+            "গড় $\\mu = 1.33$"
+          ]
+        ]
+      },
+      "precautions": "১. দর্পণের কেন্দ্রীয় অংশটুকু ঢাকে এমন **অতি পাতলা স্তরের** স্বচ্ছ জল ঢালবে যাতে দর্পণের মেরু ও জলতলের দূরত্ব কার্যত একই হয়।\n২. অবতল দর্পণটিকে টেবিলে ঠিক **অনুভূমিকভাবে** রাখবে।\n৩. পিনের অন্তত $30\\text{ cm}$ ওপর থেকে এক চোখে লম্বন ত্রুটি দূর করবে।",
+      "errors": "১. জলের স্তর বেশি পুরু হলে মেরু ও জলতলের উচ্চতার পার্থক্যজনিত ত্রুটি।\n২. দর্পণ সামান্য কাত হয়ে থাকা।\n৩. লম্বন ত্রুটি থেকে যাওয়া।",
+      "viva": [
+        {
+          "q": "অবতল দর্পণে জল ঢালার পর লম্বনহীন বিন্দুটি নিচে ($R' < R$) নেমে আসে কেন?",
+          "a": "জলে প্রবেশের সময় রশ্মি **অভিলম্বের দিকে বেঁকে** যেন $C$ থেকে আসছে এমনভাবে দর্পণে লম্বভাবে পড়ে এবং একই পথে ফিরে অপেক্ষাকৃত নিচু বিন্দু $C'$-এ ($R' = R/\\mu$) মিলিত হয়।"
+        },
+        {
+          "q": "দর্পণে খুব সামান্য (পাতলা স্তর) জল ঢালতে বলা হয় কেন?",
+          "a": "সরলীকৃত সূত্র $\\mu = R/R'$-এ জলের গভীরতা $d \\ll R$ ধরা হয়; পুরু স্তর ($d$) নিলে প্রকৃত সূত্র হবে $\\mu = \\frac{R - d}{R' - d}$।"
+        },
+        {
+          "q": "এই পদ্ধতিতে কি স্ফেরোমিটার বা কাচের প্রতিসরাঙ্ক জানার দরকার পড়ে?",
+          "a": "**না!** মাত্র দুটি উল্লম্ব দূরত্ব ($R$ ও $R'$) মেপেই সরাসরি তরলের প্রতিসরাঙ্ক $\\mu$ নির্ণয় করা যায়।"
+        }
+      ]
+    },
+    {
+      "id": "exp-b10",
+      "section": "B",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "জেনার ডায়োডের বিপরীত বৈশিষ্ট্য লেখচিত্র ও বিনাশ বিভব (VZ) নির্ণয়",
+      "aim": "একটি **জেনার ডায়োডের বিপরীত $I$–$V$ বৈশিষ্ট্য লেখচিত্র** এঁকে তার **জেনার বিনাশ বিভব ($V_Z$)** নির্ণয় করা।",
+      "apparatus": "জেনার ডায়োড ($V_Z \\approx 5.1\\text{ V}$ বা $6.2\\text{ V}$), পরিবর্তনশীল DC উৎস ($0$–$15\\text{ V}$), ভোল্টমিটার ($0$–$10\\text{ V}$), মিলিঅ্যামিটার ($0$–$50\\text{ mA}$), প্রবাহ-নিয়ন্ত্রক শ্রেণি রোধ ($R_S \\approx 200\\,\\Omega$) ও সংযোগী তার।",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a-pb10' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M0 1 L10 5 L0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='22,136 22,42 52,42' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M52,42 l4,-7 l6,14 l6,-14 l6,14 l6,-14 l4,7' fill='none' stroke='#b45309' stroke-width='2' stroke-linejoin='round'/><text x='62' y='28' font-size='10' font-weight='bold' fill='#b45309'>Rs</text><line x1='86' y1='42' x2='108' y2='42' stroke='#0f172a' stroke-width='2'/><circle cx='122' cy='42' r='13' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='112' y='46' font-size='9' font-weight='bold' fill='#1e3a8a'>mA</text><polyline points='135,42 174,42 174,136 116,136' fill='none' stroke='#0f172a' stroke-width='2'/><polygon points='164,102 184,102 174,82' fill='#dc2626' stroke='#dc2626' stroke-width='1.5'/><polyline points='160,76 165,82 183,82 188,88' fill='none' stroke='#dc2626' stroke-width='2.6' stroke-linecap='round'/><circle cx='174' cy='60' r='2.5' fill='#15803d'/><circle cx='174' cy='120' r='2.5' fill='#15803d'/><polyline points='174,60 206,60 206,120 174,120' fill='none' stroke='#15803d' stroke-width='1.7'/><circle cx='206' cy='90' r='13' fill='#dcfce7' stroke='#15803d' stroke-width='1.9'/><text x='201' y='94' font-size='11' font-weight='bold' fill='#15803d'>V</text><line x1='116' y1='124' x2='116' y2='148' stroke='#dc2626' stroke-width='2'/><line x1='108' y1='130' x2='108' y2='142' stroke='#0f172a' stroke-width='3.4'/><line x1='100' y1='148' x2='124' y2='124' stroke='#1e3a8a' stroke-width='1.4' marker-end='url(#a-pb10)'/><line x1='108' y1='136' x2='22' y2='136' stroke='#0f172a' stroke-width='2'/><text x='22' y='168' font-size='10' font-weight='bold' fill='#dc2626'>Reverse Bias (+ to Cathode)</text><line x1='246' y1='44' x2='408' y2='44' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb10)'/><line x1='388' y1='22' x2='388' y2='168' stroke='#0f172a' stroke-width='1.6' marker-end='url(#a-pb10)'/><path d='M388,44 L306,48 Q294,50 292,72 L290,154' fill='none' stroke='#dc2626' stroke-width='2.8'/><line x1='292' y1='44' x2='292' y2='72' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='3,2'/><text x='246' y='34' font-size='10' font-weight='bold' fill='#0f172a'>-Vr (V)</text><text x='352' y='168' font-size='10' font-weight='bold' fill='#0f172a'>-Ir (mA)</text><text x='278' y='34' font-size='10' font-weight='bold' fill='#1e3a8a'>-VZ</text><text x='298' y='118' font-size='10' font-weight='bold' fill='#dc2626'>Sharp Zener</text><text x='298' y='132' font-size='10' font-weight='bold' fill='#dc2626'>Breakdown</text></svg>",
+      "svgCaption": "শ্রেণি সুরক্ষা রোধ Rs-সহ বিপরীত-বায়াস জেনার ডায়োড বর্তনী ও ৩য় পাদে তীক্ষ্ণ জেনার বিনাশ বক্ররেখা",
+      "formula": "বিপরীত বায়াসে প্রযুক্ত বিভব **জেনার বিনাশ বিভবে ($V_Z$)** পৌঁছানো অবধি প্রবাহ প্রায় শূন্য থাকে; $V_Z$-এ পৌঁছেই স্থির বিভবে বিপরীত প্রবাহ প্রায় উল্লম্বভাবে বেড়ে যায়:\n$$\\text{বিনাশ অঞ্চলে গতীয় রোধ: } r_Z = \\frac{\\Delta V_Z}{\\Delta I_Z} \\; (\\text{অতি ক্ষুদ্র}), \\qquad P_{\\max} = V_Z I_{Z,\\max}$$",
+      "table": {
+        "headers": [
+          "পর্যবেক্ষণ",
+          "বিপরীত বিভব $V_r$ (V)",
+          "বিপরীত প্রবাহ $I_r$ (mA)",
+          "অঞ্চল"
+        ],
+        "rows": [
+          [
+            "১",
+            "2.0",
+            "0.0",
+            "কাট-অফ"
+          ],
+          [
+            "২",
+            "4.5",
+            "0.2",
+            "বিনাশ-পূর্ব"
+          ],
+          [
+            "৩",
+            "5.1 ($V_Z$)",
+            "5.0",
+            "জেনার বিনাশ শুরু"
+          ],
+          [
+            "৪",
+            "5.15",
+            "25.0",
+            "স্থির-বিভব নিয়ন্ত্রণ অঞ্চল"
+          ]
+        ]
+      },
+      "precautions": "১. বিনাশ দশায় জেনার ডায়োড পুড়ে যাওয়া রোধে **শ্রেণি রোধ $R_S$** অবশ্যই বর্তনীতে রাখবে।\n২. $V_Z$-এর কাছাকাছি বিভব **$0.1\\text{ V}$ ক্ষুদ্র ধাপে** বাড়াবে—বিনাশ শুরু হতেই প্রবাহ দ্রুত বাড়ে।\n৩. বিপরীত বায়াসের জন্য ক্যাথোড রিং ($n$-দিক) ব্যাটারির ধনাত্মক মেরুতে যুক্ত করবে।",
+      "errors": "১. সর্বোচ্চ নিরাপদ ক্ষমতার ($V_Z I_Z > P_{\\max}$) সীমা ছাড়ানো।\n২. ভুল মেরুতা (সম্মুখ বায়াস দিলে $V_Z$-এর বদলে সাধারণ $0.7\\text{ V}$ ডায়োড রেখা আসবে!)।\n৩. মিটারের শূন্য ত্রুটি।",
+      "viva": [
+        {
+          "q": "ভুল করে জেনার ডায়োডকে সম্মুখ বায়াসে যুক্ত করলে কী হবে?",
+          "a": "এটি সাধারণ সিলিকন ডায়োডের মতোই **$0.7\\text{ V}$**-এ পরিবহণ শুরু করবে এবং $V_Z$-এ ভোল্টেজ নিয়ন্ত্রণ করতে পারবে না।"
+        },
+        {
+          "q": "প্রতিটি জেনার ডায়োড বর্তনীতে শ্রেণি রোধ $R_S$ থাকা বাধ্যতামূলক কেন?",
+          "a": "বিপরীত বিনাশ ঘটলে জেনার রোধ অতি ক্ষুদ্র হয়ে যায়; $R_S$ না থাকলে অত্যধিক প্রবাহ ও তাপক্ষয়ে ($V_Z I_Z$) ডায়োডটি তৎক্ষণাৎ পুড়ে যাবে।"
+        },
+        {
+          "q": "জেনার লেখচিত্রের উল্লম্ব অংশটির প্রধান ব্যবহারিক প্রয়োগ কী?",
+          "a": "**DC ভোল্টেজ নিয়ন্ত্রক (Voltage Regulator)** হিসেবে—ইনপুট বিভব বা ভারপ্রবাহ বদলালেও আউটপুট বিভব $V_Z$-এ স্থির রাখে।"
+        }
+      ]
     }
   ],
   "viva": []
