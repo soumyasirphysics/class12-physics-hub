@@ -472,12 +472,42 @@
         {
           "mark": "1M",
           "label": "Work Done by Steady Current & Heat Dissipated ($H$)",
-          "math": "When a steady current $I$ flows through a resistor $R$ across potential difference $V$ for time $t$, charge $q = It$ moves through potential drop $V$. Work done by the source converts into heat:\n$$W = H = qV = VIt$$\nUsing Ohm's law ($V = IR$ and $I = V/R$):\n$$\\boxed{H = VIt = I^2 R t = \\frac{V^2}{R}t} \\quad (\\text{Joule's Law: } H \\propto I^2 R t)$$"
+          "math": "When a steady current $I$ flows through a resistor $R$ across potential difference $V$ for time $t$, charge $q = It$ moves through potential drop $V$. Work done by the source converts into heat:"
+        },
+        {
+          "mark": "$$W = H = qV = VIt$$",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "Using Ohm's law ($V = IR$ and $I = V/R$):",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "$$\\boxed{H = VIt = I^2 R t = \\frac{V^2}{R}t} \\quad (\\text{Joule's Law: } H \\propto I^2 R t)$$",
+          "label": "Step",
+          "math": ""
         },
         {
           "mark": "1M",
           "label": "Electrical Power ($P$) & Series vs. Parallel Rule",
-          "math": "Rate of electrical energy dissipation (power $P = W/t$):\n$$\\boxed{P = VI = I^2 R = \\frac{V^2}{R}} \\quad (\\text{SI unit: watt, W})$$\n- **Series ($I$ same):** Use $P = I^2 R \\implies P \\propto R$ (higher resistance glows brighter).\n- **Parallel ($V$ same):** Use $P = \\frac{V^2}{R} \\implies P \\propto \\frac{1}{R}$ (lower resistance glows brighter)."
+          "math": "Rate of electrical energy dissipation (power $P = W/t$):"
+        },
+        {
+          "mark": "$$\\boxed{P = VI = I^2 R = \\frac{V^2}{R}} \\quad (\\text{SI unit: watt, W})$$",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- **Series ($I$ same):** Use $P = I^2 R \\implies P \\propto R$ (higher resistance glows brighter).",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- **Parallel ($V$ same):** Use $P = \\frac{V^2}{R} \\implies P \\propto \\frac{1}{R}$ (lower resistance glows brighter).",
+          "label": "Step",
+          "math": ""
         }
       ]
     },
@@ -496,12 +526,32 @@
         {
           "mark": "1M",
           "label": "Expression for Terminal Voltage $V$ as a Function of Load $R$",
-          "math": "For a cell of EMF $E$ and internal resistance $r$ connected across external load resistance $R$, circuit current is $I = \\frac{E}{R + r}$. Hence terminal potential difference across $R$ is:\n$$V = IR = \\frac{ER}{R + r} = \\boxed{\\frac{E}{1 + r/R}}$$"
+          "math": "For a cell of EMF $E$ and internal resistance $r$ connected across external load resistance $R$, circuit current is $I = \\frac{E}{R + r}$. Hence terminal potential difference across $R$ is:"
+        },
+        {
+          "mark": "$$V = IR = \\frac{ER}{R + r} = \\boxed{\\frac{E}{1 + r/R}}$$",
+          "label": "Step",
+          "math": ""
         },
         {
           "mark": "1M",
           "label": "Limiting Cases & Nature of $V$ vs. $R$ Curve",
-          "math": "- **At $R = 0$ (short circuit):** $V = 0$ and maximum current $I_{\\max} = E/r$.\n- **At $R = r$ (maximum power transfer):** $V = \\frac{E}{2}$.\n- **As $R \\to \\infty$ (open circuit):** $r/R \\to 0 \\implies \\boxed{V \\to E}$ asymptotically.\nThus the $V$–$R$ curve starts at $(0, 0)$, passes through $(r, E/2)$, and approaches the horizontal line $V = E$ as $R$ becomes large."
+          "math": "- **At $R = 0$ (short circuit):** $V = 0$ and maximum current $I_{\\max} = E/r$."
+        },
+        {
+          "mark": "- **At $R = r$ (maximum power transfer):** $V = \\frac{E}{2}$.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "- **As $R \\to \\infty$ (open circuit):** $r/R \\to 0 \\implies \\boxed{V \\to E}$ asymptotically.",
+          "label": "Step",
+          "math": ""
+        },
+        {
+          "mark": "Thus the $V$–$R$ curve starts at $(0, 0)$, passes through $(r, E/2)$, and approaches the horizontal line $V = E$ as $R$ becomes large.",
+          "label": "Step",
+          "math": ""
         }
       ]
     }
