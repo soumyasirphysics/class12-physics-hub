@@ -1,0 +1,976 @@
+{
+  "labels": {
+    "printBtn": "Print Strategy A4",
+    "backBtn": "Back to Chapters",
+    "tabAll": "All 5 Analyses",
+    "tabWeight": "1. 5-Yr Weightage",
+    "tabRoi": "2. ROI Matrix",
+    "tabDna": "3. Question DNA",
+    "tabRep": "4. Repeat Hotlist",
+    "tabBp": "5. Paper Blueprint",
+    "sec1Title": "1. 5-Year Chapter Weightage (2022–2026) — Click Any Chapter to Study",
+    "clickHint": "Sorted High → Low",
+    "sec2Title": "2. Marks-per-Hour \"ROI Matrix\" (Smart Revision Order)",
+    "roiQuick": "Quick-Win Boosters (High Marks / Low Effort)",
+    "roiQuickSub": "Lock these down first for fastest guaranteed marks",
+    "roiHeavy": "Heavyweight Anchors (High Marks / High Effort)",
+    "roiHeavySub": "Drive 5M & 3M sections — revise derivations daily",
+    "roiTrap": "Numerical & Precision Zones (Medium / High Care)",
+    "roiTrapSub": "Signs, loop rules & lens conventions decide full marks",
+    "sec3Title": "3. Question-Format DNA per Chapter (How Each Chapter Is Tested)",
+    "legDer": "Derivations & Proofs",
+    "legNum": "Numericals",
+    "legCon": "Conceptual, Graphs & Diagrams",
+    "sec4Title": "4. \"4-of-5 Years\" Guaranteed Repeat Tracker (3M & 5M Hotlist)",
+    "hotCount": "Must-Do Topics",
+    "thCh": "Ch",
+    "thTopic": "High-Frequency Board Topic",
+    "thMarks": "Marks",
+    "thFreq": "5-Yr Freq",
+    "thAction": "Action",
+    "studyBtn": "Open Ch",
+    "sec5Title": "5. Exam-Hall Section Blueprint & Ideal Time-Budget",
+    "thSec": "Section",
+    "thQType": "Question Pattern",
+    "thTime": "Target Time",
+    "thTip": "Exam-Hall Strategy"
+  },
+  "boards": {
+    "CBSE": {
+      "title": "CBSE Class 12 Physics — 5-Year Trend & 2026–27 Board Strategy",
+      "subtitle": "5-Year Trend Analysis & 2026–27 Strategy | CBSE (Code 042)",
+      "note": "Post-rationalization 70M blueprint (strictly excluding deleted topics: potentiometer, transistors, radioactivity, LC oscillations, Davisson–Germer).",
+      "duration": "3 Hours | 70 Marks",
+      "kpis": [
+        {
+          "label": "Top-Scoring Unit",
+          "val": "Optics + EM Waves (18M)",
+          "sub": "25.7% of paper; Ray Optics leads at ~9–10M"
+        },
+        {
+          "label": "Competency Share",
+          "val": "~50% (35 / 70M)",
+          "sub": "Case studies, A–R, graphs & application Qs"
+        },
+        {
+          "label": "Fastest 19 Marks",
+          "val": "Ch 14 + Ch 11–13",
+          "sub": "Semiconductors (7M) + Modern Physics (12M)"
+        },
+        {
+          "label": "5-Mark Core",
+          "val": "3 Qs (15M)",
+          "sub": "Mostly Ch 1/2, Ch 4/7 & Ch 9/10 with internal choice"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "ch09-ray-optics",
+          "num": "CH 9",
+          "name": "Ray Optics & Optical Instruments",
+          "avg": 9.5,
+          "marksLabel": "9–10M",
+          "roi": "heavy",
+          "trendNote": "Guaranteed 5M or 4M case study (Lens Maker, Prism, Telescope/Microscope)."
+        },
+        {
+          "id": "ch14-semiconductors",
+          "num": "CH 14",
+          "name": "Semiconductor Electronics",
+          "avg": 7,
+          "marksLabel": "7M",
+          "roi": "quick",
+          "trendNote": "Highest ROI chapter — Energy bands, p-n junction V–I & Full-Wave Rectifier every year."
+        },
+        {
+          "id": "ch03-current-elec",
+          "num": "CH 3",
+          "name": "Current Electricity",
+          "avg": 6,
+          "marksLabel": "6M",
+          "roi": "trap",
+          "trendNote": "Heavy numerical zone: Kirchhoff loops, Wheatstone bridge & drift velocity."
+        },
+        {
+          "id": "ch01-charges-fields",
+          "num": "CH 1",
+          "name": "Electric Charges & Fields",
+          "avg": 5.5,
+          "marksLabel": "5–6M",
+          "roi": "heavy",
+          "trendNote": "Gauss's Law derivations + electric dipole field/torque repeat almost annually."
+        },
+        {
+          "id": "ch04-moving-charges",
+          "num": "CH 4",
+          "name": "Moving Charges & Magnetism",
+          "avg": 5.5,
+          "marksLabel": "5–6M",
+          "roi": "heavy",
+          "trendNote": "Moving-coil galvanometer, force between parallel wires & Biot–Savart."
+        },
+        {
+          "id": "ch10-wave-optics",
+          "num": "CH 10",
+          "name": "Wave Optics",
+          "avg": 5.5,
+          "marksLabel": "5–6M",
+          "roi": "trap",
+          "trendNote": "Huygens reflection/refraction proof, YDSE intensity & single-slit diffraction."
+        },
+        {
+          "id": "ch07-ac",
+          "num": "CH 7",
+          "name": "Alternating Current",
+          "avg": 5,
+          "marksLabel": "5M",
+          "roi": "heavy",
+          "trendNote": "Series LCR phasor/resonance, power factor & step-up/down transformer."
+        },
+        {
+          "id": "ch02-potential-cap",
+          "num": "CH 2",
+          "name": "Electrostatic Potential & Capacitance",
+          "avg": 4.5,
+          "marksLabel": "4–5M",
+          "roi": "trap",
+          "trendNote": "Parallel-plate capacitor with dielectric slab & energy redistribution numericals."
+        },
+        {
+          "id": "ch06-emi",
+          "num": "CH 6",
+          "name": "Electromagnetic Induction",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "trap",
+          "trendNote": "Lenz's law polarity, motional EMF, mutual inductance of coaxial solenoids & AC generator."
+        },
+        {
+          "id": "ch11-dual-nature",
+          "num": "CH 11",
+          "name": "Dual Nature of Radiation & Matter",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "quick",
+          "trendNote": "Photoelectric graphs ($K_{\\max}$ vs $\\nu$, $I$ vs $V$) + de Broglie wavelength ratios."
+        },
+        {
+          "id": "ch12-atoms",
+          "num": "CH 12",
+          "name": "Atoms",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "quick",
+          "trendNote": "Bohr's postulates, $r_n / E_n$ derivation & hydrogen spectral series transitions."
+        },
+        {
+          "id": "ch13-nuclei",
+          "num": "CH 13",
+          "name": "Nuclei",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "quick",
+          "trendNote": "Binding energy per nucleon curve, mass defect ($1\\text{ u}=931.5\\text{ MeV}$), fission & fusion."
+        },
+        {
+          "id": "ch08-em-waves",
+          "num": "CH 8",
+          "name": "Electromagnetic Waves",
+          "avg": 3,
+          "marksLabel": "3M",
+          "roi": "quick",
+          "trendNote": "Compact 1-hour revision: EM spectrum uses, displacement current & $\\vec{E}, \\vec{B}$ wave equations."
+        },
+        {
+          "id": "ch05-magnetism-matter",
+          "num": "CH 5",
+          "name": "Magnetism & Matter",
+          "avg": 2.5,
+          "marksLabel": "2–3M",
+          "roi": "quick",
+          "trendNote": "Dia/Para/Ferromagnetic comparison & temperature behavior (Earth magnetism deleted)."
+        }
+      ],
+      "blueprint": [
+        {
+          "sec": "Sec A",
+          "type": "12 MCQs + 4 Assertion–Reason (1M each)",
+          "marks": "16M",
+          "time": "25 min",
+          "tip": "Solve easy conceptuals in 1 pass; avoid wasting >2 min on a tricky A–R."
+        },
+        {
+          "sec": "Sec B",
+          "type": "5 Very Short Answer Qs (2M each)",
+          "marks": "10M",
+          "time": "20 min",
+          "tip": "Write formula + 2 crisp bullet points; underline final SI unit."
+        },
+        {
+          "sec": "Sec C",
+          "type": "7 Short Answer Qs (3M each)",
+          "marks": "21M",
+          "time": "50 min",
+          "tip": "Core rank-maker: always draw neat labelled diagrams & show step-by-step substitution."
+        },
+        {
+          "sec": "Sec D",
+          "type": "2 Case-Based Qs (4M each)",
+          "marks": "8M",
+          "time": "20 min",
+          "tip": "Read questions BEFORE the paragraph; answers usually map to standard NCERT formulas."
+        },
+        {
+          "sec": "Sec E",
+          "type": "3 Long Answer Qs (5M each, internal choice)",
+          "marks": "15M",
+          "time": "50 min",
+          "tip": "Pick the derivation + short numerical choice over pure conceptual essay choices."
+        },
+        {
+          "sec": "Buffer",
+          "type": "Revision, Units, Signs & Diagram Arrows",
+          "marks": "—",
+          "time": "15 min",
+          "tip": "Verify ray arrows, circuit polarities, boxed final answers & skipped A–R items."
+        }
+      ],
+      "blueprintNote": "**CBSE Marking Rule:** Every numerical carries step marks (Formula 0.5–1M, Substitution 0.5–1M, Result with SI unit 0.5M). Never leave any numerical blank."
+    },
+    "ISC": {
+      "title": "ISC Class 12 Physics — 5-Year Trend & 2027 Board Strategy",
+      "subtitle": "5-Year Trend Analysis & 2027 Strategy | ISC (Code 861)",
+      "note": "70M theory blueprint across Sections A–D. Note that ISC retains Potentiometer (Ch 3), Optical Dispersion, and Zener/LED/Photodiode (Ch 14).",
+      "duration": "3 Hours | 70 Marks",
+      "kpis": [
+        {
+          "label": "Half the Paper",
+          "val": "Optics + Mag/AC (36M)",
+          "sub": "Optics (18M) + EM Waves (2M) + Mag/EMI/AC (16M)"
+        },
+        {
+          "label": "Sec C Weightage",
+          "val": "27 / 70 Marks (38.6%)",
+          "sub": "Nine 3M analytical/numerical Qs decide 95+ scores"
+        },
+        {
+          "label": "ISC Exclusive Must-Dos",
+          "val": "Potentiometer + Zener",
+          "sub": "High repeat probability in Sec C & Sec D"
+        },
+        {
+          "label": "Reading Time",
+          "val": "15 Min Bonus",
+          "sub": "Use it to lock your Sec C & Sec D internal choices"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "ch09-ray-optics",
+          "num": "CH 9",
+          "name": "Ray Optics & Optical Instruments",
+          "avg": 11,
+          "marksLabel": "10–12M",
+          "roi": "heavy",
+          "trendNote": "Largest ISC chapter: Lens Maker, Prism/Dispersion, Telescope & Compound Microscope."
+        },
+        {
+          "id": "ch10-wave-optics",
+          "num": "CH 10",
+          "name": "Wave Optics",
+          "avg": 7,
+          "marksLabel": "7M",
+          "roi": "trap",
+          "trendNote": "Huygens proofs, YDSE fringe width/shift, single-slit diffraction & Brewster/Malus law."
+        },
+        {
+          "id": "ch14-semiconductors",
+          "num": "CH 14",
+          "name": "Semiconductor Electronics",
+          "avg": 7,
+          "marksLabel": "7M",
+          "roi": "quick",
+          "trendNote": "Rectifiers, Zener voltage regulator, LED, Photodiode & Solar cell."
+        },
+        {
+          "id": "ch03-current-elec",
+          "num": "CH 3",
+          "name": "Current Electricity",
+          "avg": 6,
+          "marksLabel": "6M",
+          "roi": "trap",
+          "trendNote": "Kirchhoff loops, Meter Bridge & Potentiometer (EMF comparison + internal resistance)."
+        },
+        {
+          "id": "ch01-charges-fields",
+          "num": "CH 1",
+          "name": "Electric Charges & Fields",
+          "avg": 5,
+          "marksLabel": "5M",
+          "roi": "heavy",
+          "trendNote": "Gauss's theorem (line/sheet/shell) + axial/equatorial dipole derivations."
+        },
+        {
+          "id": "ch04-moving-charges",
+          "num": "CH 4",
+          "name": "Moving Charges & Magnetism",
+          "avg": 5,
+          "marksLabel": "5M",
+          "roi": "heavy",
+          "trendNote": "Biot–Savart circular loop, Ampere's law, parallel wires & MCG conversion."
+        },
+        {
+          "id": "ch02-potential-cap",
+          "num": "CH 2",
+          "name": "Electrostatic Potential & Capacitance",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "trap",
+          "trendNote": "Mixed capacitor networks, dielectric insertion & energy loss on charge sharing."
+        },
+        {
+          "id": "ch06-emi",
+          "num": "CH 6",
+          "name": "Electromagnetic Induction",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "trap",
+          "trendNote": "Faraday–Lenz law, motional EMF, self/mutual inductance & eddy currents."
+        },
+        {
+          "id": "ch07-ac",
+          "num": "CH 7",
+          "name": "Alternating Current",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "heavy",
+          "trendNote": "LCR impedance triangle, resonance Q-factor, average power & transformer."
+        },
+        {
+          "id": "ch11-dual-nature",
+          "num": "CH 11",
+          "name": "Dual Nature of Radiation & Matter",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "quick",
+          "trendNote": "Einstein photoelectric numericals + de Broglie wavelength ($12.27/\\sqrt{V}\\text{ \\AA}$)."
+        },
+        {
+          "id": "ch12-atoms",
+          "num": "CH 12",
+          "name": "Atoms",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "quick",
+          "trendNote": "Bohr radius/energy derivations & Lyman/Balmer shortest–longest wavelengths."
+        },
+        {
+          "id": "ch13-nuclei",
+          "num": "CH 13",
+          "name": "Nuclei",
+          "avg": 4,
+          "marksLabel": "4M",
+          "roi": "quick",
+          "trendNote": "Binding energy per nucleon, Q-value of nuclear reactions, fission & fusion."
+        },
+        {
+          "id": "ch05-magnetism-matter",
+          "num": "CH 5",
+          "name": "Magnetism & Matter",
+          "avg": 3,
+          "marksLabel": "3M",
+          "roi": "quick",
+          "trendNote": "Bar magnet dipole torque + Dia/Para/Ferromagnetic properties & hysteresis."
+        },
+        {
+          "id": "ch08-em-waves",
+          "num": "CH 8",
+          "name": "Electromagnetic Waves",
+          "avg": 2,
+          "marksLabel": "2M",
+          "roi": "quick",
+          "trendNote": "Fast 2M from EM spectrum wavelength order, sources & applications."
+        }
+      ],
+      "blueprint": [
+        {
+          "sec": "Sec A",
+          "type": "7 MCQs + 7 Very Short Qs (1M each)",
+          "marks": "14M",
+          "time": "22 min",
+          "tip": "Answer VSAQs in 1–2 crisp lines with exact keywords & SI units."
+        },
+        {
+          "sec": "Sec B",
+          "type": "7 Short Answer Qs (2M each, 2 choices)",
+          "marks": "14M",
+          "time": "28 min",
+          "tip": "Direct definitions, short proofs & 2-step formula numericals."
+        },
+        {
+          "sec": "Sec C",
+          "type": "9 Analytical / Numerical Qs (3M each)",
+          "marks": "27M",
+          "time": "65 min",
+          "tip": "Highest-weightage section — keep calculations clean and highlight intermediate values."
+        },
+        {
+          "sec": "Sec D",
+          "type": "3 Long Answer Qs (5M each, all choices)",
+          "marks": "15M",
+          "time": "50 min",
+          "tip": "Split into sub-parts (e.g., 3M derivation + 2M numerical); label every diagram."
+        },
+        {
+          "sec": "Buffer",
+          "type": "Final Audit & Significant Figures Check",
+          "marks": "—",
+          "time": "15 min",
+          "tip": "ISC values 3 significant figures and exact units on every numerical answer."
+        }
+      ],
+      "blueprintNote": "**ISC Tip:** Use the 15-minute reading window strictly to pick your best internal choices in Sections B, C & D before touching the pen."
+    },
+    "WBCHSE": {
+      "title": "WBCHSE HS 2027 Physics — Semester IV Focus & Full 70M Trend",
+      "subtitle": "5-Year Trend & HS 2027 Sem III / Sem IV Strategy | WBCHSE",
+      "note": "WBCHSE HS 2027 splits theory into Semester III (35M OMR: Ch 1–8) and Semester IV (35M Descriptive: Ch 9–14 = 32M + Comm. Systems 3M). Prioritize Sem IV chapters now for Feb–Mar 2027!",
+      "duration": "2 Hours (Sem IV: 35M)",
+      "kpis": [
+        {
+          "label": "Sem IV Top Driver",
+          "val": "Optics (14 / 35M)",
+          "sub": "40% of the entire Sem IV descriptive board exam!"
+        },
+        {
+          "label": "Sem IV Quick 12M",
+          "val": "Ch 14 (8M) + Ch 11 (4M)",
+          "sub": "Electronic Devices + Dual Nature = 34% of Sem IV"
+        },
+        {
+          "label": "Sem IV Modern Core",
+          "val": "Atoms & Nuclei (6M)",
+          "sub": "Bohr theory, spectral lines & binding energy curve"
+        },
+        {
+          "label": "Sem III Reference",
+          "val": "Ch 1–8 (35M OMR)",
+          "sub": "8M + 8M + 8M + 8M + 3M objective blueprint"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "ch09-ray-optics",
+          "num": "CH 9",
+          "name": "Ray Optics & Optical Instruments",
+          "avg": 9,
+          "marksLabel": "9M (Sem IV)",
+          "sem": "Sem IV",
+          "roi": "heavy",
+          "trendNote": "Single biggest Sem IV chapter: Prism $\\delta_m$, Lens Maker, Refraction at curved surface & Optical instruments."
+        },
+        {
+          "id": "ch14-semiconductors",
+          "num": "CH 14",
+          "name": "Semiconductor Electronics",
+          "avg": 8,
+          "marksLabel": "8M (Sem IV)",
+          "sem": "Sem IV",
+          "roi": "quick",
+          "trendNote": "Massive Sem IV booster: p-n junction, Rectifier, Zener regulator & Logic Gates (Chhaya/Santra style)."
+        },
+        {
+          "id": "ch03-current-elec",
+          "num": "CH 3",
+          "name": "Current Electricity",
+          "avg": 8,
+          "marksLabel": "8M (Sem III)",
+          "sem": "Sem III",
+          "roi": "trap",
+          "trendNote": "Sem III OMR heavyweight: Kirchhoff loops, Meter Bridge & Potentiometer MCQs."
+        },
+        {
+          "id": "ch10-wave-optics",
+          "num": "CH 10",
+          "name": "Wave Optics",
+          "avg": 5,
+          "marksLabel": "5M (Sem IV)",
+          "sem": "Sem IV",
+          "roi": "trap",
+          "trendNote": "Huygens proofs, YDSE fringe width/conditions, Diffraction & Brewster/Malus polarization."
+        },
+        {
+          "id": "ch04-moving-charges",
+          "num": "CH 4",
+          "name": "Moving Charges & Magnetism",
+          "avg": 5,
+          "marksLabel": "5M (Sem III)",
+          "sem": "Sem III",
+          "roi": "heavy",
+          "trendNote": "Biot–Savart, Ampere's law, Lorentz force & Galvanometer shunt/multiplier."
+        },
+        {
+          "id": "ch11-dual-nature",
+          "num": "CH 11",
+          "name": "Dual Nature of Radiation & Matter",
+          "avg": 4,
+          "marksLabel": "4M (Sem IV)",
+          "sem": "Sem IV",
+          "roi": "quick",
+          "trendNote": "Guaranteed Sem IV 2M/3M: Einstein photoelectric equation, stopping potential & de Broglie."
+        },
+        {
+          "id": "ch01-charges-fields",
+          "num": "CH 1",
+          "name": "Electric Charges & Fields",
+          "avg": 4,
+          "marksLabel": "4M (Sem III)",
+          "sem": "Sem III",
+          "roi": "heavy",
+          "trendNote": "Gauss's law flux problems & dipole torque/field objective questions."
+        },
+        {
+          "id": "ch02-potential-cap",
+          "num": "CH 2",
+          "name": "Electrostatic Potential & Capacitance",
+          "avg": 4,
+          "marksLabel": "4M (Sem III)",
+          "sem": "Sem III",
+          "roi": "trap",
+          "trendNote": "Dielectric capacitor, equivalent capacitance & energy density MCQs."
+        },
+        {
+          "id": "ch06-emi",
+          "num": "CH 6",
+          "name": "Electromagnetic Induction",
+          "avg": 4,
+          "marksLabel": "4M (Sem III)",
+          "sem": "Sem III",
+          "roi": "trap",
+          "trendNote": "Faraday–Lenz law, motional EMF & self/mutual inductance numericals."
+        },
+        {
+          "id": "ch07-ac",
+          "num": "CH 7",
+          "name": "Alternating Current",
+          "avg": 4,
+          "marksLabel": "4M (Sem III)",
+          "sem": "Sem III",
+          "roi": "heavy",
+          "trendNote": "RMS values, LCR resonance, power factor & ideal transformer ratios."
+        },
+        {
+          "id": "ch12-atoms",
+          "num": "CH 12",
+          "name": "Atoms",
+          "avg": 3,
+          "marksLabel": "3M (Sem IV)",
+          "sem": "Sem IV",
+          "roi": "quick",
+          "trendNote": "Bohr orbit radius, total energy $E_n = -13.6/n^2\\text{ eV}$ & Balmer series."
+        },
+        {
+          "id": "ch13-nuclei",
+          "num": "CH 13",
+          "name": "Nuclei",
+          "avg": 3,
+          "marksLabel": "3M (Sem IV)",
+          "sem": "Sem IV",
+          "roi": "quick",
+          "trendNote": "Mass defect, binding energy per nucleon graph, nuclear fission & fusion."
+        },
+        {
+          "id": "ch05-magnetism-matter",
+          "num": "CH 5",
+          "name": "Magnetism & Matter",
+          "avg": 3,
+          "marksLabel": "3M (Sem III)",
+          "sem": "Sem III",
+          "roi": "quick",
+          "trendNote": "Magnetic elements, Dia/Para/Ferromagnetism & Curie law."
+        },
+        {
+          "id": "ch08-em-waves",
+          "num": "CH 8",
+          "name": "Electromagnetic Waves",
+          "avg": 3,
+          "marksLabel": "3M (Sem III)",
+          "sem": "Sem III",
+          "roi": "quick",
+          "trendNote": "EM spectrum frequency order, displacement current & $E_0/B_0 = c$."
+        }
+      ],
+      "blueprint": [
+        {
+          "sec": "Sem IV — Group A",
+          "type": "Short Answer Qs (2M each, Ch 9–14)",
+          "marks": "10M",
+          "time": "25 min",
+          "tip": "Write exact Chhaya/Santra definitions, laws & 1-line mathematical forms."
+        },
+        {
+          "sec": "Sem IV — Group B",
+          "type": "Analytical / Derivation / Numerical Qs (3M each)",
+          "marks": "15M",
+          "time": "45 min",
+          "tip": "Core Sem IV scoring block: YDSE, Photoelectric, Bohr model, Zener & Prism numericals."
+        },
+        {
+          "sec": "Sem IV — Group C",
+          "type": "Long Answer Qs (5M each, split into 3+2 or 2+3)",
+          "marks": "10M",
+          "time": "38 min",
+          "tip": "Usually 1 from Optics (Ch 9/10) + 1 from Semiconductors/Modern (Ch 14/12–13)."
+        },
+        {
+          "sec": "Buffer",
+          "type": "Ray Arrows, Units & Circuit Symbols Check",
+          "marks": "—",
+          "time": "12 min",
+          "tip": "WBCHSE examiners deduct 0.5M for missing ray arrows or unlabelled graphs."
+        }
+      ],
+      "blueprintNote": "**WBCHSE HS 2027 Note:** Sem IV (Feb–Mar 2027) is a **2-hour, 35-mark descriptive paper** covering Units VI–X (Ch 9–14 = 32M + Communication Systems 3M). Master Optics (14M) + Semiconductors (8M) first to secure **63% of Sem IV**!"
+    }
+  },
+  "dna": [
+    {
+      "num": "CH 1",
+      "name": "Electric Charges & Fields",
+      "der": 45,
+      "numPct": 35,
+      "con": 20
+    },
+    {
+      "num": "CH 2",
+      "name": "Electrostatic Potential & Capacitance",
+      "der": 30,
+      "numPct": 50,
+      "con": 20
+    },
+    {
+      "num": "CH 3",
+      "name": "Current Electricity",
+      "der": 25,
+      "numPct": 60,
+      "con": 15
+    },
+    {
+      "num": "CH 4",
+      "name": "Moving Charges & Magnetism",
+      "der": 45,
+      "numPct": 35,
+      "con": 20
+    },
+    {
+      "num": "CH 5",
+      "name": "Magnetism & Matter",
+      "der": 20,
+      "numPct": 20,
+      "con": 60
+    },
+    {
+      "num": "CH 6",
+      "name": "Electromagnetic Induction",
+      "der": 35,
+      "numPct": 40,
+      "con": 25
+    },
+    {
+      "num": "CH 7",
+      "name": "Alternating Current",
+      "der": 35,
+      "numPct": 50,
+      "con": 15
+    },
+    {
+      "num": "CH 8",
+      "name": "Electromagnetic Waves",
+      "der": 15,
+      "numPct": 20,
+      "con": 65
+    },
+    {
+      "num": "CH 9",
+      "name": "Ray Optics & Optical Instruments",
+      "der": 45,
+      "numPct": 40,
+      "con": 15
+    },
+    {
+      "num": "CH 10",
+      "name": "Wave Optics",
+      "der": 45,
+      "numPct": 35,
+      "con": 20
+    },
+    {
+      "num": "CH 11",
+      "name": "Dual Nature of Radiation & Matter",
+      "der": 20,
+      "numPct": 45,
+      "con": 35
+    },
+    {
+      "num": "CH 12",
+      "name": "Atoms",
+      "der": 40,
+      "numPct": 40,
+      "con": 20
+    },
+    {
+      "num": "CH 13",
+      "name": "Nuclei",
+      "der": 20,
+      "numPct": 45,
+      "con": 35
+    },
+    {
+      "num": "CH 14",
+      "name": "Semiconductor Electronics",
+      "der": 25,
+      "numPct": 15,
+      "con": 60
+    }
+  ],
+  "repeats": [
+    {
+      "chNum": "CH 1",
+      "chId": "ch01-charges-fields",
+      "topic": "Gauss's Law — Electric field of infinite line charge / plane sheet / spherical shell",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 1",
+      "chId": "ch01-charges-fields",
+      "topic": "Electric dipole: Axial / Equatorial field & Torque in uniform field ($\\tau = pE\\sin\\theta$)",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 2",
+      "chId": "ch02-potential-cap",
+      "topic": "Parallel-plate capacitor with dielectric slab (battery connected vs. disconnected)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 3",
+      "chId": "ch03-current-elec",
+      "topic": "Drift velocity, $I = neAv_d$, & Kirchhoff loop numericals (cells in parallel/series)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 3",
+      "chId": "ch03-current-elec",
+      "topic": "Potentiometer: EMF comparison ($E_1/E_2 = l_1/l_2$) & Internal resistance ($r$)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 4",
+      "chId": "ch04-moving-charges",
+      "topic": "Moving-Coil Galvanometer (principle, radial field, conversion to Ammeter & Voltmeter)",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 4",
+      "chId": "ch04-moving-charges",
+      "topic": "Force per unit length between two parallel current-carrying conductors & 1 Ampere",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 6",
+      "chId": "ch06-emi",
+      "topic": "Mutual inductance of two long coaxial solenoids & AC Generator ($\\varepsilon = NBA\\omega\\sin\\omega t$)",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 7",
+      "chId": "ch07-ac",
+      "topic": "Series LCR circuit: Phasor impedance $Z$, Resonance ($\\omega_0 = 1/\\sqrt{LC}$) & Power factor",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 7",
+      "chId": "ch07-ac",
+      "topic": "Transformer: Principle, turns ratio, four energy losses & numerical",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 9",
+      "chId": "ch09-ray-optics",
+      "topic": "Lens Maker's Formula + Refraction at spherical surface ($\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2-n_1}{R}$)",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 9",
+      "chId": "ch09-ray-optics",
+      "topic": "Prism minimum deviation ($\\mu = \\frac{\\sin[(A+\\delta_m)/2]}{\\sin(A/2)}$) & TIR / Optical fibre",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 9",
+      "chId": "ch09-ray-optics",
+      "topic": "Astronomical Telescope (refracting/reflecting) & Compound Microscope ray diagram + $M$",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 10",
+      "chId": "ch10-wave-optics",
+      "topic": "Huygens wave proof of Snell's Law + YDSE coherent interference & fringe width ($\\beta = \\lambda D/d$)",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 10",
+      "chId": "ch10-wave-optics",
+      "topic": "Single-slit diffraction central maximum width vs. YDSE intensity pattern",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 11",
+      "chId": "ch11-dual-nature",
+      "topic": "Einstein's Photoelectric Equation, $V_0$ vs. $\\nu$ graph & de Broglie wavelength ($\\lambda = h/p$)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 12",
+      "chId": "ch12-atoms",
+      "topic": "Bohr's postulates, $r_n \\propto n^2$, $E_n = -13.6/n^2\\text{ eV}$ & Hydrogen spectral lines",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 13",
+      "chId": "ch13-nuclei",
+      "topic": "Binding Energy per Nucleon vs. Mass Number ($A$) curve explaining fission & fusion",
+      "marks": "3M",
+      "freq": "4/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 14",
+      "chId": "ch14-semiconductors",
+      "topic": "p-n Junction depletion/barrier potential + Full-Wave Rectifier circuit & waveforms",
+      "marks": "5M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "chNum": "CH 14",
+      "chId": "ch14-semiconductors",
+      "topic": "Zener Diode as a Voltage Regulator + Logic Gates (NAND/NOR universal gates)",
+      "marks": "3M",
+      "freq": "5/5 Yrs",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    }
+  ]
+}
