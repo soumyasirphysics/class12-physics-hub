@@ -1,0 +1,1195 @@
+{
+  "title": "Class 12 Physics — 30-Mark Practicals & Viva Voce Vault",
+  "subtitle": "30-Mark Practicals & Viva Voce Vault (CBSE 2026–27 | ISC 2027 | WBCHSE)",
+  "experiments": [
+    {
+      "id": "exp-a1",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Resistivity (Specific Resistance) of a Wire by Plotting V–I Graph (Ohm's Law)",
+      "aim": "To determine resistivity ($\\rho$) of two/three given resistance wires by plotting a graph between potential difference ($V$) and current ($I$).",
+      "apparatus": "Resistance wire (constantan/manganin), DC battery eliminator ($0$–$4\\text{ V}$), voltmeter ($0$–$3\\text{ V}$), milliammeter/ammeter ($0$–$1\\text{ A}$), rheostat, one-way key, connecting wires, metre scale, and screw gauge.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pa1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='34,132 34,42 78,42' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='94' cy='42' r='16' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='89' y='47' font-size='12' font-weight='bold' fill='#1e3a8a'>A</text><line x1='110' y1='42' x2='144' y2='42' stroke='#0f172a' stroke-width='2'/><rect x='144' y='34' width='56' height='16' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='158' y='28' font-size='10' font-weight='bold' fill='#b45309'>Wire (R)</text><polyline points='136,42 136,84 156,84' fill='none' stroke='#15803d' stroke-width='1.8'/><circle cx='172' cy='84' r='15' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='167' y='89' font-size='12' font-weight='bold' fill='#15803d'>V</text><polyline points='187,84 208,84 208,42' fill='none' stroke='#15803d' stroke-width='1.8'/><polyline points='200,42 228,42 228,132 196,132' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='136' y='124' width='60' height='16' fill='#f1f5f9' stroke='#0f172a' stroke-width='1.8'/><line x1='166' y1='110' x2='166' y2='124' stroke='#dc2626' stroke-width='2' marker-end='url(#arr-pa1)'/><text x='144' y='154' font-size='10' font-weight='bold' fill='#0f172a'>Rheostat</text><line x1='136' y1='132' x2='110' y2='132' stroke='#0f172a' stroke-width='2'/><text x='92' y='136' font-size='11' font-weight='bold' fill='#dc2626'>(K)</text><line x1='90' y1='132' x2='68' y2='132' stroke='#0f172a' stroke-width='2'/><line x1='68' y1='120' x2='68' y2='144' stroke='#dc2626' stroke-width='2.6'/><line x1='60' y1='126' x2='60' y2='138' stroke='#0f172a' stroke-width='2.6'/><line x1='60' y1='132' x2='34' y2='132' stroke='#0f172a' stroke-width='2'/><text x='52' y='156' font-size='10' font-weight='bold' fill='#dc2626'>+ E -</text><line x1='266' y1='148' x2='408' y2='148' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-pa1)'/><line x1='274' y1='154' x2='274' y2='24' stroke='#0f172a' stroke-width='1.7' marker-end='url(#arr-pa1)'/><line x1='274' y1='148' x2='392' y2='40' stroke='#dc2626' stroke-width='2.6'/><polyline points='318,108 362,108 362,67' fill='none' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><text x='282' y='34' font-size='11' font-weight='bold' fill='#0f172a'>V (volt)</text><text x='374' y='164' font-size='11' font-weight='bold' fill='#0f172a'>I (amp)</text><text x='332' y='122' font-size='10' font-weight='bold' fill='#1e3a8a'>ΔI</text><text x='368' y='92' font-size='10' font-weight='bold' fill='#1e3a8a'>ΔV</text><text x='288' y='60' font-size='10' font-weight='bold' fill='#dc2626'>Slope = ΔV/ΔI = R</text></svg>",
+      "svgCaption": "Ohm's Law Circuit (Ammeter in Series, Voltmeter in Parallel) & Straight-Line V–I Graph",
+      "formula": "From $V$ vs. $I$ graph: $$R = \\text{slope} = \\frac{\\Delta V}{\\Delta I} \\quad (\\text{or } R = \\frac{1}{\\text{slope}} \\text{ if } I \\text{ is on } y\\text{-axis})$$\nSpecific resistance (resistivity) of wire of length $L$ and radius $r = D/2$: $$\\rho = \\frac{R A}{L} = \\frac{\\pi r^2 R}{L} = \\frac{\\pi D^2 R}{4 L} \\quad (\\Omega\\text{ m})$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Ammeter $I$ (A)",
+          "Voltmeter $V$ (V)",
+          "$R = V/I$ ($\\Omega$)",
+          "Wire Dia $D$ (mm)"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.10",
+            "0.45",
+            "4.50",
+            "Screw Gauge $LC = 0.01\\text{ mm}$"
+          ],
+          [
+            "2",
+            "0.20",
+            "0.90",
+            "4.50",
+            "Take $D_1, D_2$ at 3 mutually"
+          ],
+          [
+            "3",
+            "0.30",
+            "1.35",
+            "4.50",
+            "perpendicular spots"
+          ],
+          [
+            "Mean",
+            "Plot $V$ vs $I$",
+            "Straight line",
+            "$R = \\Delta V/\\Delta I$",
+            "Mean $D$ (apply zero error)"
+          ]
+        ]
+      },
+      "precautions": "1. Clean wire ends with sandpaper and keep all connections tight.\n2. Keep current small and switch OFF key $K$ between readings to avoid **Joule heating** ($R$ rises with $T$).\n3. Always note and correct **zero error** of ammeter, voltmeter, and screw gauge.",
+      "errors": "1. Loose terminal contacts adding contact resistance.\n2. Non-uniform wire cross-section or kinks.\n3. Heating of wire due to prolonged current flow.",
+      "viva": [
+        {
+          "q": "Why are standard resistance wires made of constantan or manganin instead of copper?",
+          "a": "Alloys like constantan/manganin have **high resistivity** (compact length) and an **extremely low temperature coefficient of resistance ($\\alpha$)**, so $R$ remains practically constant even if the wire warms slightly."
+        },
+        {
+          "q": "Why is the ammeter connected in series and voltmeter in parallel?",
+          "a": "An ammeter has **very low resistance** so placing it in series measures full current without altering circuit resistance; a voltmeter has **very high resistance** so placing it in parallel measures potential drop while drawing negligible current."
+        },
+        {
+          "q": "How do you find the least count of a screw gauge?",
+          "a": "$\\text{LC} = \\frac{\\text{Pitch}}{\\text{Total circular scale divisions}} = \\frac{1\\text{ mm}}{100} = 0.01\\text{ mm} = 0.001\\text{ cm}$."
+        }
+      ]
+    },
+    {
+      "id": "exp-a2",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Unknown Resistance & Specific Resistance Using a Meter Bridge",
+      "aim": "To find the resistance of a given wire using a **Meter Bridge** and hence determine the **resistivity (specific resistance)** of its material.",
+      "apparatus": "Meter bridge ($100\\text{ cm}$ uniform constantan/manganin wire), Leclanché cell/battery ($2\\text{ V}$), resistance box ($R$), unknown resistance wire ($X$), centre-zero galvanometer, jockey, one-way key, and screw gauge.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><rect x='34' y='34' width='362' height='10' fill='#cbd5e1' stroke='#475569' stroke-width='1.5'/><rect x='76' y='28' width='68' height='22' fill='#ffffff'/><rect x='286' y='28' width='68' height='22' fill='#ffffff'/><rect x='86' y='26' width='48' height='22' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='98' y='41' font-size='11' font-weight='bold' fill='#1e3a8a'>R (RB)</text><rect x='296' y='26' width='48' height='22' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='304' y='41' font-size='11' font-weight='bold' fill='#b45309'>X (?)</text><line x1='40' y1='44' x2='40' y2='112' stroke='#0f172a' stroke-width='2'/><line x1='390' y1='44' x2='390' y2='112' stroke='#0f172a' stroke-width='2'/><line x1='40' y1='112' x2='390' y2='112' stroke='#dc2626' stroke-width='3'/><line x1='215' y1='44' x2='215' y2='70' stroke='#0f172a' stroke-width='2'/><circle cx='215' cy='84' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='209' y='89' font-size='12' font-weight='bold' fill='#15803d'>G</text><polyline points='215,98 215,104 188,104 188,112' fill='none' stroke='#15803d' stroke-width='2'/><circle cx='188' cy='112' r='3.5' fill='#15803d'/><text x='180' y='128' font-size='10' font-weight='bold' fill='#15803d'>D (Null)</text><text x='100' y='128' font-size='10' font-weight='bold' fill='#1e3a8a'>l cm</text><text x='272' y='128' font-size='10' font-weight='bold' fill='#b45309'>(100 - l) cm</text><text x='26' y='116' font-size='11' font-weight='bold' fill='#0f172a'>A</text><text x='396' y='116' font-size='11' font-weight='bold' fill='#0f172a'>C</text><polyline points='40,112 40,156 196,156' fill='none' stroke='#0f172a' stroke-width='1.8'/><line x1='196' y1='146' x2='196' y2='166' stroke='#dc2626' stroke-width='2.6'/><line x1='204' y1='151' x2='204' y2='161' stroke='#0f172a' stroke-width='2.6'/><polyline points='204,156 266,156' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='270' y='160' font-size='11' font-weight='bold' fill='#dc2626'>(K)</text><polyline points='292,156 390,156 390,112' fill='none' stroke='#0f172a' stroke-width='1.8'/><text x='186' y='178' font-size='10' font-weight='bold' fill='#0f172a'>Balanced: X = R (100 - l) / l</text></svg>",
+      "svgCaption": "Meter Bridge Working on Balanced Wheatstone Bridge Principle (R in Left Gap, X in Right Gap)",
+      "formula": "At null deflection ($I_g = 0$) with known resistance $R$ in left gap and unknown wire $X$ in right gap: $$\\frac{R}{X} = \\frac{l}{100 - l} \\implies \\boxed{X = R\\left(\\frac{100 - l}{l}\\right)}$$\nResistivity of wire of length $L$ and mean radius $r$: $$\\boxed{\\rho = \\frac{\\pi r^2 X}{L}}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Known $R$ ($\\Omega$)",
+          "Null $l$ (cm)",
+          "$(100 - l)$ (cm)",
+          "$X = R\\frac{100-l}{l}$ ($\\Omega$)"
+        ],
+        "rows": [
+          [
+            "1",
+            "2.0",
+            "44.5",
+            "55.5",
+            "2.49"
+          ],
+          [
+            "2",
+            "3.0",
+            "54.6",
+            "45.4",
+            "2.49"
+          ],
+          [
+            "3",
+            "4.0",
+            "61.5",
+            "38.5",
+            "2.50"
+          ],
+          [
+            "Swap",
+            "Interchange $R, X$",
+            "Repeat to cancel",
+            "end-correction",
+            "Mean $X = 2.49\\,\\Omega$"
+          ]
+        ]
+      },
+      "precautions": "1. Choose $R$ so the null point lies strictly between **$30\\text{ cm}$ and $70\\text{ cm}$** (ideally near $50\\text{ cm}$) to minimise percentage error.\n2. **Tap** the jockey gently—never slide/drag it along the wire (dragging scrapes the wire and makes cross-section non-uniform).\n3. Interchange $R$ and $X$ and average to eliminate **end-errors**.",
+      "errors": "1. **End resistances** at the thick copper strips.\n2. Non-uniform thickness of the $1\\text{ m}$ bridge wire.\n3. Resistance box plugs not pressed tightly.",
+      "viva": [
+        {
+          "q": "Why are thick copper strips used on a Meter Bridge?",
+          "a": "Thick copper strips have **extremely low resistance** ($R = \\rho l/A$), keeping unwanted connecting resistance negligible."
+        },
+        {
+          "q": "Why is the null point preferred near the middle ($50\\text{ cm}$) of the wire?",
+          "a": "At $l = 50\\text{ cm}$, fractional error $\\frac{\\Delta X}{X} = \\frac{100\\,\\Delta l}{l(100 - l)}$ is **minimum** and the Wheatstone bridge has **maximum sensitivity**."
+        },
+        {
+          "q": "What happens to the null point if the battery and galvanometer are interchanged?",
+          "a": "The **null point remains unchanged** because the balanced Wheatstone condition $P/Q = R/S$ stays mathematically identical."
+        }
+      ]
+    },
+    {
+      "id": "exp-a3",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Verification of Laws of Series & Parallel Combination of Resistances (Meter Bridge)",
+      "aim": "To verify the laws of combination of resistances in **series ($R_s = r_1 + r_2$)** and **parallel ($R_p = \\frac{r_1 r_2}{r_1 + r_2}$)** using a Meter Bridge.",
+      "apparatus": "Meter bridge, two resistance coils $r_1$ and $r_2$, resistance box ($R$), galvanometer, jockey, battery, key, and connecting wires.",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><rect x='24' y='24' width='180' height='132' rx='8' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><text x='56' y='44' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Series in Right Gap</text><line x1='38' y1='86' x2='62' y2='86' stroke='#0f172a' stroke-width='2'/><rect x='62' y='76' width='40' height='20' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='76' y='90' font-size='11' font-weight='bold' fill='#b45309'>r₁</text><line x1='102' y1='86' x2='126' y2='86' stroke='#0f172a' stroke-width='2'/><rect x='126' y='76' width='40' height='20' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='140' y='90' font-size='11' font-weight='bold' fill='#15803d'>r₂</text><line x1='166' y1='86' x2='190' y2='86' stroke='#0f172a' stroke-width='2'/><text x='64' y='132' font-size='12' font-weight='bold' fill='#dc2626'>Rs = r₁ + r₂</text><rect x='226' y='24' width='180' height='132' rx='8' fill='#f0fdf4' stroke='#15803d' stroke-width='1.8'/><text x='250' y='44' font-size='11' font-weight='bold' fill='#15803d'>(b) Parallel in Right Gap</text><line x1='240' y1='86' x2='266' y2='86' stroke='#0f172a' stroke-width='2'/><polyline points='266,86 266,64 290,64' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='290' y='55' width='52' height='18' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='310' y='68' font-size='10' font-weight='bold' fill='#b45309'>r₁</text><polyline points='342,64 366,64 366,86' fill='none' stroke='#0f172a' stroke-width='2'/><polyline points='266,86 266,108 290,108' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='290' y='99' width='52' height='18' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><text x='310' y='112' font-size='10' font-weight='bold' fill='#1e3a8a'>r₂</text><polyline points='342,108 366,108 366,86' fill='none' stroke='#0f172a' stroke-width='2'/><line x1='366' y1='86' x2='392' y2='86' stroke='#0f172a' stroke-width='2'/><text x='254' y='142' font-size='11' font-weight='bold' fill='#dc2626'>Rp = (r₁r₂) / (r₁ + r₂)</text></svg>",
+      "svgCaption": "Connecting Coils r₁ & r₂ in Series and Parallel Inside the Right Gap of the Meter Bridge",
+      "formula": "Measure individual resistances $r_1$ and $r_2$ first using $X = R\\left(\\frac{100 - l}{l}\\right)$:\n- **Series Law:** $$R_{s,\\text{theoretical}} = r_1 + r_2 \\quad \\text{vs.} \\quad R_{s,\\text{exp}}$$\n- **Parallel Law:** $$R_{p,\\text{theoretical}} = \\frac{r_1 r_2}{r_1 + r_2} \\quad \\text{vs.} \\quad R_{p,\\text{exp}}$$",
+      "table": {
+        "headers": [
+          "Coil / Combo",
+          "Known $R$ ($\\Omega$)",
+          "Null $l$ (cm)",
+          "Exp. Value ($\\Omega$)",
+          "Theoretical ($\\Omega$)"
+        ],
+        "rows": [
+          [
+            "$r_1$ alone",
+            "2.0",
+            "50.0",
+            "2.00",
+            "—"
+          ],
+          [
+            "$r_2$ alone",
+            "3.0",
+            "50.0",
+            "3.00",
+            "—"
+          ],
+          [
+            "Series ($r_1 + r_2$)",
+            "5.0",
+            "50.1",
+            "4.98",
+            "$2.00 + 3.00 = 5.00$"
+          ],
+          [
+            "Parallel ($r_1 \\parallel r_2$)",
+            "1.0",
+            "45.5",
+            "1.20",
+            "$\\frac{6.0}{5.0} = 1.20$"
+          ]
+        ]
+      },
+      "precautions": "1. Keep lead wires of $r_1$ and $r_2$ short and twist parallel ends cleanly inside the binding screws.\n2. Always confirm opposite-side galvanometer deflections at $0\\text{ cm}$ and $100\\text{ cm}$ before hunting for the null point.\n3. Keep null point within $30$–$70\\text{ cm}$ for every configuration.",
+      "errors": "1. Extra contact resistance introduced when twisting two coils together in parallel.\n2. Parallax error while reading the metre scale.\n3. End resistances of the Meter Bridge.",
+      "viva": [
+        {
+          "q": "In a parallel combination of $2\\,\\Omega$ and $100\\,\\Omega$, is the equivalent resistance greater or less than $2\\,\\Omega$?",
+          "a": "Strictly **less than the smallest individual resistor** ($R_p = \\frac{200}{102} \\approx 1.96\\,\\Omega < 2\\,\\Omega$)."
+        },
+        {
+          "q": "Why do we check galvanometer deflection at both ends ($0\\text{ cm}$ and $100\\text{ cm}$) first?",
+          "a": "To verify **opposite-sided deflections**—confirming that all connections are intact and the null point actually lies on the wire."
+        },
+        {
+          "q": "What is a shunt, and why is a resistance box never used to pass heavy currents?",
+          "a": "A shunt is a low parallel resistance bypassing excess current; resistance box coils are thin manganin wires that can overheat or burn under heavy current."
+        }
+      ]
+    },
+    {
+      "id": "exp-a4",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Resistance of a Galvanometer (Half-Deflection Method) & Figure of Merit (k)",
+      "aim": "To determine the internal resistance ($G$) of a moving-coil galvanometer by the **half-deflection method** and find its **figure of merit ($k$)**.",
+      "apparatus": "Weston-type moving-coil galvanometer, high resistance box ($R$, $0$–$10{,}000\\,\\Omega$), low resistance box ($S$, $0$–$200\\,\\Omega$), DC cell ($E = 2\\text{ V}$), two one-way keys ($K_1, K_2$), and voltmeter.",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><polyline points='44,126 44,44 96,44' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='96' y='34' width='76' height='20' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='104' y='48' font-size='10' font-weight='bold' fill='#1e3a8a'>High R (kΩ)</text><line x1='172' y1='44' x2='246' y2='44' stroke='#0f172a' stroke-width='2'/><circle cx='264' cy='44' r='17' fill='#dcfce7' stroke='#15803d' stroke-width='2.2'/><text x='258' y='49' font-size='13' font-weight='bold' fill='#15803d'>G</text><polyline points='281,44 358,44 358,126 244,126' fill='none' stroke='#0f172a' stroke-width='2'/><polyline points='222,44 222,94 242,94' fill='none' stroke='#dc2626' stroke-width='1.8'/><rect x='242' y='84' width='52' height='20' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='248' y='98' font-size='10' font-weight='bold' fill='#dc2626'>Shunt S</text><line x1='294' y1='94' x2='314' y2='94' stroke='#dc2626' stroke-width='1.8'/><text x='316' y='98' font-size='10' font-weight='bold' fill='#dc2626'>(K₂)</text><polyline points='338,94 344,94 344,44' fill='none' stroke='#dc2626' stroke-width='1.8'/><line x1='244' y1='126' x2='210' y2='126' stroke='#0f172a' stroke-width='2'/><text x='184' y='130' font-size='10' font-weight='bold' fill='#1e3a8a'>(K₁)</text><line x1='180' y1='126' x2='130' y2='126' stroke='#0f172a' stroke-width='2'/><line x1='130' y1='114' x2='130' y2='138' stroke='#dc2626' stroke-width='2.6'/><line x1='122' y1='120' x2='122' y2='132' stroke='#0f172a' stroke-width='2.6'/><line x1='122' y1='126' x2='44' y2='126' stroke='#0f172a' stroke-width='2'/><text x='114' y='154' font-size='10' font-weight='bold' fill='#dc2626'>Cell E</text><text x='182' y='168' font-size='11' font-weight='bold' fill='#0f172a'>G = RS / (R - S)  |  k = E / [(R + G)θ]</text></svg>",
+      "svgCaption": "Half-Deflection Circuit: K₁ Alone Gives θ; Closing K₂ with Shunt S Reduces Deflection to θ/2",
+      "formula": "1. **Galvanometer Resistance ($G$):** $$\\boxed{G = \\frac{R S}{R - S}} \\quad (\\text{When } R \\gg S, \\; G \\approx S)$$\n2. **Figure of Merit ($k$, current per scale division):** $$\\boxed{k = \\frac{E}{(R + G)\\theta}} \\quad (\\text{A div}^{-1})$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "High $R$ ($\\Omega$)",
+          "Deflection $\\theta$ (div)",
+          "Shunt $S$ for $\\theta/2$ ($\\Omega$)",
+          "$G = \\frac{RS}{R-S}$ ($\\Omega$)",
+          "$k$ ($\\mu\\text{A/div}$)"
+        ],
+        "rows": [
+          [
+            "1",
+            "4500",
+            "20",
+            "100",
+            "102.3",
+            "21.7"
+          ],
+          [
+            "2",
+            "5600",
+            "16",
+            "100",
+            "101.8",
+            "21.9"
+          ],
+          [
+            "3",
+            "7600",
+            "12",
+            "100",
+            "101.3",
+            "21.6"
+          ],
+          [
+            "Mean",
+            "Keep $R \\gg G$",
+            "Even $\\theta$ values",
+            "Close $K_2$ after $R$",
+            "$G \\approx 101.8\\,\\Omega$",
+            "$k \\approx 21.7\\,\\mu\\text{A/div}$"
+          ]
+        ]
+      },
+      "precautions": "1. Insert a **large resistance $R$** ($\\sim 5000\\,\\Omega$) BEFORE closing key $K_1$ to protect the galvanometer coil from burning.\n2. Choose **even deflections** ($\\theta = 20, 16, 12$) so $\\theta/2$ lands cleanly on an integer mark.\n3. EMF $E$ of the battery must remain strictly constant throughout.",
+      "errors": "1. Battery EMF dropping during the experiment.\n2. High resistance $R$ not large enough compared to $G$ (causing main current to change when $K_2$ closes).\n3. Unequal scale divisions on the galvanometer dial.",
+      "viva": [
+        {
+          "q": "Why must the series resistance $R$ be very large compared to $G$ in the half-deflection method?",
+          "a": "So that when shunt $S$ is switched in parallel with $G$, the total circuit resistance ($\\approx R$) stays practically unchanged—keeping total current constant so half goes through $G$ and half through $S$."
+        },
+        {
+          "q": "Define figure of merit ($k$) of a galvanometer and state its SI unit.",
+          "a": "The current required to produce a **unit deflection (1 division)** on the galvanometer scale; unit is **$\\text{A div}^{-1}$**."
+        },
+        {
+          "q": "What is the full-scale deflection current $I_g$ if a galvanometer has $30$ divisions on each side?",
+          "a": "$I_g = n k = 30 \\times k$."
+        }
+      ]
+    },
+    {
+      "id": "exp-a5",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Conversion of a Galvanometer into a Voltmeter & an Ammeter of Desired Range",
+      "aim": "To convert a given galvanometer (of known resistance $G$ and figure of merit $k$) into (a) a **voltmeter** of desired range $0$–$V$ and (b) an **ammeter** of desired range $0$–$I$, and verify each against a standard meter.",
+      "apparatus": "Galvanometer (known $G, k, n$), high resistance box ($R$) or manganin shunt wire ($S$), standard voltmeter / ammeter, battery ($3\\text{ V}$), rheostat, key, and connecting wires.",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><rect x='20' y='22' width='186' height='136' rx='8' fill='#eff6ff' stroke='#1e3a8a' stroke-width='1.8'/><text x='36' y='42' font-size='11' font-weight='bold' fill='#1e3a8a'>(a) Voltmeter (Series High R)</text><line x1='32' y1='84' x2='54' y2='84' stroke='#0f172a' stroke-width='2'/><circle cx='70' cy='84' r='15' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='65' y='89' font-size='12' font-weight='bold' fill='#15803d'>G</text><line x1='85' y1='84' x2='106' y2='84' stroke='#0f172a' stroke-width='2'/><rect x='106' y='74' width='64' height='20' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='116' y='88' font-size='10' font-weight='bold' fill='#b45309'>High R</text><line x1='170' y1='84' x2='194' y2='84' stroke='#0f172a' stroke-width='2'/><text x='46' y='128' font-size='11' font-weight='bold' fill='#dc2626'>R = (V / Ig) - G</text><text x='46' y='146' font-size='9' fill='#475569'>Total RV = G + R (Very High)</text><rect x='224' y='22' width='186' height='136' rx='8' fill='#f0fdf4' stroke='#15803d' stroke-width='1.8'/><text x='234' y='42' font-size='11' font-weight='bold' fill='#15803d'>(b) Ammeter (Parallel Shunt S)</text><line x1='236' y1='84' x2='262' y2='84' stroke='#0f172a' stroke-width='2'/><polyline points='262,84 262,62 296,62' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='314' cy='62' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='309' y='67' font-size='11' font-weight='bold' fill='#15803d'>G</text><polyline points='328,62 368,62 368,84' fill='none' stroke='#0f172a' stroke-width='2'/><polyline points='262,84 262,106 286,106' fill='none' stroke='#dc2626' stroke-width='2'/><rect x='286' y='97' width='56' height='18' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='294' y='110' font-size='10' font-weight='bold' fill='#dc2626'>Shunt S</text><polyline points='342,106 368,106 368,84' fill='none' stroke='#dc2626' stroke-width='2'/><line x1='368' y1='84' x2='396' y2='84' stroke='#0f172a' stroke-width='2'/><text x='246' y='136' font-size='11' font-weight='bold' fill='#dc2626'>S = Ig G / (I - Ig)</text><text x='246' y='150' font-size='9' fill='#475569'>Total RA = GS/(G+S) (Very Low)</text></svg>",
+      "svgCaption": "Voltmeter Conversion (High Series Resistance R) vs. Ammeter Conversion (Low Parallel Shunt S)",
+      "formula": "Full-scale deflection current: $I_g = n k$ (where $n =$ divisions on one side).\n1. **Voltmeter (Range $0$–$V$):** Connect high resistance **$R$ in series**: $$\\boxed{R = \\frac{V}{I_g} - G}$$\n2. **Ammeter (Range $0$–$I$):** Connect low shunt **$S$ in parallel**: $$\\boxed{S = \\frac{I_g G}{I - I_g}}, \\qquad l_{\\text{shunt}} = \\frac{S \\pi r^2}{\\rho}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Converted Meter $\\theta$ (div)",
+          "Converted Reading ($\\theta \\times \\text{LC}$)",
+          "Standard Meter Reading",
+          "Error ($V_2 - V_1$)"
+        ],
+        "rows": [
+          [
+            "1",
+            "5",
+            "$0.50\\text{ V}$",
+            "$0.50\\text{ V}$",
+            "$0.00\\text{ V}$"
+          ],
+          [
+            "2",
+            "10",
+            "$1.00\\text{ V}$",
+            "$1.02\\text{ V}$",
+            "$+0.02\\text{ V}$"
+          ],
+          [
+            "3",
+            "15",
+            "$1.50\\text{ V}$",
+            "$1.50\\text{ V}$",
+            "$0.00\\text{ V}$"
+          ],
+          [
+            "4",
+            "20",
+            "$2.00\\text{ V}$",
+            "$1.98\\text{ V}$",
+            "$-0.02\\text{ V}$"
+          ]
+        ]
+      },
+      "precautions": "1. Calculate exact $R$ or $S$ before connecting the battery.\n2. During verification, connect the **converted voltmeter in parallel** with the standard voltmeter, and the **converted ammeter in series** with the standard ammeter.\n3. Match `+` and `-` terminals of both meters carefully.",
+      "errors": "1. Inaccurate prior measurement of $G$ or $k$.\n2. Error in cutting exact shunt wire length $l_{\\text{shunt}}$.\n3. Zero error in standard verification meter.",
+      "viva": [
+        {
+          "q": "What is the resistance of an ideal ammeter and an ideal voltmeter?",
+          "a": "Ideal ammeter: **zero ($0\\,\\Omega$)**; ideal voltmeter: **infinite ($\\infty$)**."
+        },
+        {
+          "q": "Which has higher resistance: a $0$–$1\\text{ A}$ ammeter or a $0$–$10\\text{ A}$ ammeter?",
+          "a": "The **$0$–$1\\text{ A}$ ammeter** has higher resistance—a higher-range ammeter needs a *smaller* parallel shunt $S$, lowering its net resistance."
+        },
+        {
+          "q": "Why cannot a moving-coil galvanometer measure AC directly?",
+          "a": "AC reverses direction $100$ times per second ($50\\text{ Hz}$); due to coil inertia, the pointer cannot follow rapid reversals and merely vibrates about zero (average torque $= 0$)."
+        }
+      ]
+    },
+    {
+      "id": "exp-a6",
+      "section": "A",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Frequency of AC Mains Using a Sonometer & Electromagnet",
+      "aim": "To find the **frequency of AC mains ($f_{\\text{AC}}$)** using a **sonometer** and an **electromagnet**.",
+      "apparatus": "Sonometer with **soft iron (magnetic)** wire, step-down transformer ($6\\text{ V}$ AC), electromagnet, slotted weights ($0.5\\text{ kg}$ each) with hanger, two sharp knife-edge bridges, paper rider, metre scale, and screw gauge.",
+      "svg": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='180' fill='#ffffff'/><rect x='30' y='118' width='318' height='34' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='132' y='140' font-size='11' font-weight='bold' fill='#b45309'>Wooden Sonometer Box</text><polygon points='84,118 96,118 90,94' fill='#0f172a'/><polygon points='266,118 278,118 272,94' fill='#0f172a'/><line x1='38' y1='108' x2='90' y2='94' stroke='#1e3a8a' stroke-width='2'/><path d='M 90,94 Q 181,68 272,94' fill='none' stroke='#dc2626' stroke-width='2.2'/><path d='M 90,94 Q 181,120 272,94' fill='none' stroke='#dc2626' stroke-width='1.8' stroke-dasharray='4,3'/><line x1='272' y1='94' x2='356' y2='94' stroke='#1e3a8a' stroke-width='2'/><circle cx='358' cy='104' r='10' fill='#cbd5e1' stroke='#0f172a' stroke-width='1.8'/><line x1='368' y1='104' x2='368' y2='136' stroke='#1e3a8a' stroke-width='2'/><rect x='354' y='136' width='28' height='24' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><text x='358' y='152' font-size='10' font-weight='bold' fill='#1e3a8a'>Mg</text><rect x='166' y='24' width='30' height='36' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='130' y='18' font-size='10' font-weight='bold' fill='#dc2626'>Electromagnet (6V AC)</text><text x='158' y='98' font-size='10' font-weight='bold' fill='#15803d'>l (1 loop)</text><text x='98' y='172' font-size='10' font-weight='bold' fill='#0f172a'>Wire vib: f = 2 f_AC  ⇒  f_AC = (1 / 4l) √(T / m)</text></svg>",
+      "svgCaption": "Sonometer Resonance Setup: Soft Iron Wire Is Pulled Twice per AC Cycle (f_wire = 2 f_AC)",
+      "formula": "Because the unmagnetised soft iron wire is attracted during **both** positive and negative half-cycles of AC, its resonant frequency equals **$2 f_{\\text{AC}}$**: $$2 f_{\\text{AC}} = \\frac{1}{2 l}\\sqrt{\\frac{T}{m}} \\implies \\boxed{f_{\\text{AC}} = \\frac{1}{4 l}\\sqrt{\\frac{T}{m}}}$$\nwhere $T = Mg$ (tension in N) and $m = \\pi r^2 \\rho_{\\text{iron}}$ (mass per unit length in $\\text{kg m}^{-1}$).",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Load $M$ (kg)",
+          "Tension $T = Mg$ (N)",
+          "Resonant $l$ (m)",
+          "$f_{\\text{AC}} = \\frac{1}{4l}\\sqrt{\\frac{T}{m}}$ (Hz)"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.0",
+            "9.8",
+            "0.285",
+            "49.8"
+          ],
+          [
+            "2",
+            "1.5",
+            "14.7",
+            "0.349",
+            "50.1"
+          ],
+          [
+            "3",
+            "2.0",
+            "19.6",
+            "0.402",
+            "50.0"
+          ],
+          [
+            "Mean",
+            "Plot $l^2$ vs $T$",
+            "Straight line",
+            "$m = \\pi r^2 \\rho$",
+            "Mean $f_{\\text{AC}} \\approx 50.0\\text{ Hz}$"
+          ]
+        ]
+      },
+      "precautions": "1. Use a **soft iron (ferromagnetic)** wire—a non-magnetic brass/copper wire will NOT vibrate under an AC electromagnet.\n2. Hold the electromagnet pole **just $2$–$3\\text{ mm}$ above** the midpoint of the vibrating loop without touching it.\n3. Ensure the pulley is frictionless and weights hang freely.",
+      "errors": "1. Friction in the pulley making actual tension slightly less than $Mg$.\n2. Non-uniform wire diameter affecting linear mass density $m$.\n3. Bridges not placed strictly perpendicular to the wire.",
+      "viva": [
+        {
+          "q": "Why does the sonometer wire vibrate at DOUBLE the AC mains frequency ($100\\text{ Hz}$ for $50\\text{ Hz}$ AC)?",
+          "a": "During one complete AC cycle, the electromagnet magnetises twice (once N-pole, once S-pole), attracting the ferromagnetic iron wire **twice per cycle**—so $f_{\\text{wire}} = 2 f_{\\text{AC}} = 100\\text{ Hz}$."
+        },
+        {
+          "q": "What happens if the soft iron wire is replaced by a brass or copper wire?",
+          "a": "Brass/copper is **non-magnetic**, so the electromagnet exerts zero force on it and no resonance occurs (unless AC is passed *through* the wire inside a steady horseshoe magnet, in which case $f_{\\text{wire}} = f_{\\text{AC}}$!)."
+        },
+        {
+          "q": "What is the role of the hollow wooden sonometer box?",
+          "a": "It acts as a **resonance sound box**, amplifying the faint vibrations of the wire through forced vibrations of the enclosed air column."
+        }
+      ]
+    },
+    {
+      "id": "exp-b1",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Focal Length of a Concave Mirror (u–v & 1/u–1/v Graph Method)",
+      "aim": "To find the value of image distance ($v$) for different values of object distance ($u$) for a **concave mirror** and determine its **focal length ($f$)**.",
+      "apparatus": "Optical bench with three uprights, concave mirror ($f \\approx 15$–$20\\text{ cm}$), two sharp optical needles (object needle $O$ and image needle $I$), knitting needle (for index correction), and spirit level.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='22' y1='96' x2='204' y2='96' stroke='#0f172a' stroke-width='1.5'/><path d='M 188,36 Q 214,96 188,156' fill='none' stroke='#1e3a8a' stroke-width='3'/><line x1='74' y1='96' x2='74' y2='54' stroke='#dc2626' stroke-width='2.4'/><line x1='74' y1='54' x2='198' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='198' y1='54' x2='128' y2='130' stroke='#15803d' stroke-width='1.6'/><line x1='74' y1='54' x2='196' y2='124' stroke='#dc2626' stroke-width='1.4' stroke-dasharray='4,2'/><line x1='128' y1='96' x2='128' y2='130' stroke='#15803d' stroke-width='2.4'/><circle cx='144' cy='96' r='2.8' fill='#1e3a8a'/><circle cx='96' cy='96' r='2.8' fill='#1e3a8a'/><text x='66' y='48' font-size='10' font-weight='bold' fill='#dc2626'>O</text><text x='124' y='144' font-size='10' font-weight='bold' fill='#15803d'>I</text><text x='140' y='88' font-size='10' font-weight='bold' fill='#1e3a8a'>F</text><text x='92' y='88' font-size='10' font-weight='bold' fill='#1e3a8a'>C</text><text x='194' y='88' font-size='10' font-weight='bold' fill='#0f172a'>P</text><line x1='248' y1='148' x2='408' y2='148' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb1)'/><line x1='256' y1='154' x2='256' y2='22' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb1)'/><line x1='256' y1='42' x2='376' y2='148' stroke='#dc2626' stroke-width='2.5'/><circle cx='256' cy='42' r='3.5' fill='#1e3a8a'/><circle cx='376' cy='148' r='3.5' fill='#1e3a8a'/><text x='264' y='32' font-size='10' font-weight='bold' fill='#0f172a'>1/|v|</text><text x='382' y='164' font-size='10' font-weight='bold' fill='#0f172a'>1/|u|</text><text x='264' y='52' font-size='10' font-weight='bold' fill='#1e3a8a'>1/|f|</text><text x='358' y='138' font-size='10' font-weight='bold' fill='#1e3a8a'>1/|f|</text><text x='268' y='96' font-size='10' font-weight='bold' fill='#dc2626'>Straight Line</text></svg>",
+      "svgCaption": "Real Inverted Image Formation by Concave Mirror & Linear 1/|v| vs. 1/|u| Graph",
+      "formula": "Mirror formula (Cartesian sign convention: $u < 0, v < 0, f < 0$): $$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u} \\implies \\boxed{f = \\frac{uv}{u + v}}$$\nFrom **$1/|v|$ vs. $1/|u|$ graph:** Both intercepts equal $1/|f| \\implies |f| = \\frac{2}{\\text{OA} + \\text{OB}}$. From **$u$ vs. $v$ hyperbola:** $45^\\circ$ bisector meets curve at **$(2f, 2f)$**.",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Object $u$ (cm)",
+          "Image $v$ (cm)",
+          "$1/|u|$ ($\\text{cm}^{-1}$)",
+          "$1/|v|$ ($\\text{cm}^{-1}$)",
+          "$f = \\frac{uv}{u+v}$ (cm)"
+        ],
+        "rows": [
+          [
+            "1",
+            "$-25.0$",
+            "$-37.5$",
+            "0.040",
+            "0.027",
+            "$-15.0$"
+          ],
+          [
+            "2",
+            "$-30.0$",
+            "$-30.0$",
+            "0.033",
+            "0.033",
+            "$-15.0$"
+          ],
+          [
+            "3",
+            "$-40.0$",
+            "$-24.0$",
+            "0.025",
+            "0.042",
+            "$-15.0$"
+          ],
+          [
+            "Mean",
+            "Apply index",
+            "correction",
+            "Plot $1/|v|$ vs $1/|u|$",
+            "Intercept $= 1/|f|$",
+            "Mean $f = -15.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "1. First find **rough focal length** by focusing a distant tree/window onto a wall; place object needle beyond $F$ ($|u| > |f|$).\n2. Align tips of object needle, image needle, and mirror pole at the **exact same horizontal level**.\n3. Remove **parallax tip-to-tip** with one eye placed at least $30\\text{ cm}$ behind the image needle.",
+      "errors": "1. **Index error** (difference between actual separation and bench scale reading).\n2. Incomplete removal of parallax.\n3. Uprights not strictly vertical on the optical bench.",
+      "viva": [
+        {
+          "q": "What is parallax, and how do you confirm it is completely removed?",
+          "a": "Apparent relative shift between two objects when the eye moves sideways; parallax is removed when the **tip of the real inverted image and the tip of the image needle stay locked together** as the eye moves left and right."
+        },
+        {
+          "q": "What is index correction?",
+          "a": "$\\text{Index correction} = \\text{Actual distance (knitting needle)} - \\text{Observed bench scale reading}$; it accounts for the offset between the optical pole/needle tip and the upright index mark."
+        },
+        {
+          "q": "Why must the object needle be placed beyond the focus ($|u| > |f|$)?",
+          "a": "Only for $|u| > |f|$ does a concave mirror form a **real, inverted image** that can be caught and located by parallax on the optical bench."
+        }
+      ]
+    },
+    {
+      "id": "exp-b2",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Focal Length of a Convex Lens (u–v, 1/u–1/v & Displacement Method)",
+      "aim": "To find the focal length ($f$) of a **convex lens** by plotting graphs between (i) $u$ and $v$, or (ii) $1/u$ and $1/v$ (and verifying via the **Displacement Method** for ISC/WBCHSE).",
+      "apparatus": "Optical bench with three uprights, thin convex lens ($f \\approx 15$–$20\\text{ cm}$), two optical needles ($O, I$), knitting needle, and metre scale.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><line x1='16' y1='96' x2='226' y2='96' stroke='#0f172a' stroke-width='1.5'/><path d='M 116,32 Q 130,96 116,160 Q 102,96 116,32 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='40' y1='96' x2='40' y2='54' stroke='#dc2626' stroke-width='2.4'/><line x1='40' y1='54' x2='116' y2='54' stroke='#dc2626' stroke-width='1.6'/><line x1='116' y1='54' x2='196' y2='136' stroke='#15803d' stroke-width='1.6'/><line x1='40' y1='54' x2='196' y2='136' stroke='#dc2626' stroke-width='1.5'/><line x1='196' y1='96' x2='196' y2='136' stroke='#15803d' stroke-width='2.4'/><text x='32' y='48' font-size='10' font-weight='bold' fill='#dc2626'>O</text><text x='194' y='152' font-size='10' font-weight='bold' fill='#15803d'>I</text><text x='64' y='112' font-size='9' font-weight='bold' fill='#dc2626'>-u</text><text x='150' y='112' font-size='9' font-weight='bold' fill='#15803d'>+v</text><line x1='248' y1='148' x2='408' y2='148' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb2)'/><line x1='256' y1='154' x2='256' y2='22' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb2)'/><path d='M 274,32 Q 290,118 394,132' fill='none' stroke='#dc2626' stroke-width='2.5'/><line x1='256' y1='148' x2='354' y2='50' stroke='#1e3a8a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='306' cy='98' r='3.6' fill='#15803d'/><text x='262' y='30' font-size='10' font-weight='bold' fill='#0f172a'>v (cm)</text><text x='376' y='164' font-size='10' font-weight='bold' fill='#0f172a'>|u| (cm)</text><text x='314' y='96' font-size='10' font-weight='bold' fill='#15803d'>(2f, 2f)</text><text x='338' y='44' font-size='9' font-weight='bold' fill='#1e3a8a'>45° line</text></svg>",
+      "svgCaption": "Real Image Formation by Convex Lens & Rectangular Hyperbola u–v Graph (45° Bisector at 2f, 2f)",
+      "formula": "1. **Lens Formula ($u < 0, v > 0, f > 0$):** $$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} \\implies \\boxed{f = \\frac{|u|v}{|u| + v}}$$\n2. **Displacement Method (ISC/WBCHSE, Fixed Object–Screen Separation $D > 4f$):** Two sharp lens positions separated by $d$ give: $$\\boxed{f = \\frac{D^2 - d^2}{4 D}}$$",
+      "table": {
+        "headers": [
+          "Obs.",
+          "$u$ (cm)",
+          "$v$ (cm)",
+          "$1/|u|$ ($\\text{cm}^{-1}$)",
+          "$1/v$ ($\\text{cm}^{-1}$)",
+          "$f = \\frac{|u|v}{|u|+v}$ (cm)"
+        ],
+        "rows": [
+          [
+            "1",
+            "$-25.0$",
+            "$+62.5$",
+            "0.040",
+            "0.016",
+            "$+17.9$"
+          ],
+          [
+            "2",
+            "$-36.0$",
+            "$+36.0$",
+            "0.028",
+            "0.028",
+            "$+18.0$"
+          ],
+          [
+            "3",
+            "$-50.0$",
+            "$+28.1$",
+            "0.020",
+            "0.036",
+            "$+18.0$"
+          ],
+          [
+            "Mean",
+            "Always $|u| > f$",
+            "Real image",
+            "Straight line",
+            "Intercept $= 1/f$",
+            "Mean $f = +18.0\\text{ cm}$"
+          ]
+        ]
+      },
+      "precautions": "1. Keep tips of both needles aligned strictly with the **optical centre** of the convex lens.\n2. Take readings spanning both sides of $2f$ (some $|u| < 2f$ and some $|u| > 2f$) for a balanced $u$–$v$ curve.\n3. Apply index correction to both $u$ and $v$ (Displacement method automatically eliminates index error!).",
+      "errors": "1. Thick lens causing spherical aberration.\n2. Index error and parallax error.\n3. Principal axis of lens not strictly parallel to the optical bench.",
+      "viva": [
+        {
+          "q": "What is the minimum distance between a real object and its real image formed by a convex lens?",
+          "a": "**$4f$** (achieved when the object is at $2f$ and the image forms at $2f$ on the other side)."
+        },
+        {
+          "q": "What happens to the image if the lower half of the convex lens is covered with black paper?",
+          "a": "A **complete image** is still formed at the exact same position, because rays from every object point still pass through the upper half—only the **brightness (intensity) drops to half**!"
+        },
+        {
+          "q": "What is the special advantage of the Displacement Method ($f = \\frac{D^2 - d^2}{4D}$)?",
+          "a": "It completely **eliminates index error** and does not require knowing the exact position of the lens's optical centre."
+        }
+      ]
+    },
+    {
+      "id": "exp-b3",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Angle of Minimum Deviation (δm) & Refractive Index of a Glass Prism (i–δ Curve)",
+      "aim": "To determine the **angle of minimum deviation ($\\delta_m$)** for a given equilateral glass prism by plotting the **$i$–$\\delta$ graph** and hence calculate the **refractive index ($\\mu$)** of glass.",
+      "apparatus": "Drawing board, white sheet, equilateral glass prism ($A = 60^\\circ$), four sharp optical pins ($P_1, P_2, P_3, P_4$), protractor, metre scale, and sharp pencil.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polygon points='118,32 42,150 194,150' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.2'/><text x='113' y='26' font-size='11' font-weight='bold' fill='#1e3a8a'>A</text><line x1='26' y1='124' x2='80' y2='90' stroke='#dc2626' stroke-width='2.2'/><line x1='80' y1='90' x2='156' y2='90' stroke='#15803d' stroke-width='2.2'/><line x1='156' y1='90' x2='210' y2='124' stroke='#dc2626' stroke-width='2.2'/><line x1='80' y1='90' x2='142' y2='52' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='156' y1='90' x2='106' y2='58' stroke='#dc2626' stroke-width='1.3' stroke-dasharray='4,3'/><text x='122' y='62' font-size='11' font-weight='bold' fill='#dc2626'>δm</text><text x='32' y='108' font-size='10' font-weight='bold' fill='#0f172a'>i₁</text><text x='188' y='108' font-size='10' font-weight='bold' fill='#0f172a'>i₂</text><text x='92' y='168' font-size='10' font-weight='bold' fill='#15803d'>Parallel to base at δm</text><line x1='248' y1='148' x2='410' y2='148' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb3)'/><line x1='256' y1='154' x2='256' y2='22' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb3)'/><path d='M 272,42 Q 316,138 392,58' fill='none' stroke='#dc2626' stroke-width='2.6'/><line x1='256' y1='102' x2='324' y2='102' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><line x1='324' y1='148' x2='324' y2='102' stroke='#1e3a8a' stroke-width='1.4' stroke-dasharray='4,3'/><circle cx='324' cy='102' r='3.6' fill='#15803d'/><text x='262' y='32' font-size='10' font-weight='bold' fill='#0f172a'>δ (°)</text><text x='382' y='164' font-size='10' font-weight='bold' fill='#0f172a'>i (°)</text><text x='262' y='96' font-size='10' font-weight='bold' fill='#15803d'>δm ≈ 38°</text><text x='314' y='164' font-size='10' font-weight='bold' fill='#1e3a8a'>i₀</text></svg>",
+      "svgCaption": "Symmetric Minimum-Deviation Ray Path Through Prism & Asymmetric U-Shaped i–δ Curve",
+      "formula": "Prism angle $A = 60^\\circ$ (equilateral). From the minimum trough of the smooth $i$ vs. $\\delta$ curve, read $\\delta_m$:\n$$\\boxed{\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}}$$ *(For crown glass $\\mu \\approx 1.50$, $\\delta_m \\approx 37.2^\\circ$–$38^\\circ$ at $A = 60^\\circ$.)*",
+      "table": {
+        "headers": [
+          "Obs.",
+          "Angle of Incidence $i$ ($^\\circ$)",
+          "Angle of Deviation $\\delta$ ($^\\circ$)",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "1",
+            "$35^\\circ$",
+            "$43.0^\\circ$",
+            "Falling branch"
+          ],
+          [
+            "2",
+            "$40^\\circ$",
+            "$39.5^\\circ$",
+            "Approaching min"
+          ],
+          [
+            "3",
+            "$45^\\circ$",
+            "$38.0^\\circ$",
+            "Near $\\delta_m$"
+          ],
+          [
+            "4",
+            "$50^\\circ$",
+            "$38.0^\\circ$",
+            "Near $\\delta_m$ ($i_1 = i_2$)"
+          ],
+          [
+            "5",
+            "$55^\\circ$",
+            "$40.0^\\circ$",
+            "Rising branch"
+          ],
+          [
+            "6",
+            "$60^\\circ$",
+            "$43.5^\\circ$",
+            "Plot smooth curve"
+          ]
+        ]
+      },
+      "precautions": "1. Keep angle of incidence $i$ strictly between **$35^\\circ$ and $60^\\circ$**.\n2. Place object pins $P_1, P_2$ at least **$5$–$8\\text{ cm}$ apart** and strictly vertical.\n3. Always align the **feet (bases)** of all four pins in one straight line, not their heads.",
+      "errors": "1. Pins tilted or placed too close together.\n2. Protractor measurement error ($\\pm 0.5^\\circ$).\n3. Prism shifted slightly from its traced boundary.",
+      "viva": [
+        {
+          "q": "State two special conditions satisfied at the angle of minimum deviation ($\\delta = \\delta_m$).",
+          "a": "(1) **$i_1 = i_2 = i$** (and $r_1 = r_2 = A/2$); (2) the refracted ray inside the prism travels **parallel to the base** (for an isosceles/equilateral prism)."
+        },
+        {
+          "q": "Why is the $i$–$\\delta$ curve asymmetric (steeper on the left, gentler on the right)?",
+          "a": "For any deviation $\\delta > \\delta_m$, there are two angles of incidence ($i_1$ and $i_2$) obeying $i_1 + i_2 = A + \\delta$, and the allowed range of $i$ is narrower below $i_0$ (limited by grazing emergence / TIR) than above $i_0$ (up to $90^\\circ$)."
+        },
+        {
+          "q": "Which colour suffers maximum deviation and which suffers minimum deviation in a glass prism?",
+          "a": "**Violet** suffers maximum deviation (highest $\\mu$, smallest $\\lambda$); **Red** suffers minimum deviation (lowest $\\mu$, largest $\\lambda$)."
+        }
+      ]
+    },
+    {
+      "id": "exp-b4",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Refractive Index of a Glass Slab Using a Travelling Microscope",
+      "aim": "To determine the **refractive index ($\\mu$)** of a rectangular glass slab using a **travelling microscope** (Real Depth / Apparent Depth method).",
+      "apparatus": "Travelling microscope (with vertical vernier scale, $LC = 0.001\\text{ cm}$), rectangular glass slab, white paper sheet with a fine ink cross mark, and lycopodium powder (or fine chalk dust).",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#1e3a8a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><rect x='22' y='138' width='110' height='10' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><text x='64' y='133' font-size='12' font-weight='bold' fill='#dc2626'>×</text><line x1='70' y1='64' x2='70' y2='122' stroke='#1e3a8a' stroke-width='2' marker-end='url(#arr-pb4)'/><rect x='58' y='32' width='24' height='32' fill='#dbeafe' stroke='#1e3a8a' stroke-width='1.8'/><text x='36' y='168' font-size='10' font-weight='bold' fill='#0f172a'>(1) R₁: Mark</text><rect x='158' y='138' width='112' height='10' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><rect x='170' y='88' width='88' height='50' fill='rgba(37,99,235,0.14)' stroke='#1e3a8a' stroke-width='2'/><text x='208' y='134' font-size='11' fill='#94a3b8'>×</text><text x='208' y='118' font-size='13' font-weight='bold' fill='#dc2626'>×</text><line x1='214' y1='54' x2='214' y2='106' stroke='#15803d' stroke-width='2' marker-end='url(#arr-pb4)'/><rect x='202' y='22' width='24' height='32' fill='#dcfce7' stroke='#15803d' stroke-width='1.8'/><text x='156' y='168' font-size='10' font-weight='bold' fill='#15803d'>(2) R₂: Raised Mark</text><rect x='296' y='138' width='112' height='10' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><rect x='308' y='88' width='88' height='50' fill='rgba(37,99,235,0.14)' stroke='#1e3a8a' stroke-width='2'/><circle cx='344' cy='85' r='2' fill='#dc2626'/><circle cx='352' cy='85' r='2' fill='#dc2626'/><circle cx='360' cy='85' r='2' fill='#dc2626'/><line x1='352' y1='42' x2='352' y2='78' stroke='#b45309' stroke-width='2' marker-end='url(#arr-pb4)'/><rect x='340' y='12' width='24' height='30' fill='#fef3c7' stroke='#b45309' stroke-width='1.8'/><text x='296' y='168' font-size='10' font-weight='bold' fill='#b45309'>(3) R₃: Top Dust</text></svg>",
+      "svgCaption": "Three Vertical Microscope Focus Positions: R₁ (Base Mark), R₂ (Apparent Raised Mark), R₃ (Top Surface Dust)",
+      "formula": "Real thickness of glass slab $= R_3 - R_1$; Apparent thickness $= R_3 - R_2$:\n$$\\boxed{\\mu = \\frac{\\text{Real Depth}}{\\text{Apparent Depth}} = \\frac{R_3 - R_1}{R_3 - R_2}}$$ *(Normal shift $= R_2 - R_1 = t\\left(1 - \\frac{1}{\\mu}\\right)$.)*",
+      "table": {
+        "headers": [
+          "Obs.",
+          "$R_1$: Cross Without Slab (cm)",
+          "$R_2$: Cross Through Slab (cm)",
+          "$R_3$: Dust on Top (cm)",
+          "$\\mu = \\frac{R_3 - R_1}{R_3 - R_2}$"
+        ],
+        "rows": [
+          [
+            "1",
+            "2.104",
+            "2.824",
+            "4.264",
+            "$2.160 / 1.440 = 1.50$"
+          ],
+          [
+            "2",
+            "2.150",
+            "2.868",
+            "4.308",
+            "$2.158 / 1.440 = 1.50$"
+          ],
+          [
+            "3",
+            "2.200",
+            "2.922",
+            "4.362",
+            "$2.162 / 1.440 = 1.50$"
+          ],
+          [
+            "Mean",
+            "Vernier $LC = 0.001\\text{ cm}$",
+            "Turn screw upward only",
+            "Avoid backlash",
+            "Mean $\\mu = 1.50$"
+          ]
+        ]
+      },
+      "precautions": "1. Focus the eyepiece on the cross-wires FIRST before focusing on the object.\n2. Always rotate the rack-and-pinion screw in **one direction only (upward)** while taking $R_1, R_2, R_3$ to completely eliminate **backlash error**.\n3. Sprinkle only a tiny pinch of fine lycopodium/chalk dust so the top glass surface is clearly focused.",
+      "errors": "1. **Backlash error** from reversing screw direction during focusing.\n2. Microscope base not levelled horizontally.\n3. Vernier scale misread without a magnifying lens.",
+      "viva": [
+        {
+          "q": "How do you calculate the least count of a travelling microscope?",
+          "a": "Usually $1\\text{ MSD} = 0.05\\text{ cm}$ ($0.5\\text{ mm}$) and $50\\text{ VSD} = 49\\text{ MSD} \\implies \\text{LC} = \\frac{0.05\\text{ cm}}{50} = \\mathbf{0.001\\text{ cm}}$."
+        },
+        {
+          "q": "What is backlash error and how do you avoid it?",
+          "a": "Lag in linear motion when reversing the direction of a worn screw; avoided by moving the microscope **strictly in one direction (upward)** during all three readings."
+        },
+        {
+          "q": "Does normal shift $(R_2 - R_1)$ increase or decrease if a thicker slab of the same glass is used?",
+          "a": "Since normal shift $= t(1 - 1/\\mu) \\propto t$, a **thicker slab produces a larger shift**, while $\\mu$ remains unchanged."
+        }
+      ]
+    },
+    {
+      "id": "exp-b5",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Refractive Index of a Liquid Using a Convex Lens & Plane Mirror",
+      "aim": "To determine the **refractive index ($\\mu_l$)** of a transparent liquid (water/glycerine) using a **convex lens** and a **plane mirror**.",
+      "apparatus": "Thin equiconvex glass lens ($f_g \\approx 15$–$20\\text{ cm}$), plane mirror, vertical retort stand with clamp, optical pointer needle, dropper with experimental liquid (water), plumb line, metre scale, and spherometer.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><rect width='430' height='185' fill='#ffffff'/><rect x='26' y='142' width='164' height='10' fill='#94a3b8' stroke='#0f172a' stroke-width='1.8'/><path d='M 64,132 Q 108,118 152,132 Q 108,144 64,132 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='108' y1='42' x2='108' y2='142' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='74' y1='44' x2='112' y2='44' stroke='#dc2626' stroke-width='2.6'/><polyline points='108,44 74,132 74,142' fill='none' stroke='#dc2626' stroke-width='1.6'/><polyline points='108,44 142,132 142,142' fill='none' stroke='#dc2626' stroke-width='1.6'/><text x='116' y='48' font-size='10' font-weight='bold' fill='#dc2626'>Pin at fg</text><text x='46' y='172' font-size='10' font-weight='bold' fill='#1e3a8a'>(a) Convex Lens Alone (fg)</text><rect x='236' y='142' width='164' height='10' fill='#94a3b8' stroke='#0f172a' stroke-width='1.8'/><path d='M 274,130 Q 318,142 362,130 L 362,142 L 274,142 Z' fill='#dcfce7' stroke='#15803d' stroke-width='1.5'/><path d='M 274,130 Q 318,116 362,130 Q 318,142 274,130 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='318' y1='22' x2='318' y2='142' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='284' y1='26' x2='322' y2='26' stroke='#15803d' stroke-width='2.6'/><polyline points='318,26 284,130 284,142' fill='none' stroke='#15803d' stroke-width='1.6'/><polyline points='318,26 352,130 352,142' fill='none' stroke='#15803d' stroke-width='1.6'/><text x='326' y='30' font-size='10' font-weight='bold' fill='#15803d'>Pin at F (&gt; fg)</text><text x='232' y='172' font-size='10' font-weight='bold' fill='#15803d'>(b) Glass + Plano-Concave Liquid (F)</text></svg>",
+      "svgCaption": "Auto-Collimation No-Parallax Setup: (a) Convex Lens Alone (fg) vs. (b) Combined Lens with Liquid Layer (F > fg)",
+      "formula": "1. Liquid forms a **plano-concave lens** ($f_l < 0$) between glass lens and mirror: $$\\frac{1}{F} = \\frac{1}{f_g} + \\frac{1}{f_l} \\implies \\boxed{f_l = \\frac{f_g F}{f_g - F}}$$\n2. With radius of curvature $R$ of lower face of glass lens (by spherometer $R = \\frac{l^2}{6h} + \\frac{h}{2}$, or $R = f_g$ for equiconvex glass with $\\mu_g = 1.5$): $$\\boxed{\\mu_l = 1 + \\frac{R}{|f_l|}} \\quad \\left(= 2 - \\frac{f_g}{F} \\text{ when } R = f_g\\right)$$",
+      "table": {
+        "headers": [
+          "Arrangement",
+          "Dist. from Lens Top $x_1$ (cm)",
+          "Dist. from Mirror $x_2$ (cm)",
+          "Mean Focal Length $\\frac{x_1+x_2}{2}$ (cm)"
+        ],
+        "rows": [
+          [
+            "Lens alone ($f_g$)",
+            "19.6",
+            "20.4",
+            "$f_g = 20.0\\text{ cm}$"
+          ],
+          [
+            "Lens + Water ($F$)",
+            "29.6",
+            "30.4",
+            "$F = 30.0\\text{ cm}$"
+          ],
+          [
+            "Liquid lens ($f_l$)",
+            "$f_l = \\frac{(20)(30)}{20 - 30}$",
+            "$= -60.0\\text{ cm}$",
+            "Diverging plano-concave"
+          ],
+          [
+            "Result ($\\mu_w$)",
+            "$R = 20.0\\text{ cm}$",
+            "$\\mu_w = 1 + \\frac{20}{60}$",
+            "$\\mu_w = 1.33$"
+          ]
+        ]
+      },
+      "precautions": "1. Put only **a few drops** of clear liquid so no air bubbles form beneath the lens.\n2. Measure distance from **both** top of the lens ($x_1$) and plane mirror ($x_2$) and take their average to locate the optical centre accurately.\n3. Ensure the liquid has $\\mu_l < \\mu_g$ (e.g., water $1.33 < 1.5$), otherwise the combination may become diverging.",
+      "errors": "1. Air bubbles trapped in the liquid layer.\n2. Parallax not removed completely with eye kept vertically above the pin tip.\n3. Error in measuring radius of curvature $R$.",
+      "viva": [
+        {
+          "q": "What is the shape and nature of the liquid lens formed between the convex lens and plane mirror?",
+          "a": "A **plano-concave (diverging) lens** ($f_l < 0$), which is why the combined focal length $F$ is **always larger** than $f_g$."
+        },
+        {
+          "q": "Why does the image coincide with the object needle tip when placed at the focus?",
+          "a": "Rays diverging from the principal focus become **parallel** after the lens, strike the plane mirror **normally ($i = 0$)**, retrace their exact path, and refocus right back at the needle tip."
+        },
+        {
+          "q": "Why do we take the average of distances from the top of the lens and from the plane mirror?",
+          "a": "The optical centre of a symmetric lens lies midway between its upper surface and the mirror surface on which it rests."
+        }
+      ]
+    },
+    {
+      "id": "exp-b6",
+      "section": "B",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "V–I Characteristic Curve of a p-n Junction Diode (Forward & Reverse Bias)",
+      "aim": "To draw the **$I$–$V$ characteristic curve** of a silicon $p$-$n$ junction diode in **forward bias** and **reverse bias**, and determine its **knee voltage ($V_k$)** and **forward dynamic resistance ($r_d$)**.",
+      "apparatus": "Semiconductor $p$-$n$ junction diode kit (Si diode IN4007), variable DC power supply ($0$–$3\\text{ V}$ for forward, $0$–$30\\text{ V}$ for reverse), dual-range voltmeter, milliammeter ($0$–$50\\text{ mA}$), microammeter ($0$–$100\\,\\mu\\text{A}$), and protective series resistor.",
+      "svg": "<svg viewBox='0 0 430 185' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr-pb6' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto'><path d='M 0 1 L 10 5 L 0 9 z' fill='#0f172a'/></marker></defs><rect width='430' height='185' fill='#ffffff'/><polyline points='26,134 26,44 64,44' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='78' cy='44' r='14' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2'/><text x='67' y='48' font-size='9' font-weight='bold' fill='#1e3a8a'>mA</text><line x1='92' y1='44' x2='124' y2='44' stroke='#0f172a' stroke-width='2'/><polygon points='124,34 124,54 142,44' fill='#dc2626'/><line x1='142' y1='34' x2='142' y2='54' stroke='#dc2626' stroke-width='2.6'/><polyline points='142,44 176,44 176,134 124,134' fill='none' stroke='#0f172a' stroke-width='2'/><polyline points='110,44 110,84 120,84' fill='none' stroke='#15803d' stroke-width='1.8'/><circle cx='134' cy='84' r='14' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='129' y='88' font-size='11' font-weight='bold' fill='#15803d'>V</text><polyline points='148,84 158,84 158,44' fill='none' stroke='#15803d' stroke-width='1.8'/><line x1='124' y1='122' x2='124' y2='146' stroke='#dc2626' stroke-width='2.4'/><line x1='116' y1='128' x2='116' y2='140' stroke='#0f172a' stroke-width='2.4'/><line x1='116' y1='134' x2='26' y2='134' stroke='#0f172a' stroke-width='2'/><text x='36' y='168' font-size='10' font-weight='bold' fill='#dc2626'>Forward: p→+, n→- (mA)</text><line x1='222' y1='102' x2='408' y2='102' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb6)'/><line x1='314' y1='172' x2='314' y2='18' stroke='#0f172a' stroke-width='1.6' marker-end='url(#arr-pb6)'/><path d='M 314,102 L 348,100 Q 364,96 376,56 L 386,24' fill='none' stroke='#dc2626' stroke-width='2.6'/><path d='M 314,102 L 246,108 Q 238,112 234,158' fill='none' stroke='#1e3a8a' stroke-width='2.6'/><text x='322' y='28' font-size='10' font-weight='bold' fill='#dc2626'>If (mA)</text><text x='320' y='170' font-size='10' font-weight='bold' fill='#1e3a8a'>Ir (μA)</text><text x='382' y='116' font-size='10' font-weight='bold' fill='#0f172a'>+Vf</text><text x='224' y='94' font-size='10' font-weight='bold' fill='#0f172a'>-Vr</text><text x='344' y='118' font-size='9' font-weight='bold' fill='#15803d'>0.7V</text></svg>",
+      "svgCaption": "Forward-Bias Diode Circuit & Complete Silicon V–I Characteristic (mA Forward, μA Reverse)",
+      "formula": "1. **Knee / Cut-in Voltage ($V_k$):** Voltage where forward current shoots up sharply ($\\approx 0.7\\text{ V}$ for Si, $0.3\\text{ V}$ for Ge).\n2. **Forward Dynamic Resistance ($r_d$):** $$\\boxed{r_d = \\frac{\\Delta V_f}{\\Delta I_f}} \\quad (\\text{typically } 5\\text{–}30\\,\\Omega)$$",
+      "table": {
+        "headers": [
+          "Forward $V_f$ (V)",
+          "Forward $I_f$ (mA)",
+          "Reverse $V_r$ (V)",
+          "Reverse $I_r$ ($\\mu\\text{A}$)"
+        ],
+        "rows": [
+          [
+            "0.20",
+            "0.0",
+            "2.0",
+            "1.0"
+          ],
+          [
+            "0.50",
+            "0.5",
+            "5.0",
+            "1.5"
+          ],
+          [
+            "0.70 ($V_k$)",
+            "4.0",
+            "10.0",
+            "2.0"
+          ],
+          [
+            "0.80",
+            "18.0",
+            "15.0",
+            "2.5"
+          ]
+        ]
+      },
+      "precautions": "1. Never exceed the maximum safe forward current rating of the diode (keep protective resistor in series).\n2. Increase forward voltage in **small steps ($0.05$–$0.1\\text{ V}$)** near the knee voltage ($0.6$–$0.8\\text{ V}$).\n3. Do NOT push an ordinary rectifier diode into reverse breakdown—it will permanently burn out.",
+      "errors": "1. Faulty/loose patch-cord connections on the trainer board.\n2. Reading the wrong scale (confusing $3\\text{ V}$ and $30\\text{ V}$ scales).\n3. Zero error in analog milliammeter or microammeter.",
+      "viva": [
+        {
+          "q": "Why do we use a milliammeter in forward bias and a microammeter in reverse bias?",
+          "a": "Forward current is driven by **majority carriers** (large, $\\text{mA}$ range), whereas reverse saturation current is driven solely by thermally generated **minority carriers** (tiny, $\\mu\\text{A}$ range)."
+        },
+        {
+          "q": "Why does the forward $V$–$I$ curve stay flat near zero up to $0.7\\text{ V}$ for silicon?",
+          "a": "Until the applied forward voltage exceeds the internal **barrier potential ($V_B \\approx 0.7\\text{ V}$)**, majority carriers cannot cross the depletion layer."
+        },
+        {
+          "q": "Is a $p$-$n$ junction diode an ohmic conductor?",
+          "a": "**No**—its $V$–$I$ graph is non-linear and asymmetric, so it is a **non-ohmic** unidirectional device."
+        }
+      ]
+    }
+  ],
+  "viva": [
+    {
+      "id": "viva-1",
+      "topic": "Least Count — Vernier Callipers vs. Screw Gauge vs. Travelling Microscope",
+      "tag": "Instruments",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "State the standard **least counts** of (i) a Vernier Callipers, (ii) a Screw Gauge, and (iii) a Travelling Microscope.",
+      "ans": "(i) **Vernier Callipers:** $0.01\\text{ cm} = 0.1\\text{ mm}$.\n(ii) **Screw Gauge / Spherometer:** $0.01\\text{ mm} = 0.001\\text{ cm}$.\n(iii) **Travelling Microscope:** $0.001\\text{ cm}$ ($0.05\\text{ cm} / 50$)."
+    },
+    {
+      "id": "viva-2",
+      "topic": "Zero Error & Zero Correction Sign Rule",
+      "tag": "Instruments",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "What is the relation between **zero error** and **zero correction**? How do you apply positive zero error?",
+      "ans": "$\\text{Zero correction} = -(\\text{Zero error})$, and $\\text{True reading} = \\text{Observed reading} - (\\text{Zero error with sign})$. Thus a **positive** zero error is **subtracted** and a **negative** zero error is **added**."
+    },
+    {
+      "id": "viva-3",
+      "topic": "Ohmic vs. Non-Ohmic Conductors",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Give two examples each of **ohmic** and **non-ohmic** devices.",
+      "ans": "**Ohmic (linear $V$–$I$ through origin):** Metallic wires (manganin, constantan) at constant temperature, carbon resistors.\n**Non-ohmic (non-linear $V$–$I$):** $p$-$n$ junction diode, filament lamp (hot tungsten), thermistor."
+    },
+    {
+      "id": "viva-4",
+      "topic": "Resistivity vs. Resistance — Effect of Stretching a Wire",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If a resistance wire is stretched to double its length, what happens to its **resistance ($R$)** and **resistivity ($\\rho$)**?",
+      "ans": "**Resistance** becomes **$4R$** (since volume is constant, $L \\to 2L$ and $A \\to A/2$); **resistivity ($\\rho$)** remains **unchanged** because it depends only on the material and temperature."
+    },
+    {
+      "id": "viva-5",
+      "topic": "Rheostat as Variable Resistor vs. Potential Divider",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "What is the difference between connecting a **rheostat** using 2 terminals vs. all 3 terminals?",
+      "ans": "Using **2 terminals** (one fixed lower + upper sliding) makes it a **variable resistor** (controls current); using all **3 terminals** makes it a **potential divider** (provides smooth $0$ to $V$ variable voltage)."
+    },
+    {
+      "id": "viva-6",
+      "topic": "Wheatstone Bridge Sensitivity Condition",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "When is a Wheatstone Bridge / Meter Bridge **most sensitive**?",
+      "ans": "When all **four arm resistances are of the same order of magnitude** ($P \\approx Q \\approx R \\approx S$), corresponding to a null point right near **$l = 50\\text{ cm}$** on a Meter Bridge."
+    },
+    {
+      "id": "viva-7",
+      "topic": "Why Meter Bridge Cannot Measure Very Low or Very High Resistances",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why is a Meter Bridge unsuitable for measuring **very low ($< 0.1\\,\\Omega$)** or **very high ($> 10\\text{ k}\\Omega$)** resistances?",
+      "ans": "For **very low** resistances, copper-strip **end resistances** become comparable to $X$; for **very high** resistances, bridge current becomes too tiny to deflect the galvanometer sensitively."
+    },
+    {
+      "id": "viva-8",
+      "topic": "Why Resistance Box Coils Are Doubly Wound (Non-Inductive)",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why are the resistance coils inside a laboratory resistance box **doubly wound (folded back on themselves)**?",
+      "ans": "Current flows in **opposite directions** in adjacent turns, cancelling their magnetic fields and reducing **self-inductance ($L \\approx 0$)** so there is no inductive kick when switching keys."
+    },
+    {
+      "id": "viva-9",
+      "topic": "Why Leclanché Cell Is Used in Intermittent Circuits Like Meter Bridge",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why is a **Leclanché cell** ($\\text{EMF} \\approx 1.5\\text{ V}$) suited for a Meter Bridge where the key is pressed intermittently?",
+      "ans": "It suffers from slow polarisation during continuous current draw, but **recovers its EMF** during rest intervals when the key is kept open between readings."
+    },
+    {
+      "id": "viva-10",
+      "topic": "Galvanometer — Role of Radial Magnetic Field & Phosphor-Bronze Spring",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why does a moving-coil galvanometer have concave magnetic poles and a cylindrical soft-iron core?",
+      "ans": "To produce a **radial magnetic field** so the coil plane is always parallel to $\\vec{B}$ ($\\sin 90^\\circ = 1$), making torque $\\tau = NIAB$ directly proportional to $I$ and giving a **linear scale**."
+    },
+    {
+      "id": "viva-11",
+      "topic": "Why Galvanometer Resistance $G$ Is Constant While Shunt $S$ Changes with Range",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the half-deflection experiment, does the value of **figure of merit ($k$)** change if you double the battery EMF $E$?",
+      "ans": "**No!** Figure of merit $k = \\frac{E}{(R+G)\\theta}$ is an **intrinsic constant of the galvanometer**—doubling $E$ simply doubles $\\theta$ (or needs double $R$), keeping $k$ fixed."
+    },
+    {
+      "id": "viva-12",
+      "topic": "Current Sensitivity vs. Voltage Sensitivity of a Galvanometer",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "If you double the number of turns $N$ in a galvanometer coil, does its **voltage sensitivity** also double?",
+      "ans": "**Not necessarily!** Current sensitivity ($I_s = NBA/k_t$) doubles, but coil resistance $G$ also roughly doubles—so **voltage sensitivity ($V_s = I_s / G$) remains practically unchanged**."
+    },
+    {
+      "id": "viva-13",
+      "topic": "DC vs. AC in Sonometer Experiment",
+      "tag": "Electricity",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "What happens in the AC sonometer experiment if you accidentally connect a **DC battery** to the electromagnet instead of AC?",
+      "ans": "The electromagnet produces a **steady constant pull** on the iron wire, so the wire deflects once slightly upward and **stops vibrating** (no resonance!)."
+    },
+    {
+      "id": "viva-14",
+      "topic": "Rough Focal Length Method (Distant Object Principle)",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why does focusing a distant tree onto a wall give the approximate focal length of a concave mirror or convex lens?",
+      "ans": "Rays coming from a very distant object ($u \\to -\\infty$) arrive **practically parallel** to the principal axis and converge right at the **principal focal plane ($v = f$)**."
+    },
+    {
+      "id": "viva-15",
+      "topic": "Focal Length of a Convex Mirror Using a Convex Lens (Bonus Exp Viva)",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Why do we need an **auxiliary convex lens** to find the focal length of a **convex mirror** on an optical bench?",
+      "ans": "A convex mirror alone always forms a **virtual image** behind the mirror that cannot be located directly by parallax. A convex lens sends converging rays toward the convex mirror; when rays strike it **normally** (aimed at its centre of curvature $C$), they retrace their path, giving $R = (\\text{Lens-to-image}) - (\\text{Lens-to-mirror})$ and $f = R/2$."
+    },
+    {
+      "id": "viva-16",
+      "topic": "Focal Length of a Concave Lens Using a Convex Lens (Bonus Exp Viva)",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How is a **convex lens** used to measure the focal length of a **diverging concave lens**?",
+      "ans": "A convex lens first forms a real image $I_1$; placing the concave lens between them makes $I_1$ act as a **virtual object ($u > 0$)** for the concave lens, shifting the final real image farther to $I_2$ ($v > 0$), giving $f = \\frac{uv}{u - v}$ (negative!)."
+    },
+    {
+      "id": "viva-17",
+      "topic": "Focal Length Dependence on Refractive Index of Surrounding Medium",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How does the focal length of a glass convex lens ($\\mu_g = 1.5$) change when immersed completely in water ($\\mu_w = 1.33$)?",
+      "ans": "From Lens Maker's formula, $\\frac{f_w}{f_a} = \\frac{\\mu_g - 1}{(\\mu_g / \\mu_w) - 1} = \\frac{0.5}{0.128} \\approx 4$—its focal length **increases nearly 4 times** (power drops to one-fourth)."
+    },
+    {
+      "id": "viva-18",
+      "topic": "Effect of Water Immersion on Concave Mirror vs. Convex Lens",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Does the focal length of a **concave mirror** change when immersed in water?",
+      "ans": "**No!** Reflection obeys $i = r$ independently of the surrounding medium, so a mirror's focal length ($f = R/2$) stays **strictly unchanged** in water."
+    },
+    {
+      "id": "viva-19",
+      "topic": "Spherical vs. Chromatic Aberration in Lenses and Mirrors",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Which optical defect—**spherical** or **chromatic aberration**—is completely absent in a concave mirror?",
+      "ans": "**Chromatic aberration** is completely absent in mirrors because the law of reflection does not depend on wavelength $\\lambda$ (unlike refraction in lenses)."
+    },
+    {
+      "id": "viva-20",
+      "topic": "Angle of Prism ($A$) & Maximum Deviation Condition",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Can a light ray emerge from a glass prism ($\\mu = 1.5$, $i_c \\approx 42^\\circ$) if the refracting angle $A$ is **$90^\\circ$**?",
+      "ans": "**No!** Emergence requires $A \\le 2 i_c \\approx 84^\\circ$. For $A = 90^\\circ > 2 i_c$, every ray undergoes **total internal reflection** at the second face."
+    },
+    {
+      "id": "viva-21",
+      "topic": "Does Refractive Index Depend on Wavelength (Cauchy's Relation)?",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How does the refractive index $\\mu$ of glass vary with the wavelength $\\lambda$ of light?",
+      "ans": "By Cauchy's relation ($\\mu = A + B/\\lambda^2$), $\\mu$ **decreases as $\\lambda$ increases**—so $\\mu_{\\text{violet}} > \\mu_{\\text{red}}$."
+    },
+    {
+      "id": "viva-22",
+      "topic": "Refractive Index of Liquid Exp: What If Liquid Has Higher $\\mu$ Than Glass?",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "In the convex lens + plane mirror liquid experiment, what happens if you use a liquid whose refractive index equals glass ($\\mu_l = \\mu_g = 1.5$)?",
+      "ans": "The lower curved glass surface disappears optically; the combined system acts like a plano-convex lens of **double the focal length ($F = 2 f_g$)**!"
+    },
+    {
+      "id": "viva-23",
+      "topic": "Identifying Diode Terminals Physically & With a Multimeter",
+      "tag": "Semiconductors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How do you identify the **$n$-side (cathode)** of a real cylindrical plastic diode (e.g., 1N4007) by looking at it?",
+      "ans": "The **$n$-side (cathode)** is always marked with a **silver/white circular ring band** printed near one end of the diode body."
+    },
+    {
+      "id": "viva-24",
+      "topic": "Testing a Diode / Resistor / Capacitor with a Multimeter (Activities)",
+      "tag": "Semiconductors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Using a multimeter on resistance mode, how do you distinguish a **diode** from an ordinary **resistor**?",
+      "ans": "A **resistor** shows the **exact same resistance** when the red and black multimeter leads are swapped; a healthy **diode** shows **low resistance** in one polarity (forward) and **infinite / very high resistance** when leads are reversed!"
+    },
+    {
+      "id": "viva-25",
+      "topic": "Static Resistance vs. Dynamic Resistance of a p-n Diode",
+      "tag": "Semiconductors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "Distinguish between **static (DC) resistance** and **dynamic (AC) resistance** of a diode.",
+      "ans": "**Static resistance** is the ratio $R_{\\text{dc}} = V/I$ at a single operating point; **dynamic resistance** is the reciprocal slope $r_d = \\Delta V / \\Delta I$ of a small segment of the $V$–$I$ curve around that point."
+    },
+    {
+      "id": "viva-26",
+      "topic": "Effect of Temperature on Reverse Saturation Current of a Diode",
+      "tag": "Semiconductors",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How does heating a reverse-biased silicon diode affect its reverse saturation current ($I_r$)?",
+      "ans": "Heating breaks more covalent bonds, exponentially generating extra **minority carriers**—so reverse saturation current **increases sharply** (roughly doubling every $10^\\circ\\text{C}$ rise)."
+    },
+    {
+      "id": "viva-27",
+      "topic": "Zener Diode Breakdown Voltage vs. Doping (ISC / WBCHSE)",
+      "tag": "Semiconductors",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How does a **Zener diode** differ structurally from an ordinary $p$-$n$ junction diode, and why does it not burn out in reverse breakdown?",
+      "ans": "A Zener diode is **very heavily doped**, creating an ultra-thin depletion layer ($< 10^{-7}\\text{ m}$) that triggers sharp **Zener breakdown** at a precise low voltage $V_Z$; a **series current-limiting resistor $R_S$** keeps power dissipation $V_Z I_Z$ below its safe wattage rating."
+    },
+    {
+      "id": "viva-28",
+      "topic": "Optical Bench Activity — Differentiating Mirrors & Lenses Without Touching",
+      "tag": "Optics",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "q": "How can you distinguish a **plane mirror**, **concave mirror**, and **convex mirror** simply by holding your face close to each?",
+      "ans": "**Plane mirror:** erect, **same-size** image; **Concave mirror:** erect, **magnified** image; **Convex mirror:** erect, **diminished** image with a wider field of view."
+    }
+  ]
+}
