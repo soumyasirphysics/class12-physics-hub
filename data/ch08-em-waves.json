@@ -1008,6 +1008,137 @@
       ],
       "ans": 2,
       "exp": "Inserting dielectric $K$ multiplies capacitance $C$ by $K$; since $I_{d0} = \\omega C V_0$, peak displacement current increases to $K I_{d0}$."
+    },
+    {
+      "id": "dr-ch08-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): Electromagnetic waves are transverse in nature and can propagate through vacuum without needing any material medium.\nReason (R): Time-varying electric and magnetic fields mutually regenerate each other while oscillating mutually perpendicular to each other and to the direction of propagation ($\\hat{E} \\times \\hat{B} = \\hat{c}$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — EM waves are transverse (can be polarized) and travel effortlessly through empty space.\n2. **Check (R): True** — By Faraday's and Ampere–Maxwell laws, changing $\\vec{E}$ creates $\\vec{B}$ and changing $\\vec{B}$ creates $\\vec{E}$, both perpendicular to $\\vec{c}$.\n3. **\"BECAUSE\" Test:** EM waves are transverse and self-propagating in vacuum **BECAUSE** perpendicular oscillating $\\vec{E}$ and $\\vec{B}$ sustain each other along $\\hat{E} \\times \\hat{B}$. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Inside the empty air gap between the plates of a charging parallel-plate capacitor, conduction current equals displacement current.\nReason (R): No free charges flow across the empty air gap ($I_c = 0$), so circuit current continuity is maintained purely by the displacement current $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$, which equals the conduction current in the connecting wires.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — *Inside the gap*, conduction current $I_c = 0$ while displacement current $I_d \\neq 0$, so they are NOT equal inside the gap ($I_d$ in the gap equals $I_c$ in the *outer wires*!).\n2. **Check (R): True** — Maxwell introduced $I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$ precisely because $I_c = 0$ inside the gap.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Microwaves are preferred over radio waves for RADAR systems and point-to-point satellite communication.\nReason (R): All electromagnetic waves travel with the same speed $c = 3 \\times 10^8\\text{ m s}^{-1}$ in vacuum irrespective of their wavelength.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Microwaves have short wavelengths ($1\\text{ mm}$–$0.1\\text{ m}$), so they suffer negligible diffraction, travel in narrow directed beams, and penetrate the ionosphere.\n2. **Check (R): True** — In vacuum, every EM wave travels at $c = 1/\\sqrt{\\mu_0\\varepsilon_0} = 3 \\times 10^8\\text{ m s}^{-1}$.\n3. **\"BECAUSE\" Test:** Both radio waves and microwaves travel at speed $c$, so equal vacuum speed does NOT explain why microwaves are chosen over radio waves. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "A plane electromagnetic wave propagates in free space along the **$+x$-direction**. If at a certain instant its electric field vector $\\vec{E}$ points along the **$+y$-direction**, then its magnetic field vector $\\vec{B}$ points along the:",
+      "options": [
+        "$-z$-direction",
+        "$-y$-direction",
+        "$+z$-direction",
+        "$+x$-direction"
+      ],
+      "ans": 2,
+      "exp": "Wave propagation follows the right-hand rule $\\hat{E} \\times \\hat{B} = \\hat{c}$. Substituting $\\hat{E} = \\hat{j}$ and $\\hat{c} = \\hat{i}$ gives $\\hat{j} \\times \\hat{B} = \\hat{i} \\implies \\hat{B} = +\\hat{k}$ (**$+z$-direction**). *(Check: $\\hat{j} \\times \\hat{k} = +\\hat{i}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "In a plane electromagnetic wave travelling in vacuum, the peak magnetic field is $B_0 = 2 \\times 10^{-7}\\text{ T}$. The corresponding peak electric field $E_0$ is:",
+      "options": [
+        "$6\\text{ V m}^{-1}$",
+        "$60\\text{ V m}^{-1}$",
+        "$600\\text{ V m}^{-1}$",
+        "$1.5 \\times 10^{15}\\text{ V m}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "Using $\\frac{E_0}{B_0} = c \\implies E_0 = c B_0 = (3 \\times 10^8)(2 \\times 10^{-7}) = \\mathbf{60\\text{ V m}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "Which of the following lists electromagnetic radiations in **strictly increasing order of frequency**?",
+      "options": [
+        "Microwaves, Infrared, Visible, Ultraviolet",
+        "Gamma rays, X-rays, Ultraviolet, Infrared",
+        "Ultraviolet, Visible, Infrared, Microwaves",
+        "Infrared, Microwaves, Radio waves, Visible"
+      ],
+      "ans": 0,
+      "exp": "Increasing frequency (decreasing wavelength) order of the EM spectrum: **Radio → Microwaves → Infrared → Visible → Ultraviolet → X-rays → Gamma rays**. Hence **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "The SI unit and dimensional formula of $\\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$ are identical to those of:",
+      "options": [
+        "Electric field",
+        "Magnetic flux",
+        "Acceleration",
+        "Velocity"
+      ],
+      "ans": 3,
+      "exp": "Since the speed of electromagnetic waves in vacuum is $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} = 3 \\times 10^8\\text{ m s}^{-1}$, its unit ($\\text{m s}^{-1}$) and dimensions ($[L T^{-1}]$) match **Velocity**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
