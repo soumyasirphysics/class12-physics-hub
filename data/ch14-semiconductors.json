@@ -1032,7 +1032,6 @@
       "id": "drl-15",
       "type": "1M MCQ (ISC/WBCHSE)",
       "boards": [
-        "ISC",
         "WBCHSE"
       ],
       "q": "If the two inputs of a **NAND gate** are tied together to form a single input $A$, the resulting gate behaves as a:",
