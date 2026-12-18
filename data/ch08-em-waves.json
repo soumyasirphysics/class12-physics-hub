@@ -1139,6 +1139,502 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch08-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): During the charging of a parallel-plate capacitor by a time-varying current, a magnetic field exists inside the air gap between the plates even though no conduction current flows across the gap.\nReason (R): The changing electric flux between the capacitor plates produces a displacement current $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$ equal to the conduction current $I_c$ in the wires, which generates a magnetic field by the Ampere–Maxwell law.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — A magnetic compass placed between the plates of a charging capacitor shows deflection just as it does near the connecting wire.\n2. **Check (R): True** — Maxwell's displacement current $I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt} = I_c$ acts as a source of magnetic field via $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + I_d)$.\n3. **\"BECAUSE\" Test:** A magnetic field exists inside the air gap **BECAUSE** changing electric flux produces displacement current $I_d$ acting as a magnetic field source. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): In a plane electromagnetic wave propagating in vacuum, the electric field vector $\\vec{E}$ and magnetic field vector $\\vec{B}$ oscillate with a phase difference of $\\pi/2$ ($90^\\circ$).\nReason (R): In a plane electromagnetic wave in vacuum, $\\vec{E}$ and $\\vec{B}$ are mutually perpendicular in space ($\\vec{E} \\perp \\vec{B}$) and oscillate in the **same phase**, reaching their maxima and zeroes simultaneously.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Classic board trap! $\\vec{E}$ and $\\vec{B}$ are perpendicular in **space** ($90^\\circ$ geometric angle), NOT $90^\\circ$ out of phase; their phase difference is **$0$**.\n2. **Check (R): True** — Both fields share the identical phase factor $\\sin(kx - \\omega t)$, so they peak and vanish together.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Infrared (IR) waves are commonly referred to as \"heat waves\" and play a key role in maintaining Earth's average surface temperature via the greenhouse effect.\nReason (R): Water molecules, $\\text{CO}_2$, and $\\text{NH}_3$ in most materials readily absorb infrared radiation, increasing their thermal molecular vibration (heating the body) and trapping outgoing thermal radiation in Earth's atmosphere.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — IR waves produce strong heating effects and drive Earth's natural greenhouse warming.\n2. **Check (R): True** — Absorption of IR photons excites vibrational modes of $\\text{H}_2\\text{O}$ and $\\text{CO}_2$ molecules, raising thermal kinetic energy and re-radiating heat back toward Earth.\n3. **\"BECAUSE\" Test:** Infrared waves are called heat waves and drive the greenhouse effect **BECAUSE** water and $\\text{CO}_2$ molecules strongly absorb IR radiation into thermal motion. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A stationary electric charge or a charge moving with uniform velocity cannot radiate electromagnetic waves; only an accelerated (or oscillating) charge radiates EM waves.\nReason (R): Because electromagnetic waves consist of oscillating electric and magnetic fields, they are strongly deflected when passing through external static electric or magnetic fields.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — A static charge produces only $\\vec{E}$, a uniformly moving charge produces steady $\\vec{E}$ and $\\vec{B}$, and only an **accelerated charge** radiates self-sustaining EM waves.\n2. **Check (R): False** — Electromagnetic waves carry zero electric charge and obey linear field superposition, so they pass **completely undeflected** through external static electric and magnetic fields.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Electromagnetic waves are transverse in nature, with $\\vec{E}$ and $\\vec{B}$ both oscillating perpendicular to the direction of wave propagation.\nReason (R): In vacuum, all electromagnetic waves—from radio waves to gamma rays—travel at the exact same speed $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} \\approx 3 \\times 10^8\\text{ m s}^{-1}$ irrespective of their frequency.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Maxwell's equations in free space yield $\\vec{E} \\perp \\vec{k}$ and $\\vec{B} \\perp \\vec{k}$, confirming transverse wave propagation.\n2. **Check (R): True** — Free-space speed $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$ is a universal constant for the entire EM spectrum.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but having the same speed $c$ in vacuum does NOT explain why EM waves are transverse. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a plane electromagnetic wave traveling through vacuum, the average electric energy density equals the average magnetic energy density ($u_{E,\\text{avg}} = u_{B,\\text{avg}}$).\nReason (R): In a plane electromagnetic wave traveling through vacuum, the numerical amplitude of the electric field equals the numerical amplitude of the magnetic field ($E_0 = B_0$ in SI units).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Substituting $B_0 = E_0/c$ and $c^2 = 1/(\\mu_0\\varepsilon_0)$ gives $u_{B,\\text{avg}} = \\frac{B_0^2}{4\\mu_0} = \\frac{E_0^2}{4\\mu_0 c^2} = \\frac{1}{4}\\varepsilon_0 E_0^2 = u_{E,\\text{avg}}$.\n2. **Check (R): False** — In SI units, $E_0 = cB_0$, so $E_0$ is numerically $3 \\times 10^8$ times larger than $B_0$ (NOT equal!).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Microwaves have shorter wavelengths and higher frequencies than visible light.\nReason (R): Arranged in order of **decreasing wavelength** (increasing frequency), the electromagnetic spectrum runs as Radio waves, Microwaves, Infrared, Visible light, Ultraviolet, X-rays, and Gamma rays.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Microwaves ($\\lambda \\sim 1\\text{ mm}$ to $0.1\\text{ m}$) have much **longer** wavelengths and **lower** frequencies than visible light ($400$–$700\\text{ nm}$).\n2. **Check (R): True** — The listed sequence accurately orders the full EM spectrum from longest wavelength (lowest frequency) to shortest wavelength (highest frequency).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq6",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "The electric field of a plane electromagnetic wave in vacuum is $E_y = 60\\sin(0.5 \\times 10^3 x + 1.5 \\times 10^{11} t)\\text{ V m}^{-1}$. The wave propagates along the:",
+      "options": [
+        "$+x$-direction with magnetic field amplitude $B_0 = 2 \\times 10^{-7}\\text{ T}$",
+        "$-x$-direction with magnetic field amplitude $B_0 = 2 \\times 10^{-7}\\text{ T}$",
+        "$-x$-direction with magnetic field amplitude $B_0 = 1.8 \\times 10^{10}\\text{ T}$",
+        "$+y$-direction with magnetic field amplitude $B_0 = 2 \\times 10^{-7}\\text{ T}$"
+      ],
+      "ans": 1,
+      "exp": "A phase of $(kx + \\omega t)$ with a **$+$ sign** between $x$ and $t$ represents propagation along the **$-x$-direction**. Magnetic field amplitude $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = \\mathbf{2 \\times 10^{-7}\\text{ T}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "Which electromagnetic waves are specifically used in **radar systems for aircraft navigation** and **police speed guns** due to their short wavelengths and ability to travel in narrow directional beams?",
+      "options": [
+        "Infrared waves",
+        "Ultraviolet rays",
+        "X-rays",
+        "Microwaves"
+      ],
+      "ans": 3,
+      "exp": "**Microwaves** ($\\sim 1\\text{ mm}$ to $0.1\\text{ m}$) can be beamed narrowly without excessive diffraction and penetrate clouds/fog, making them ideal for radar systems and Doppler speed guns.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq8",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "A plane electromagnetic wave propagates along the **$+z$-direction** in free space. If at a given instant its electric field $\\vec{E}$ points along the **$+x$-direction**, then its magnetic field $\\vec{B}$ at that instant points along the:",
+      "options": [
+        "$+y$-direction",
+        "$-y$-direction",
+        "$-x$-direction",
+        "$-z$-direction"
+      ],
+      "ans": 0,
+      "exp": "The direction of EM wave propagation is always along $\\vec{E} \\times \\vec{B}$. Since $\\hat{i} \\times \\hat{j} = \\hat{k}$ ($+z$-direction), $\\vec{B}$ must point along the **$+y$-direction**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "A parallel-plate capacitor of capacitance $C = 2\\,\\mu\\text{F}$ is being charged such that the potential difference across its plates rises at a uniform rate of $\\frac{dV}{dt} = 10^6\\text{ V s}^{-1}$. The instantaneous **displacement current ($I_d$)** between the plates is:",
+      "options": [
+        "$0.5\\text{ A}$",
+        "$1.0\\text{ A}$",
+        "$2.0\\text{ A}$",
+        "$4.0\\text{ A}$"
+      ],
+      "ans": 2,
+      "exp": "Using $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = C\\frac{dV}{dt} = (2 \\times 10^{-6})(10^6) = \\mathbf{2.0\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq10",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The dimensional formula of the expression $\\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$ is identical to that of:",
+      "options": [
+        "Acceleration $[L T^{-2}]$",
+        "Velocity $[L T^{-1}]$",
+        "Frequency $[T^{-1}]$",
+        "Wavelength $[L]$"
+      ],
+      "ans": 1,
+      "exp": "Because the speed of light in vacuum is $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$, its dimensional formula is identical to **velocity $\\mathbf{[L T^{-1}]}$**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "Which region of the electromagnetic spectrum is absorbed by the **stratospheric ozone layer ($\\text{O}_3$)** to protect life on Earth, and is also used in **water purifiers** to kill germs and in **LASIK eye surgery**?",
+      "options": [
+        "Infrared rays",
+        "Microwaves",
+        "Ultraviolet (UV) rays",
+        "Gamma rays"
+      ],
+      "ans": 2,
+      "exp": "**Ultraviolet (UV) rays** ($\\sim 400\\text{ nm}$ down to $1\\text{ nm}$) are shielded by the ozone layer, sterilize drinking water via UV lamps, and are focused into precision beams for LASIK surgery.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq12",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "The ratio of the contributions made by the **electric field** and the **magnetic field** components to the total average energy (or intensity) of a plane electromagnetic wave in vacuum is:",
+      "options": [
+        "$c : 1$",
+        "$c^2 : 1$",
+        "$1 : 1$",
+        "$1 : c$"
+      ],
+      "ans": 2,
+      "exp": "Energy in a plane EM wave is shared **equally** between the electric and magnetic fields ($u_{E,\\text{avg}} = u_{B,\\text{avg}}$), so the ratio is $\\mathbf{1 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-pyq13",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "Which sequence correctly arranges electromagnetic waves in **increasing order of frequency** (lowest frequency to highest frequency)?",
+      "options": [
+        "Radio waves → Microwaves → Infrared → Visible → UV → X-rays → Gamma rays",
+        "Gamma rays → X-rays → UV → Visible → Infrared → Microwaves → Radio waves",
+        "Radio waves → Infrared → Microwaves → Visible → UV → X-rays → Gamma rays",
+        "Microwaves → Radio waves → Infrared → Visible → X-rays → UV → Gamma rays"
+      ],
+      "ans": 0,
+      "exp": "From lowest frequency (longest $\\lambda$) to highest frequency (shortest $\\lambda$): **Radio → Microwaves → Infrared → Visible → UV → X-rays → Gamma rays**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq1",
+      "type": "Numerical MCQ",
+      "q": "A plane electromagnetic wave travels through a transparent non-magnetic medium ($\\mu_r = 1$) of relative permittivity $\\varepsilon_r = 4$. The speed of the wave in this medium is:",
+      "options": [
+        "$0.75 \\times 10^8\\text{ m s}^{-1}$",
+        "$1.5 \\times 10^8\\text{ m s}^{-1}$",
+        "$3.0 \\times 10^8\\text{ m s}^{-1}$",
+        "$6.0 \\times 10^8\\text{ m s}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "Wave speed in a medium: $v = \\frac{c}{\\sqrt{\\mu_r \\varepsilon_r}} = \\frac{3 \\times 10^8}{\\sqrt{1 \\times 4}} = \\frac{3 \\times 10^8}{2} = \\mathbf{1.5 \\times 10^8\\text{ m s}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq2",
+      "type": "Numerical MCQ",
+      "q": "A radio station broadcasts electromagnetic waves at a frequency of $15\\text{ MHz}$ ($1.5 \\times 10^7\\text{ Hz}$). The wavelength of these radio waves in free space is:",
+      "options": [
+        "$2\\text{ m}$",
+        "$15\\text{ m}$",
+        "$20\\text{ m}$",
+        "$45\\text{ m}$"
+      ],
+      "ans": 2,
+      "exp": "Using $c = f\\lambda \\implies \\lambda = \\frac{c}{f} = \\frac{3 \\times 10^8}{1.5 \\times 10^7} = \\mathbf{20\\text{ m}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq3",
+      "type": "Numerical MCQ",
+      "q": "In a plane electromagnetic wave propagating in vacuum, the magnetic field oscillates with an amplitude $B_0 = 2 \\times 10^{-7}\\text{ T}$. The corresponding electric field amplitude $E_0$ is:",
+      "options": [
+        "$6\\text{ V m}^{-1}$",
+        "$60\\text{ V m}^{-1}$",
+        "$600\\text{ V m}^{-1}$",
+        "$1.5 \\times 10^{15}\\text{ V m}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "From $E_0 = cB_0 = (3 \\times 10^8)(2 \\times 10^{-7}) = \\mathbf{60\\text{ V m}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq4",
+      "type": "Trap-Check MCQ",
+      "q": "Electromagnetic radiation carrying total energy $U$ strikes a **perfectly reflecting** mirror normally. The magnitude of linear momentum transferred to the mirror is:",
+      "options": [
+        "Zero",
+        "$U / c$",
+        "$U / (2c)$",
+        "$2U / c$"
+      ],
+      "ans": 3,
+      "exp": "For complete absorption, momentum transfer is $p = U/c$. For **perfect reflection**, the wave reverses momentum from $+U/c$ to $-U/c$, transferring $\\Delta p = \\mathbf{\\frac{2U}{c}}$ to the mirror. *(Trap: $U/c$ is only for complete absorption!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq5",
+      "type": "Numerical MCQ",
+      "q": "Light with an energy flux (intensity) of $18\\text{ W cm}^{-2}$ falls normally on a **non-reflecting (completely absorbing)** surface of area $20\\text{ cm}^2$ for $30\\text{ minutes}$. The total momentum transferred to the surface is:",
+      "options": [
+        "$2.16 \\times 10^{-3}\\text{ kg m s}^{-1}$",
+        "$4.32 \\times 10^{-3}\\text{ kg m s}^{-1}$",
+        "$6.48 \\times 10^{-3}\\text{ kg m s}^{-1}$",
+        "$2.16 \\times 10^{-6}\\text{ kg m s}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Total energy absorbed $U = IAt = (18)(20)(30 \\times 60) = 360 \\times 1800 = 6.48 \\times 10^5\\text{ J}$. For complete absorption, momentum transferred $p = \\frac{U}{c} = \\frac{6.48 \\times 10^5}{3 \\times 10^8} = \\mathbf{2.16 \\times 10^{-3}\\text{ kg m s}^{-1}}$. *(Classic NCERT example!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq6",
+      "type": "Trap-Check MCQ",
+      "q": "A parallel-plate capacitor with circular plates of radius $R$ is being charged by a steady current $I = 2.0\\text{ A}$. The displacement current passing through a concentric circular loop of radius **$r = R/2$** inside the air gap between the plates is:",
+      "options": [
+        "$2.0\\text{ A}$",
+        "$1.0\\text{ A}$",
+        "$0.5\\text{ A}$",
+        "Zero"
+      ],
+      "ans": 2,
+      "exp": "Displacement current is distributed uniformly over the plate area $\\pi R^2$, so through a smaller loop of radius $r = R/2$, $I_d' = I\\left(\\frac{r}{R}\\right)^2 = 2.0 \\times \\left(\\frac{1}{2}\\right)^2 = \\mathbf{0.5\\text{ A}}$. *(Trap: $2.0\\text{ A}$ flows through the full radius $R$, not $R/2$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq7",
+      "type": "Conceptual MCQ",
+      "q": "Which fundamental law of electromagnetism was modified by James Clerk Maxwell by adding the displacement current term $\\mu_0 \\varepsilon_0 \\frac{d\\Phi_E}{dt}$ to make it consistent for a charging capacitor?",
+      "options": [
+        "Gauss's Law for Electrostatics",
+        "Gauss's Law for Magnetism",
+        "Faraday's Law of Electromagnetic Induction",
+        "Ampere's Circuital Law"
+      ],
+      "ans": 3,
+      "exp": "Maxwell generalized **Ampere's Circuital Law** to the Ampere–Maxwell Law: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq8",
+      "type": "Conceptual MCQ",
+      "q": "How are **X-rays** and **Gamma ($\\gamma$) rays** primarily distinguished in physics?",
+      "options": [
+        "X-rays originate from inner-shell atomic transitions or deceleration of fast electrons on a metal target, whereas Gamma rays originate from atomic nuclei",
+        "X-rays originate from atomic nuclei, whereas Gamma rays originate from oscillating LC circuits",
+        "X-rays are longitudinal waves, whereas Gamma rays are transverse waves",
+        "X-rays travel slower than Gamma rays in vacuum"
+      ],
+      "ans": 0,
+      "exp": "Even where their wavelength ranges overlap, their **origin** distinguishes them: **X-rays** arise from atomic electron transitions / braking of high-speed electrons, while **Gamma rays** are emitted during nuclear transitions/radioactive decay.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "Why do electric arc **welders** wear special dark glass goggles or protective face masks while welding?",
+      "options": [
+        "To block radio waves generated by the welding transformer",
+        "To absorb intense harmful Ultraviolet (UV) radiation emitted by the electric arc",
+        "To block gamma rays emitted by the hot metal",
+        "To reflect microwaves back onto the weld joint"
+      ],
+      "ans": 1,
+      "exp": "An electric welding arc emits large amounts of **Ultraviolet (UV) radiation** that can severely damage the cornea and retina; special glass absorbs UV rays completely.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq10",
+      "type": "Conceptual MCQ",
+      "q": "Why does a **microwave oven** heat water-containing food efficiently while leaving dry porcelain or glass containers relatively cool?",
+      "options": [
+        "The frequency of the microwaves matches the resonant frequency of water molecules, transferring energy directly to water",
+        "Porcelain reflects $100\\%$ of incident microwaves back to the magnetron",
+        "Microwaves convert glass atoms into metallic conductors",
+        "Water molecules oscillate at the same frequency as X-rays"
+      ],
+      "ans": 0,
+      "exp": "Microwave ovens operate at a frequency ($\\sim 2.45\\text{ GHz}$) matched to the **resonant rotational frequency of polar water molecules**, efficiently transferring electromagnetic energy into thermal kinetic energy of water.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq11",
+      "type": "Numerical MCQ",
+      "q": "A plane electromagnetic wave in vacuum has electric field $E_z = 30\\cos(2\\pi \\times 10^6 x - 6\\pi \\times 10^{14} t)\\text{ V m}^{-1}$ (in SI units). Its **wavelength ($\\lambda$)** and **frequency ($f$)** are respectively:",
+      "options": [
+        "$1\\,\\mu\\text{m}$ and $3 \\times 10^{14}\\text{ Hz}$",
+        "$1\\text{ mm}$ and $3 \\times 10^{11}\\text{ Hz}$",
+        "$2\\pi\\,\\mu\\text{m}$ and $6\\pi \\times 10^{14}\\text{ Hz}$",
+        "$0.5\\,\\mu\\text{m}$ and $6 \\times 10^{14}\\text{ Hz}$"
+      ],
+      "ans": 0,
+      "exp": "Comparing with $\\cos(kx - \\omega t)$: $k = \\frac{2\\pi}{\\lambda} = 2\\pi \\times 10^6 \\implies \\lambda = 10^{-6}\\text{ m} = \\mathbf{1\\,\\mu\\text{m}}$, and $\\omega = 2\\pi f = 6\\pi \\times 10^{14} \\implies f = \\mathbf{3 \\times 10^{14}\\text{ Hz}}$. *(Check: $f\\lambda = 3 \\times 10^8\\text{ m s}^{-1}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch08-mcq12",
+      "type": "Trap-Check MCQ",
+      "q": "When an electromagnetic wave enters from air (vacuum) into a denser transparent glass block of refractive index $n = 1.5$, which physical quantity remains **strictly unchanged**?",
+      "options": [
+        "Speed ($v$)",
+        "Wavelength ($\\lambda$)",
+        "Wave number ($k = 2\\pi / \\lambda$)",
+        "Frequency ($f$)"
+      ],
+      "ans": 3,
+      "exp": "**Frequency ($f$)** is an intrinsic property of the emitting source and never changes on refraction. Both speed ($v = c/n$) and wavelength ($\\lambda' = \\lambda/n$) decrease by $n$, while $k = 2\\pi/\\lambda'$ increases by $n$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
