@@ -1185,6 +1185,592 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch11-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): If the frequency of incident light is below the threshold frequency ($\\nu_0$) of a photosensitive metal, no photoelectrons are emitted regardless of how high the light intensity is.\nReason (R): Photoelectric emission is a one-to-one photon–electron interaction, so if each photon carries energy $h\\nu \\lt \\phi_0$, it cannot supply the minimum energy required to liberate an electron no matter how many photons strike per second.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — No photoelectric current is observed for $\\nu \\lt \\nu_0$ even under an extremely intense beam.\n2. **Check (R): True** — An electron absorbs energy from a single photon; if $h\\nu \\lt \\phi_0$, emission is energetically impossible regardless of photon flux.\n3. **\"BECAUSE\" Test:** No emission occurs below $\\nu_0$ **BECAUSE** each individual photon lacks the minimum work-function energy $\\phi_0$ in a one-to-one collision. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): Increasing the intensity of monochromatic light ($\\nu \\gt \\nu_0$) incident on a photosensitive metal surface increases the maximum kinetic energy of the emitted photoelectrons.\nReason (R): Increasing intensity at a fixed frequency increases only the number of photons incident per unit area per second (raising the saturation photocurrent), while the energy $h\\nu$ of each photon and hence $K_{\\max} = h\\nu - \\phi_0$ remain unchanged.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Maximum kinetic energy $K_{\\max}$ (and stopping potential $V_0$) is completely **independent of intensity**.\n2. **Check (R): True** — Higher intensity delivers more photons per second (producing proportionally more photoelectrons per second), without raising individual photon energy $h\\nu$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Alkali metals such as caesium, potassium, and sodium show photoelectric emission even with ordinary visible light, whereas metals like zinc and cadmium require ultraviolet radiation.\nReason (R): Alkali metals possess very low work functions ($\\sim 2\\text{ eV}$) that are exceeded by visible-light photon energies ($1.8$–$3.1\\text{ eV}$), whereas zinc and cadmium have higher work functions ($\\gt 4\\text{ eV}$) exceeding visible photon energies.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Caesium ($\\phi_0 \\approx 2.14\\text{ eV}$) and sodium respond to visible light, while zinc ($\\phi_0 \\approx 4.3\\text{ eV}$) responds only to UV.\n2. **Check (R): True** — Emission requires $h\\nu \\ge \\phi_0$, which visible photons satisfy for alkali metals but not for zinc/cadmium.\n3. **\"BECAUSE\" Test:** Alkali metals emit under visible light while zinc needs UV **BECAUSE** alkali work functions are lower than visible photon energies while zinc's is higher. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When monochromatic light ($\\nu \\gt \\nu_0$) falls on a metal surface, the emitted photoelectrons do not all have the same kinetic energy; instead, their kinetic energies span continuously from $0$ up to $K_{\\max}$.\nReason (R): Monochromatic light contains photons carrying a wide continuous range of different energies, so different electrons absorb different energies from the beam.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Electrons ejected from deeper inside the metal lose part of their kinetic energy in internal collisions before escaping, producing a spread from $0$ to $K_{\\max}$.\n2. **Check (R): False** — In monochromatic light of frequency $\\nu$, **every photon carries the exact same energy $h\\nu$**.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The wave nature of moving macroscopic objects (such as a cricket ball) is not observable in everyday life because their de Broglie wavelengths are unimaginably small.\nReason (R): A photon is electrically neutral and therefore passes completely undeflected through static electric and magnetic fields.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Because $h \\approx 6.63 \\times 10^{-34}\\text{ J s}$ is tiny and macroscopic mass $m$ is large, $\\lambda = h/(mv) \\sim 10^{-34}\\text{ m}$ cannot diffract around any physical object.\n2. **Check (R): True** — Photons carry zero electric charge, so neither $\\vec{E}$ nor $\\vec{B}$ exerts a Lorentz force on them.\n3. **\"BECAUSE\" Test:** Both statements are independently true facts, but the electrical neutrality of photons does NOT explain why macroscopic objects have tiny de Broglie wavelengths. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Above threshold frequency $\\nu_0$, the stopping potential $V_0$ of a photosensitive metal increases linearly with the frequency $\\nu$ of incident radiation.\nReason (R): The slope of the stopping potential ($V_0$) versus frequency ($\\nu$) graph depends on the nature of the emitter metal and increases for metals with larger work functions.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — From Einstein's equation $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$, $V_0$ varies linearly with $\\nu$.\n2. **Check (R): False** — The slope equals $\\frac{h}{e}$, which is a **universal constant completely independent of the emitter metal** (only the intercepts shift with $\\phi_0$!).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): If a free electron and a free proton move with the exact same speed $v$, they possess the same de Broglie wavelength.\nReason (R): Since de Broglie wavelength $\\lambda = \\frac{h}{mv}$ is inversely proportional to mass at constant speed, the much lighter electron ($m_e \\ll m_p$) has a far longer de Broglie wavelength than the proton.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — At the same speed, their momenta differ by $m_p / m_e \\approx 1836$, so their de Broglie wavelengths are vastly different.\n2. **Check (R): True** — From $\\lambda = \\frac{h}{mv} \\propto \\frac{1}{m}$, smaller mass gives a proportionally longer wavelength ($\\lambda_e \\approx 1836\\,\\lambda_p$).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "Monochromatic radiation of photon energy $4.2\\text{ eV}$ is incident on a metal surface whose work function is $2.2\\text{ eV}$. The **stopping potential ($V_0$)** and **maximum kinetic energy ($K_{\\max}$)** of the emitted photoelectrons are respectively:",
+      "options": [
+        "$2.0\\text{ V}$ and $3.2 \\times 10^{-19}\\text{ J}$",
+        "$2.0\\text{ V}$ and $6.4 \\times 10^{-19}\\text{ J}$",
+        "$6.4\\text{ V}$ and $3.2 \\times 10^{-19}\\text{ J}$",
+        "$4.2\\text{ V}$ and $2.0 \\times 10^{-19}\\text{ J}$"
+      ],
+      "ans": 0,
+      "exp": "By Einstein's photoelectric equation, $K_{\\max} = E - \\phi_0 = 4.2 - 2.2 = 2.0\\text{ eV} = 2.0 \\times 1.6 \\times 10^{-19} = \\mathbf{3.2 \\times 10^{-19}\\text{ J}}$. Stopping potential $V_0 = \\frac{K_{\\max}}{e} = \\mathbf{2.0\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq8",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "An electron is accelerated from rest through a potential difference of $V = 100\\text{ V}$. The de Broglie wavelength associated with this electron is approximately:",
+      "options": [
+        "$1.227\\text{ nm}$",
+        "$0.1227\\text{ nm}$",
+        "$0.01227\\text{ nm}$",
+        "$12.27\\text{ nm}$"
+      ],
+      "ans": 1,
+      "exp": "For an electron accelerated through potential $V$, $\\lambda = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{1.227}{\\sqrt{100}}\\text{ nm} = \\frac{1.227}{10} = \\mathbf{0.1227\\text{ nm}}$ ($1.227 \\times 10^{-10}\\text{ m}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "A monochromatic light source of power $3.315\\text{ W}$ emits photons of frequency $\\nu = 5 \\times 10^{14}\\text{ Hz}$. Taking $h = 6.63 \\times 10^{-34}\\text{ J s}$, the number of photons emitted per second by the source is:",
+      "options": [
+        "$10^{18}$",
+        "$10^{19}$",
+        "$5 \\times 10^{19}$",
+        "$2 \\times 10^{18}$"
+      ],
+      "ans": 1,
+      "exp": "Energy of each photon $E = h\\nu = (6.63 \\times 10^{-34})(5 \\times 10^{14}) = 3.315 \\times 10^{-19}\\text{ J}$. Number of photons emitted per second $N = \\frac{P}{E} = \\frac{3.315}{3.315 \\times 10^{-19}} = \\mathbf{10^{19}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq10",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "For a photosensitive metal, the graph plotted between stopping potential $V_0$ (on the y-axis) and frequency $\\nu$ of incident radiation (on the x-axis) is a straight line. Its **slope** and **intercept on the $V_0$-axis** are respectively:",
+      "options": [
+        "$h$ and $-\\phi_0$",
+        "$\\frac{h}{e}$ and $-\\frac{\\phi_0}{e}$",
+        "$\\frac{e}{h}$ and $-\\frac{\\phi_0}{e}$",
+        "$\\frac{h}{e}$ and $+\\frac{\\phi_0}{e}$"
+      ],
+      "ans": 1,
+      "exp": "Rearranging $eV_0 = h\\nu - \\phi_0$ gives $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$. Comparing with $y = mx + c$, slope $= \\mathbf{\\frac{h}{e}}$ and y-intercept $= \\mathbf{-\\frac{\\phi_0}{e}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The linear momentum of a photon of wavelength $\\lambda = 663\\text{ nm}$ is ($h = 6.63 \\times 10^{-34}\\text{ J s}$):",
+      "options": [
+        "$10^{-27}\\text{ kg m s}^{-1}$",
+        "$10^{-28}\\text{ kg m s}^{-1}$",
+        "$10^{-26}\\text{ kg m s}^{-1}$",
+        "$6.63 \\times 10^{-27}\\text{ kg m s}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Photon momentum $p = \\frac{h}{\\lambda} = \\frac{6.63 \\times 10^{-34}}{663 \\times 10^{-9}} = \\frac{6.63 \\times 10^{-34}}{6.63 \\times 10^{-7}} = \\mathbf{10^{-27}\\text{ kg m s}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq12",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "A proton ($^1_1\\text{H}$) and an $\\alpha$-particle ($^4_2\\text{He}$) are accelerated from rest through the **same potential difference $V$**. The ratio of their de Broglie wavelengths ($\\lambda_p : \\lambda_\\alpha$) is:",
+      "options": [
+        "$1 : 2\\sqrt{2}$",
+        "$2\\sqrt{2} : 1$",
+        "$2 : 1$",
+        "$4 : 1$"
+      ],
+      "ans": 1,
+      "exp": "Using $\\lambda = \\frac{h}{\\sqrt{2mqV}} \\propto \\frac{1}{\\sqrt{mq}}$: $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{\\frac{4 \\times 2}{1 \\times 1}} = \\sqrt{8} = \\mathbf{2\\sqrt{2} : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq13",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "The photoelectric work function of a metal is $\\phi_0 = 2.48\\text{ eV}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the **threshold wavelength ($\\lambda_0$)** for this metal is:",
+      "options": [
+        "$250\\text{ nm}$",
+        "$400\\text{ nm}$",
+        "$500\\text{ nm}$",
+        "$620\\text{ nm}$"
+      ],
+      "ans": 2,
+      "exp": "Threshold wavelength $\\lambda_0 = \\frac{hc}{\\phi_0} = \\frac{1240\\text{ eV}\\cdot\\text{nm}}{2.48\\text{ eV}} = \\mathbf{500\\text{ nm}}$ (any wavelength shorter than $500\\text{ nm}$ ejects photoelectrons).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq14",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A free electron and a free proton possess the **exact same kinetic energy $K$**. The ratio of their de Broglie wavelengths ($\\lambda_e : \\lambda_p$) is:",
+      "options": [
+        "$\\frac{m_e}{m_p}$",
+        "$\\frac{m_p}{m_e}$",
+        "$\\sqrt{\\frac{m_e}{m_p}}$",
+        "$\\sqrt{\\frac{m_p}{m_e}}$"
+      ],
+      "ans": 3,
+      "exp": "From $\\lambda = \\frac{h}{\\sqrt{2mK}} \\propto \\frac{1}{\\sqrt{m}}$, we get $\\frac{\\lambda_e}{\\lambda_p} = \\mathbf{\\sqrt{\\frac{m_p}{m_e}}}$ (the lighter electron has the much longer wavelength).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq1",
+      "type": "Numerical MCQ",
+      "q": "Ultraviolet light of wavelength $\\lambda = 310\\text{ nm}$ strikes a metal surface of work function $\\phi_0 = 2.0\\text{ eV}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the stopping potential $V_0$ is:",
+      "options": [
+        "$1.0\\text{ V}$",
+        "$2.0\\text{ V}$",
+        "$4.0\\text{ V}$",
+        "$6.0\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "Incident photon energy $E = \\frac{hc}{\\lambda} = \\frac{1240}{310} = 4.0\\text{ eV}$. Hence $eV_0 = E - \\phi_0 = 4.0 - 2.0 = 2.0\\text{ eV} \\implies V_0 = \\mathbf{2.0\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq2",
+      "type": "Trap-Check MCQ",
+      "q": "A small monochromatic point light source ($\\nu \\gt \\nu_0$) illuminates a photocell from a distance $d$. If the distance of the point source from the photocell is **doubled** to $2d$, how do the **saturation photocurrent ($I_s$)** and **stopping potential ($V_0$)** change?",
+      "options": [
+        "$I_s$ becomes $I_s/2$ and $V_0$ becomes $V_0/2$",
+        "$I_s$ becomes $I_s/4$ and $V_0$ remains unchanged",
+        "$I_s$ becomes $I_s/2$ and $V_0$ remains unchanged",
+        "Both $I_s$ and $V_0$ remain unchanged"
+      ],
+      "ans": 1,
+      "exp": "For a point source, intensity obeys the inverse-square law ($I \\propto 1/d^2$), so doubling $d$ cuts intensity and saturation current to **$I_s / 4$**. Since frequency $\\nu$ does not change, stopping potential **$V_0$ remains unchanged**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq3",
+      "type": "Trap-Check MCQ",
+      "q": "When monochromatic light of frequency $2\\nu_0$ falls on a metal of threshold frequency $\\nu_0$, the maximum speed of emitted photoelectrons is $v_1$. When the frequency is raised to $5\\nu_0$, the maximum speed becomes $v_2$. The ratio $v_1 : v_2$ is:",
+      "options": [
+        "$1 : 4$",
+        "$1 : 2$",
+        "$2 : 5$",
+        "$1 : \\sqrt{2}$"
+      ],
+      "ans": 1,
+      "exp": "From $\\frac{1}{2}mv_{\\max}^2 = h(\\nu - \\nu_0)$: $\\frac{1}{2}mv_1^2 = h(2\\nu_0 - \\nu_0) = h\\nu_0$ and $\\frac{1}{2}mv_2^2 = h(5\\nu_0 - \\nu_0) = 4h\\nu_0$. Taking the square root gives $\\frac{v_1}{v_2} = \\sqrt{\\frac{1}{4}} = \\mathbf{1 : 2}$. *(Trap: $1 : 4$ is the kinetic energy ratio, not the speed ratio!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq4",
+      "type": "Numerical MCQ",
+      "q": "A non-relativistic particle of mass $m$ has de Broglie wavelength $\\lambda$. If its kinetic energy is increased to **$4$ times** its initial value, its new de Broglie wavelength becomes:",
+      "options": [
+        "$\\lambda / 4$",
+        "$\\lambda / 2$",
+        "$2\\lambda$",
+        "$4\\lambda$"
+      ],
+      "ans": 1,
+      "exp": "Since $\\lambda = \\frac{h}{\\sqrt{2mK}} \\propto \\frac{1}{\\sqrt{K}}$, quadrupling $K$ gives $\\lambda' = \\frac{\\lambda}{\\sqrt{4}} = \\mathbf{\\lambda / 2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq5",
+      "type": "Conceptual MCQ",
+      "q": "An electron, a proton, and an $\\alpha$-particle all move with the **exact same linear momentum $p$**. The ratio of their de Broglie wavelengths ($\\lambda_e : \\lambda_p : \\lambda_\\alpha$) is:",
+      "options": [
+        "$1 : 1 : 1$",
+        "$4 : 1 : 1$",
+        "$1836 : 1 : 4$",
+        "$1 : 2 : 4$"
+      ],
+      "ans": 0,
+      "exp": "Because de Broglie wavelength $\\lambda = \\frac{h}{p}$ depends **solely on momentum $p$** (independent of mass and charge), all three share the exact same wavelength: $\\mathbf{1 : 1 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq6",
+      "type": "Numerical MCQ",
+      "q": "A proton ($^1_1\\text{H}$) and an $\\alpha$-particle ($^4_2\\text{He}$) move with the **same speed $v$**. The ratio of their de Broglie wavelengths ($\\lambda_p : \\lambda_\\alpha$) is:",
+      "options": [
+        "$1 : 4$",
+        "$4 : 1$",
+        "$2 : 1$",
+        "$2\\sqrt{2} : 1$"
+      ],
+      "ans": 1,
+      "exp": "At equal speed, $\\lambda = \\frac{h}{mv} \\propto \\frac{1}{m}$. Hence $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\frac{m_\\alpha}{m_p} = \\mathbf{4 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq7",
+      "type": "Trap-Check MCQ",
+      "q": "A proton ($^1_1\\text{H}$) and a deuteron ($^2_1\\text{H}$) are accelerated from rest through the **same potential difference $V$**. The ratio of their de Broglie wavelengths ($\\lambda_p : \\lambda_d$) is:",
+      "options": [
+        "$1 : 1$",
+        "$\\sqrt{2} : 1$",
+        "$1 : \\sqrt{2}$",
+        "$2 : 1$"
+      ],
+      "ans": 1,
+      "exp": "Both carry charge $q = +e$ while $m_d = 2m_p$. From $\\lambda = \\frac{h}{\\sqrt{2mqV}} \\propto \\frac{1}{\\sqrt{m}}$, we get $\\frac{\\lambda_p}{\\lambda_d} = \\sqrt{\\frac{m_d}{m_p}} = \\mathbf{\\sqrt{2} : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq8",
+      "type": "Numerical MCQ",
+      "q": "An electron accelerated from rest through a potential difference $V$ has de Broglie wavelength $\\lambda$. To reduce its de Broglie wavelength to **$\\lambda / 2$**, the accelerating potential must be changed to:",
+      "options": [
+        "$V / 2$",
+        "$2V$",
+        "$4V$",
+        "$V / 4$"
+      ],
+      "ans": 2,
+      "exp": "From $\\lambda \\propto \\frac{1}{\\sqrt{V}} \\implies V \\propto \\frac{1}{\\lambda^2}$. Halving $\\lambda$ requires quadrupling the accelerating potential to $\\mathbf{4V}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "Graphs of stopping potential $V_0$ (y-axis) versus frequency $\\nu$ (x-axis) are plotted on the same axes for two metals $A$ and $B$ having work functions $\\phi_A \\lt \\phi_B$. Which statement accurately describes the two lines?",
+      "options": [
+        "Both lines are parallel, with the line for metal $B$ shifted to the right (higher threshold frequency)",
+        "Line $B$ has a steeper slope than line $A$ because $\\phi_B \\gt \\phi_A$",
+        "Both lines intersect the frequency axis at the same point",
+        "Line $A$ has a steeper slope than line $B$"
+      ],
+      "ans": 0,
+      "exp": "Both lines have the identical universal slope $\\frac{h}{e}$ (so they are strictly **parallel**), while metal $B$ has a higher threshold frequency $\\nu_{0B} = \\frac{\\phi_B}{h} \\gt \\nu_{0A}$, shifting its line to the **right**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq10",
+      "type": "Numerical MCQ",
+      "q": "In a photoelectric experiment, the stopping potential is $1.5\\text{ V}$ for radiation of frequency $\\nu_1$ and $3.5\\text{ V}$ for radiation of frequency $\\nu_2$. If $\\nu_2 - \\nu_1 = 5 \\times 10^{14}\\text{ Hz}$ and $e = 1.6 \\times 10^{-19}\\text{ C}$, the experimental value of Planck's constant $h$ is:",
+      "options": [
+        "$3.2 \\times 10^{-34}\\text{ J s}$",
+        "$6.4 \\times 10^{-34}\\text{ J s}$",
+        "$6.63 \\times 10^{-34}\\text{ J s}$",
+        "$1.6 \\times 10^{-34}\\text{ J s}$"
+      ],
+      "ans": 1,
+      "exp": "From the slope relation $\\frac{h}{e} = \\frac{V_2 - V_1}{\\nu_2 - \\nu_1}$, we obtain $h = \\frac{(1.6 \\times 10^{-19})(3.5 - 1.5)}{5 \\times 10^{14}} = \\frac{3.2 \\times 10^{-19}}{5 \\times 10^{14}} = \\mathbf{6.4 \\times 10^{-34}\\text{ J s}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq11",
+      "type": "Conceptual MCQ",
+      "q": "Which experimental feature of the photoelectric effect led directly to the failure of the classical wave theory of light?",
+      "options": [
+        "Existence of a sharp threshold frequency below which no emission occurs regardless of intensity",
+        "Complete independence of maximum kinetic energy $K_{\\max}$ from light intensity",
+        "Practically instantaneous emission ($\\sim 10^{-9}\\text{ s}$) with no time lag even for very faint light",
+        "All of the above"
+      ],
+      "ans": 3,
+      "exp": "Classical wave theory predicted that intense light of *any* frequency would eject electrons, that $K_{\\max}$ would rise with intensity, and that dim light would cause hours of delay. **All three** observations contradicted wave theory and confirmed Einstein's photon model.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq12",
+      "type": "Trap-Check MCQ",
+      "q": "A photon and a non-relativistic electron have the **exact same de Broglie wavelength $\\lambda$**. How do their linear momenta ($p_{\\text{photon}}$ and $p_{\\text{electron}}$) compare?",
+      "options": [
+        "$p_{\\text{photon}} \\gt p_{\\text{electron}}$",
+        "$p_{\\text{photon}} \\lt p_{\\text{electron}}$",
+        "$p_{\\text{photon}} = p_{\\text{electron}}$",
+        "A photon has zero linear momentum because its rest mass is zero"
+      ],
+      "ans": 2,
+      "exp": "Both photons and material particles obey the identical momentum–wavelength relation $p = h/\\lambda$. Equal $\\lambda$ guarantees **strictly equal linear momentum** ($p_{\\text{photon}} = p_{\\text{electron}}$), even though the photon carries far more energy ($E = pc$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq13",
+      "type": "Conceptual MCQ",
+      "q": "For two particles $A$ and $B$ carrying the **same electric charge $q$**, straight-line graphs of de Broglie wavelength $\\lambda$ (y-axis) versus $\\frac{1}{\\sqrt{V}}$ (x-axis) are plotted, where $V$ is the accelerating potential. If the line for particle $A$ has a **steeper slope** than that for particle $B$, then:",
+      "options": [
+        "$m_A \\lt m_B$",
+        "$m_A \\gt m_B$",
+        "$m_A = m_B$",
+        "Mass cannot be compared from this graph"
+      ],
+      "ans": 0,
+      "exp": "Since $\\lambda = \\left(\\frac{h}{\\sqrt{2mq}}\\right)\\frac{1}{\\sqrt{V}}$, the slope is $\\frac{h}{\\sqrt{2mq}} \\propto \\frac{1}{\\sqrt{m}}$. A steeper slope for $A$ means $\\frac{1}{\\sqrt{m_A}} \\gt \\frac{1}{\\sqrt{m_B}} \\implies \\mathbf{m_A \\lt m_B}$ (particle $A$ is lighter).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq14",
+      "type": "Numerical MCQ",
+      "q": "A cricket ball of mass $0.1\\text{ kg}$ is bowled at a speed of $33.15\\text{ m s}^{-1}$. Taking $h = 6.63 \\times 10^{-34}\\text{ J s}$, the de Broglie wavelength associated with the ball is:",
+      "options": [
+        "$2.0 \\times 10^{-34}\\text{ m}$",
+        "$2.0 \\times 10^{-35}\\text{ m}$",
+        "$5.0 \\times 10^{-34}\\text{ m}$",
+        "$2.0 \\times 10^{-33}\\text{ m}$"
+      ],
+      "ans": 0,
+      "exp": "Using $\\lambda = \\frac{h}{mv} = \\frac{6.63 \\times 10^{-34}}{(0.1)(33.15)} = \\frac{6.63 \\times 10^{-34}}{3.315} = \\mathbf{2.0 \\times 10^{-34}\\text{ m}}$ (far too small to produce observable wave effects).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq15",
+      "type": "Conceptual MCQ",
+      "q": "In a photoelectric cell illuminated by light of fixed intensity and frequency ($\\nu \\gt \\nu_0$), increasing the positive accelerating potential on the collector plate eventually causes the photocurrent to become constant (**saturation current**) because:",
+      "options": [
+        "All photoelectrons emitted per second by the emitter plate are already reaching the collector plate",
+        "No more photons can strike the emitter plate at high voltage",
+        "The work function of the emitter increases with collector voltage",
+        "Electrons stop being emitted once the collector potential is positive"
+      ],
+      "ans": 0,
+      "exp": "The emission rate of photoelectrons is fixed solely by the incident photon flux (intensity). Once the positive collector voltage is high enough to pull **every emitted electron** across the tube, photocurrent cannot rise any further and saturates.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq16",
+      "type": "Numerical MCQ",
+      "q": "The photoelectric work functions of three metals $X$, $Y$, and $Z$ are $1.9\\text{ eV}$, $2.5\\text{ eV}$, and $4.2\\text{ eV}$ respectively. If monochromatic light of photon energy $3.0\\text{ eV}$ shines on all three metals, photoelectric emission will occur from:",
+      "options": [
+        "Metal $X$ only",
+        "Metals $X$ and $Y$ only",
+        "Metal $Z$ only",
+        "All three metals $X$, $Y$, and $Z$"
+      ],
+      "ans": 1,
+      "exp": "Photoelectric emission requires $E \\ge \\phi_0$. Since $3.0\\text{ eV} \\gt 1.9\\text{ eV}$ ($X$) and $3.0\\text{ eV} \\gt 2.5\\text{ eV}$ ($Y$), whereas $3.0\\text{ eV} \\lt 4.2\\text{ eV}$ ($Z$), emission occurs from **metals $X$ and $Y$ only**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-mcq17",
+      "type": "Trap-Check MCQ",
+      "q": "Which of the following statements about **photons** in the quantum picture of electromagnetic radiation is **INCORRECT**?",
+      "options": [
+        "Every photon of frequency $\\nu$ travels in vacuum at speed $c$ with energy $E = h\\nu$ and momentum $p = h/\\lambda$",
+        "Photons are electrically neutral and are not deflected by electric or magnetic fields",
+        "In a photon–particle collision, total energy and total linear momentum are strictly conserved",
+        "In a photon–particle collision, the total number of photons is always strictly conserved"
+      ],
+      "ans": 3,
+      "exp": "In photon–particle interactions, **total energy and total momentum are conserved**, but **photon number is NOT conserved** — a photon may be completely absorbed (as in the photoelectric effect) or new photons may be created.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
