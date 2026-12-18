@@ -1256,6 +1256,592 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch12-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): In the Geiger–Marsden $\\alpha$-particle scattering experiment, the vast majority of $\\alpha$-particles pass straight through the thin gold foil with negligible deflection, while only about $1$ in $8000$ deflects by more than $90^\\circ$.\nReason (R): Almost the entire volume of an atom is empty space, while virtually all its mass and positive charge are concentrated in a tiny central nucleus of radius $\\sim 10^{-15}\\text{ m}$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Over $99.8\\%$ of $\\alpha$-particles suffer deflections smaller than $1^\\circ$, and only a tiny fraction rebound through large angles.\n2. **Check (R): True** — Nuclear radius ($\\sim 10^{-15}\\text{ m}$) is roughly $10^5$ times smaller than atomic radius ($\\sim 10^{-10}\\text{ m}$), leaving the atom mostly empty.\n3. **\"BECAUSE\" Test:** Most $\\alpha$-particles pass straight through while very few rebound **BECAUSE** the atom is mostly empty space with a tiny, dense, positively charged core. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): When an electron in a hydrogen atom jumps from a higher stationary orbit ($n_2$) to a lower stationary orbit ($n_1$), its kinetic energy decreases and its electrostatic potential energy increases.\nReason (R): In the $n$-th Bohr orbit, kinetic energy $K = +\\frac{13.6}{n^2}\\text{ eV}$ and potential energy $U = -\\frac{27.2}{n^2}\\text{ eV}$, so moving to a smaller $n$ increases $K$ and makes $U$ more negative (decreases $U$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Moving closer to the nucleus speeds up the electron (increasing $K$) while binding it tighter (decreasing $U$, making it more negative).\n2. **Check (R): True** — Smaller $n$ increases $+13.6/n^2$ and decreases $-27.2/n^2$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Bohr's second postulate of quantized orbital angular momentum ($L = \\frac{nh}{2\\pi}$) receives a direct wave-mechanical explanation from de Broglie's matter-wave hypothesis.\nReason (R): For an orbiting electron to form a stable standing matter wave without destructive self-interference, the orbit circumference must equal an integral multiple of its de Broglie wavelength: $2\\pi r = n\\lambda = \\frac{nh}{mv}$, which rearranges directly to $mvr = \\frac{nh}{2\\pi}$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — De Broglie explained why only discrete Bohr orbits are permitted without radiation loss.\n2. **Check (R): True** — Substituting $\\lambda = h/(mv)$ into the standing-wave condition $2\\pi r = n\\lambda$ immediately yields $L = mvr = \\frac{nh}{2\\pi}$.\n3. **\"BECAUSE\" Test:** De Broglie's hypothesis explains Bohr's angular momentum quantization **BECAUSE** fitting an integral number of wavelengths around $2\\pi r$ directly forces $mvr = nh/(2\\pi)$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): According to classical electromagnetic theory, Rutherford's nuclear planetary model fails to explain the stability of an atom.\nReason (R): Classical electromagnetic theory predicts that an electron revolving in a circular orbit experiences zero acceleration and therefore never radiates electromagnetic energy.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Classical electrodynamics predicts that Rutherford's orbiting electron should spiral into the nucleus in $\\sim 10^{-8}\\text{ s}$ and emit a continuous spectrum.\n2. **Check (R): False** — An electron in circular motion continuously undergoes **centripetal acceleration** ($a_c = v^2/r \\neq 0$), so classical theory requires it to radiate electromagnetic waves continuously.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The total mechanical energy of a bound electron in any stationary orbit of a hydrogen atom is always negative.\nReason (R): The radius of the $n$-th stationary Bohr orbit of a hydrogen atom is directly proportional to the square of the principal quantum number ($r_n = n^2 a_0$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Negative total energy ($E_n = -13.6/n^2\\text{ eV} \\lt 0$) signifies that the electron is electrostatically bound to the nucleus and requires external energy to escape.\n2. **Check (R): True** — Bohr radii scale as $r_n \\propto n^2$ ($a_0, 4a_0, 9a_0, \\dots$).\n3. **\"BECAUSE\" Test:** Both statements are independently true, but the $r_n \\propto n^2$ scaling does NOT explain why total energy is negative. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): During a head-on collision of an $\\alpha$-particle with a heavy gold nucleus (impact parameter $b = 0$), the scattering angle is $\\theta = 180^\\circ$.\nReason (R): At the distance of closest approach ($r_0$) during a head-on collision, the entire initial kinetic energy of the $\\alpha$-particle is converted into rotational kinetic energy.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — For zero impact parameter ($b = 0$), the $\\alpha$-particle aims straight at the nuclear center, stops momentarily at $r_0$, and retraces its path ($\\theta = 180^\\circ$).\n2. **Check (R): False** — At $r_0$, the initial kinetic energy converts entirely into **electrostatic potential energy** ($U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r_0}$), not rotational kinetic energy.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Bohr's atomic model successfully explains the fine structure of spectral lines and the splitting of spectral lines in an external magnetic field (Zeeman effect).\nReason (R): Bohr's model applies accurately only to single-electron (hydrogenic) atoms and fails to account for multi-electron spectra, fine structure, relative intensities of spectral lines, and the Zeeman or Stark effects.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Explaining fine structure and the Zeeman effect is one of the classic **limitations** of Bohr's model.\n2. **Check (R): True** — Bohr's semi-classical model ignores electron–electron repulsion, electron spin, and relativistic corrections, restricting its exact validity to one-electron species.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "The radius of the innermost ($n = 1$) electron orbit of a hydrogen atom is $a_0 = 5.3 \\times 10^{-11}\\text{ m}$. The radius of the **$n = 3$** Bohr orbit is:",
+      "options": [
+        "$1.59 \\times 10^{-10}\\text{ m}$",
+        "$2.12 \\times 10^{-10}\\text{ m}$",
+        "$4.77 \\times 10^{-10}\\text{ m}$",
+        "$5.30 \\times 10^{-10}\\text{ m}$"
+      ],
+      "ans": 2,
+      "exp": "Since $r_n = n^2 a_0$, for $n = 3$ we get $r_3 = 3^2 \\times (5.3 \\times 10^{-11}) = 9 \\times 5.3 \\times 10^{-11} = \\mathbf{4.77 \\times 10^{-10}\\text{ m}}$ ($0.477\\text{ nm}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq8",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "An electron in a hydrogen atom is in its ground state with total energy $E_1 = -13.6\\text{ eV}$. The **kinetic energy ($K$)** and **potential energy ($U$)** of the electron in this state are respectively:",
+      "options": [
+        "$+13.6\\text{ eV}$ and $-27.2\\text{ eV}$",
+        "$-13.6\\text{ eV}$ and $+27.2\\text{ eV}$",
+        "$+27.2\\text{ eV}$ and $-13.6\\text{ eV}$",
+        "$+13.6\\text{ eV}$ and $-13.6\\text{ eV}$"
+      ],
+      "ans": 0,
+      "exp": "In any Bohr orbit, $K = -E$ and $U = 2E$. Therefore $K = -(-13.6) = \\mathbf{+13.6\\text{ eV}}$ and $U = 2(-13.6) = \\mathbf{-27.2\\text{ eV}}$ (check: $K + U = -13.6\\text{ eV} = E$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "The energy of an electron in the $n$-th orbit of a hydrogen atom is $E_n = -\\frac{13.6}{n^2}\\text{ eV}$. The energy of the photon emitted when the electron jumps from **$n = 3$ to $n = 2$** (first line of the Balmer series) is:",
+      "options": [
+        "$1.51\\text{ eV}$",
+        "$1.89\\text{ eV}$",
+        "$10.2\\text{ eV}$",
+        "$12.09\\text{ eV}$"
+      ],
+      "ans": 1,
+      "exp": "Energy levels are $E_3 = -\\frac{13.6}{9} = -1.51\\text{ eV}$ and $E_2 = -\\frac{13.6}{4} = -3.40\\text{ eV}$. Emitted photon energy $\\Delta E = E_3 - E_2 = -1.51 - (-3.40) = \\mathbf{1.89\\text{ eV}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq10",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "Which spectral series of the hydrogen atom corresponds to electron transitions ending at the **$n = 1$** ground state, and in which region of the electromagnetic spectrum does it lie?",
+      "options": [
+        "Lyman series; Ultraviolet (UV) region",
+        "Balmer series; Visible region",
+        "Paschen series; Infrared (IR) region",
+        "Lyman series; Infrared (IR) region"
+      ],
+      "ans": 0,
+      "exp": "Transitions from $n_2 = 2, 3, 4, \\dots$ down to **$n_1 = 1$** emit high-energy photons ($10.2$–$13.6\\text{ eV}$), forming the **Lyman series** entirely in the **Ultraviolet (UV) region**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "According to Bohr's second postulate, the orbital angular momentum of an electron revolving in the **$n = 2$** stationary orbit of a hydrogen atom is:",
+      "options": [
+        "$\\frac{h}{2\\pi}$",
+        "$\\frac{h}{\\pi}$",
+        "$\\frac{2h}{\\pi}$",
+        "$\\frac{h}{4\\pi}$"
+      ],
+      "ans": 1,
+      "exp": "Substituting $n = 2$ into $L = \\frac{nh}{2\\pi}$ yields $L_2 = \\frac{2h}{2\\pi} = \\mathbf{\\frac{h}{\\pi}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq12",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "The ratio of the **orbital speeds** of an electron in the first ($n = 1$) and third ($n = 3$) Bohr orbits of a hydrogen atom ($v_1 : v_3$) is:",
+      "options": [
+        "$1 : 3$",
+        "$3 : 1$",
+        "$9 : 1$",
+        "$1 : 9$"
+      ],
+      "ans": 1,
+      "exp": "In Bohr's model, orbital speed varies inversely with principal quantum number ($v_n \\propto \\frac{1}{n}$). Hence $\\frac{v_1}{v_3} = \\frac{3}{1} = \\mathbf{3 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq13",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "The **first excitation energy** (to excite the electron from $n = 1$ to $n = 2$) and the **ionization energy** (from $n = 1$ to $n = \\infty$) of a hydrogen atom are respectively:",
+      "options": [
+        "$3.4\\text{ eV}$ and $13.6\\text{ eV}$",
+        "$10.2\\text{ eV}$ and $13.6\\text{ eV}$",
+        "$12.09\\text{ eV}$ and $13.6\\text{ eV}$",
+        "$10.2\\text{ eV}$ and $3.4\\text{ eV}$"
+      ],
+      "ans": 1,
+      "exp": "First excitation energy $= E_2 - E_1 = -3.4 - (-13.6) = \\mathbf{10.2\\text{ eV}}$. Ionization energy $= E_\\infty - E_1 = 0 - (-13.6) = \\mathbf{13.6\\text{ eV}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq14",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A hydrogen atom in its ground state ($n = 1$) absorbs a photon of energy **$12.75\\text{ eV}$**. The electron is excited to which principal quantum number ($n$)?",
+      "options": [
+        "$n = 2$",
+        "$n = 3$",
+        "$n = 4$",
+        "$n = 5$"
+      ],
+      "ans": 2,
+      "exp": "New total energy $E_n = -13.6 + 12.75 = -0.85\\text{ eV}$. Using $E_n = -\\frac{13.6}{n^2} \\implies n^2 = \\frac{13.6}{0.85} = 16 \\implies \\mathbf{n = 4}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq1",
+      "type": "Numerical MCQ",
+      "q": "Hydrogen atoms are excited from their ground state to the **$n = 4$** state. What is the **maximum number of distinct spectral emission lines** that can be observed when a large sample of these atoms returns to the ground state?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$10$"
+      ],
+      "ans": 2,
+      "exp": "The maximum number of distinct emission lines from level $n$ down to $n = 1$ is $N = \\frac{n(n - 1)}{2} = \\frac{4 \\times 3}{2} = \\mathbf{6}$ ($3$ Lyman, $2$ Balmer, and $1$ Paschen line).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq2",
+      "type": "Trap-Check MCQ",
+      "q": "For an electron in any stationary Bohr orbit of a hydrogen atom, the numerical ratios of **kinetic energy to total energy ($K / E$)** and **potential energy to kinetic energy ($U / K$)** are respectively:",
+      "options": [
+        "$-1$ and $-2$",
+        "$+1$ and $-2$",
+        "$-1$ and $+2$",
+        "$-2$ and $-1$"
+      ],
+      "ans": 0,
+      "exp": "From the Bohr energy relations $K = -E$ and $U = 2E = -2K$, we always have $\\frac{K}{E} = \\mathbf{-1}$ and $\\frac{U}{K} = \\mathbf{-2}$ for every orbit $n$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq3",
+      "type": "Numerical MCQ",
+      "q": "An $\\alpha$-particle of initial kinetic energy $K$ approaches a stationary heavy gold nucleus head-on and reaches a distance of closest approach $r_0$. If the initial kinetic energy of the $\\alpha$-particle is **doubled** to $2K$, the new distance of closest approach becomes:",
+      "options": [
+        "$2r_0$",
+        "$r_0 / 2$",
+        "$r_0 / 4$",
+        "$r_0 / \\sqrt{2}$"
+      ],
+      "ans": 1,
+      "exp": "Equating kinetic and electrostatic potential energy gives $r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K} \\propto \\frac{1}{K}$. Doubling $K$ halves the distance of closest approach to $\\mathbf{r_0 / 2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq4",
+      "type": "Numerical MCQ",
+      "q": "A proton ($q = +e$) and an $\\alpha$-particle ($q = +2e$) having the **same initial kinetic energy $K$** are fired head-on toward the same stationary heavy nucleus. The ratio of their distances of closest approach ($r_p : r_\\alpha$) is:",
+      "options": [
+        "$1 : 1$",
+        "$1 : 2$",
+        "$2 : 1$",
+        "$1 : 4$"
+      ],
+      "ans": 1,
+      "exp": "From $r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{qZe}{K} \\propto q$ (at fixed $K$ and $Z$), we obtain $\\frac{r_p}{r_\\alpha} = \\frac{q_p}{q_\\alpha} = \\frac{e}{2e} = \\mathbf{1 : 2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq5",
+      "type": "Numerical MCQ",
+      "q": "In the Bohr model of the hydrogen atom, how does the **time period of revolution ($T_n$)** of the electron in the $n$-th stationary orbit scale with the principal quantum number $n$?",
+      "options": [
+        "$T_n \\propto n$",
+        "$T_n \\propto n^2$",
+        "$T_n \\propto n^3$",
+        "$T_n \\propto 1/n^2$"
+      ],
+      "ans": 2,
+      "exp": "Using $r_n \\propto n^2$ and $v_n \\propto 1/n$, the orbital time period is $T_n = \\frac{2\\pi r_n}{v_n} \\propto \\frac{n^2}{1/n} = \\mathbf{n^3}$ (so orbital frequency scales as $f_n \\propto 1/n^3$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq6",
+      "type": "Numerical MCQ",
+      "q": "According to de Broglie's standing-wave condition ($2\\pi r_n = n\\lambda_n$), the ratio of the **de Broglie wavelength** of an electron in the first Bohr orbit ($n = 1$) to that in the third Bohr orbit ($n = 3$) of hydrogen ($\\lambda_1 : \\lambda_3$) is:",
+      "options": [
+        "$1 : 3$",
+        "$3 : 1$",
+        "$1 : 9$",
+        "$9 : 1$"
+      ],
+      "ans": 0,
+      "exp": "Since $\\lambda_n = \\frac{2\\pi r_n}{n} \\propto \\frac{n^2}{n} = n$ (equivalently $\\lambda_n = \\frac{h}{mv_n} \\propto n$), the ratio is $\\frac{\\lambda_1}{\\lambda_3} = \\mathbf{1 : 3}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq7",
+      "type": "Numerical MCQ",
+      "q": "Using the Rydberg relation $\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, the ratio of the **shortest wavelength (series limit) of the Lyman series** to the **shortest wavelength of the Balmer series** ($\\lambda_{L,\\min} : \\lambda_{B,\\min}$) is:",
+      "options": [
+        "$1 : 2$",
+        "$1 : 4$",
+        "$4 : 1$",
+        "$3 : 4$"
+      ],
+      "ans": 1,
+      "exp": "For series limits ($n_2 = \\infty$): $\\frac{1}{\\lambda_{L,\\min}} = \\frac{R}{1^2} = R$ and $\\frac{1}{\\lambda_{B,\\min}} = \\frac{R}{2^2} = \\frac{R}{4}$. Thus $\\frac{\\lambda_{L,\\min}}{\\lambda_{B,\\min}} = \\frac{1/R}{4/R} = \\mathbf{1 : 4}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq8",
+      "type": "Trap-Check MCQ",
+      "q": "Which of the following electronic transitions in a hydrogen atom emits a photon of the **highest frequency (shortest wavelength)**?",
+      "options": [
+        "$n = 6 \\to n = 2$",
+        "$n = 2 \\to n = 1$",
+        "$n = 4 \\to n = 2$",
+        "$n = \\infty \\to n = 3$"
+      ],
+      "ans": 1,
+      "exp": "Comparing transition energies: $n = 2 \\to 1$ releases **$10.2\\text{ eV}$**, whereas $6 \\to 2$ releases only $3.02\\text{ eV}$, $4 \\to 2$ releases $2.55\\text{ eV}$, and $\\infty \\to 3$ releases $1.51\\text{ eV}$. Thus **$n = 2 \\to n = 1$** emits the highest-frequency photon! *(Trap: larger $\\Delta n$ does NOT mean larger $\\Delta E$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq9",
+      "type": "Numerical MCQ",
+      "q": "The shortest wavelength in the **Lyman series** of hydrogen ($n = \\infty \\to n = 1$) is $91.2\\text{ nm}$. The **longest wavelength** in the Lyman series ($n = 2 \\to n = 1$) is:",
+      "options": [
+        "$68.4\\text{ nm}$",
+        "$121.6\\text{ nm}$",
+        "$182.4\\text{ nm}$",
+        "$364.8\\text{ nm}$"
+      ],
+      "ans": 1,
+      "exp": "Here $\\frac{1}{\\lambda_{\\min}} = R$ and $\\frac{1}{\\lambda_{\\max}} = R\\left(1 - \\frac{1}{2^2}\\right) = \\frac{3}{4}R$. Therefore $\\lambda_{\\max} = \\frac{4}{3}\\lambda_{\\min} = \\frac{4}{3} \\times 91.2 = \\mathbf{121.6\\text{ nm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq10",
+      "type": "Conceptual MCQ",
+      "q": "In the hydrogen emission spectrum, the **Paschen** ($n_1 = 3$), **Brackett** ($n_1 = 4$), and **Pfund** ($n_1 = 5$) series all lie completely in which region of the electromagnetic spectrum?",
+      "options": [
+        "Ultraviolet (UV) region",
+        "Visible region",
+        "Infrared (IR) region",
+        "Microwave region"
+      ],
+      "ans": 2,
+      "exp": "Because energy levels crowd closely together for $n \\ge 3$ ($|E_3| = 1.51\\text{ eV}$), every transition ending at $n_1 = 3, 4,$ or $5$ emits low-energy photons lying entirely in the **Infrared (IR) region**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq11",
+      "type": "Numerical MCQ",
+      "q": "An electron in a hydrogen atom transitions from $n = 2$ to $n = 1$, emitting a photon of energy $10.2\\text{ eV}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the approximate wavelength of this emitted photon is:",
+      "options": [
+        "$121.6\\text{ nm}$",
+        "$656.3\\text{ nm}$",
+        "$91.2\\text{ nm}$",
+        "$486.1\\text{ nm}$"
+      ],
+      "ans": 0,
+      "exp": "Using $\\lambda = \\frac{hc}{\\Delta E} = \\frac{1240\\text{ eV}\\cdot\\text{nm}}{10.2\\text{ eV}} \\approx \\mathbf{121.6\\text{ nm}}$ (the Lyman-$\\alpha$ UV line).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq12",
+      "type": "Conceptual MCQ",
+      "q": "In the Geiger–Marsden $\\alpha$-particle scattering experiment, why was an **extremely thin gold foil** ($\\sim 10^{-7}\\text{ m}$ thick) specifically selected as the target?",
+      "options": [
+        "Gold has a heavy nucleus (large $Z$) that stays nearly stationary on impact, and extreme thinness ensures each $\\alpha$-particle undergoes at most a single scattering event",
+        "Gold has the smallest atomic number among all ductile metals",
+        "Gold absorbs $100\\%$ of incident $\\alpha$-particles so none penetrate the foil",
+        "Gold spontaneously emits $\\alpha$-particles to strengthen the beam"
+      ],
+      "ans": 0,
+      "exp": "Gold can be beaten into ultra-thin sheets (preventing multiple scattering) and its heavy nucleus ($Z = 79$, mass $\\sim 50$ times an $\\alpha$-particle) recoils negligibly during a large-angle Coulomb collision.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq13",
+      "type": "Trap-Check MCQ",
+      "q": "A beam of **$12.5\\text{ eV}$ electrons** bombards gaseous hydrogen atoms at room temperature (initially in the $n = 1$ ground state). Up to which highest excited state ($n$) can these hydrogen atoms be excited?",
+      "options": [
+        "No excitation occurs at all",
+        "$n = 2$ only",
+        "Up to $n = 3$",
+        "Up to $n = 4$"
+      ],
+      "ans": 2,
+      "exp": "Required excitation energies from $n = 1$ are $10.2\\text{ eV}$ ($n = 2$), $12.09\\text{ eV}$ ($n = 3$), and $12.75\\text{ eV}$ ($n = 4$). Unlike photons, colliding **electrons** can transfer *part* of their kinetic energy, so $12.5\\text{ eV}$ excites hydrogen **up to $n = 3$** (emitting Lyman and Balmer lines). *(Classic NCERT exercise!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq14",
+      "type": "Numerical MCQ",
+      "q": "What is the magnitude of the **change in orbital angular momentum ($|\\Delta L|$)** of an electron in a hydrogen atom when it jumps from the $n = 4$ orbit down to the $n = 1$ orbit?",
+      "options": [
+        "$\\frac{h}{2\\pi}$",
+        "$\\frac{h}{\\pi}$",
+        "$\\frac{3h}{2\\pi}$",
+        "$\\frac{2h}{\\pi}$"
+      ],
+      "ans": 2,
+      "exp": "By Bohr's quantization rule, $|\\Delta L| = (n_2 - n_1)\\frac{h}{2\\pi} = (4 - 1)\\frac{h}{2\\pi} = \\mathbf{\\frac{3h}{2\\pi}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq15",
+      "type": "Conceptual MCQ",
+      "q": "According to Rutherford's $\\alpha$-particle scattering formula, the number of $\\alpha$-particles ($N$) scattered at an angle $\\theta$ is proportional to:",
+      "options": [
+        "$\\frac{1}{\\sin^2(\\theta/2)}$",
+        "$\\frac{1}{\\sin^4(\\theta/2)}$",
+        "$\\sin^4(\\theta/2)$",
+        "$\\frac{1}{\\cos^4(\\theta/2)}$"
+      ],
+      "ans": 1,
+      "exp": "Rutherford's Coulomb scattering law gives $N(\\theta) \\propto \\mathbf{\\frac{1}{\\sin^4(\\theta/2)}}$, explaining why scattering intensity drops steeply as $\\theta$ increases.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq16",
+      "type": "Numerical MCQ",
+      "q": "The orbital speed of the electron in the first Bohr orbit ($n = 1$) of a hydrogen atom is $v_1 \\approx \\frac{c}{137} \\approx 2.18 \\times 10^6\\text{ m s}^{-1}$. Its approximate orbital speed in the **second Bohr orbit ($n = 2$)** is:",
+      "options": [
+        "$4.36 \\times 10^6\\text{ m s}^{-1}$",
+        "$1.09 \\times 10^6\\text{ m s}^{-1}$",
+        "$5.45 \\times 10^5\\text{ m s}^{-1}$",
+        "$2.18 \\times 10^6\\text{ m s}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "Since $v_n = \\frac{v_1}{n}$, in the second orbit $v_2 = \\frac{2.18 \\times 10^6}{2} = \\mathbf{1.09 \\times 10^6\\text{ m s}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-mcq17",
+      "type": "Trap-Check MCQ",
+      "q": "What is the **minimum energy required to ionize** a hydrogen atom that is **already in its first excited state ($n = 2$)**?",
+      "options": [
+        "$13.6\\text{ eV}$",
+        "$10.2\\text{ eV}$",
+        "$3.4\\text{ eV}$",
+        "$1.51\\text{ eV}$"
+      ],
+      "ans": 2,
+      "exp": "In the first excited state ($n = 2$), the electron's energy is $E_2 = -3.4\\text{ eV}$. Raising it to $E_\\infty = 0$ requires $\\Delta E = 0 - (-3.4) = \\mathbf{3.4\\text{ eV}}$. *(Trap: $13.6\\text{ eV}$ is ionization energy from the $n = 1$ ground state, not from $n = 2$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
