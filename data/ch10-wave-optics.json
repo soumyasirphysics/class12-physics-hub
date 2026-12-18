@@ -1057,6 +1057,155 @@
       ],
       "ans": 2,
       "exp": "By Brewster's law, $i_p + r_p = 90^\\circ$, which means the reflected and refracted rays are mutually perpendicular ($90^\\circ$)."
+    },
+    {
+      "id": "dr-ch10-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): Two independent identical sodium lamps placed close to each other cannot produce a sustained interference pattern on a screen.\nReason (R): Independent light sources are incoherent; the phase difference between waves emitted by them changes rapidly and randomly ($\\sim 10^{-8}\\text{ s}$), washing out fringes into uniform illumination.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Sustained interference strictly requires coherent sources (obtained by splitting wavefront/amplitude from a single parent source).\n2. **Check (R): True** — Independent atomic emissions have random phase jumps, so maxima and minima shift billions of times per second and average out.\n3. **\"BECAUSE\" Test:** Independent lamps fail to produce sustained fringes **BECAUSE** their phase difference varies randomly (incoherence). Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a single-slit Fraunhofer diffraction pattern, all bright fringes have equal angular width and identical intensity.\nReason (R): In single-slit diffraction, the central bright maximum has twice the angular width ($2\\lambda/a$) of each secondary maximum ($\\lambda/a$), and the intensity of secondary maxima decreases sharply away from the center.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Equal fringe width and equal bright-fringe intensity belong to **YDSE interference**, NOT single-slit diffraction.\n2. **Check (R): True** — The central maximum spans $-\\lambda/a$ to $+\\lambda/a$ (width $2\\lambda/a$) and carries most of the diffracted energy, while secondary maxima drop rapidly ($I_0 : I_0/22 : I_0/61\\dots$).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a Young's double-slit experiment setup is completely immersed in water, the fringe width decreases.\nReason (R): Interference of light obeys the law of conservation of energy, merely redistributing energy from dark fringes to bright fringes.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — In water, wavelength shrinks to $\\lambda' = \\lambda/\\mu_w$, so fringe width shrinks to $\\beta' = \\beta/\\mu_w \\lt \\beta$.\n2. **Check (R): True** — Energy is neither created nor destroyed in interference; average intensity over the screen stays equal to $I_1 + I_2$.\n3. **\"BECAUSE\" Test:** Both statements are true, but conservation of energy does NOT explain why fringe width shrinks in water (the decrease in wavelength $\\lambda/\\mu_w$ does). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "In Young's double-slit experiment, the intensities of the two interfering coherent waves are in the ratio $I_1 : I_2 = 9 : 1$. The ratio of maximum intensity to minimum intensity ($I_{\\max} : I_{\\min}$) in the fringe pattern is:",
+      "options": [
+        "$3 : 1$",
+        "$4 : 1$",
+        "$9 : 1$",
+        "$16 : 1$"
+      ],
+      "ans": 1,
+      "exp": "Amplitude ratio $\\frac{a_1}{a_2} = \\sqrt{\\frac{I_1}{I_2}} = \\sqrt{\\frac{9}{1}} = \\frac{3}{1}$. Hence $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{a_1 + a_2}{a_1 - a_2}\\right)^2 = \\left(\\frac{3 + 1}{3 - 1}\\right)^2 = \\left(\\frac{4}{2}\\right)^2 = \\mathbf{4 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "In Young's double-slit experiment with fringe width $\\beta$, if the distance between the two slits ($d$) is **halved** and the distance of the screen ($D$) is **doubled**, the new fringe width becomes:",
+      "options": [
+        "$\\beta / 4$",
+        "$2\\beta$",
+        "$4\\beta$",
+        "$\\beta$"
+      ],
+      "ans": 2,
+      "exp": "Since $\\beta = \\frac{\\lambda D}{d}$, substituting $D' = 2D$ and $d' = d/2$ gives $\\beta' = \\frac{\\lambda(2D)}{d/2} = 4\\left(\\frac{\\lambda D}{d}\\right) = \\mathbf{4\\beta}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "Monochromatic light of wavelength $\\lambda = 600\\text{ nm}$ is incident normally on a single slit of width $a = 0.2\\text{ mm}$. The **angular width of the central maximum** in the diffraction pattern is:",
+      "options": [
+        "$3 \\times 10^{-3}\\text{ rad}$",
+        "$6 \\times 10^{-3}\\text{ rad}$",
+        "$1.2 \\times 10^{-2}\\text{ rad}$",
+        "$6 \\times 10^{-4}\\text{ rad}$"
+      ],
+      "ans": 1,
+      "exp": "Full angular width of the central maximum is $2\\theta = \\frac{2\\lambda}{a} = \\frac{2 \\times 600 \\times 10^{-9}}{0.2 \\times 10^{-3}} = \\frac{1.2 \\times 10^{-6}}{2 \\times 10^{-4}} = \\mathbf{6 \\times 10^{-3}\\text{ rad}}$. *(Trap: $\\lambda/a = 3 \\times 10^{-3}\\text{ rad}$ is only the half-angular width!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "Two coherent waves of equal intensity $I_0$ superpose at a point on the screen with a phase difference of $\\phi = 60^\\circ$ ($\\pi/3$). The resultant intensity at that point is:",
+      "options": [
+        "$I_0$",
+        "$2I_0$",
+        "$3I_0$",
+        "$4I_0$"
+      ],
+      "ans": 2,
+      "exp": "For equal-intensity coherent waves, $I = 4I_0 \\cos^2(\\phi/2) = 4I_0 \\cos^2(30^\\circ) = 4I_0 \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = 4I_0 \\times \\frac{3}{4} = \\mathbf{3I_0}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "Unpolarized light of intensity $I_0$ passes successively through two ideal Polaroids whose pass-axes are inclined at **$60^\\circ$** to each other. The intensity of light emerging from the second Polaroid is:",
+      "options": [
+        "$I_0 / 2$",
+        "$I_0 / 4$",
+        "$I_0 / 8$",
+        "$3I_0 / 8$"
+      ],
+      "ans": 2,
+      "exp": "The first Polaroid halves unpolarized light to $I_1 = \\frac{I_0}{2}$. By Malus's Law, the second Polaroid transmits $I_2 = I_1 \\cos^2 60^\\circ = \\frac{I_0}{2}\\left(\\frac{1}{2}\\right)^2 = \\mathbf{\\frac{I_0}{8}}$. *(Trap: forgetting the first $1/2$ factor wrongly gives $I_0/4$!)*",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
