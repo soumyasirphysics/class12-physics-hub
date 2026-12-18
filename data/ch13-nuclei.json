@@ -1063,6 +1063,154 @@
       ],
       "ans": 2,
       "exp": "$\\frac{1}{T_{\\text{eff}}} = \\frac{1}{T_1} + \\frac{1}{T_2} = \\frac{1}{6} + \\frac{1}{12} = \\frac{3}{12} = \\frac{1}{4} \\implies T_{\\text{eff}} = 4\\text{ h}$."
+    },
+    {
+      "id": "dr-ch13-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): The nuclear density of all atomic nuclei is practically constant ($\\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$) and independent of mass number $A$.\nReason (R): Nuclear radius follows $R = R_0 A^{1/3}$, so nuclear volume $V = \\frac{4}{3}\\pi R_0^3 A$ is directly proportional to $A$, causing $A$ to cancel out in $\\rho = \\frac{mA}{V}$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Light and heavy nuclei alike have nearly identical nuclear matter density ($\\sim 2.3 \\times 10^{17}\\text{ kg m}^{-3}$).\n2. **Check (R): True** — Substituting $R = R_0 A^{1/3}$ gives $\\rho = \\frac{mA}{\\frac{4}{3}\\pi R_0^3 A} = \\frac{3m}{4\\pi R_0^3}$, which is completely free of $A$.\n3. **\"BECAUSE\" Test:** Nuclear density is independent of $A$ **BECAUSE** both nuclear mass ($mA$) and nuclear volume ($\\propto A$) scale linearly with $A$ and cancel out. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): At typical nuclear separations ($\\sim 1$–$2\\text{ fm}$), the strong nuclear force between nucleons is strongly attractive and practically charge-independent ($F_{nn} \\approx F_{pp} \\approx F_{np}$).\nReason (R): The strong nuclear force obeys an inverse-square law and has an infinite range just like electrostatic and gravitational forces.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Nuclear attraction acts almost identically between proton–proton, neutron–neutron, and proton–neutron pairs.\n2. **Check (R): False** — The nuclear force is **extremely short-range** (vanishes beyond a few femtometres), does **not** obey an inverse-square law, and turns strongly repulsive below $\\sim 0.8\\text{ fm}$.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Heavy stable nuclei (such as $^{238}_{92}\\text{U}$) require significantly more neutrons than protons ($N \\gt Z$) for stability.\nReason (R): The binding energy per nucleon curve remains nearly flat (around $8.5\\text{ MeV}$) for intermediate nuclei in the range $30 \\lt A \\lt 170$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Extra neutrons provide additional attractive strong nuclear force without adding long-range electrostatic repulsion between protons.\n2. **Check (R): True** — Because the nuclear force is short-range and shows saturation (each nucleon interacts only with immediate neighbors), $BE/A$ stays nearly constant for $30 \\lt A \\lt 170$.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but the flat plateau of $BE/A$ (caused by saturation) does NOT explain why heavy nuclei need $N \\gt Z$ (caused by long-range Coulomb repulsion among protons). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "The ratio of the **nuclear radii** and the ratio of the **nuclear densities** of $^{27}_{13}\\text{Al}$ and $^{64}_{29}\\text{Cu}$ nuclei are respectively:",
+      "options": [
+        "$3 : 4$ and $1 : 1$",
+        "$3 : 4$ and $27 : 64$",
+        "$9 : 16$ and $1 : 1$",
+        "$27 : 64$ and $1 : 1$"
+      ],
+      "ans": 0,
+      "exp": "Using $R = R_0 A^{1/3}$: $\\frac{R_1}{R_2} = \\left(\\frac{27}{64}\\right)^{1/3} = \\mathbf{3 : 4}$. Nuclear density is independent of mass number $A$, so $\\frac{\\rho_1}{\\rho_2} = \\mathbf{1 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "Two deuterons ($^2_1\\text{H}$) fuse to form a helium nucleus ($^4_2\\text{He}$). If the binding energy per nucleon of $^2_1\\text{H}$ is $1.1\\text{ MeV}$ and that of $^4_2\\text{He}$ is $7.0\\text{ MeV}$, the energy released ($Q$-value) in this fusion is:",
+      "options": [
+        "$5.9\\text{ MeV}$",
+        "$23.6\\text{ MeV}$",
+        "$25.8\\text{ MeV}$",
+        "$32.4\\text{ MeV}$"
+      ],
+      "ans": 1,
+      "exp": "Total binding energy of reactants: $\\text{BE}_R = 2 \\times (2 \\times 1.1) = 4.4\\text{ MeV}$. Total binding energy of product: $\\text{BE}_P = 4 \\times 7.0 = 28.0\\text{ MeV}$. Energy released $Q = \\text{BE}_P - \\text{BE}_R = 28.0 - 4.4 = \\mathbf{23.6\\text{ MeV}}$. *(Trap: always multiply BE/nucleon by $A$ and compute $\\text{BE}_P - \\text{BE}_R$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "In a nuclear reaction, the mass defect between reactants and products is $\\Delta m = 0.02\\text{ u}$. Taking $1\\text{ u} \\equiv 931.5\\text{ MeV}$, the energy released is:",
+      "options": [
+        "$1.863\\text{ MeV}$",
+        "$9.315\\text{ MeV}$",
+        "$18.63\\text{ MeV}$",
+        "$186.3\\text{ MeV}$"
+      ],
+      "ans": 2,
+      "exp": "Using $Q = \\Delta m \\times 931.5\\text{ MeV} = 0.02 \\times 931.5 = \\mathbf{18.63\\text{ MeV}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "Identify the emitted particle $X$ in the balanced nuclear reaction $^9_4\\text{Be} + ^4_2\\text{He} \\to ^{12}_6\\text{C} + X$:",
+      "options": [
+        "Proton ($^1_1\\text{H}$)",
+        "Electron ($^0_{-1}e$)",
+        "Positron ($^0_{+1}e$)",
+        "Neutron ($^1_0n$)"
+      ],
+      "ans": 3,
+      "exp": "Conserving mass number: $9 + 4 = 12 + A \\implies A = 1$. Conserving atomic number: $4 + 2 = 6 + Z \\implies Z = 0$. Therefore $X$ is a **neutron ($^1_0n$)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq5",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "A radioactive sample has a half-life of $T_{1/2} = 10\\text{ days}$. What fraction of the original radioactive nuclei **decays** in $30\\text{ days}$?",
+      "options": [
+        "$1/8$",
+        "$3/8$",
+        "$7/8$",
+        "$1/3$"
+      ],
+      "ans": 2,
+      "exp": "Number of half-lives $n = \\frac{30}{10} = 3$. Fraction **remaining** undecayed $= \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$. Hence fraction **decayed** $= 1 - \\frac{1}{8} = \\mathbf{\\frac{7}{8}}$. *(Trap: $1/8$ is the remaining fraction, not the decayed fraction!)*",
+      "boards": [
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
