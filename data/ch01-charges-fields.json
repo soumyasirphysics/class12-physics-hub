@@ -768,6 +768,17 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "f-3charge-eq",
+      "name": "Null Point & 3-Charge Equilibrium Shortcut",
+      "expr": "$$x = \\frac{r}{1 + \\sqrt{q_2/q_1}} \\quad (\\text{like charges, between})$$\n$$x = \\frac{r}{\\sqrt{|q_2/q_1|} - 1} \\quad (\\text{unlike charges, outside near smaller } |q_1|)$$\n$$q = -\\frac{q_1 q_2}{(\\sqrt{q_1} + \\sqrt{q_2})^2} \\quad (\\text{for all 3 charges in equilibrium})$$",
+      "units": "Distance $x$ is measured from the smaller-magnitude charge $q_1$ (separation $r$). Null point always lies closer to the smaller charge.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "traps": [
