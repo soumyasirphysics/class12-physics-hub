@@ -1205,6 +1205,574 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch05-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): A magnetized bar magnet and a current-carrying finite solenoid of identical geometry produce identical external magnetic field patterns.\nReason (R): Aligned atomic current loops inside the bar magnet cancel internally and add up to an equivalent circulating surface current around its curved boundary, just like the current-carrying windings of a solenoid.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Outside their bodies, a bar magnet and a finite solenoid have identical dipole-like magnetic field lines.\n2. **Check (R): True** — Neighboring interior atomic currents flow in opposite directions and cancel, leaving a net bound surface current identical to solenoid turns.\n3. **\"BECAUSE\" Test:** A bar magnet behaves as an equivalent solenoid **BECAUSE** its aligned atomic currents reduce to an equivalent circulating surface current. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): The magnetic susceptibility ($\\chi$) of a diamagnetic substance decreases inversely with absolute temperature ($\\chi \\propto 1/T$).\nReason (R): Diamagnetism arises from the induced orbital response of paired electrons and is practically independent of temperature, whereas Curie's law ($\\chi = C/T$) applies to paramagnetic substances.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Diamagnetic susceptibility is negative and practically **independent of temperature** (except in superconductors below $T_c$).\n2. **Check (R): True** — Thermal agitation disrupts permanent dipoles in *paramagnets* (producing $\\chi = C/T$), not the induced orbital opposition in diamagnets.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a superconductor is cooled below its critical temperature in a weak external magnetic field, magnetic field lines are completely expelled from its interior (Meissner effect).\nReason (R): An ideal superconductor exhibits perfect diamagnetism with magnetic susceptibility $\\chi = -1$ and relative permeability $\\mu_r = 1 + \\chi = 0$, making the internal magnetic field $B = 0$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Perfect expulsion of magnetic flux from the interior of a superconductor is the Meissner effect.\n2. **Check (R): True** — Since $\\chi = -1$ gives $\\mu_r = 1 + (-1) = 0$, the net magnetic field $B = \\mu_r \\mu_0 H = 0$ everywhere inside.\n3. **\"BECAUSE\" Test:** Field lines are completely expelled **BECAUSE** $\\chi = -1$ forces $\\mu_r = 0$ and $B = 0$ inside the specimen. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a ferromagnetic material is heated above its Curie temperature ($T_c$), it loses its strong spontaneous magnetization and transitions into a paramagnetic state.\nReason (R): Above the Curie temperature, thermal agitation converts a ferromagnetic substance into a diamagnetic substance having negative magnetic susceptibility.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Above $T_c$, thermal energy destroys long-range domain alignment, so the ferromagnet becomes **paramagnetic** (obeying $\\chi = \\frac{C}{T - T_c}$).\n2. **Check (R): False** — It becomes **paramagnetic** ($\\chi \\gt 0$), NEVER diamagnetic ($\\chi \\lt 0$).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A freely suspended paramagnetic rod placed inside a strong uniform magnetic field slowly aligns itself parallel to the direction of the field.\nReason (R): Two magnetic field lines can never intersect each other at any point in space.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Paramagnetic substances are weakly magnetized along the applied field, so a suspended rod rotates to lie parallel to $\\vec{B}$.\n2. **Check (R): True** — Intersection would imply two simultaneous directions of $\\vec{B}$ at one point, which is impossible.\n3. **\"BECAUSE\" Test:** Both statements are independently true facts, but non-intersection of field lines does NOT explain why a paramagnetic rod aligns parallel to $\\vec{B}$. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A bar magnet placed in a uniform magnetic field always experiences zero net translational force, irrespective of its orientation.\nReason (R): A bar magnet placed in a uniform magnetic field always experiences zero net torque as well, irrespective of its orientation.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — The equal and opposite forces $+m\\vec{B}$ on the north pole and $-m\\vec{B}$ on the south pole always cancel out in a uniform field ($\\vec{F}_{\\text{net}} = \\vec{0}$).\n2. **Check (R): False** — Whenever $\\vec{M}$ is not parallel or antiparallel to $\\vec{B}$ ($\\theta \\neq 0^\\circ, 180^\\circ$), those two forces form a couple exerting torque $\\tau = MB\\sin\\theta \\neq 0$.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Inside the body of a bar magnet, magnetic field lines are directed from its north pole to its south pole.\nReason (R): Magnetic field lines always form continuous closed loops running from the north pole to the south pole outside the magnet and from the south pole to the north pole inside the magnet.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Inside a bar magnet, magnetic field lines run from **south pole to north pole** (opposite to the outside direction).\n2. **Check (R): True** — Unlike electrostatic field lines (which start on $+q$ and end on $-q$), magnetic field lines form unbroken closed loops (N $\\to$ S outside, S $\\to$ N inside).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq6",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "A short bar magnet of magnetic dipole moment $M = 0.4\\text{ A m}^2$ is placed in a uniform magnetic field $B = 0.16\\text{ T}$. Its magnetic potential energy in **stable equilibrium** ($\\theta = 0^\\circ$) and **unstable equilibrium** ($\\theta = 180^\\circ$) are respectively:",
+      "options": [
+        "$-0.064\\text{ J}$ and $+0.064\\text{ J}$",
+        "$+0.064\\text{ J}$ and $-0.064\\text{ J}$",
+        "$0$ and $+0.064\\text{ J}$",
+        "$-0.064\\text{ J}$ and $0$"
+      ],
+      "ans": 0,
+      "exp": "Potential energy $U = -MB\\cos\\theta$. At stable equilibrium ($\\theta = 0^\\circ$), $U_{\\min} = -(0.4)(0.16)(1) = \\mathbf{-0.064\\text{ J}}$. At unstable equilibrium ($\\theta = 180^\\circ$), $U_{\\max} = -(0.4)(0.16)(-1) = \\mathbf{+0.064\\text{ J}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "Which of the following groups consists **exclusively of diamagnetic** substances?",
+      "options": [
+        "Aluminium, Sodium, Oxygen",
+        "Bismuth, Copper, Water",
+        "Iron, Nickel, Cobalt",
+        "Copper, Aluminium, Bismuth"
+      ],
+      "ans": 1,
+      "exp": "**Bismuth, Copper, and Water** (along with Gold, Lead, Silicon, and Nitrogen) are all **diamagnetic**. *(Aluminium, Sodium, and Oxygen are paramagnetic; Iron, Nickel, and Cobalt are ferromagnetic.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq8",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "The magnetic susceptibility of a ferromagnetic specimen at a given field is $\\chi = 499$. Its relative permeability ($\\mu_r$) and absolute magnetic permeability ($\\mu$) are respectively:",
+      "options": [
+        "$499$ and $2\\pi \\times 10^{-4}\\text{ T m A}^{-1}$",
+        "$500$ and $4\\pi \\times 10^{-4}\\text{ T m A}^{-1}$",
+        "$500$ and $2\\pi \\times 10^{-4}\\text{ T m A}^{-1}$",
+        "$498$ and $2\\pi \\times 10^{-4}\\text{ T m A}^{-1}$"
+      ],
+      "ans": 2,
+      "exp": "Relative permeability $\\mu_r = 1 + \\chi = 1 + 499 = \\mathbf{500}$. Absolute permeability $\\mu = \\mu_r \\mu_0 = 500 \\times (4\\pi \\times 10^{-7}) = \\mathbf{2\\pi \\times 10^{-4}\\text{ T m A}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "A short bar magnet placed with its axis at $30^\\circ$ to a uniform external magnetic field of $0.25\\text{ T}$ experiences a torque of magnitude $4.5 \\times 10^{-2}\\text{ N m}$. The magnitude of the magnetic moment ($M$) of the magnet is:",
+      "options": [
+        "$0.18\\text{ J T}^{-1}$",
+        "$0.36\\text{ J T}^{-1}$",
+        "$0.72\\text{ J T}^{-1}$",
+        "$0.09\\text{ J T}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "From $\\tau = MB\\sin\\theta \\implies M = \\frac{\\tau}{B\\sin 30^\\circ} = \\frac{4.5 \\times 10^{-2}}{0.25 \\times 0.5} = \\frac{4.5 \\times 10^{-2}}{0.125} = \\mathbf{0.36\\text{ J T}^{-1}}$ (or $\\text{A m}^2$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq10",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "Both **magnetisation ($M$)** (net magnetic moment per unit volume) and **magnetic intensity ($H$)** share the same SI unit, which is:",
+      "options": [
+        "$\\text{A m}^{-1}$",
+        "$\\text{A m}^2$",
+        "$\\text{T m}^{-1}$",
+        "$\\text{Wb m}^{-2}$"
+      ],
+      "ans": 0,
+      "exp": "Magnetisation $M = \\frac{m_{\\text{net}}}{V} \\to \\frac{\\text{A m}^2}{\\text{m}^3} = \\mathbf{\\text{A m}^{-1}}$, and magnetic intensity $H = nI \\to \\text{m}^{-1}\\cdot\\text{A} = \\mathbf{\\text{A m}^{-1}}$. Since $M = \\chi H$, susceptibility $\\chi$ is dimensionless.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "When a thin rod of a **diamagnetic** material (such as bismuth) is freely suspended between the poles of a strong uniform magnetic field, it aligns itself:",
+      "options": [
+        "Parallel to the magnetic field",
+        "At $45^\\circ$ to the magnetic field",
+        "Perpendicular to the magnetic field",
+        "Randomly in any direction"
+      ],
+      "ans": 2,
+      "exp": "Diamagnetic specimens experience weak repulsion and orient their longest dimension **perpendicular to the uniform magnetic field** (so that the maximum possible part of the rod stays in weaker fringe regions).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq12",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "For a short bar magnet, the magnetic field magnitudes at equal distance $r$ ($r \\gg l$) along its **axial line** ($B_{\\text{axial}}$) and along its **equatorial line** ($B_{\\text{eq}}$) are in the ratio $B_{\\text{axial}} : B_{\\text{eq}} =$",
+      "options": [
+        "$1 : 2$",
+        "$2 : 1$",
+        "$1 : 1$",
+        "$4 : 1$"
+      ],
+      "ans": 1,
+      "exp": "Since $B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2M}{r^3}$ (along $\\vec{M}$) and $B_{\\text{eq}} = \\frac{\\mu_0}{4\\pi}\\frac{M}{r^3}$ (opposite to $\\vec{M}$), their magnitude ratio at equal distance $r$ is $\\mathbf{2 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq13",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A closely wound solenoid of $800$ turns and cross-sectional area $2.5 \\times 10^{-4}\\text{ m}^2$ carries a steady current of $3.0\\text{ A}$. Its equivalent magnetic dipole moment is:",
+      "options": [
+        "$0.20\\text{ A m}^2$",
+        "$0.40\\text{ A m}^2$",
+        "$0.60\\text{ A m}^2$",
+        "$1.20\\text{ A m}^2$"
+      ],
+      "ans": 2,
+      "exp": "A current-carrying solenoid acts like a bar magnet of magnetic moment $M = NIA = (800)(3.0)(2.5 \\times 10^{-4}) = \\mathbf{0.60\\text{ A m}^2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq1",
+      "type": "Numerical MCQ",
+      "q": "A thin magnetized steel wire of length $L$ and magnetic dipole moment $M$ is bent into the shape of a **semicircular arc**. The new magnetic dipole moment of the bent wire is:",
+      "options": [
+        "$M / \\pi$",
+        "$2M / \\pi$",
+        "$M / 2$",
+        "$\\pi M / 2$"
+      ],
+      "ans": 1,
+      "exp": "Original pole strength $m = M/L$. For a semicircle of length $L = \\pi R$, the straight pole-to-pole distance is diameter $2R = \\frac{2L}{\\pi}$. Hence $M' = m(2R) = \\frac{M}{L}\\left(\\frac{2L}{\\pi}\\right) = \\mathbf{\\frac{2M}{\\pi}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq2",
+      "type": "Numerical MCQ",
+      "q": "A thin magnetized steel wire of magnetic dipole moment $M$ is bent sharply at its midpoint into an **L-shape ($90^\\circ$)** with two equal arms. The new magnetic dipole moment of the bent magnet is:",
+      "options": [
+        "$M / 2$",
+        "$M$",
+        "$M / \\sqrt{2}$",
+        "$\\sqrt{2}\\,M$"
+      ],
+      "ans": 2,
+      "exp": "Each arm of length $L/2$ carries dipole moment $M/2$, oriented at $90^\\circ$ to the other arm. Vector addition gives $M' = \\sqrt{(M/2)^2 + (M/2)^2} = \\frac{\\sqrt{2}\\,M}{2} = \\mathbf{\\frac{M}{\\sqrt{2}}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq3",
+      "type": "Numerical MCQ",
+      "q": "Two identical bar magnets, each of magnetic dipole moment $M$, are fixed together at an angle of **$60^\\circ$** with their **north poles touching** at the vertex (so their magnetic moment vectors make an angle of $60^\\circ$). The magnitude of the resultant magnetic dipole moment is:",
+      "options": [
+        "$M$",
+        "$\\sqrt{2}\\,M$",
+        "$\\sqrt{3}\\,M$",
+        "$2M$"
+      ],
+      "ans": 2,
+      "exp": "Both vectors $\\vec{M}_1$ and $\\vec{M}_2$ point from S to N (into the vertex) at $60^\\circ$ to each other: $M_{\\text{net}} = \\sqrt{M^2 + M^2 + 2M^2\\cos 60^\\circ} = \\sqrt{3M^2} = \\mathbf{\\sqrt{3}\\,M}$. *(Trap: if an N-pole touches an S-pole at $60^\\circ$, the vector angle is $120^\\circ$ and $M_{\\text{net}} = M$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq4",
+      "type": "Numerical MCQ",
+      "q": "Two identical bar magnets, each of magnetic dipole moment $M$, are joined rigidly at their centers perpendicular to each other in the form of a **cross ($+$)**. The net magnetic dipole moment of the combination is:",
+      "options": [
+        "Zero",
+        "$\\sqrt{2}\\,M$",
+        "$2M$",
+        "$M / \\sqrt{2}$"
+      ],
+      "ans": 1,
+      "exp": "Since the two magnetic moment vectors are mutually perpendicular ($90^\\circ$), $M_{\\text{net}} = \\sqrt{M^2 + M^2} = \\mathbf{\\sqrt{2}\\,M}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq5",
+      "type": "Numerical MCQ",
+      "q": "A uniform bar magnet of magnetic dipole moment $M$ is cut into **$4$ identical smaller pieces** by making one cut along its length and one cut perpendicular to its length. The magnetic dipole moment of each small piece is:",
+      "options": [
+        "$M$",
+        "$M / 2$",
+        "$M / 4$",
+        "$M / 8$"
+      ],
+      "ans": 2,
+      "exp": "The longitudinal cut halves pole strength ($m' = m/2$) and the transverse cut halves magnetic length ($2l' = l$). Therefore $M' = (m/2)(l) = \\frac{m(2l)}{4} = \\mathbf{M/4}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq6",
+      "type": "Conceptual MCQ",
+      "q": "The SI unit of **magnetic pole strength ($m$)** of a bar magnet is:",
+      "options": [
+        "$\\text{A m}$",
+        "$\\text{A m}^2$",
+        "$\\text{A m}^{-1}$",
+        "$\\text{T m}$"
+      ],
+      "ans": 0,
+      "exp": "From magnetic dipole moment $M = m(2l)$, pole strength $m = \\frac{M}{2l} \\to \\frac{\\text{A m}^2}{\\text{m}} = \\mathbf{\\text{A m}}$ (equivalently $\\text{N T}^{-1}$ from $F = mB$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq7",
+      "type": "Numerical MCQ",
+      "q": "A magnetic dipole of dipole moment $M = 2.0\\text{ J T}^{-1}$ is initially aligned parallel ($\\theta = 0^\\circ$) to a uniform magnetic field $B = 0.5\\text{ T}$. The work required to rotate it through **$60^\\circ$** is:",
+      "options": [
+        "$0.25\\text{ J}$",
+        "$0.50\\text{ J}$",
+        "$0.866\\text{ J}$",
+        "$1.00\\text{ J}$"
+      ],
+      "ans": 1,
+      "exp": "Work done $W = MB(\\cos 0^\\circ - \\cos 60^\\circ) = (2.0)(0.5)(1 - 0.5) = 1.0 \\times 0.5 = \\mathbf{0.50\\text{ J}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq8",
+      "type": "Trap-Check MCQ",
+      "q": "A bar magnet of magnetic dipole moment $M$ is initially held **perpendicular** ($\\theta = 90^\\circ$) to a uniform magnetic field $B$. The external work required to rotate it to the **antiparallel** position ($\\theta = 180^\\circ$) is:",
+      "options": [
+        "Zero",
+        "$+MB$",
+        "$+2MB$",
+        "$-MB$"
+      ],
+      "ans": 1,
+      "exp": "Using $W = MB(\\cos\\theta_1 - \\cos\\theta_2) = MB(\\cos 90^\\circ - \\cos 180^\\circ) = MB\\big(0 - (-1)\\big) = \\mathbf{+MB}$. *(Rotating from $90^\\circ \\to 0^\\circ$ releases energy: $W = -MB$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq9",
+      "type": "Trap-Check MCQ",
+      "q": "A long solenoid with $n = 1000\\text{ turns m}^{-1}$ carries a steady current of $2\\text{ A}$ and is filled with a ferromagnetic core of relative permeability $\\mu_r = 400$. The **magnetic intensity ($H$)** inside the core is:",
+      "options": [
+        "$2.0 \\times 10^3\\text{ A m}^{-1}$",
+        "$8.0 \\times 10^5\\text{ A m}^{-1}$",
+        "$2.5 \\times 10^{-3}\\text{ A m}^{-1}$",
+        "$4.0 \\times 10^3\\text{ A m}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Magnetic intensity $H = nI = (1000)(2) = \\mathbf{2.0 \\times 10^3\\text{ A m}^{-1}}$. *(Trap: $H$ depends ONLY on free conduction currents $nI$ and is completely **independent of the core material $\\mu_r$**!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq10",
+      "type": "Numerical MCQ",
+      "q": "A ferromagnetic core of magnetic susceptibility $\\chi = 400$ is placed inside a solenoid producing a magnetic intensity $H = 1500\\text{ A m}^{-1}$. The **magnetisation ($M$)** induced in the core is:",
+      "options": [
+        "$3.75\\text{ A m}^{-1}$",
+        "$1.5 \\times 10^5\\text{ A m}^{-1}$",
+        "$6.0 \\times 10^5\\text{ A m}^{-1}$",
+        "$6.0 \\times 10^3\\text{ A m}^{-1}$"
+      ],
+      "ans": 2,
+      "exp": "Using $M = \\chi H = (400)(1500) = \\mathbf{6.0 \\times 10^5\\text{ A m}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq11",
+      "type": "Conceptual MCQ",
+      "q": "Which vector equation correctly relates the total magnetic field $\\vec{B}$, magnetic intensity $\\vec{H}$, and magnetisation $\\vec{M}$ inside a magnetic material?",
+      "options": [
+        "$\\vec{B} = \\mu_0(\\vec{H} + \\vec{M})$",
+        "$\\vec{H} = \\mu_0(\\vec{B} + \\vec{M})$",
+        "$\\vec{B} = \\mu_0(\\vec{H} - \\vec{M})$",
+        "$\\vec{M} = \\mu_0(\\vec{B} + \\vec{H})$"
+      ],
+      "ans": 0,
+      "exp": "The total magnetic field is the sum of the external field ($\\mu_0\\vec{H}$) and the material's magnetization contribution ($\\mu_0\\vec{M}$): $\\mathbf{\\vec{B} = \\mu_0(\\vec{H} + \\vec{M})}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq12",
+      "type": "Conceptual MCQ",
+      "q": "When a rectangular bar of **ferromagnetic** material is placed in a uniform external magnetic field, the magnetic field lines:",
+      "options": [
+        "Are completely expelled out of the bar",
+        "Pass straight through the bar without any bending",
+        "Crowd strongly into the interior of the bar",
+        "Become slightly less dense inside the bar"
+      ],
+      "ans": 2,
+      "exp": "Because ferromagnetic materials have very large relative permeability ($\\mu_r \\gg 1$), magnetic field lines **crowd strongly into the specimen**. *(Diamagnets slightly expel lines; paramagnets slightly concentrate them.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq13",
+      "type": "Conceptual MCQ",
+      "q": "For a **paramagnetic** material obeying Curie's law, the graph plotted between magnetic susceptibility ($\\chi$) on the y-axis and reciprocal of absolute temperature ($1/T$) on the x-axis is:",
+      "options": [
+        "A horizontal line parallel to the x-axis",
+        "A straight line passing through the origin with positive slope",
+        "A straight line with negative slope",
+        "A rectangular hyperbola"
+      ],
+      "ans": 1,
+      "exp": "From Curie's law $\\chi = C\\left(\\frac{1}{T}\\right)$, plotting $\\chi$ vs. $1/T$ yields $y = mx$ — a **straight line passing through the origin with positive slope** equal to the Curie constant $C$. *(Note: $\\chi$ vs. $T$ is a rectangular hyperbola.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq14",
+      "type": "Numerical MCQ",
+      "q": "The magnetic susceptibility of a paramagnetic salt is $1.2 \\times 10^{-5}$ at $300\\text{ K}$. At what absolute temperature will its susceptibility become $1.8 \\times 10^{-5}$?",
+      "options": [
+        "$200\\text{ K}$",
+        "$250\\text{ K}$",
+        "$400\\text{ K}$",
+        "$450\\text{ K}$"
+      ],
+      "ans": 0,
+      "exp": "By Curie's law, $\\chi_1 T_1 = \\chi_2 T_2 \\implies T_2 = \\frac{\\chi_1}{\\chi_2}T_1 = \\frac{1.2 \\times 10^{-5}}{1.8 \\times 10^{-5}} \\times 300 = \\frac{2}{3} \\times 300 = \\mathbf{200\\text{ K}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq15",
+      "type": "Conceptual MCQ",
+      "q": "In which class of magnetic materials does each individual atom or molecule possess **zero permanent magnetic dipole moment** in the absence of an external magnetic field?",
+      "options": [
+        "Diamagnetic materials",
+        "Paramagnetic materials",
+        "Ferromagnetic materials",
+        "Both paramagnetic and ferromagnetic materials"
+      ],
+      "ans": 0,
+      "exp": "In **diamagnetic materials**, electrons occur in opposite-spin pairs whose magnetic moments cancel out completely, leaving zero permanent net dipole moment per atom until an external field induces an opposing moment.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-mcq16",
+      "type": "Conceptual MCQ",
+      "q": "In a **ferromagnetic** material (such as soft iron) below its Curie temperature, atomic magnetic dipoles spontaneously align parallel to one another within microscopic macroscopic-scale regions ($\\sim 1\\text{ mm}$) known as:",
+      "options": [
+        "Dipole cells",
+        "Isotropic zones",
+        "Domains",
+        "Magnetic shells"
+      ],
+      "ans": 2,
+      "exp": "Strong quantum exchange interactions align atomic dipoles into macroscopic regions ($\\sim 10^{11}$ atoms each) called **domains** (Weiss domains); applying an external field rotates and grows domains aligned with $\\vec{B}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
