@@ -1251,6 +1251,592 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch03-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): Alloys such as Manganin and Constantan are widely used to make standard resistance coils.\nReason (R): These alloys possess relatively high resistivity and an extremely small (negligible) temperature coefficient of resistivity ($\\alpha$), so their resistance remains nearly invariant with temperature fluctuations.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Standard laboratory resistance boxes and coils are wound with Manganin or Constantan wire.\n2. **Check (R): True** — High $\\rho$ allows compact wire lengths, while near-zero $\\alpha$ prevents resistance drift due to Joule heating.\n3. **\"BECAUSE\" Test:** Manganin and Constantan are chosen for standard resistors **BECAUSE** their high $\\rho$ and negligible $\\alpha$ keep resistance stable across temperature changes. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): Bending a uniform metallic wire sharply at $90^\\circ$ increases its electrical resistance significantly because drifting electrons collide with the bend.\nReason (R): The mean free path of conduction electrons ($\\sim 10^{-8}\\text{ m}$) is microscopic compared to the macroscopic radius of the bend, so bending a wire without altering its length or cross-sectional area does not change its resistance.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Simply bending a wire does NOT change its length $l$, area $A$, or resistivity $\\rho$, so resistance $R = \\rho l/A$ stays unchanged.\n2. **Check (R): True** — Electrons undergo billions of lattice collisions over atomic distances ($\\sim 10^{-8}\\text{ m}$), so a macroscopic bend has zero effect on drift motion.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When two electric bulbs rated $220\\text{ V}, 40\\text{ W}$ and $220\\text{ V}, 100\\text{ W}$ are connected in series across a $220\\text{ V}$ supply, the $40\\text{ W}$ bulb glows brighter than the $100\\text{ W}$ bulb.\nReason (R): In a series connection, both bulbs carry the same current $I$, so power dissipated $P = I^2 R \\propto R$, and the $40\\text{ W}$ bulb has a higher filament resistance ($R = V_{\\text{rated}}^2 / P_{\\text{rated}}$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — In series, the lower-wattage bulb always glows brighter (and fuses first if voltage rises).\n2. **Check (R): True** — Since $R \\propto 1/P_{\\text{rated}}$, $R_{40} \\gt R_{100}$, and with identical series current $I$, $P = I^2 R$ is larger for the higher-resistance bulb.\n3. **\"BECAUSE\" Test:** The $40\\text{ W}$ bulb glows brighter in series **BECAUSE** same current makes $P = I^2 R \\propto R$ and the $40\\text{ W}$ bulb has larger $R$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Even though the drift velocity of free electrons in a copper wire is only of the order of $10^{-4}\\text{ m s}^{-1}$, a room bulb lights up almost instantaneously when the switch is turned on.\nReason (R): The electric field impulse travels from the switch to the bulb along the wire at the drift velocity of the free electrons.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Closing the switch establishes an electric field throughout the entire circuit almost immediately, causing free electrons already inside the bulb filament to start drifting at once.\n2. **Check (R): False** — The electric field signal propagates at nearly the **speed of light** ($\\sim 10^8\\text{ m s}^{-1}$), NOT at the tiny electron drift speed ($\\sim 10^{-4}\\text{ m s}^{-1}$).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The electrical resistivity of a pure semiconductor such as silicon decreases with an increase in temperature.\nReason (R): Ohm's law ($V = IR$) is not a universal fundamental law of nature and fails for non-ohmic devices such as $p$-$n$ junction diodes.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Heating a semiconductor increases charge-carrier concentration $n$ exponentially, overwhelming the slight drop in $\\tau$ and lowering $\\rho = \\frac{m}{ne^2\\tau}$.\n2. **Check (R): True** — Many modern circuit elements (diodes, thermistors, GaAs) have non-linear $V$-$I$ curves.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but the non-universality of Ohm's law does NOT explain why silicon's resistivity drops with temperature. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a balanced Wheatstone bridge, interchanging the positions of the battery and the galvanometer does not disturb the balance condition.\nReason (R): A Wheatstone bridge is most sensitive when one of its four arms has a much larger resistance than the other three arms.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Swapping the battery and galvanometer changes the condition from $P/Q = R/S$ to $P/R = Q/S$, which is algebraically identical ($PS = QR$).\n2. **Check (R): False** — A Wheatstone bridge has **maximum sensitivity** when all four arm resistances are **equal** (or of the same order: $P \\approx Q \\approx R \\approx S$).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Electric current possesses both magnitude and a direction of flow along a wire, so it is a vector quantity.\nReason (R): Electric current does not obey the triangle or parallelogram law of vector addition at a junction; currents add algebraically like scalars ($I = I_1 + I_2$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Electric current is a **scalar** quantity (only *current density* $\\vec{J}$ is a vector).\n2. **Check (R): True** — Changing the angle between two wires meeting at a junction never changes the resultant current $I = I_1 + I_2$, proving it fails vector addition.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq5",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "The straight-line $V$-$I$ graph of a cell plotted between terminal voltage $V$ (y-axis) and current $I$ (x-axis) makes intercepts of $2.0\\text{ V}$ on the $V$-axis and $5.0\\text{ A}$ on the $I$-axis. The EMF $E$ and internal resistance $r$ of the cell are respectively:",
+      "options": [
+        "$2.0\\text{ V}$ and $0.4\\,\\Omega$",
+        "$2.0\\text{ V}$ and $2.5\\,\\Omega$",
+        "$5.0\\text{ V}$ and $0.4\\,\\Omega$",
+        "$2.0\\text{ V}$ and $10\\,\\Omega$"
+      ],
+      "ans": 0,
+      "exp": "From $V = E - Ir$: the y-intercept ($I = 0$) gives EMF $E = \\mathbf{2.0\\text{ V}}$. At the x-intercept ($V = 0$), short-circuit current $I_{\\text{sc}} = E/r = 5.0\\text{ A} \\implies r = \\frac{2.0}{5.0} = \\mathbf{0.4\\,\\Omega}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq6",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "Two identical cells, each of EMF $E$ and internal resistance $r$, are connected in **parallel** across an external resistor $R$. The equivalent EMF and equivalent internal resistance of the cell combination are respectively:",
+      "options": [
+        "$2E$ and $2r$",
+        "$E$ and $r/2$",
+        "$E/2$ and $r/2$",
+        "$E$ and $2r$"
+      ],
+      "ans": 1,
+      "exp": "For $m = 2$ identical cells in parallel: equivalent EMF stays $\\mathbf{E}$, while internal resistances combine in parallel to give $r_{\\text{eq}} = \\mathbf{r/2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq7",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "The mobility ($\\mu$) of free electrons in a conductor is defined as the magnitude of drift velocity per unit electric field ($\\mu = v_d / E$). Its SI unit is:",
+      "options": [
+        "$\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}$",
+        "$\\text{V m}^{-2}\\text{ s}^{-1}$",
+        "$\\text{m V}^{-1}\\text{ s}^{-1}$",
+        "$\\text{m}^2\\text{ V s}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Substituting SI units into $\\mu = \\frac{v_d}{E} = \\frac{\\text{m s}^{-1}}{\\text{V m}^{-1}} = \\mathbf{\\text{m}^2\\text{ V}^{-1}\\text{ s}^{-1}}$. *(Also expressible as $\\text{C s kg}^{-1}$ from $\\mu = e\\tau/m$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq8",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "A steady electric current of $3.2\\text{ A}$ flows through a copper wire. How many free electrons cross any cross-section of the wire in **$1\\text{ second}$**? ($e = 1.6 \\times 10^{-19}\\text{ C}$)",
+      "options": [
+        "$2 \\times 10^{18}$",
+        "$2 \\times 10^{19}$",
+        "$5 \\times 10^{18}$",
+        "$2 \\times 10^{20}$"
+      ],
+      "ans": 1,
+      "exp": "Using $I = \\frac{ne}{t} \\implies n = \\frac{It}{e} = \\frac{3.2 \\times 1}{1.6 \\times 10^{-19}} = \\mathbf{2 \\times 10^{19}}$ electrons.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq9",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "A uniform conducting wire of total resistance $12\\,\\Omega$ is bent to form a **closed circle**. The effective resistance between the two ends of any **diameter** of the circle is:",
+      "options": [
+        "$12\\,\\Omega$",
+        "$6\\,\\Omega$",
+        "$3\\,\\Omega$",
+        "$2\\,\\Omega$"
+      ],
+      "ans": 2,
+      "exp": "A diameter divides the $12\\,\\Omega$ ring into two equal semicircular arcs of $6\\,\\Omega$ each connected in **parallel**: $R_{\\text{eq}} = \\frac{6 \\times 6}{6 + 6} = \\mathbf{3\\,\\Omega}$. *(Shortcut: $R_{\\text{dia}} = R_{\\text{total}} / 4$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq10",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "The $I$-$V$ characteristic of a **metallic conductor** is plotted with current $I$ on the **y-axis** and voltage $V$ on the **x-axis** at two temperatures $T_1$ and $T_2$. If the straight line for $T_1$ has a **steeper slope** than the line for $T_2$, then:",
+      "options": [
+        "$T_1 \\gt T_2$",
+        "$T_1 \\lt T_2$",
+        "$T_1 = T_2$",
+        "$T_1 = 2T_2$"
+      ],
+      "ans": 1,
+      "exp": "With $I$ on the y-axis and $V$ on the x-axis, $\\text{slope} = \\frac{I}{V} = \\frac{1}{R}$ (conductance, NOT resistance!). Steeper slope at $T_1$ means $1/R_1 \\gt 1/R_2 \\implies R_1 \\lt R_2$. Since metal resistance rises with temperature, $\\mathbf{T_1 \\lt T_2}$. *(Trap: check which axis has $I$ and which has $V$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq11",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "Two resistors of $4\\,\\Omega$ and $6\\,\\Omega$ are connected in **parallel** across a DC battery. The ratio of the thermal power dissipated in the $4\\,\\Omega$ resistor to that in the $6\\,\\Omega$ resistor ($P_1 : P_2$) is:",
+      "options": [
+        "$2 : 3$",
+        "$3 : 2$",
+        "$4 : 9$",
+        "$9 : 4$"
+      ],
+      "ans": 1,
+      "exp": "In parallel, potential difference $V$ is the same across both resistors, so $P = \\frac{V^2}{R} \\propto \\frac{1}{R}$. Therefore $\\frac{P_1}{P_2} = \\frac{R_2}{R_1} = \\frac{6}{4} = \\mathbf{3 : 2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq12",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A cell of EMF $E$ and internal resistance $r$ is connected across an external variable resistor $R$. The electrical power delivered to the external resistor $R$ is **maximum** when:",
+      "options": [
+        "$R = 0$",
+        "$R = r/2$",
+        "$R = r$",
+        "$R = 2r$"
+      ],
+      "ans": 2,
+      "exp": "External power $P = I^2 R = \\frac{E^2 R}{(R + r)^2}$. Setting $\\frac{dP}{dR} = 0$ yields the Maximum Power Transfer condition $\\mathbf{R = r}$ (with $P_{\\max} = E^2 / 4r$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq1",
+      "type": "Numerical MCQ",
+      "q": "A uniform metallic wire of resistance $R = 20\\,\\Omega$ is drawn uniformly through a die so that its **radius is halved** ($r' = r/2$) at constant temperature. Its new resistance becomes:",
+      "options": [
+        "$80\\,\\Omega$",
+        "$160\\,\\Omega$",
+        "$320\\,\\Omega$",
+        "$40\\,\\Omega$"
+      ],
+      "ans": 2,
+      "exp": "Volume conservation gives $R \\propto \\frac{1}{r^4}$. Halving the radius reduces area to $A/4$ and stretches length to $4l$, so $R' = 16R = 16 \\times 20 = \\mathbf{320\\,\\Omega}$. *(Trap: $4R = 80\\,\\Omega$ forgets that length also quadruples!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq2",
+      "type": "Numerical MCQ",
+      "q": "A uniform metallic wire of resistance $R$ is stretched uniformly to increase its length by **$10\\%$** at constant temperature. The percentage increase in its resistance is:",
+      "options": [
+        "$10\\%$",
+        "$20\\%$",
+        "$21\\%$",
+        "$11\\%$"
+      ],
+      "ans": 2,
+      "exp": "Since volume stays constant, $R \\propto l^2$. For $l' = 1.1\\,l$, new resistance $R' = (1.1)^2 R = 1.21\\,R$, which is an exact **$\\mathbf{21\\%}$** increase. *(Shortcut for small changes gives $\\approx 20\\%$, but exact $1.1^2 - 1 = 21\\%$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq3",
+      "type": "Conceptual MCQ",
+      "q": "If the potential difference $V$ applied across the ends of a metallic wire of fixed length $l$ is **doubled** at constant temperature, the drift velocity $v_d$ of free electrons inside the wire becomes:",
+      "options": [
+        "Halved",
+        "Doubled",
+        "Four times",
+        "Unchanged"
+      ],
+      "ans": 1,
+      "exp": "Drift velocity $v_d = \\frac{eE\\tau}{m} = \\frac{eV\\tau}{ml} \\propto V$ (since $\\tau$ stays fixed at constant temperature). Doubling $V$ **doubles** $v_d$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq4",
+      "type": "Trap-Check MCQ",
+      "q": "Two wires of the same metal have lengths in the ratio $1 : 2$ and diameters in the ratio $2 : 1$. They are connected in **series** across a DC battery. The ratio of the drift velocities of free electrons in them ($v_{d1} : v_{d2}$) is:",
+      "options": [
+        "$1 : 4$",
+        "$4 : 1$",
+        "$1 : 2$",
+        "$2 : 1$"
+      ],
+      "ans": 0,
+      "exp": "In series, current $I$ is identical in both wires, and same metal means equal $n$. From $v_d = \\frac{I}{neA} \\propto \\frac{1}{d^2}$ (independent of length!): $\\frac{v_{d1}}{v_{d2}} = \\left(\\frac{d_2}{d_1}\\right)^2 = \\left(\\frac{1}{2}\\right)^2 = \\mathbf{1 : 4}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq5",
+      "type": "Numerical MCQ",
+      "q": "The resistance of a platinum wire is $5.00\\,\\Omega$ at $0^\\circ\\text{C}$ and $5.25\\,\\Omega$ at $100^\\circ\\text{C}$. The temperature coefficient of resistance ($\\alpha$) of platinum is:",
+      "options": [
+        "$5 \\times 10^{-3}\\,^\\circ\\text{C}^{-1}$",
+        "$5 \\times 10^{-4}\\,^\\circ\\text{C}^{-1}$",
+        "$2.5 \\times 10^{-3}\\,^\\circ\\text{C}^{-1}$",
+        "$2.5 \\times 10^{-4}\\,^\\circ\\text{C}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "Using $R_t = R_0(1 + \\alpha \\Delta T) \\implies \\alpha = \\frac{R_t - R_0}{R_0 \\Delta T} = \\frac{5.25 - 5.00}{5.00 \\times 100} = \\frac{0.25}{500} = \\mathbf{5 \\times 10^{-4}\\,^\\circ\\text{C}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq6",
+      "type": "Conceptual MCQ",
+      "q": "Which of the following materials exhibits a **negative differential resistance region** (where current decreases even as voltage increases) in its $V$-$I$ characteristic curve?",
+      "options": [
+        "Copper",
+        "Nichrome",
+        "Gallium Arsenide ($\\text{GaAs}$)",
+        "Manganin"
+      ],
+      "ans": 2,
+      "exp": "In **Gallium Arsenide ($\\text{GaAs}$)**, there is a distinct non-ohmic region where increasing voltage causes current to decrease (negative resistance region, widely used in Gunn diodes).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq7",
+      "type": "Conceptual MCQ",
+      "q": "The microscopic (vector) form of Ohm's law relating current density $\\vec{J}$, electric field $\\vec{E}$, and electrical conductivity $\\sigma$ (with resistivity $\\rho = 1/\\sigma$) is:",
+      "options": [
+        "$\\vec{J} = \\rho \\vec{E}$",
+        "$\\vec{J} = \\sigma \\vec{E}$",
+        "$\\vec{E} = \\sigma \\vec{J}$",
+        "$\\vec{J} = \\vec{E} / \\sigma$"
+      ],
+      "ans": 1,
+      "exp": "From $I = V/R = (El)/(\\rho l/A) \\implies \\frac{I}{A} = \\frac{1}{\\rho}E \\implies \\mathbf{\\vec{J} = \\sigma \\vec{E}}$ (equivalently $\\vec{E} = \\rho \\vec{J}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq8",
+      "type": "Numerical MCQ",
+      "q": "A uniform conducting wire of total resistance $18\\,\\Omega$ is bent into the shape of an **equilateral triangle**. The equivalent resistance between any two vertices of the triangle is:",
+      "options": [
+        "$4\\,\\Omega$",
+        "$6\\,\\Omega$",
+        "$9\\,\\Omega$",
+        "$12\\,\\Omega$"
+      ],
+      "ans": 0,
+      "exp": "Each side has resistance $18/3 = 6\\,\\Omega$. Between any two vertices, one side ($6\\,\\Omega$) lies in parallel with the other two sides in series ($6 + 6 = 12\\,\\Omega$): $R_{\\text{eq}} = \\frac{6 \\times 12}{6 + 12} = \\frac{72}{18} = \\mathbf{4\\,\\Omega}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq9",
+      "type": "Trap-Check MCQ",
+      "q": "Four identical cells, each of EMF $1.5\\text{ V}$ and internal resistance $0.5\\,\\Omega$, are connected in series, but **one cell is accidentally connected with reversed polarity**. The net EMF and total internal resistance of the battery are respectively:",
+      "options": [
+        "$3.0\\text{ V}$ and $1.0\\,\\Omega$",
+        "$3.0\\text{ V}$ and $2.0\\,\\Omega$",
+        "$4.5\\text{ V}$ and $2.0\\,\\Omega$",
+        "$6.0\\text{ V}$ and $2.0\\,\\Omega$"
+      ],
+      "ans": 1,
+      "exp": "One reversed cell cancels one forward cell, leaving net EMF $= (4 - 2)(1.5) = \\mathbf{3.0\\text{ V}}$. However, internal resistance ALWAYS adds in series regardless of polarity: $r_{\\text{net}} = 4 \\times 0.5 = \\mathbf{2.0\\,\\Omega}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq10",
+      "type": "Numerical MCQ",
+      "q": "Two cells with $E_1 = 2\\text{ V}, r_1 = 1\\,\\Omega$ and $E_2 = 4\\text{ V}, r_2 = 2\\,\\Omega$ are connected in **parallel** with their positive terminals joined together. The equivalent EMF of this parallel combination is:",
+      "options": [
+        "$3\\text{ V}$",
+        "$8/3\\text{ V}$",
+        "$10/3\\text{ V}$",
+        "$6\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "For unequal cells in parallel: $E_{\\text{eq}} = \\frac{E_1 r_2 + E_2 r_1}{r_1 + r_2} = \\frac{(2)(2) + (4)(1)}{1 + 2} = \\mathbf{\\frac{8}{3}\\text{ V}}$. *(Trap: taking the simple average $(2+4)/2 = 3\\text{ V}$ only works when $r_1 = r_2$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq11",
+      "type": "Numerical MCQ",
+      "q": "A cell supplies a terminal voltage of $1.8\\text{ V}$ across an external resistor of $9\\,\\Omega$ and a terminal voltage of $1.5\\text{ V}$ when the resistor is replaced by $3\\,\\Omega$. The internal resistance $r$ of the cell is:",
+      "options": [
+        "$0.5\\,\\Omega$",
+        "$1.0\\,\\Omega$",
+        "$1.5\\,\\Omega$",
+        "$2.0\\,\\Omega$"
+      ],
+      "ans": 1,
+      "exp": "Currents are $I_1 = 1.8/9 = 0.2\\text{ A}$ and $I_2 = 1.5/3 = 0.5\\text{ A}$. From $E = V_1 + I_1 r = V_2 + I_2 r$: $1.8 + 0.2r = 1.5 + 0.5r \\implies 0.3 = 0.3r \\implies r = \\mathbf{1.0\\,\\Omega}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq12",
+      "type": "Numerical MCQ",
+      "q": "In an open circuit branch from node $A$ to node $B$, a steady current $I = 2\\text{ A}$ flows from $A$ toward $B$ through a $3\\,\\Omega$ resistor in series with a $4\\text{ V}$ cell (positive terminal facing $A$, negative terminal facing $B$). The potential difference $(V_A - V_B)$ is:",
+      "options": [
+        "$+2\\text{ V}$",
+        "$-2\\text{ V}$",
+        "$+10\\text{ V}$",
+        "$-10\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "Walking from $A$ to $B$ along the current: potential drops by $IR = (2)(3) = 6\\text{ V}$ across the resistor and drops by $4\\text{ V}$ from $+$ to $-$ of the cell: $V_A - 6 - 4 = V_B \\implies V_A - V_B = \\mathbf{+10\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq13",
+      "type": "Numerical MCQ",
+      "q": "A battery of EMF $10\\text{ V}$ and internal resistance $2\\,\\Omega$ is matched to an external resistor $R = 2\\,\\Omega$ for maximum power transfer. The **maximum power** delivered to $R$ and the **efficiency** of transfer are respectively:",
+      "options": [
+        "$25\\text{ W}$ and $100\\%$",
+        "$12.5\\text{ W}$ and $50\\%$",
+        "$12.5\\text{ W}$ and $100\\%$",
+        "$50\\text{ W}$ and $50\\%$"
+      ],
+      "ans": 1,
+      "exp": "Maximum power $P_{\\max} = \\frac{E^2}{4r} = \\frac{10^2}{4 \\times 2} = \\mathbf{12.5\\text{ W}}$. Since half the total power is dissipated inside $r = R$, the efficiency is $\\eta = \\frac{R}{R + r} = \\mathbf{50\\%}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq14",
+      "type": "Numerical MCQ",
+      "q": "Two electric heater coils take $t_1 = 10\\text{ min}$ and $t_2 = 15\\text{ min}$ respectively to boil a given kettle of water when used separately across the same mains voltage. How long will they take if connected in **parallel** across the same mains voltage?",
+      "options": [
+        "$6\\text{ min}$",
+        "$12.5\\text{ min}$",
+        "$25\\text{ min}$",
+        "$5\\text{ min}$"
+      ],
+      "ans": 0,
+      "exp": "In parallel across the same voltage, powers add ($P_p = P_1 + P_2$), giving $\\frac{1}{t_p} = \\frac{1}{t_1} + \\frac{1}{t_2} \\implies t_p = \\frac{t_1 t_2}{t_1 + t_2} = \\frac{10 \\times 15}{10 + 15} = \\mathbf{6\\text{ min}}$. *(In series, time would be $t_1 + t_2 = 25\\text{ min}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq15",
+      "type": "Numerical MCQ",
+      "q": "An electric bulb rated **$220\\text{ V}, 100\\text{ W}$** is operated on a $110\\text{ V}$ supply. Assuming constant filament resistance, the actual power consumed by the bulb is:",
+      "options": [
+        "$100\\text{ W}$",
+        "$50\\text{ W}$",
+        "$25\\text{ W}$",
+        "$12.5\\text{ W}$"
+      ],
+      "ans": 2,
+      "exp": "Since filament resistance $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$ is fixed, actual power $P = \\frac{V^2}{R} = P_{\\text{rated}}\\left(\\frac{V}{V_{\\text{rated}}}\\right)^2 = 100\\left(\\frac{110}{220}\\right)^2 = \\frac{100}{4} = \\mathbf{25\\text{ W}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq16",
+      "type": "Conceptual MCQ",
+      "q": "One kilowatt-hour ($1\\text{ kWh}$), the commercial unit of electrical energy, is equivalent to:",
+      "options": [
+        "$3.6 \\times 10^3\\text{ J}$",
+        "$3.6 \\times 10^5\\text{ J}$",
+        "$3.6 \\times 10^6\\text{ J}$",
+        "$3.6 \\times 10^7\\text{ J}$"
+      ],
+      "ans": 2,
+      "exp": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ W}\\cdot\\text{s} = \\mathbf{3.6 \\times 10^6\\text{ J}}$ ($3.6\\text{ MJ}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-mcq17",
+      "type": "Conceptual MCQ",
+      "q": "$N$ identical cells, each of EMF $E$ and internal resistance $r$, are arranged in $m$ identical parallel rows of $n$ cells in series ($mn = N$) across an external resistance $R$. The current delivered to $R$ is **maximum** when:",
+      "options": [
+        "$R = mnr$",
+        "$R = \\frac{nr}{m}$",
+        "$R = \\frac{mr}{n}$",
+        "$R = \\frac{r}{mn}$"
+      ],
+      "ans": 1,
+      "exp": "Total EMF is $nE$ and net internal resistance of the mixed array is $r_{\\text{eq}} = \\frac{nr}{m}$. Current $I = \\frac{nE}{R + nr/m}$ is maximized when external resistance equals net internal resistance: $\\mathbf{R = \\frac{nr}{m}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
