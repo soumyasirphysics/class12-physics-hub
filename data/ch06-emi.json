@@ -814,6 +814,17 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "f-coupling-k",
+      "name": "Coefficient of Coupling (k)",
+      "expr": "$$k = \\frac{M}{\\sqrt{L_1 L_2}} \\quad (0 \\le k \\le 1)$$\n$$M_{\\max} = \\sqrt{L_1 L_2} \\quad (\\text{for } k = 1)$$",
+      "units": "Dimensionless ratio. **$k = 1$** (tight/ideal coupling, 100% flux linkage, coaxial coils on soft iron core); **$k = 0$** (no coupling, perpendicular or far-apart coils).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "traps": [
@@ -903,6 +914,17 @@
       ],
       "mistake": "Saying laminations should be stacked perpendicular to $\\vec{B}$ (parallel to the eddy loops).",
       "fix": "Laminated sheets must lie **parallel to $\\vec{B}$** (and **perpendicular to the eddy-current loops**) so the insulating varnish slices across the swirling current paths!"
+    },
+    {
+      "id": "tr-coil-sign",
+      "title": "Reversing the ±2M Sign Between Series and Parallel Coupled Coils",
+      "mistake": "Using **$+2M$** for aiding fluxes in the denominator of the parallel formula ($\\frac{L_1 L_2 - M^2}{L_1 + L_2 + 2M}$) by copying the series rule blindly, or forgetting to subtract $M^2$ in the numerator.",
+      "fix": "**Series** has $+2M$ for aiding fluxes: $L_s = L_1 + L_2 \\pm 2M$. **Parallel** flips the sign in the denominator: $L_p = \\frac{L_1 L_2 - M^2}{L_1 + L_2 \\mp 2M}$ (**$-2M$** for aiding, **$+2M$** for opposing). Quick sanity check: aiding fluxes must ALWAYS give a **larger** equivalent inductance than opposing fluxes in BOTH series and parallel!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "drills": [
@@ -1780,6 +1802,19 @@
       "q": "A square conducting loop of side $a$ lies in the same plane as an infinitely long straight wire carrying current $I$, with its nearest edge parallel to the wire at distance $d$.\n(i) Derive the expression for the **mutual inductance ($M$)** between the wire and the square loop.\n(ii) Calculate $M$ when $a = 10\\text{ cm}$ and $d = 10\\text{ cm}$ ($\\ln 2 = 0.693$).",
       "ans": "[2M] **(i) Derivation by Integration:**\nConsider a thin strip of the square loop of length $a$ and infinitesimal width $dx$ parallel to the straight wire at distance $x$ (where $d \\le x \\le d + a$). Area of this strip is $dA = a\\,dx$.\nMagnetic field of the infinitely long straight wire at distance $x$ is $B(x) = \\frac{\\mu_0 I}{2\\pi x}$ (perpendicular to the plane of the loop). Elementary magnetic flux through the strip:\n$$d\\Phi_B = B(x)\\,dA = \\frac{\\mu_0 I a}{2\\pi x}\\,dx$$\nIntegrating across the full width of the loop from $x = d$ to $x = d + a$:\n$$\\Phi_B = \\frac{\\mu_0 I a}{2\\pi}\\int_d^{d+a} \\frac{dx}{x} = \\frac{\\mu_0 I a}{2\\pi}\\left[\\ln x\\right]_d^{d+a} = \\frac{\\mu_0 I a}{2\\pi}\\ln\\left(\\frac{d + a}{d}\\right)$$\nComparing with $\\Phi_B = M I$:\n$$\\boxed{M = \\frac{\\mu_0 a}{2\\pi}\\ln\\left(1 + \\frac{a}{d}\\right)}$$\n[1M] **(ii) Numerical Calculation ($a = 0.10\\text{ m},\\; d = 0.10\\text{ m},\\; \\frac{\\mu_0}{2\\pi} = 2 \\times 10^{-7}\\text{ T m A}^{-1}$):**\n$$M = (2 \\times 10^{-7})(0.10)\\ln\\left(1 + \\frac{0.10}{0.10}\\right) = (2 \\times 10^{-8})\\ln 2 = (2 \\times 10^{-8})(0.693) = 1.386 \\times 10^{-8}\\text{ H} \\approx \\boxed{13.9\\text{ nH}}$$",
       "tip": "Flagship ISC & WBCHSE calculus-based mutual inductance derivation—never multiply $B$ at the centre by $a^2$ because $B(x)$ is non-uniform!"
+    },
+    {
+      "id": "q-coil-coupled-3m",
+      "topic": "Coupled Coils: Mutual Inductance, Series & Parallel Combination",
+      "marks": "3M",
+      "q": "Two coils of self-inductances $L_1 = 2\\text{ mH}$ and $L_2 = 8\\text{ mH}$ are placed close to each other with a coefficient of coupling $k = 0.5$. Calculate: (i) their mutual inductance $M$, (ii) equivalent inductance in **series** (aiding and opposing fluxes), and (iii) equivalent inductance in **parallel** (aiding and opposing fluxes).",
+      "ans": "**Given:** $L_1 = 2\\text{ mH}$, $L_2 = 8\\text{ mH}$, $k = 0.5$.\n\n**(i) Mutual Inductance ($M$):** [1M]\n$$M = k\\sqrt{L_1 L_2} = 0.5 \\times \\sqrt{2 \\times 8} = 0.5 \\times 4 = \\mathbf{2\\text{ mH}}$$\n\n**(ii) Series Combination ($L_s = L_1 + L_2 \\pm 2M$):** [1M]\n- **Aiding fluxes:** $L_{s,\\text{aid}} = 2 + 8 + 2(2) = \\mathbf{14\\text{ mH}}$\n- **Opposing fluxes:** $L_{s,\\text{opp}} = 2 + 8 - 2(2) = \\mathbf{6\\text{ mH}}$\n\n**(iii) Parallel Combination ($L_p = \\frac{L_1 L_2 - M^2}{L_1 + L_2 \\mp 2M}$):** [1M]\nFirst, $L_1 L_2 - M^2 = (2)(8) - 2^2 = 16 - 4 = 12\\text{ (mH)}^2$.\n- **Aiding fluxes:** $L_{p,\\text{aid}} = \\frac{12}{2 + 8 - 4} = \\frac{12}{6} = \\mathbf{2\\text{ mH}}$\n- **Opposing fluxes:** $L_{p,\\text{opp}} = \\frac{12}{2 + 8 + 4} = \\frac{12}{14} = \\frac{6}{7} \\approx \\mathbf{0.86\\text{ mH}}$",
+      "tip": "Notice that $L_{\\text{aiding}} > L_{\\text{opposing}}$ in both series ($14 > 6$) and parallel ($2 > 0.86$) — always use this 2-second check before boxing your final answer.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ]
 }
