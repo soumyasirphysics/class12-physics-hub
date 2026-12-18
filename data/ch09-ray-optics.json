@@ -900,6 +900,17 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "f-silvered-lens",
+      "name": "Silvered Lens as an Equivalent Mirror",
+      "expr": "$$P_{\\text{eq}} = 2P_l + P_m \\quad \\left(P_l = \\frac{1}{f_l},\\; P_m = -\\frac{1}{f_m},\\; F_{\\text{eq}} = -\\frac{1}{P_{\\text{eq}}}\\right)$$\n$$\\frac{1}{F} = \\frac{2}{f_l} + \\frac{1}{f_m} \\quad (\\text{magnitude shortcut: silvered convex lens})$$",
+      "units": "Light refracts **twice** through the lens and reflects **once** from the silvered face. For a **plane-silvered** plano-convex lens ($f_m = \\infty$): $F = \\frac{f_l}{2} = \\frac{R}{2(\\mu - 1)}$. For a **curved-silvered** plano-convex lens ($f_m = R/2$): $F = \\frac{R}{2\\mu}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "traps": [
