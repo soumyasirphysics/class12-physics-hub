@@ -1401,6 +1401,574 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch09-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): A convex glass lens ($n_g = 1.5$) completely immersed in carbon disulphide ($n_l = 1.65$) behaves as a diverging (concave) lens.\nReason (R): By the Lens Maker's Formula $\\frac{1}{f} = \\left(\\frac{n_g}{n_l} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$, whenever $n_l \\gt n_g$, the factor $\\left(\\frac{n_g}{n_l} - 1\\right)$ becomes negative, reversing the sign of the focal length $f$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Immersing a converging lens in a denser liquid ($n_l \\gt n_g$) switches its optical nature to diverging.\n2. **Check (R): True** — Since $\\frac{1.5}{1.65} - 1 \\lt 0$ while $\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) \\gt 0$ for a convex lens, $f$ turns negative.\n3. **\"BECAUSE\" Test:** The convex lens becomes diverging **BECAUSE** $n_l \\gt n_g$ makes $\\left(\\frac{n_g}{n_l} - 1\\right)$ negative and flips the sign of $f$. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): If the lower half of a converging convex lens is completely covered with opaque black paper, the lower half of the real image formed on the screen disappears.\nReason (R): Every exposed part of the lens still refracts rays coming from the entire object to form a complete image, so covering half the lens leaves the full image intact while reducing its brightness (intensity) to half.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Classic board trap! Covering half the lens NEVER cuts off half the image; the complete image still forms.\n2. **Check (R): True** — Rays from every object point still pass through the uncovered upper half and converge at the same image points, only with half the light energy (half intensity).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Reflecting telescopes (such as Cassegrain telescopes) are preferred over refracting telescopes for large astronomical observatories because their images are free from chromatic aberration.\nReason (R): Reflection from a mirror obeys $\\angle i = \\angle r$ identically for all wavelengths of light, whereas refraction through a glass objective lens focuses different colours at slightly different points because refractive index $n$ varies with wavelength $\\lambda$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Large astronomical telescopes use concave mirrors (e.g. Cassegrain design) to eliminate chromatic aberration and support large apertures.\n2. **Check (R): True** — The law of reflection has zero wavelength dependence, unlike Snell's law where $n(\\lambda)$ varies across visible colours.\n3. **\"BECAUSE\" Test:** Reflecting telescopes are free from chromatic aberration **BECAUSE** mirror reflection treats all wavelengths identically. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a compound microscope, both the objective lens and the eyepiece are convex lenses of small focal lengths, with $f_o \\lt f_e$.\nReason (R): In an astronomical refracting telescope, the objective lens also has a smaller focal length and smaller aperture than the eyepiece ($f_o \\lt f_e$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — To achieve high magnifying power $M \\approx \\frac{L}{f_o}\\frac{D}{f_e}$, a compound microscope uses short-focal-length lenses with $f_o \\lt f_e$.\n2. **Check (R): False** — An astronomical telescope requires a **large** focal length and **large** aperture for its objective ($f_o \\gg f_e$) to maximize magnification ($M = f_o / f_e$) and light-gathering power.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A convex mirror is preferred as a rear-view mirror in vehicles over a plane mirror or a concave mirror.\nReason (R): Total internal reflection occurs only when light travels from an optically denser medium toward an optically rarer medium at an angle of incidence greater than the critical angle.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — A convex mirror always forms a virtual, erect, and diminished image, providing a much wider field of view of traffic behind.\n2. **Check (R): True** — Both denser-to-rarer travel and $i \\gt i_c$ are mandatory conditions for TIR.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but the conditions for TIR do NOT explain why convex mirrors are used as rear-view mirrors. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A totally reflecting right-angled isosceles glass prism ($45^\\circ$–$90^\\circ$–$45^\\circ$) is preferred over a silvered plane mirror in optical instruments such as periscopes and binoculars.\nReason (R): A silvered plane mirror reflects $100\\%$ of incident light without forming multiple ghost images, whereas a totally reflecting prism loses significant light by partial transmission at its hypotenuse.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Totally reflecting prisms give nearly $100\\%$ reflection via TIR, never lose silvering over time, and avoid multiple ghost images.\n2. **Check (R): False** — It is the exact opposite: thick silvered glass mirrors absorb part of the light and produce faint secondary reflections from their front glass face, while TIR prisms reflect $100\\%$.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The focal length of a concave spherical mirror doubles when it is completely immersed in water ($n_w = 4/3$).\nReason (R): The focal length of a spherical mirror ($f = R/2$) depends exclusively on its radius of curvature and is completely independent of the refractive index of the surrounding medium.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — A mirror's focal length remains **strictly unchanged** in water (only a *lens's* focal length increases when dipped in water!).\n2. **Check (R): True** — Reflection laws do not involve refractive index $n$, so $f = R/2$ stays constant in any transparent medium.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "A biconvex glass lens ($n = 1.5$) has equal radii of curvature of magnitude $20\\text{ cm}$ ($R_1 = +20\\text{ cm}$, $R_2 = -20\\text{ cm}$). Its focal length in air is:",
+      "options": [
+        "$10\\text{ cm}$",
+        "$20\\text{ cm}$",
+        "$40\\text{ cm}$",
+        "$15\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "By the Lens Maker's Formula: $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = (1.5 - 1)\\left(\\frac{1}{20} - \\frac{1}{-20}\\right) = 0.5 \\times \\frac{2}{20} = \\frac{1}{20} \\implies f = \\mathbf{+20\\text{ cm}}$. *(Shortcut: for equiconvex glass with $n = 1.5$, always $f = R$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq8",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "Two thin coaxial lenses of focal lengths $+20\\text{ cm}$ (convex) and $-25\\text{ cm}$ (concave) are placed in contact. The equivalent optical power and nature of the combination are respectively:",
+      "options": [
+        "$+1\\text{ D}$ (converging)",
+        "$-1\\text{ D}$ (diverging)",
+        "$+9\\text{ D}$ (converging)",
+        "$+0.01\\text{ D}$ (converging)"
+      ],
+      "ans": 0,
+      "exp": "Individual powers: $P_1 = \\frac{100}{+20} = +5\\text{ D}$ and $P_2 = \\frac{100}{-25} = -4\\text{ D}$. Net power $P = P_1 + P_2 = +5 - 4 = \\mathbf{+1\\text{ D}}$ (positive $\\implies$ **converging**, $F = +100\\text{ cm}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "A monochromatic ray of light passes symmetrically through an equilateral glass prism ($A = 60^\\circ$) at the position of minimum deviation $\\delta_m = 30^\\circ$. The refractive index of the prism glass is:",
+      "options": [
+        "$1.5$",
+        "$\\sqrt{2}$",
+        "$\\sqrt{3}$",
+        "$2$"
+      ],
+      "ans": 1,
+      "exp": "Using the prism formula $n = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin(A/2)} = \\frac{\\sin\\left(\\frac{60^\\circ + 30^\\circ}{2}\\right)}{\\sin 30^\\circ} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{1/\\sqrt{2}}{1/2} = \\mathbf{\\sqrt{2}}$ ($\\approx 1.414$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq10",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "An astronomical refracting telescope has an objective of focal length $f_o = 100\\text{ cm}$ and an eyepiece of focal length $f_e = 5\\text{ cm}$. In **normal adjustment** (final image at infinity), the magnitude of its magnifying power ($|M|$) and the length of the telescope tube ($L$) are respectively:",
+      "options": [
+        "$20$ and $95\\text{ cm}$",
+        "$20$ and $105\\text{ cm}$",
+        "$24$ and $105\\text{ cm}$",
+        "$500$ and $105\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "In normal adjustment: $|M| = \\frac{f_o}{f_e} = \\frac{100}{5} = \\mathbf{20}$, and tube length $L = f_o + f_e = 100 + 5 = \\mathbf{105\\text{ cm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The critical angle for light traveling from a transparent medium into air is $30^\\circ$. The speed of light inside that medium is ($c = 3 \\times 10^8\\text{ m s}^{-1}$):",
+      "options": [
+        "$1.5 \\times 10^8\\text{ m s}^{-1}$",
+        "$2.0 \\times 10^8\\text{ m s}^{-1}$",
+        "$3.0 \\times 10^8\\text{ m s}^{-1}$",
+        "$6.0 \\times 10^8\\text{ m s}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Refractive index $n = \\frac{1}{\\sin i_c} = \\frac{1}{\\sin 30^\\circ} = 2$. Hence speed in the medium $v = \\frac{c}{n} = \\frac{3 \\times 10^8}{2} = \\mathbf{1.5 \\times 10^8\\text{ m s}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq12",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "A coin rests at the bottom of a tank filled with water ($n = 4/3$) to a real depth of $12\\text{ cm}$. Viewed nearly vertically from above in air, the **apparent upward shift** of the coin is:",
+      "options": [
+        "$9\\text{ cm}$",
+        "$3\\text{ cm}$",
+        "$4\\text{ cm}$",
+        "$16\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "Apparent depth $d' = \\frac{d}{n} = \\frac{12}{4/3} = 9\\text{ cm}$. Therefore the **apparent shift** is $\\Delta d = d - d' = 12 - 9 = \\mathbf{3\\text{ cm}}$. *(Trap: $9\\text{ cm}$ is the apparent depth, not the shift!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq13",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "An object is placed $15\\text{ cm}$ in front of a concave mirror of focal length $10\\text{ cm}$. The position and nature of the image formed are:",
+      "options": [
+        "$30\\text{ cm}$ in front of the mirror; real and inverted",
+        "$30\\text{ cm}$ behind the mirror; virtual and erect",
+        "$6\\text{ cm}$ behind the mirror; virtual and erect",
+        "$30\\text{ cm}$ in front of the mirror; virtual and erect"
+      ],
+      "ans": 0,
+      "exp": "With $u = -15\\text{ cm}$ and $f = -10\\text{ cm}$: $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-10} - \\frac{1}{-15} = \\frac{-3 + 2}{30} = -\\frac{1}{30} \\implies v = \\mathbf{-30\\text{ cm}}$ (**$30\\text{ cm}$ in front of the mirror; real and inverted**, $m = -2$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq14",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "In a compound microscope during normal operation, the intermediate image formed by the objective lens is always:",
+      "options": [
+        "Virtual, erect, and magnified",
+        "Real, inverted, and diminished",
+        "Real, inverted, and magnified",
+        "Virtual, inverted, and magnified"
+      ],
+      "ans": 2,
+      "exp": "The tiny object sits just outside the objective's focus ($f_o \\lt u_o \\lt 2f_o$), producing a **real, inverted, and magnified** intermediate image that serves as the object for the eyepiece.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq1",
+      "type": "Numerical MCQ",
+      "q": "A glass convex lens ($n_g = 1.5$) has a focal length of $20\\text{ cm}$ in air. When completely immersed in water ($n_w = 4/3$), its new focal length becomes:",
+      "options": [
+        "$20\\text{ cm}$",
+        "$40\\text{ cm}$",
+        "$60\\text{ cm}$",
+        "$80\\text{ cm}$"
+      ],
+      "ans": 3,
+      "exp": "Using $\\frac{f_w}{f_a} = \\frac{n_g - 1}{(n_g / n_w) - 1} = \\frac{1.5 - 1}{(1.5 \\times 3/4) - 1} = \\frac{0.5}{1.125 - 1} = \\frac{0.5}{0.125} = 4$. Thus $f_w = 4 \\times 20 = \\mathbf{80\\text{ cm}}$. *(High-frequency board shortcut: glass $1.5$ in water $4/3$ always quadruples $f$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq2",
+      "type": "Trap-Check MCQ",
+      "q": "An equiconvex lens of focal length $f$ is cut into two identical plano-convex halves along a plane **perpendicular to its principal axis** (vertical cut). The focal length of each plano-convex half is:",
+      "options": [
+        "$f / 2$",
+        "$f$",
+        "$2f$",
+        "$4f$"
+      ],
+      "ans": 2,
+      "exp": "For the equiconvex lens, $\\frac{1}{f} = (n - 1)\\frac{2}{R}$. Each plano-convex half has one flat face ($R_2 = \\infty$), giving $\\frac{1}{f'} = (n - 1)\\frac{1}{R} = \\frac{1}{2f} \\implies f' = \\mathbf{2f}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq3",
+      "type": "Trap-Check MCQ",
+      "q": "A thin converging lens of focal length $f$ is sliced symmetrically into two halves **along its principal axis** (horizontal cut). How does the focal length of each half compare to $f$?",
+      "options": [
+        "Becomes $2f$",
+        "Remains $f$",
+        "Becomes $f/2$",
+        "Becomes infinite"
+      ],
+      "ans": 1,
+      "exp": "Cutting horizontally along the principal axis keeps both radii of curvature ($R_1, R_2$) and refractive index $n$ untouched, so the focal length **remains $f$** (only the aperture and image intensity drop by half).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq4",
+      "type": "Numerical MCQ",
+      "q": "A point object is placed in air ($n_1 = 1$) at a distance of $100\\text{ cm}$ in front of a convex spherical glass surface ($n_2 = 1.5$) of radius of curvature $R = +20\\text{ cm}$. At what distance inside the glass is the image formed?",
+      "options": [
+        "$50\\text{ cm}$",
+        "$100\\text{ cm}$",
+        "$150\\text{ cm}$",
+        "$200\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "Using $\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2 - n_1}{R}$ with $u = -100\\text{ cm}$: $\\frac{1.5}{v} - \\frac{1}{-100} = \\frac{1.5 - 1}{+20} = \\frac{1}{40} \\implies \\frac{1.5}{v} = \\frac{1}{40} - \\frac{1}{100} = \\frac{3}{200} \\implies v = \\mathbf{+100\\text{ cm}}$. *(Classic NCERT example!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq5",
+      "type": "Numerical MCQ",
+      "q": "A thin glass prism of refracting angle $A = 6^\\circ$ and refractive index $n = 1.5$ deviates a paraxial ray of light by an angle $\\delta$ equal to:",
+      "options": [
+        "$1.5^\\circ$",
+        "$3.0^\\circ$",
+        "$6.0^\\circ$",
+        "$9.0^\\circ$"
+      ],
+      "ans": 1,
+      "exp": "For a thin (small-angle) prism, angle of deviation $\\delta = (n - 1)A = (1.5 - 1)(6^\\circ) = \\mathbf{3.0^\\circ}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq6",
+      "type": "Conceptual MCQ",
+      "q": "A ray of light is incident at any angle on one face of a glass prism of refracting angle $A$ and critical angle $i_c$. For **no ray to emerge** from the opposite face regardless of the angle of incidence, the prism angle $A$ must satisfy:",
+      "options": [
+        "$A \\lt i_c$",
+        "$A = i_c$",
+        "$A \\gt 2i_c$",
+        "$A \\lt 2i_c$"
+      ],
+      "ans": 2,
+      "exp": "The maximum possible refraction angle at the first face is $r_{1,\\max} = i_c$. To guarantee total internal reflection ($r_2 \\gt i_c$) at the second face even for grazing incidence, $A = r_{1,\\max} + r_2 \\implies \\mathbf{A \\gt 2i_c}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq7",
+      "type": "Conceptual MCQ",
+      "q": "When a monochromatic ray of light passes through an equilateral glass prism in the position of **minimum deviation ($\\delta_m$)**, which condition holds strictly?",
+      "options": [
+        "Angle of incidence $i$ equals angle of emergence $e$, and the refracted ray inside the prism travels parallel to its base",
+        "Angle of incidence $i = 90^\\circ$ and angle of emergence $e = 0^\\circ$",
+        "Angle of refraction $r_1 = 2r_2$ and $i \\neq e$",
+        "The ray undergoes total internal reflection at the second face"
+      ],
+      "ans": 0,
+      "exp": "At minimum deviation, the ray path is completely symmetrical: **$i = e$**, $r_1 = r_2 = A/2$, and for an isosceles/equilateral prism the internal ray runs **parallel to the base**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq8",
+      "type": "Numerical MCQ",
+      "q": "An optical fibre has a glass core of refractive index $n_1 = 1.6$ surrounded by a cladding of refractive index $n_2 = 1.4$. Total internal reflection occurs inside the core when light hits the core–cladding boundary at an angle greater than $i_c$, where $\\sin i_c$ equals:",
+      "options": [
+        "$7/8$",
+        "$8/7$",
+        "$1/1.6$",
+        "$1/1.4$"
+      ],
+      "ans": 0,
+      "exp": "At the core–cladding interface, $\\sin i_c = \\frac{n_{\\text{rarer}}}{n_{\\text{denser}}} = \\frac{n_2}{n_1} = \\frac{1.4}{1.6} = \\mathbf{7/8}$ ($0.875$). *(Notice $n_1 \\gt n_2$ is essential for guiding light!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq9",
+      "type": "Trap-Check MCQ",
+      "q": "A thin convex glass lens has focal length $f_V$ for violet light and $f_R$ for red light. Since the refractive index of glass satisfies $n_V \\gt n_R$, how do $f_V$ and $f_R$ compare?",
+      "options": [
+        "$f_V \\gt f_R$",
+        "$f_V \\lt f_R$",
+        "$f_V = f_R$",
+        "$f_V = 2f_R$"
+      ],
+      "ans": 1,
+      "exp": "From $\\frac{1}{f} \\propto (n - 1)$, a larger refractive index for violet ($n_V \\gt n_R$) gives a larger power ($1/f_V \\gt 1/f_R$) and hence a shorter focal length: $\\mathbf{f_V \\lt f_R}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq10",
+      "type": "Numerical MCQ",
+      "q": "An object is placed $30\\text{ cm}$ in front of a convex mirror of focal length $+15\\text{ cm}$. The image distance $v$ and linear magnification $m$ are respectively:",
+      "options": [
+        "$+10\\text{ cm}$ and $+1/3$",
+        "$-10\\text{ cm}$ and $-1/3$",
+        "$+30\\text{ cm}$ and $+1$",
+        "$+10\\text{ cm}$ and $+3$"
+      ],
+      "ans": 0,
+      "exp": "With $u = -30\\text{ cm}$ and $f = +15\\text{ cm}$: $\\frac{1}{v} = \\frac{1}{15} - \\frac{1}{-30} = \\frac{3}{30} = \\frac{1}{10} \\implies v = \\mathbf{+10\\text{ cm}}$ (behind mirror). Magnification $m = -\\frac{v}{u} = -\\frac{+10}{-30} = \\mathbf{+1/3}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq11",
+      "type": "Numerical MCQ",
+      "q": "A simple microscope uses a convex lens of focal length $f = 5\\text{ cm}$ (taking least distance of distinct vision $D = 25\\text{ cm}$). Its angular magnifying power when the final image is formed at the **near point ($D$)** and at **infinity (relaxed eye)** are respectively:",
+      "options": [
+        "$5$ and $6$",
+        "$6$ and $5$",
+        "$6$ and $1$",
+        "$5$ and $25$"
+      ],
+      "ans": 1,
+      "exp": "At near point ($D$): $M = 1 + \\frac{D}{f} = 1 + \\frac{25}{5} = \\mathbf{6}$. For a relaxed eye (image at infinity): $M = \\frac{D}{f} = \\frac{25}{5} = \\mathbf{5}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq12",
+      "type": "Numerical MCQ",
+      "q": "A compound microscope has an objective of focal length $f_o = 1\\text{ cm}$, an eyepiece of focal length $f_e = 5\\text{ cm}$, and a tube length $L = 20\\text{ cm}$. For a relaxed eye (final image at infinity, $D = 25\\text{ cm}$), its approximate total magnifying power is:",
+      "options": [
+        "$25$",
+        "$100$",
+        "$120$",
+        "$500$"
+      ],
+      "ans": 1,
+      "exp": "Using the standard approximate formula $|M| = \\frac{L}{f_o}\\cdot\\frac{D}{f_e} = \\left(\\frac{20}{1}\\right)\\left(\\frac{25}{5}\\right) = 20 \\times 5 = \\mathbf{100}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq13",
+      "type": "Numerical MCQ",
+      "q": "An astronomical refracting telescope has $f_o = 50\\text{ cm}$ and $f_e = 5\\text{ cm}$. When adjusted to form the final image at the **least distance of distinct vision ($D = 25\\text{ cm}$)**, the magnitude of its magnifying power $|M|$ is:",
+      "options": [
+        "$10$",
+        "$12$",
+        "$15$",
+        "$60$"
+      ],
+      "ans": 1,
+      "exp": "For final image at near point $D$: $|M| = \\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right) = \\frac{50}{5}\\left(1 + \\frac{5}{25}\\right) = 10 \\times 1.2 = \\mathbf{12}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq14",
+      "type": "Trap-Check MCQ",
+      "q": "What is the **minimum separation** between a real object and a screen so that a thin convex lens of focal length $f$ placed between them can project a sharp real image on the screen?",
+      "options": [
+        "$f$",
+        "$2f$",
+        "$3f$",
+        "$4f$"
+      ],
+      "ans": 3,
+      "exp": "Setting $u = -x$ and $v = +(D - x)$ in the thin lens formula gives $x^2 - Dx + Df = 0$. Real solutions exist only when discriminant $D^2 - 4Df \\ge 0 \\implies D \\ge \\mathbf{4f}$ (attained when object and image are each at $2f$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq15",
+      "type": "Conceptual MCQ",
+      "q": "A biconvex glass lens of refractive index $n_g = 1.52$ is completely dipped into a clear liquid of the **exact same refractive index** $n_l = 1.52$. Inside the liquid, the lens behaves as:",
+      "options": [
+        "A strongly converging lens",
+        "A diverging lens",
+        "A plane glass slab of infinite focal length (optically invisible)",
+        "A concave mirror"
+      ],
+      "ans": 2,
+      "exp": "When $n_g = n_l$, $\\frac{1}{f} = \\left(\\frac{1.52}{1.52} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = 0 \\implies f = \\infty$ and $P = 0$. Light passes undeviated, so the lens acts as a **plane glass slab (optically invisible)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-mcq16",
+      "type": "Numerical MCQ",
+      "q": "A double-concave glass lens ($n = 1.5$) has radii of curvature of equal magnitude $25\\text{ cm}$ ($R_1 = -25\\text{ cm}$, $R_2 = +25\\text{ cm}$). Its optical power in air is:",
+      "options": [
+        "$+4\\text{ D}$",
+        "$-4\\text{ D}$",
+        "$-2\\text{ D}$",
+        "$-8\\text{ D}$"
+      ],
+      "ans": 1,
+      "exp": "Converting radii to metres ($0.25\\text{ m}$): $P = \\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{-0.25} - \\frac{1}{+0.25}\\right) = 0.5 \\times (-8) = \\mathbf{-4\\text{ D}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
