@@ -1095,6 +1095,172 @@
       ],
       "ans": 2,
       "exp": "$\\eta_{\\text{FWR}} = \\frac{P_{dc}}{P_{ac}} = \\frac{(2I_0/\\pi)^2}{(I_0/\\sqrt{2})^2} = \\frac{8}{\\pi^2} \\approx 81.2\\%$ (twice the $40.6\\%$ of a half-wave rectifier)."
+    },
+    {
+      "id": "dr-ch14-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): The electrical conductivity of an intrinsic semiconductor increases rapidly with an increase in temperature.\nReason (R): Rising thermal energy breaks more covalent bonds, causing the intrinsic charge-carrier concentration ($n_i = n_e = n_h$) to increase exponentially with temperature.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Unlike metals, semiconductors have a negative temperature coefficient of resistivity ($\\alpha \\lt 0$), so conductivity rises steeply on heating.\n2. **Check (R): True** — More electrons cross the narrow forbidden energy gap ($E_g \\sim 1.1\\text{ eV}$ for Si), increasing electron–hole pairs exponentially.\n3. **\"BECAUSE\" Test:** Conductivity rises sharply **BECAUSE** exponential growth in carrier density $n_i$ completely outweighs the minor drop in mobility. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): An $n$-type extrinsic semiconductor carries a net negative electric charge because electrons are its majority charge carriers.\nReason (R): An $n$-type semiconductor is electrically neutral overall because every pentavalent donor atom added is electrically neutral, leaving positively charged immobile donor ions that balance the extra free electrons.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Calling an $n$-type crystal negatively charged is a classic board trap; both $n$-type and $p$-type semiconductors are **electrically neutral**.\n2. **Check (R): True** — Doping mixes neutral host atoms with neutral donor atoms; each donated free electron leaves behind a fixed $+e$ donor ion core.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Under forward bias, the depletion layer width of a $p$-$n$ junction diode decreases and its effective barrier potential is lowered.\nReason (R): A $p$-$n$ junction diode acts as a rectifier because it offers very low resistance under forward bias and extremely high resistance under reverse bias.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — The applied forward voltage opposes the built-in barrier potential ($V_{\\text{eff}} = V_0 - V$), driving majority carriers toward the junction and narrowing the depletion layer.\n2. **Check (R): True** — Unidirectional conduction (low forward resistance, huge reverse resistance) converts AC into pulsating DC.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but the rectification property does NOT explain why forward bias narrows the depletion region (opposition to the built-in barrier field does). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "An alternating voltage of frequency $50\\text{ Hz}$ is applied to the input of a **full-wave rectifier**. The fundamental ripple frequency of the pulsating DC output is:",
+      "options": [
+        "$25\\text{ Hz}$",
+        "$50\\text{ Hz}$",
+        "$100\\text{ Hz}$",
+        "$200\\text{ Hz}$"
+      ],
+      "ans": 2,
+      "exp": "A full-wave rectifier produces two output pulses for every single input AC cycle, so $f_{\\text{out}} = 2f_{\\text{in}} = 2 \\times 50 = \\mathbf{100\\text{ Hz}}$. *(Trap: $50\\text{ Hz}$ is for a half-wave rectifier!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "Pure silicon at $300\\text{ K}$ has equal electron and hole concentrations $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. Doping with phosphorus increases $n_e$ to $4.5 \\times 10^{22}\\text{ m}^{-3}$. The new hole concentration $n_h$ is:",
+      "options": [
+        "$5.0 \\times 10^9\\text{ m}^{-3}$",
+        "$3.0 \\times 10^9\\text{ m}^{-3}$",
+        "$5.0 \\times 10^{10}\\text{ m}^{-3}$",
+        "$1.5 \\times 10^{16}\\text{ m}^{-3}$"
+      ],
+      "ans": 0,
+      "exp": "By the Mass-Action Law ($n_e n_h = n_i^2$): $n_h = \\frac{n_i^2}{n_e} = \\frac{(1.5 \\times 10^{16})^2}{4.5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}} = 0.5 \\times 10^{10} = \\mathbf{5.0 \\times 10^9\\text{ m}^{-3}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "To convert pure silicon into a **$p$-type semiconductor**, it should be doped with a small trace of:",
+      "options": [
+        "Phosphorus (pentavalent)",
+        "Arsenic (pentavalent)",
+        "Antimony (pentavalent)",
+        "Boron (trivalent)"
+      ],
+      "ans": 3,
+      "exp": "A $p$-type semiconductor requires **trivalent (Group 13) acceptor impurities** such as **Boron**, Aluminium, or Indium to create holes as majority carriers.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "In an unbiased $p$-$n$ junction at thermal equilibrium, the **depletion region** consists mainly of:",
+      "options": [
+        "Only free electrons",
+        "Only free holes",
+        "Immobile ionized donor and acceptor cores",
+        "High concentrations of both free electrons and free holes"
+      ],
+      "ans": 2,
+      "exp": "Diffusion of majority carriers across the junction leaves behind a space-charge zone depleted of mobile carriers and containing **immobile positive donor ions ($n$-side) and negative acceptor ions ($p$-side)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "A **Zener diode** ($V_Z = 6\\text{ V}$) regulates voltage across a load $R_L = 1.2\\text{ k}\\Omega$ from a $10\\text{ V}$ unregulated DC supply through a series resistor $R_S = 200\\,\\Omega$. The current flowing through the Zener diode ($I_Z$) is:",
+      "options": [
+        "$5\\text{ mA}$",
+        "$15\\text{ mA}$",
+        "$20\\text{ mA}$",
+        "$25\\text{ mA}$"
+      ],
+      "ans": 1,
+      "exp": "Series current $I_S = \\frac{V_{\\text{in}} - V_Z}{R_S} = \\frac{10 - 6}{200} = 20\\text{ mA}$. Load current $I_L = \\frac{V_Z}{R_L} = \\frac{6}{1200} = 5\\text{ mA}$. Therefore Zener current $I_Z = I_S - I_L = 20 - 5 = \\mathbf{15\\text{ mA}}$.",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq6",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "When both input terminals of a two-input **NAND gate** are tied together to receive a single input $A$, the resulting digital circuit acts as a:",
+      "options": [
+        "AND gate",
+        "OR gate",
+        "NOT gate",
+        "NOR gate"
+      ],
+      "ans": 2,
+      "exp": "For a NAND gate with $B = A$, the Boolean output is $Y = \\overline{A \\cdot A} = \\overline{A}$, which is the exact truth table of a **NOT gate** (inverter).",
+      "boards": [
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
