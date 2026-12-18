@@ -1126,6 +1126,137 @@
       ],
       "ans": 1,
       "exp": "Each plate experiences only the field of the *other* plate ($E_1 = Q/2\\varepsilon_0 A$), so $F = Q E_1 = \\frac{Q^2}{2\\varepsilon_0 A}$."
+    },
+    {
+      "id": "dr-ch02-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): Zero work is done in moving a test charge $q_0$ between any two points on an equipotential surface.\nReason (R): The potential difference $\\Delta V$ between any two points on an equipotential surface is zero, and work done is $W = q_0 \\Delta V$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Moving a charge along an equipotential surface requires zero work regardless of the path taken.\n2. **Check (R): True** — By definition every point on an equipotential surface has the same potential ($\\Delta V = 0$), and $W = q_0\\Delta V$.\n3. **\"BECAUSE\" Test:** Work done is zero **BECAUSE** $\\Delta V = 0$ in $W = q_0\\Delta V$. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch02-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): If the electric field at a point in space is zero, the electric potential at that point must also be zero.\nReason (R): Electric field equals the negative potential gradient ($E = -dV/dr$), so $E = 0$ implies $V$ is spatially constant, not necessarily zero.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Counterexample: inside a charged hollow conducting sphere, $E = 0$ everywhere inside while $V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R} \\neq 0$ (also at the midpoint of two equal $+q$ charges).\n2. **Check (R): True** — Since $E = -dV/dr$, zero derivative means $V = \\text{constant}$ (which can be non-zero).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch02-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Equipotential surfaces are always perpendicular to electric field lines at every point.\nReason (R): Equipotential surfaces are crowded closer together in regions of stronger electric field.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Since $dW = -q_0\\vec{E}\\cdot d\\vec{l} = 0$ along the surface, $\\cos\\theta = 0 \\implies \\theta = 90^\\circ$.\n2. **Check (R): True** — From $dr = -dV/E$, for constant $dV$, spacing $dr \\propto 1/E$ is smaller where $E$ is strong.\n3. **\"BECAUSE\" Test:** Both are true properties, but closer spacing in strong fields does NOT explain why $\\vec{E}$ is perpendicular to the surface (that comes from zero tangential work). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch02-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "A parallel-plate capacitor is charged by a battery to energy $U$. Keeping the **battery connected**, a dielectric slab of constant $K$ is completely inserted between the plates. The new stored energy becomes:",
+      "options": [
+        "$U / K$",
+        "$U / K^2$",
+        "$K U$",
+        "$K^2 U$"
+      ],
+      "ans": 2,
+      "exp": "With the **battery connected**, potential difference $V$ remains constant while $C' = KC$. Therefore $U' = \\frac{1}{2}C'V^2 = K\\left(\\frac{1}{2}CV^2\\right) = \\mathbf{KU}$. *(Trap: $U/K$ applies only when the battery is disconnected!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch02-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "A hollow conducting sphere of radius $R$ carries a charge $+Q$. The electric potential at a point at distance $R/2$ from its center is:",
+      "options": [
+        "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}$",
+        "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{2Q}{R}$",
+        "Zero",
+        "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{2R}$"
+      ],
+      "ans": 0,
+      "exp": "Inside a conducting sphere $E = 0$, so the potential remains uniform throughout the interior and equals the surface potential: $V_{\\text{inside}} = \\mathbf{\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch02-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "Three identical capacitors of $6\\,\\mu\\text{F}$ each are first joined in series (equivalent $C_s$) and then in parallel (equivalent $C_p$). The values of $C_s$ and the ratio $C_p / C_s$ are respectively:",
+      "options": [
+        "$2\\,\\mu\\text{F}$ and $3$",
+        "$2\\,\\mu\\text{F}$ and $9$",
+        "$18\\,\\mu\\text{F}$ and $9$",
+        "$2\\,\\mu\\text{F}$ and $6$"
+      ],
+      "ans": 1,
+      "exp": "For $n = 3$ identical capacitors: $C_s = C/3 = 6/3 = \\mathbf{2\\,\\mu\\text{F}}$, $C_p = 3C = 18\\,\\mu\\text{F}$, so $C_p/C_s = n^2 = 3^2 = \\mathbf{9}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch02-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "A $4\\,\\mu\\text{F}$ capacitor charged to $100\\text{ V}$ is disconnected from the supply and connected in parallel to an uncharged $4\\,\\mu\\text{F}$ capacitor. The loss of electrostatic energy during sharing is:",
+      "options": [
+        "$0\\text{ J}$",
+        "$0.005\\text{ J}$",
+        "$0.01\\text{ J}$",
+        "$0.02\\text{ J}$"
+      ],
+      "ans": 2,
+      "exp": "Using $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 = \\frac{1}{2}\\left(\\frac{4 \\times 4}{8}\\times 10^{-6}\\right)(100 - 0)^2 = 1 \\times 10^{-6} \\times 10^4 = \\mathbf{0.01\\text{ J}}$ (exactly half of initial energy $0.02\\text{ J}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
