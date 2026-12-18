@@ -1086,6 +1086,137 @@
       ],
       "ans": 1,
       "exp": "$E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0} \\propto r$ (increases linearly from $0$ at centre to peak at $r = R$)."
+    },
+    {
+      "id": "dr-ch01-ar3",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): No two electric field lines can ever intersect each other.\nReason (R): Electrostatic field lines are continuous curves without any sudden breaks in a charge-free region.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — If two lines crossed, there would be two tangents (two directions of net $\\vec{E}$) at the same point, which is physically impossible.\n2. **Check (R): True** — A test charge moves smoothly under a continuous electric force in a charge-free region.\n3. **\"BECAUSE\" Test:** Two continuous curves can easily intersect; non-intersection happens because net $\\vec{E}$ has a **unique direction** at any point, NOT because lines are continuous. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch01-ar4",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): The net electric flux through a closed spherical surface enclosing an electric dipole is always zero.\nReason (R): The total algebraic charge of an electric dipole is $+q + (-q) = 0$, and by Gauss's law $\\Phi = q_{\\text{in}}/\\varepsilon_0$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Every field line leaving the $+q$ end re-enters the $-q$ end, making net outward flux zero.\n2. **Check (R): True** — Total enclosed charge $q_{\\text{in}} = +q - q = 0$, so $\\Phi = q_{\\text{in}}/\\varepsilon_0 = 0$.\n3. **\"BECAUSE\" Test:** Net flux is zero **BECAUSE** total enclosed charge is zero and Gauss's law links flux directly to $q_{\\text{in}}$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch01-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Moving a point charge $+q$ from the center to an off-center position inside a closed cube does not change the total electric flux through the cube.\nReason (R): Shifting the charge off-center keeps the electric field uniform at every point on all six faces of the cube.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — By Gauss's law, total flux $\\Phi = q/\\varepsilon_0$ depends only on enclosed charge, never on its location inside the surface.\n2. **Check (R): False** — Moving the charge closer to one face makes $\\vec{E}$ stronger on the nearer face and weaker on the opposite face (individual face fluxes change, even though their sum stays $q/\\varepsilon_0$).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch01-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "The magnitude of the electric field due to a short electric dipole at an axial point at distance $r$ is $E$. What is the magnitude of the electric field at an equatorial point at the same distance $r$?",
+      "options": [
+        "$2E$",
+        "$E/2$",
+        "$E/4$",
+        "$E$"
+      ],
+      "ans": 1,
+      "exp": "For a short dipole ($r \\gg a$), $E_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2p}{r^3} = E$ and $E_{\\text{eq}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^3} = \\mathbf{E/2}$. *(Direction is antiparallel to $\\vec{p}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch01-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "An electric dipole of moment $\\vec{p}$ is placed in a uniform electric field $\\vec{E}$. The angle $\\theta$ between $\\vec{p}$ and $\\vec{E}$ for **maximum torque** and for **stable equilibrium** are respectively:",
+      "options": [
+        "$0^\\circ$ and $90^\\circ$",
+        "$180^\\circ$ and $0^\\circ$",
+        "$90^\\circ$ and $0^\\circ$",
+        "$90^\\circ$ and $180^\\circ$"
+      ],
+      "ans": 2,
+      "exp": "Torque $\\tau = pE\\sin\\theta$ is maximum at $\\theta = \\mathbf{90^\\circ}$. Potential energy $U = -pE\\cos\\theta$ is minimum ($-pE$, stable equilibrium) at $\\theta = \\mathbf{0^\\circ}$. *(Trap: $\\theta = 180^\\circ$ is unstable equilibrium.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch01-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "A point charge $+q$ is placed at one corner of a cube of side $a$. The total electric flux passing through the entire cube is:",
+      "options": [
+        "$\\frac{q}{\\varepsilon_0}$",
+        "$\\frac{q}{6\\varepsilon_0}$",
+        "$\\frac{q}{24\\varepsilon_0}$",
+        "$\\frac{q}{8\\varepsilon_0}$"
+      ],
+      "ans": 3,
+      "exp": "Eight identical cubes are needed to symmetrically enclose a corner charge at the center of a larger cube. Hence flux through one cube is $\\mathbf{\\frac{q}{8\\varepsilon_0}}$. *(Flux through each of the 3 non-touching faces is $\\frac{q}{24\\varepsilon_0}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch01-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "Two point charges separated by distance $r$ in air exert a force $F$ on each other. If they are immersed in a medium of dielectric constant $K = 4$ and their separation is halved ($r/2$), the new electrostatic force becomes:",
+      "options": [
+        "$F/4$",
+        "$F$",
+        "$4F$",
+        "$16F$"
+      ],
+      "ans": 1,
+      "exp": "New force $F' = \\frac{1}{4\\pi\\varepsilon_0 K}\\frac{q_1 q_2}{(r/2)^2} = \\frac{4}{K}F = \\frac{4}{4}F = \\mathbf{F}$. The $4\\times$ increase from halving $r$ exactly cancels the $4\\times$ reduction from $K = 4$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
