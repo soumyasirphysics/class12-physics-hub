@@ -667,6 +667,34 @@
         {
           "q": "Why must the object needle be placed beyond the focus ($|u| > |f|$)?",
           "a": "Only for $|u| > |f|$ does a concave mirror form a **real, inverted image** that can be caught and located by parallax on the optical bench."
+        },
+        {
+          "q": "How do you find the focal length $f$ from the $u$–$v$ graph and from the $1/u$–$1/v$ graph?",
+          "a": "The **$u$–$v$ graph** is a rectangular hyperbola; a $45^\\circ$ line from the origin intersects it at $(-2f, -2f)$, giving $f = u/2 = v/2$. The **$1/u$–$1/v$ graph** is a straight line with slope $-1$ whose both axis intercepts equal $1/f$."
+        },
+        {
+          "q": "Why do we determine the rough focal length of the concave mirror before placing the needles on the optical bench?",
+          "a": "Knowing rough $f$ tells us where to keep the object needle ($|u| > |f|$, ideally between $1.2f$ and $3f$) so a sharp real inverted image forms within the limited length of the optical bench."
+        },
+        {
+          "q": "What happens to the focal length of a concave mirror if it is immersed completely in water?",
+          "a": "**No change.** Reflection obeys $\\angle i = \\angle r$ and depends solely on mirror geometry ($f = R/2$), not on the refractive index of the surrounding medium."
+        },
+        {
+          "q": "Why should the concave mirror used in the experiment have a small aperture?",
+          "a": "The mirror formula $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ holds strictly for **paraxial rays**; a large aperture causes marginal rays to focus closer to the pole, producing **spherical aberration** and a blurred image."
+        },
+        {
+          "q": "What is the difference between a real image and a virtual image? When does a concave mirror form a virtual image?",
+          "a": "A **real image** is formed by actual intersection of reflected rays and can be caught on a screen (always inverted); a **virtual image** only appears to diverge from behind the mirror (always erect). A concave mirror forms a virtual, magnified image when the object lies between pole $P$ and focus $F$ ($|u| < |f|$)."
+        },
+        {
+          "q": "How can you distinguish a plane, concave, and convex mirror without touching their reflecting surfaces?",
+          "a": "Hold your finger very close to each mirror: **plane** gives same-sized erect image, **concave** gives magnified erect image, and **convex** gives diminished erect image."
+        },
+        {
+          "q": "Why must the tips of both needles and the pole of the mirror lie on the exact same horizontal line?",
+          "a": "Keeping them coaxial ensures the needle tips lie on the **principal axis**, so the inverted image tip can touch the image needle tip cleanly for accurate parallax removal."
         }
       ]
     },
@@ -742,6 +770,34 @@
         {
           "q": "What is the special advantage of the Displacement Method ($f = \\frac{D^2 - d^2}{4D}$)?",
           "a": "It completely **eliminates index error** and does not require knowing the exact position of the lens's optical centre."
+        },
+        {
+          "q": "How do you determine focal length $f$ from the $u$–$v$ graph and the $1/u$–$1/v$ graph of a convex lens?",
+          "a": "In the **$u$–$v$ graph** (2nd quadrant, $u < 0, v > 0$), the bisector line $|u| = |v|$ cuts the hyperbola at $(-2f, +2f)$. In the **$1/u$–$1/v$ graph**, the straight line has intercepts $-1/f$ on the $1/u$-axis and $+1/f$ on the $1/v$-axis."
+        },
+        {
+          "q": "What happens to the focal length of a glass convex lens ($\\mu_g = 1.5$) if it is immersed in water ($\\mu_w = 1.33$)?",
+          "a": "By Lens Maker's formula, $f_w / f_a = \\frac{\\mu_g - 1}{(\\mu_g/\\mu_w) - 1} \\approx \\frac{0.5}{0.128} \\approx 3.9$. Its focal length **increases nearly four times** (power drops), though it still acts as a converging lens."
+        },
+        {
+          "q": "What are conjugate foci, and why does the Displacement Method work only when $D > 4f$?",
+          "a": "Two positions of the lens ($d$ apart) that interchange $u$ and $v$ to form sharp images at the same screen are **conjugate positions**. Since $d = \\sqrt{D(D - 4f)}$ must be real and positive, we strictly need $D > 4f$."
+        },
+        {
+          "q": "In the Displacement Method, if $I_1$ and $I_2$ are the image heights at the two sharp lens positions, what is the true object height $O$?",
+          "a": "Because $m_1 = v/u = I_1/O$ and $m_2 = u/v = I_2/O$, multiplying gives $m_1 m_2 = 1 \\implies O = \\sqrt{I_1 I_2}$ (the geometric mean of $I_1$ and $I_2$)."
+        },
+        {
+          "q": "Define power of a lens and state its SI unit. What is the power of a convex lens of focal length $20\\text{ cm}$?",
+          "a": "Power is the reciprocal of focal length in metres: $P = 1/f(\\text{m})$, SI unit **dioptre ($\\text{D}$)**. For $f = +0.20\\text{ m}$, $P = +5\\text{ D}$."
+        },
+        {
+          "q": "Is the focal length of a convex lens greater for red light or violet light? Why?",
+          "a": "**Greater for red light.** Since $\\mu_R < \\mu_V$, by $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$, red bends less and focuses farther from the lens ($f_R > f_V$), causing chromatic aberration."
+        },
+        {
+          "q": "Define optical centre of a thin lens.",
+          "a": "The central point on the principal axis inside a thin lens through which any ray of light passes **undeviated** (with negligible lateral shift)."
         }
       ]
     },
@@ -819,6 +875,34 @@
         {
           "q": "Which colour suffers maximum deviation and which suffers minimum deviation in a glass prism?",
           "a": "**Violet** suffers maximum deviation (highest $\\mu$, smallest $\\lambda$); **Red** suffers minimum deviation (lowest $\\mu$, largest $\\lambda$)."
+        },
+        {
+          "q": "Write the prism formula and the two basic angle relations for refraction through a prism.",
+          "a": "Basic relations: $A = r_1 + r_2$ and $A + \\delta = i + e$. Prism formula at minimum deviation: $\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}$."
+        },
+        {
+          "q": "What four factors does the angle of deviation ($\\delta$) produced by a prism depend on?",
+          "a": "(1) Angle of incidence $i$, (2) refracting angle of the prism $A$, (3) refractive index $\\mu$ of the prism material, and (4) wavelength (colour) $\\lambda$ of incident light."
+        },
+        {
+          "q": "Why do we start plotting readings from $i \\approx 30^\\circ$–$35^\\circ$ instead of $10^\\circ$ or $15^\\circ$?",
+          "a": "At very small angles of incidence, the ray hits the second refracting face at an angle exceeding the **critical angle** ($\\approx 42^\\circ$ for glass), suffering total internal reflection so no emergent ray exits the second face."
+        },
+        {
+          "q": "Why should the two pins on each side be fixed vertically and at least $6$–$8\\text{ cm}$ apart?",
+          "a": "Larger pin spacing minimizes angular error when drawing the ray with a ruler, and strictly vertical pins ensure the incident and emergent directions stay parallel to the paper."
+        },
+        {
+          "q": "While sighting through the prism, why must you align the FEET (bottom tips) of the pins rather than their heads?",
+          "a": "If any pin is slightly tilted, its head shifts laterally while its foot remains fixed right on the pinhole; aligning feet eliminates tilt error."
+        },
+        {
+          "q": "What happens to the angle of minimum deviation ($\\delta_m$) if the glass prism is immersed in water?",
+          "a": "The relative refractive index drops from $1.5$ to $1.5/1.33 \\approx 1.13$, so the rays bend much less and **$\\delta_m$ decreases significantly**."
+        },
+        {
+          "q": "Why does a glass prism produce dispersion and net deviation whereas a rectangular glass slab does not?",
+          "a": "A prism has **inclined refracting faces** so deviations at both faces add up, separating colours; a glass slab has **parallel faces**, so the second face exactly reverses the angular deviation of the first, leaving only a parallel lateral shift."
         }
       ]
     },
@@ -889,6 +973,34 @@
         {
           "q": "Does normal shift $(R_2 - R_1)$ increase or decrease if a thicker slab of the same glass is used?",
           "a": "Since normal shift $= t(1 - 1/\\mu) \\propto t$, a **thicker slab produces a larger shift**, while $\\mu$ remains unchanged."
+        },
+        {
+          "q": "Write the working formula for the refractive index $\\mu$ of the glass slab in terms of travelling microscope readings $R_1, R_2, R_3$.",
+          "a": "$\\mu = \\frac{\\text{Real thickness}}{\\text{Apparent thickness}} = \\frac{R_3 - R_1}{R_3 - R_2}$, where $R_1$ is ink mark without slab, $R_2$ is ink mark through slab, and $R_3$ is lycopodium powder on top of the slab."
+        },
+        {
+          "q": "Why do we sprinkle lycopodium powder or chalk dust on the upper surface of the glass slab before taking $R_3$?",
+          "a": "Clean transparent glass offers no visible texture for sharp focusing; a tiny speck of powder provides a crisp opaque target right on the top surface."
+        },
+        {
+          "q": "Why must you NEVER adjust the eyepiece focusing tube after taking $R_1$, and only move the vertical rack-and-pinion screw for $R_2$ and $R_3$?",
+          "a": "Altering the tube length changes the fixed working distance between objective and focused object, which ruins the true vertical displacement differences $(R_3 - R_1)$ and $(R_3 - R_2)$."
+        },
+        {
+          "q": "Why must the microscope tube be kept strictly vertical during all three readings?",
+          "a": "The relation $\\mu = \\frac{\\text{Real depth}}{\\text{Apparent depth}}$ holds strictly for **normal viewing** (paraxial rays perpendicular to the slab); oblique viewing artificially reduces apparent depth."
+        },
+        {
+          "q": "Does the refractive index $\\mu$ of the glass slab change if we use a thicker slab of the exact same glass?",
+          "a": "**No.** Refractive index $\\mu$ is an intrinsic material constant (though the apparent shift $R_2 - R_1 = t(1 - 1/\\mu)$ increases proportionally with thickness $t$)."
+        },
+        {
+          "q": "What is the purpose of the spirit level and levelling screws on the base of a travelling microscope?",
+          "a": "They make the horizontal base strictly level so the vertical scale pillar moves truly perpendicular to the glass slab surface."
+        },
+        {
+          "q": "Why is the ink mark viewed through the glass slab raised upward ($R_2 > R_1$)?",
+          "a": "Light rays travelling from denser glass into rarer air bend **away from the normal** at the top surface, so backward extensions intersect at a shallower virtual position above the actual mark."
         }
       ]
     },
@@ -954,6 +1066,34 @@
         {
           "q": "Why do we take the average of distances from the top of the lens and from the plane mirror?",
           "a": "The optical centre of a symmetric lens lies midway between its upper surface and the mirror surface on which it rests."
+        },
+        {
+          "q": "State the working formulas used to find the liquid lens focal length $f_l$ and liquid refractive index $\\mu_l$.",
+          "a": "From lenses in contact: $\\frac{1}{F} = \\frac{1}{f_g} + \\frac{1}{f_l} \\implies \\frac{1}{f_l} = \\frac{1}{F} - \\frac{1}{f_g}$. Since the liquid forms a plano-concave lens ($R_1 = -R, R_2 = \\infty$), $\\mu_l = 1 - \\frac{R}{f_l} = 1 + \\frac{R}{|f_l|}$."
+        },
+        {
+          "q": "How do you determine the radius of curvature $R$ of the lower surface of the convex lens?",
+          "a": "Using a **spherometer** via $R = \\frac{l^2}{6h} + \\frac{h}{2}$ (where $l$ is mean leg spacing and $h$ is sagitta), or using an equiconvex lens of known $\\mu_g$ via $R = 2(\\mu_g - 1)f_g$."
+        },
+        {
+          "q": "Why is the combined focal length $F$ (glass + liquid) ALWAYS greater than the focal length $f_g$ of the glass lens alone?",
+          "a": "The trapped liquid forms a **diverging plano-concave lens** ($f_l < 0$), which partially cancels the converging power of the glass lens ($1/F < 1/f_g$), making $F > f_g$."
+        },
+        {
+          "q": "What would happen if you used a liquid whose refractive index is much greater than that of glass ($\\mu_l > \\mu_g$)?",
+          "a": "If the liquid's diverging power equals or exceeds the glass lens's converging power ($|f_l| \\le f_g$), the combination becomes flat or diverging ($F \\to \\infty$ or $F < 0$), so **no real inverted image** can form at the needle."
+        },
+        {
+          "q": "Why should only a few drops of liquid be placed on the plane mirror—neither too few nor too many?",
+          "a": "Too few drops leave air pockets that ruin the plano-concave shape; excess liquid spills around the rim and lifts or tilts the lens, introducing height error."
+        },
+        {
+          "q": "Why is a convex lens of relatively large focal length ($20$–$30\\text{ cm}$) preferred in this experiment?",
+          "a": "A larger $f_g$ produces a larger, more easily measurable shift $(F - f_g)$ and reduces the percentage error in vertical scale measurements."
+        },
+        {
+          "q": "Can this plane-mirror method be performed using a concave glass lens instead of a convex lens?",
+          "a": "**No.** Both a concave glass lens and the liquid below it would fail to focus rays normally onto the plane mirror to produce a real inverted image at the needle."
         }
       ]
     },
@@ -1019,6 +1159,34 @@
         {
           "q": "Is a $p$-$n$ junction diode an ohmic conductor?",
           "a": "**No**—its $V$–$I$ graph is non-linear and asymmetric, so it is a **non-ohmic** unidirectional device."
+        },
+        {
+          "q": "What is the difference between static (DC) resistance and dynamic (AC) resistance of a $p$-$n$ junction diode?",
+          "a": "**Static resistance** is $R_{\\text{dc}} = V/I$ at a single operating point, while **dynamic resistance** is the reciprocal slope $r_d = \\Delta V / \\Delta I$ over the linear conducting region ($r_d \\ll R_{\\text{dc}}$ in forward bias)."
+        },
+        {
+          "q": "Define knee (cut-in) voltage and state its typical values for Silicon and Germanium diodes.",
+          "a": "The forward voltage at which the barrier potential is overcome and forward current begins to rise rapidly: **$0.6$–$0.7\\text{ V}$ for Silicon** and **$0.2$–$0.3\\text{ V}$ for Germanium**."
+        },
+        {
+          "q": "How do depletion layer width and barrier potential change under forward bias vs. reverse bias?",
+          "a": "In **forward bias**, applied field opposes the built-in field, so both depletion width and barrier height **decrease**. In **reverse bias**, both **increase**, blocking majority carriers."
+        },
+        {
+          "q": "Which charge carriers are responsible for forward current and which cause reverse saturation current?",
+          "a": "**Majority carriers** (electrons from $n$ to $p$, holes from $p$ to $n$) drive forward current; thermally generated **minority carriers** cause the tiny reverse saturation current."
+        },
+        {
+          "q": "How does reverse saturation current behave if the temperature of the diode rises?",
+          "a": "It **increases sharply** (roughly doubling for every $10^\\circ\\text{C}$ rise) because thermal energy breaks more covalent bonds, generating extra minority carriers."
+        },
+        {
+          "q": "Why must a series current-limiting resistor be included in the forward-bias circuit?",
+          "a": "Once forward voltage exceeds the knee voltage, diode resistance plunges and current rises exponentially; without a series resistor, excessive Joule heating permanently burns out the junction."
+        },
+        {
+          "q": "How can you visually identify the $p$-side (anode) and $n$-side (cathode) of a practical diode?",
+          "a": "A painted **silver or white band** near one end of the cylindrical body always marks the **cathode ($n$-side)**; the unmarked end is the anode ($p$-side)."
         }
       ]
     },
@@ -1196,6 +1364,34 @@
         {
           "q": "What is the sign of the focal length of a convex mirror in Cartesian convention?",
           "a": "**Positive ($f > 0$)**, because its focus and centre of curvature lie behind the reflecting surface (in the direction of incident light)."
+        },
+        {
+          "q": "State the exact formula for the focal length $f$ of the convex mirror from the optical bench positions of mirror $M$ and image needle $I$.",
+          "a": "Since rays strike the convex mirror normally and converge toward its centre of curvature $I$, radius of curvature is $R = |MI|$ and focal length is $f = +\\frac{R}{2} = +\\frac{|MI|}{2}$."
+        },
+        {
+          "q": "Does the exact focal length of the auxiliary convex lens need to be known in this experiment?",
+          "a": "**No.** The auxiliary lens simply supplies a converging beam whose focal point $I$ acts as the centre of curvature $C$ of the convex mirror; only the bench distance $|MI|$ matters."
+        },
+        {
+          "q": "Why must the object needle $O$ and convex lens $L$ NOT be disturbed after removing the convex mirror to locate $I$?",
+          "a": "Moving either $O$ or $L$ shifts the converging point $I$ of the refracted beam, so the measured distance $|MI|$ will no longer equal the mirror's true radius of curvature $R$."
+        },
+        {
+          "q": "What happens if you place the convex mirror *beyond* the real image $I$ formed by the convex lens?",
+          "a": "Rays cross $I$ and become diverging before hitting the convex mirror, so normal incidence at $C$ is impossible and **no coincident inverted image** can form back at object needle $O$."
+        },
+        {
+          "q": "Why should the auxiliary convex lens have a focal length smaller than the distance from the lens to the mirror's centre of curvature?",
+          "a": "The lens must be strong enough to form a real image $I$ well within the bench length so the convex mirror can be inserted cleanly between $L$ and $I$ at a distance equal to $R$."
+        },
+        {
+          "q": "What is the nature and position of the image formed by a convex mirror for any real object?",
+          "a": "It is always **virtual, erect, and diminished**, located behind the mirror strictly between pole $P$ and principal focus $F$."
+        },
+        {
+          "q": "Why are convex mirrors preferred as rear-view mirrors in vehicles over plane or concave mirrors?",
+          "a": "They always form an upright (erect) image regardless of vehicle distance and provide a much **wider field of view**."
         }
       ]
     },
@@ -1276,6 +1472,34 @@
         {
           "q": "Can you use the contact-combination method ($1/F = 1/f_1 + 1/f_2$) instead? What condition is needed?",
           "a": "Yes, provided the convex lens has **higher power** ($f_1 < |f_2|$) so the combined system remains **converging ($F > 0$)**."
+        },
+        {
+          "q": "Write the working formula for the focal length $f$ of the concave lens and explain why $f$ comes out negative.",
+          "a": "From $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$, we get $f = \\frac{uv}{u - v}$. Since both $u, v > 0$ and the diverging lens pushes the image farther ($v > u$), $(u - v) < 0$, making **$f$ negative**."
+        },
+        {
+          "q": "Why is the image $I_1$ formed by the convex lens treated as a *virtual object* for the concave lens?",
+          "a": "The concave lens $L_2$ intercepts the converging rays *before* they actually meet at $I_1$; because $I_1$ lies on the outgoing side of $L_2$ in the direction of incident light, it is a virtual object ($u > 0$)."
+        },
+        {
+          "q": "Why does the final real image $I_2$ ALWAYS form farther from the concave lens than $I_1$ ($v > u$)?",
+          "a": "A concave lens diverges the incoming converging rays slightly, reducing their convergence so they meet at a farther point $I_2$ behind $I_1$."
+        },
+        {
+          "q": "Why should neither the object needle $O$ nor the convex lens $L_1$ be moved when inserting the concave lens $L_2$?",
+          "a": "Moving $O$ or $L_1$ shifts the virtual object position $I_1$, rendering the previously recorded position of $I_1$ (and hence $u = L_2 I_1$) completely wrong."
+        },
+        {
+          "q": "In the non-contact method, does the convex lens focal length $f_1$ strictly have to be smaller than $|f_2|$?",
+          "a": "**No** (that $|f_1| < |f_2|$ rule is only for the *in-contact* combination method). In the non-contact method, any convex lens that forms a real image $I_1$ works, provided we keep $L_2$ closer than $|f_2|$ to $I_1$ ($u < |f_2|$)."
+        },
+        {
+          "q": "What happens to the focal length of a concave glass lens when immersed in water?",
+          "a": "Its relative refractive index drops ($1.5 \\to 1.5/1.33$), so its focal length magnitude $|f|$ **increases nearly four times** while remaining negative (diverging)."
+        },
+        {
+          "q": "Give two practical applications of concave lenses.",
+          "a": "(1) Spectacle lenses to correct **myopia (short-sightedness)**, and (2) door peepholes / eyepiece of a Galilean telescope."
         }
       ]
     },
@@ -1340,6 +1564,34 @@
         {
           "q": "Does this method require a spherometer or knowing the glass refractive index?",
           "a": "**No!** That is its biggest advantage—it gives $\\mu$ directly from just two vertical distance measurements ($R$ and $R'$)."
+        },
+        {
+          "q": "Write the working formula for the refractive index $\\mu$ of a liquid using a concave mirror.",
+          "a": "$\\mu = \\frac{\\text{Real radius of curvature}}{\\text{Apparent radius of curvature}} = \\frac{R}{R'}$, where $R$ is the no-parallax needle height with empty mirror and $R'$ is the height after pouring a thin liquid layer."
+        },
+        {
+          "q": "How do you confirm that the needle tip is positioned at the exact centre of curvature $C$ of the empty concave mirror?",
+          "a": "At $C$, rays hit the concave mirror normally ($i = 0^\\circ$) and retrace their path, forming a **real, inverted, same-sized image** whose tip coincides with the needle tip with zero parallax."
+        },
+        {
+          "q": "Why must the needle tip be clamped vertically right above the **pole** (centre) of the concave mirror?",
+          "a": "The centre of curvature lies on the principal axis normal to the pole; shifting the needle off-axis prevents rays from striking normally and retracing to the tip."
+        },
+        {
+          "q": "If you replace water ($\\mu \\approx 1.33$) with glycerine ($\\mu \\approx 1.47$) in the same concave mirror, will $R'$ increase or decrease?",
+          "a": "**Decrease.** Since $R' = R/\\mu$, a optically denser liquid bends rays more strongly toward the normal, pulling the no-parallax point lower."
+        },
+        {
+          "q": "Why is a concave mirror of large radius of curvature ($R \\approx 30$–$40\\text{ cm}$) preferred for this experiment?",
+          "a": "A large $R$ makes the mirror bowl shallow (keeping liquid thickness $h$ tiny compared to $R$) and creates a large measurable shift $(R - R')$, minimizing percentage error."
+        },
+        {
+          "q": "What is the role of the plumb line while measuring the vertical heights $R$ and $R'$?",
+          "a": "A plumb line ensures the metre scale is held strictly vertical from the mirror pole/liquid surface to the needle tip, avoiding slant-length error."
+        },
+        {
+          "q": "If the liquid layer has a non-negligible thickness $h$, how does the exact formula for $\\mu$ get corrected?",
+          "a": "Measuring $R'$ from the top liquid surface (instead of the mirror pole) accounts for thickness $h$: $\\mu = \\frac{R - h}{R' - h}$ (where $R$ is from the pole and $R'$ is from the pole)."
         }
       ]
     },
@@ -1404,6 +1656,34 @@
         {
           "q": "What is the primary practical application of the vertical portion of the Zener curve?",
           "a": "As a **DC voltage regulator (stabiliser)**—holding output voltage constant at $V_Z$ despite input voltage or load current fluctuations."
+        },
+        {
+          "q": "How is a Zener diode fabricated differently from an ordinary $p$-$n$ junction diode?",
+          "a": "Both $p$ and $n$ regions are **heavily doped**, producing an ultra-narrow depletion layer ($< 10^{-6}\\text{ m}$) and a very intense internal electric field so reverse breakdown occurs sharply and non-destructively at a tailored voltage $V_Z$."
+        },
+        {
+          "q": "Distinguish between Zener breakdown and Avalanche breakdown.",
+          "a": "**Zener breakdown** dominates below $\\sim 6\\text{ V}$ via strong electric field pulling valence electrons directly across the narrow barrier (tunnelling); **Avalanche breakdown** dominates above $\\sim 6\\text{ V}$ via collision ionization by high-speed carriers."
+        },
+        {
+          "q": "How do you read the Zener breakdown voltage $V_Z$ from your plotted reverse $V$–$I$ characteristic curve?",
+          "a": "Locate the sharp **knee** where reverse current plunges almost vertically downward with negligible further increase in reverse voltage; the corresponding voltage coordinate on the horizontal axis is $V_Z$."
+        },
+        {
+          "q": "Explain in one sentence how a Zener diode keeps load voltage constant when the unregulated input voltage increases.",
+          "a": "Any rise in input voltage increases Zener current $I_Z$ through the series resistor $R_S$, dropping the entire extra voltage across $R_S$ while holding voltage across the Zener and parallel load steady at **$V_Z$**."
+        },
+        {
+          "q": "What happens to voltage regulation if the input DC supply voltage drops *below* $V_Z$?",
+          "a": "The Zener diode leaves breakdown and turns off ($I_Z \\approx 0$), so **regulation fails** and the load voltage simply drops along with the supply voltage."
+        },
+        {
+          "q": "Why is a Zener diode operated in reverse bias rather than forward bias for voltage stabilization?",
+          "a": "Its reverse breakdown region is almost perfectly vertical (ultra-low dynamic resistance $r_Z = \\Delta V_Z / \\Delta I_Z$) and $V_Z$ can be engineered across a wide range ($2\\text{ V}$–$200\\text{ V}$), unlike fixed $\\sim 0.7\\text{ V}$ forward drop."
+        },
+        {
+          "q": "What is the maximum power rating $P_{Z,\\max}$ of a Zener diode, and why must $I_Z$ stay below $I_{Z,\\max} = P_{Z,\\max}/V_Z$?",
+          "a": "$P_{Z,\\max} = V_Z I_{Z,\\max}$ is the highest thermal power the diode can safely dissipate; exceeding $I_{Z,\\max}$ causes thermal runaway and permanently destroys the junction."
         }
       ]
     }
