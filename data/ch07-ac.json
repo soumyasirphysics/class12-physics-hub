@@ -1247,6 +1247,155 @@
       ],
       "ans": 2,
       "exp": "For $f < f_0$, $X_C = \\frac{1}{2\\pi f C} > X_L = 2\\pi f L$, so the circuit is capacitive and current leads voltage."
+    },
+    {
+      "id": "dr-ch07-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): The average power consumed over a complete cycle in a purely inductive or purely capacitive AC circuit is zero.\nReason (R): The phase difference between voltage and current in a pure inductor or pure capacitor is $\\pi/2$, making the power factor $\\cos(\\pi/2) = 0$ in $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Energy absorbed from the source during one quarter-cycle is completely returned to the source in the next quarter-cycle, so net power dissipated is zero (wattless current).\n2. **Check (R): True** — Voltage leads current by $\\pi/2$ in a pure inductor and lags by $\\pi/2$ in a pure capacitor, giving $\\cos\\phi = 0$.\n3. **\"BECAUSE\" Test:** Average power is zero **BECAUSE** $\\phi = \\pi/2$ forces $\\cos\\phi = 0$ in $P_{\\text{avg}} = V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): At resonance in a series LCR circuit, the circuit impedance is minimum and equals the ohmic resistance $R$.\nReason (R): At the resonant frequency, both inductive reactance ($X_L$) and capacitive reactance ($X_C$) individually become zero.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Since $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, resonance gives $X_L = X_C \\implies Z_{\\min} = R$.\n2. **Check (R): False** — Neither $X_L = \\omega_0 L$ nor $X_C = \\frac{1}{\\omega_0 C}$ is zero; they are **equal and opposite in phase** ($X_L = X_C \\neq 0$), so their *difference* $(X_L - X_C)$ vanishes.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): An ideal step-up transformer increases the alternating voltage across the secondary coil while decreasing the alternating current in the same ratio.\nReason (R): A transformer cannot operate on a steady direct current (DC) supply.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — By energy conservation in an ideal transformer, $V_p I_p = V_s I_s$, so increasing $V_s$ proportionally reduces $I_s$.\n2. **Check (R): True** — Steady DC produces constant magnetic flux ($d\\Phi/dt = 0$), inducing zero EMF in the secondary coil.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but the inability to work on DC does NOT explain why voltage goes up and current goes down (that follows from $N_s \\gt N_p$ and power conservation). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "In a series LCR circuit connected to an AC source, $R = 30\\,\\Omega$, $X_L = 80\\,\\Omega$, and $X_C = 40\\,\\Omega$. The impedance $Z$ and power factor $\\cos\\phi$ of the circuit are respectively:",
+      "options": [
+        "$50\\,\\Omega$ and $0.6$",
+        "$50\\,\\Omega$ and $0.8$",
+        "$70\\,\\Omega$ and $0.6$",
+        "$150\\,\\Omega$ and $0.2$"
+      ],
+      "ans": 0,
+      "exp": "Net reactance $|X_L - X_C| = |80 - 40| = 40\\,\\Omega$. Impedance $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{30^2 + 40^2} = \\mathbf{50\\,\\Omega}$. Power factor $\\cos\\phi = \\frac{R}{Z} = \\frac{30}{50} = \\mathbf{0.6}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "An alternating current is represented by $I = 10\\sqrt{2}\\sin(100\\pi t)\\text{ A}$. Its RMS value ($I_{\\text{rms}}$) and frequency ($f$) are respectively:",
+      "options": [
+        "$10\\sqrt{2}\\text{ A}$ and $100\\text{ Hz}$",
+        "$10\\text{ A}$ and $50\\text{ Hz}$",
+        "$10\\text{ A}$ and $100\\text{ Hz}$",
+        "$20\\text{ A}$ and $50\\text{ Hz}$"
+      ],
+      "ans": 1,
+      "exp": "Comparing with $I = I_0\\sin(2\\pi f t)$: peak current $I_0 = 10\\sqrt{2}\\text{ A} \\implies I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} = \\mathbf{10\\text{ A}}$, and $2\\pi f = 100\\pi \\implies f = \\mathbf{50\\text{ Hz}}$. *(Trap: $100\\pi$ is $\\omega$, not $f$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "An ideal transformer has $200$ turns in its primary coil and $1000$ turns in its secondary coil. If the primary is connected to a $220\\text{ V}$ AC supply and draws $5\\text{ A}$, the secondary voltage and secondary current are respectively:",
+      "options": [
+        "$44\\text{ V}$ and $25\\text{ A}$",
+        "$1100\\text{ V}$ and $25\\text{ A}$",
+        "$1100\\text{ V}$ and $1\\text{ A}$",
+        "$44\\text{ V}$ and $1\\text{ A}$"
+      ],
+      "ans": 2,
+      "exp": "Turns ratio $k = \\frac{N_s}{N_p} = \\frac{1000}{200} = 5$. Thus $V_s = k V_p = 5 \\times 220 = \\mathbf{1100\\text{ V}}$ and $I_s = \\frac{I_p}{k} = \\frac{5}{5} = \\mathbf{1\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "If the frequency $f$ of an AC supply connected across a pure inductor ($L$) and a pure capacitor ($C$) is **doubled**, how do the inductive reactance ($X_L$) and capacitive reactance ($X_C$) change?",
+      "options": [
+        "Both double",
+        "Both halve",
+        "$X_L$ halves and $X_C$ doubles",
+        "$X_L$ doubles and $X_C$ halves"
+      ],
+      "ans": 3,
+      "exp": "Since $X_L = 2\\pi f L \\propto f$, doubling $f$ **doubles $X_L$**. Since $X_C = \\frac{1}{2\\pi f C} \\propto \\frac{1}{f}$, doubling $f$ **halves $X_C$**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "In an ideal undamped **$LC$ oscillating circuit** with $L = 10\\text{ mH}$ and $C = 1\\,\\mu\\text{F}$, the angular frequency ($\\omega_0$) of free electrical oscillations is:",
+      "options": [
+        "$10^2\\text{ rad s}^{-1}$",
+        "$10^3\\text{ rad s}^{-1}$",
+        "$10^4\\text{ rad s}^{-1}$",
+        "$10^5\\text{ rad s}^{-1}$"
+      ],
+      "ans": 2,
+      "exp": "For free $LC$ oscillations, $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{(10 \\times 10^{-3})(1 \\times 10^{-6})}} = \\frac{1}{\\sqrt{10^{-8}}} = \\frac{1}{10^{-4}} = \\mathbf{10^4\\text{ rad s}^{-1}}$.",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
