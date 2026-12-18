@@ -1205,6 +1205,574 @@
       "boards": [
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch10-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): Two independent identical sodium lamps placed close together cannot produce a sustained interference pattern on a screen.\nReason (R): Light waves emitted from two independent sources undergo rapid random phase changes (every $\\sim 10^{-8}\\text{ s}$), so they are incoherent and their interference pattern averages out to uniform illumination.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Sustained interference requires a constant phase difference, which two independent bulbs can never maintain.\n2. **Check (R): True** — Atomic emission events occur independently and randomly every $\\sim 10^{-8}\\text{ s}$, causing maxima and minima to shift millions of times per second so the eye sees only uniform brightness ($I = I_1 + I_2$).\n3. **\"BECAUSE\" Test:** Two independent lamps fail to produce sustained interference **BECAUSE** their rapid random phase fluctuations make them incoherent. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): Interference of light violates the law of conservation of energy because light energy disappears completely at the dark fringes.\nReason (R): In an interference pattern, light energy is merely redistributed from regions of destructive interference (dark fringes) to regions of constructive interference (bright fringes), keeping the average intensity over the screen equal to $I_1 + I_2$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Interference strictly obeys energy conservation; no energy is destroyed or created.\n2. **Check (R): True** — For two equal sources ($I_0$ each), intensity varies from $0$ (dark) to $4I_0$ (bright) with spatial average $I_{\\text{avg}} = \\frac{0 + 4I_0}{2} = 2I_0 = I_0 + I_0$, confirming pure redistribution.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a Young's double-slit apparatus is completely immersed in a transparent liquid such as water ($n = 4/3$), the fringe width decreases.\nReason (R): Inside a medium of refractive index $n$, the wavelength of light decreases to $\\lambda' = \\lambda / n$, so the fringe width $\\beta' = \\frac{\\lambda' D}{d} = \\frac{\\beta}{n}$ shrinks by a factor of $n$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Immersing YDSE in water shrinks the fringe spacing to $3/4$ of its value in air.\n2. **Check (R): True** — Since $\\lambda' = \\lambda/n$ while $D$ and $d$ stay fixed, $\\beta' = \\frac{\\lambda D}{nd} = \\beta/n$.\n3. **\"BECAUSE\" Test:** The fringe width decreases in water **BECAUSE** wavelength drops to $\\lambda/n$ inside the liquid. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a single-slit Fraunhofer diffraction pattern, the central bright maximum is twice as wide as any secondary bright maximum.\nReason (R): In single-slit diffraction, all secondary bright maxima have the exact same peak intensity as the central bright maximum.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — The central maximum spans between the two first minima ($W_0 = 2\\lambda D/a$), whereas each secondary maximum has width $\\lambda D/a$.\n2. **Check (R): False** — Unlike YDSE interference fringes (which have uniform peak intensity), diffraction secondary maxima **drop off rapidly in intensity** away from the center.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In Young's double-slit experiment illuminated with white light, the central fringe is always white, immediately flanked on both sides by violet and then red fringes.\nReason (R): According to Huygens' principle, every point on a given wavefront acts as a fresh source of secondary spherical wavelets spreading out at the speed of the wave in that medium.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — At the center, path difference $\\Delta x = 0$ for all colours simultaneously (giving white); moving outward, violet ($\\lambda_{\\min}$) meets its first dark/bright condition earliest while red ($\\lambda_{\\max}$) spreads farthest.\n2. **Check (R): True** — This is the exact textbook statement of Huygens' principle of secondary wavelets.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but Huygens' wavelet principle does NOT explain why white light produces a white central fringe flanked by violet and red. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): If the monochromatic red light used in a single-slit diffraction experiment is replaced by monochromatic blue light, the central diffraction maximum becomes narrower.\nReason (R): Blue light has a longer wavelength than red light, which increases the angular width $\\theta_0 = 2\\lambda / a$ of the central maximum.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Since $\\lambda_{\\text{blue}} \\lt \\lambda_{\\text{red}}$, central maximum width $W_0 = 2\\lambda D/a$ decreases (pattern contracts).\n2. **Check (R): False** — Blue light has a **shorter** wavelength than red light ($\\sim 450\\text{ nm}$ vs $\\sim 650\\text{ nm}$), which *decreases* $\\theta_0 = 2\\lambda/a$.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a plane light wavefront refracts from air into glass, its frequency decreases while its wavelength remains unchanged.\nReason (R): During refraction across an air–glass boundary, the frequency $f$ of light remains strictly unchanged while both speed ($v = c/n$) and wavelength ($\\lambda' = \\lambda/n$) decrease by the refractive index $n$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Frequency never changes upon refraction; wavelength is the quantity that shrinks.\n2. **Check (R): True** — Frequency is fixed by the source, so slowing down to $v = c/n$ reduces wavelength to $\\lambda' = v/f = \\lambda/n$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "In Young's double-slit experiment, the slits are separated by $d = 0.28\\text{ mm}$ and the screen is placed $D = 1.4\\text{ m}$ away. The distance between the central bright fringe and the **fourth bright fringe** is measured to be $1.2\\text{ cm}$. The wavelength ($\\lambda$) of light used is:",
+      "options": [
+        "$400\\text{ nm}$",
+        "$500\\text{ nm}$",
+        "$600\\text{ nm}$",
+        "$750\\text{ nm}$"
+      ],
+      "ans": 2,
+      "exp": "For the 4th bright fringe, $y_4 = 4\\frac{\\lambda D}{d} \\implies \\lambda = \\frac{y_4 d}{4D} = \\frac{(1.2 \\times 10^{-2})(0.28 \\times 10^{-3})}{4 \\times 1.4} = 6 \\times 10^{-7}\\text{ m} = \\mathbf{600\\text{ nm}}$. *(Classic NCERT numerical!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq8",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "Two coherent light waves of intensities $I$ and $4I$ superpose at a point on a screen. The ratio of maximum intensity to minimum intensity ($I_{\\max} : I_{\\min}$) in the resulting interference pattern is:",
+      "options": [
+        "$4 : 1$",
+        "$5 : 3$",
+        "$9 : 1$",
+        "$16 : 1$"
+      ],
+      "ans": 2,
+      "exp": "Using $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{\\sqrt{I_1} + \\sqrt{I_2}}{\\sqrt{I_1} - \\sqrt{I_2}}\\right)^2 = \\left(\\frac{\\sqrt{4I} + \\sqrt{I}}{\\sqrt{4I} - \\sqrt{I}}\\right)^2 = \\left(\\frac{2 + 1}{2 - 1}\\right)^2 = \\mathbf{9 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "Monochromatic light of wavelength $\\lambda = 600\\text{ nm}$ is incident normally on a single narrow slit of width $a = 0.6\\text{ mm}$. The angular position ($\\theta_1$) of the **first diffraction minimum** is:",
+      "options": [
+        "$0.5 \\times 10^{-3}\\text{ rad}$",
+        "$1.0 \\times 10^{-3}\\text{ rad}$",
+        "$2.0 \\times 10^{-3}\\text{ rad}$",
+        "$6.0 \\times 10^{-3}\\text{ rad}$"
+      ],
+      "ans": 1,
+      "exp": "For the first minimum in single-slit diffraction, $\\sin\\theta_1 \\approx \\theta_1 = \\frac{\\lambda}{a} = \\frac{600 \\times 10^{-9}}{0.6 \\times 10^{-3}} = \\frac{6 \\times 10^{-7}}{6 \\times 10^{-4}} = \\mathbf{1.0 \\times 10^{-3}\\text{ rad}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq10",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "The geometric shapes of wavefronts emitted by (i) a point source at finite distance, (ii) a thin linear slit source at finite distance, and (iii) a very distant star are respectively:",
+      "options": [
+        "Spherical, cylindrical, and plane",
+        "Plane, spherical, and cylindrical",
+        "Cylindrical, spherical, and plane",
+        "Spherical, plane, and cylindrical"
+      ],
+      "ans": 0,
+      "exp": "A finite point source emits **spherical** wavefronts, a narrow linear slit emits **cylindrical** wavefronts, and a very distant source (like a star) produces **plane** wavefronts.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "In Young's double-slit interference experiment, the path difference ($\\Delta x$) between the two coherent waves corresponding to the **$n$-th dark fringe** ($n = 1, 2, 3, \\dots$) is:",
+      "options": [
+        "$n\\lambda$",
+        "$(2n - 1)\\frac{\\lambda}{2}$",
+        "$2n\\lambda$",
+        "$(2n - 1)\\lambda$"
+      ],
+      "ans": 1,
+      "exp": "Destructive interference requires an odd half-integral multiple of wavelength: $\\Delta x = \\mathbf{(2n - 1)\\frac{\\lambda}{2}}$ (giving $\\frac{\\lambda}{2}, \\frac{3\\lambda}{2}, \\frac{5\\lambda}{2}, \\dots$ for $n = 1, 2, 3, \\dots$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq12",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "In Young's double-slit experiment, the fringe width obtained with light of wavelength $\\lambda_1 = 600\\text{ nm}$ is $2.4\\text{ mm}$. Keeping the slit separation and screen distance unchanged, if the source is replaced with light of wavelength $\\lambda_2 = 450\\text{ nm}$, the new fringe width becomes:",
+      "options": [
+        "$1.2\\text{ mm}$",
+        "$1.8\\text{ mm}$",
+        "$3.2\\text{ mm}$",
+        "$2.0\\text{ mm}$"
+      ],
+      "ans": 1,
+      "exp": "Since $\\beta = \\frac{\\lambda D}{d} \\propto \\lambda$, $\\beta_2 = \\beta_1\\left(\\frac{\\lambda_2}{\\lambda_1}\\right) = 2.4 \\times \\frac{450}{600} = 2.4 \\times 0.75 = \\mathbf{1.8\\text{ mm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq13",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "A plane wavefront is incident normally on a thin **convex lens**. The shape of the emergent wavefront immediately after passing through the lens is:",
+      "options": [
+        "A plane wavefront tilted at an angle",
+        "A spherical wavefront converging toward the principal focus",
+        "A spherical wavefront diverging from the principal focus",
+        "A cylindrical wavefront"
+      ],
+      "ans": 1,
+      "exp": "The thicker central part of the convex lens slows the middle of the plane wavefront more than its thin edges, curving the emergent wavefront into a **spherical wavefront converging toward the principal focus**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-pyq14",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "In a single-slit diffraction experiment, a slit of width $a = 0.2\\text{ mm}$ is illuminated normally by monochromatic light of wavelength $\\lambda = 500\\text{ nm}$, and the pattern is observed on a screen $D = 1.0\\text{ m}$ away. The **linear width of the central bright maximum** is:",
+      "options": [
+        "$2.5\\text{ mm}$",
+        "$5.0\\text{ mm}$",
+        "$10.0\\text{ mm}$",
+        "$1.25\\text{ mm}$"
+      ],
+      "ans": 1,
+      "exp": "Linear width of the central maximum $W_0 = \\frac{2\\lambda D}{a} = \\frac{2(500 \\times 10^{-9})(1.0)}{0.2 \\times 10^{-3}} = \\frac{10^{-6}}{2 \\times 10^{-4}} = 5 \\times 10^{-3}\\text{ m} = \\mathbf{5.0\\text{ mm}}$. *(Trap: forgetting the factor of $2$ gives the half-width $2.5\\text{ mm}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq1",
+      "type": "Numerical MCQ",
+      "q": "In Young's double-slit experiment using identical slits, the intensity at a point on the screen where the path difference is $\\lambda$ is $K$ units. What is the intensity at a point where the path difference is **$\\lambda / 3$**?",
+      "options": [
+        "$K / 2$",
+        "$K / 3$",
+        "$K / 4$",
+        "$3K / 4$"
+      ],
+      "ans": 2,
+      "exp": "At $\\Delta x = \\lambda$ ($\\phi = 2\\pi$), $I = 4I_0\\cos^2(\\pi) = 4I_0 = K$. At $\\Delta x = \\lambda/3$, phase difference $\\phi = \\frac{2\\pi}{3}$, so $I' = K\\cos^2\\left(\\frac{\\phi}{2}\\right) = K\\cos^2(60^\\circ) = K\\left(\\frac{1}{2}\\right)^2 = \\mathbf{K / 4}$. *(Classic NCERT problem!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq2",
+      "type": "Numerical MCQ",
+      "q": "Two coherent monochromatic light waves of equal intensity $I_0$ superpose at a point with a phase difference of $\\phi = 90^\\circ$ ($\\pi / 2$). The resultant intensity at that point is:",
+      "options": [
+        "$I_0$",
+        "$2I_0$",
+        "$3I_0$",
+        "$4I_0$"
+      ],
+      "ans": 1,
+      "exp": "Using $I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\phi = I_0 + I_0 + 2I_0\\cos 90^\\circ = \\mathbf{2I_0}$ (equivalently $4I_0\\cos^2 45^\\circ = 2I_0$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq3",
+      "type": "Numerical MCQ",
+      "q": "Two coherent slits in Young's double-slit experiment have widths in the ratio $1 : 9$. Assuming wave intensity is directly proportional to slit width, the ratio of maximum to minimum intensity ($I_{\\max} : I_{\\min}$) in the interference pattern is:",
+      "options": [
+        "$4 : 1$",
+        "$9 : 1$",
+        "$16 : 1$",
+        "$25 : 16$"
+      ],
+      "ans": 0,
+      "exp": "Since $\\frac{I_1}{I_2} = \\frac{w_1}{w_2} = \\frac{1}{9}$, the amplitude ratio is $\\frac{a_1}{a_2} = \\sqrt{\\frac{1}{9}} = \\frac{1}{3}$. Hence $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{a_2 + a_1}{a_2 - a_1}\\right)^2 = \\left(\\frac{3 + 1}{3 - 1}\\right)^2 = \\mathbf{4 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq4",
+      "type": "Trap-Check MCQ",
+      "q": "In Young's double-slit experiment, the separation between the two slits is **halved** ($d' = d/2$) and the distance of the screen from the slits is **doubled** ($D' = 2D$). The linear fringe width $\\beta$ becomes:",
+      "options": [
+        "Unchanged",
+        "Doubled",
+        "Four times",
+        "Halved"
+      ],
+      "ans": 2,
+      "exp": "From $\\beta = \\frac{\\lambda D}{d}$, substituting $D' = 2D$ and $d' = d/2$ gives $\\beta' = \\frac{\\lambda (2D)}{d/2} = 4\\left(\\frac{\\lambda D}{d}\\right) = \\mathbf{4\\beta}$ (**four times**).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq5",
+      "type": "Trap-Check MCQ",
+      "q": "In Young's double-slit experiment, if the screen is moved away so that the slit-to-screen distance $D$ is **doubled** (keeping $\\lambda$ and $d$ constant), the **angular fringe width** ($\\theta = \\beta / D$):",
+      "options": [
+        "Doubles",
+        "Halves",
+        "Remains unchanged",
+        "Quadruples"
+      ],
+      "ans": 2,
+      "exp": "Angular fringe width $\\theta = \\frac{\\beta}{D} = \\frac{\\lambda}{d}$ is completely **independent of screen distance $D$**, so it **remains unchanged** even though linear fringe width $\\beta$ doubles.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq6",
+      "type": "Numerical MCQ",
+      "q": "In a Young's double-slit setup in air, the angular width of a fringe is $0.20^\\circ$. If the entire apparatus is immersed in water of refractive index $n = 4/3$, the new angular fringe width becomes:",
+      "options": [
+        "$0.10^\\circ$",
+        "$0.15^\\circ$",
+        "$0.20^\\circ$",
+        "$0.27^\\circ$"
+      ],
+      "ans": 1,
+      "exp": "Inside water, $\\theta' = \\frac{\\theta}{n} = \\frac{0.20^\\circ}{4/3} = 0.20^\\circ \\times \\frac{3}{4} = \\mathbf{0.15^\\circ}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq7",
+      "type": "Numerical MCQ",
+      "q": "A beam of light consisting of two wavelengths $\\lambda_1 = 650\\text{ nm}$ and $\\lambda_2 = 520\\text{ nm}$ is used simultaneously in Young's double-slit experiment. What is the **smallest non-zero order $n_1$** of $\\lambda_1$ whose bright fringe coincides exactly with a bright fringe of $\\lambda_2$?",
+      "options": [
+        "$n_1 = 3$",
+        "$n_1 = 4$",
+        "$n_1 = 5$",
+        "$n_1 = 6$"
+      ],
+      "ans": 1,
+      "exp": "For bright fringes to coincide at the same position: $n_1 \\lambda_1 = n_2 \\lambda_2 \\implies \\frac{n_1}{n_2} = \\frac{520}{650} = \\frac{4}{5}$. Therefore the least integer order is $\\mathbf{n_1 = 4}$ (coinciding with $n_2 = 5$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq8",
+      "type": "Trap-Check MCQ",
+      "q": "In Young's double-slit experiment using two identical slits, the maximum intensity at a bright fringe is $I_{\\max}$. If **one of the two slits is completely covered**, the uniform intensity on the screen becomes:",
+      "options": [
+        "$I_{\\max} / 2$",
+        "$I_{\\max} / 4$",
+        "$I_{\\max}$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "With both identical slits open, $I_{\\max} = 4I_0$. Covering one slit eliminates interference and leaves single-slit intensity $I_0 = \\mathbf{I_{\\max} / 4}$. *(Trap: do not pick $I_{\\max}/2$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "In a single-slit diffraction experiment, if the **slit width $a$ is halved** while keeping wavelength $\\lambda$ and screen distance $D$ unchanged, how do the width and peak intensity of the central maximum change?",
+      "options": [
+        "Width doubles and peak intensity decreases",
+        "Width halves and peak intensity increases",
+        "Width doubles and peak intensity remains unchanged",
+        "Both width and peak intensity remain unchanged"
+      ],
+      "ans": 0,
+      "exp": "Central maximum width $W_0 = \\frac{2\\lambda D}{a} \\propto \\frac{1}{a}$ **doubles**, while halving the slit aperture cuts light amplitude in half so **peak intensity decreases** (drops to $1/4$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq10",
+      "type": "Numerical MCQ",
+      "q": "In a single-slit diffraction pattern observed on a screen $D = 2.0\\text{ m}$ away using monochromatic light of wavelength $\\lambda = 600\\text{ nm}$, the **first minimum** lies at a distance of $3.0\\text{ mm}$ from the center of the central maximum. The width ($a$) of the slit is:",
+      "options": [
+        "$0.2\\text{ mm}$",
+        "$0.4\\text{ mm}$",
+        "$0.8\\text{ mm}$",
+        "$1.2\\text{ mm}$"
+      ],
+      "ans": 1,
+      "exp": "First minimum position $y_1 = \\frac{\\lambda D}{a} \\implies a = \\frac{\\lambda D}{y_1} = \\frac{(600 \\times 10^{-9})(2.0)}{3.0 \\times 10^{-3}} = 4 \\times 10^{-4}\\text{ m} = \\mathbf{0.4\\text{ mm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq11",
+      "type": "Trap-Check MCQ",
+      "q": "Which option correctly states the angular conditions for **dark fringes (minima)** in Young's double-slit interference ($d$ = slit separation) and in single-slit Fraunhofer diffraction ($a$ = slit width), for $n = 1, 2, 3, \\dots$?",
+      "options": [
+        "YDSE: $d\\sin\\theta = n\\lambda$; Diffraction: $a\\sin\\theta = (2n - 1)\\frac{\\lambda}{2}$",
+        "YDSE: $d\\sin\\theta = (2n - 1)\\frac{\\lambda}{2}$; Diffraction: $a\\sin\\theta = n\\lambda$",
+        "Both obey $\\sin\\theta = n\\lambda$",
+        "Both obey $\\sin\\theta = (2n - 1)\\frac{\\lambda}{2}$"
+      ],
+      "ans": 1,
+      "exp": "Classic board contrast! In **YDSE**, dark fringes occur at odd half-multiples: $d\\sin\\theta = (2n - 1)\\frac{\\lambda}{2}$. In **single-slit diffraction**, dark minima occur at integral multiples: $a\\sin\\theta = n\\lambda$ (the exact opposite formula structure!).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq12",
+      "type": "Conceptual MCQ",
+      "q": "For two coherent waves of wavelength $\\lambda$ meeting at a point, the relation between their **phase difference ($\\Delta\\phi$)** and **path difference ($\\Delta x$)** is:",
+      "options": [
+        "$\\Delta\\phi = \\frac{\\lambda}{2\\pi}\\Delta x$",
+        "$\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\Delta x$",
+        "$\\Delta\\phi = \\frac{\\pi}{\\lambda}\\Delta x$",
+        "$\\Delta\\phi = 2\\pi\\lambda\\,\\Delta x$"
+      ],
+      "ans": 1,
+      "exp": "A full wavelength path difference ($\\Delta x = \\lambda$) corresponds to a phase difference of $2\\pi\\text{ rad}$, giving $\\mathbf{\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\Delta x}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq13",
+      "type": "Conceptual MCQ",
+      "q": "A **wavefront** is the locus of all points in a medium vibrating in the same phase. In an isotropic medium, the direction of propagation of light rays is always:",
+      "options": [
+        "Parallel to the wavefront",
+        "Perpendicular (normal) to the wavefront",
+        "At $45^\\circ$ to the wavefront",
+        "Tangential to the wavefront"
+      ],
+      "ans": 1,
+      "exp": "In any homogeneous, isotropic medium, light rays (showing the direction of energy flow) are always **perpendicular (normal) to the wavefront** at every point.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq14",
+      "type": "Numerical MCQ",
+      "q": "Monochromatic light of wavelength $600\\text{ nm}$ in air enters a transparent glass block of refractive index $n = 1.5$. The **wavelength** and **speed** of this light inside the glass are respectively ($c = 3.0 \\times 10^8\\text{ m s}^{-1}$):",
+      "options": [
+        "$400\\text{ nm}$ and $2.0 \\times 10^8\\text{ m s}^{-1}$",
+        "$600\\text{ nm}$ and $2.0 \\times 10^8\\text{ m s}^{-1}$",
+        "$900\\text{ nm}$ and $2.0 \\times 10^8\\text{ m s}^{-1}$",
+        "$400\\text{ nm}$ and $3.0 \\times 10^8\\text{ m s}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "Inside glass, wavelength shrinks to $\\lambda' = \\frac{\\lambda}{n} = \\frac{600}{1.5} = \\mathbf{400\\text{ nm}}$ and speed slows to $v = \\frac{c}{n} = \\frac{3.0 \\times 10^8}{1.5} = \\mathbf{2.0 \\times 10^8\\text{ m s}^{-1}}$ (while frequency stays unchanged).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq15",
+      "type": "Numerical MCQ",
+      "q": "In Young's double-slit experiment, the fringe width is $\\beta = 0.8\\text{ mm}$. The linear distance on the screen between the **2nd dark fringe** and the **5th bright fringe** on the same side of the central maximum is:",
+      "options": [
+        "$2.4\\text{ mm}$",
+        "$2.8\\text{ mm}$",
+        "$3.2\\text{ mm}$",
+        "$2.0\\text{ mm}$"
+      ],
+      "ans": 1,
+      "exp": "Position of 2nd dark fringe is $y_{2,\\text{dark}} = \\left(2 - \\frac{1}{2}\\right)\\beta = 1.5\\beta$, and 5th bright fringe is $y_{5,\\text{bright}} = 5.0\\beta$. Separation $= (5.0 - 1.5)\\beta = 3.5 \\times 0.8 = \\mathbf{2.8\\text{ mm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch10-mcq16",
+      "type": "Conceptual MCQ",
+      "q": "Why is **diffraction of sound waves** around open doorways and room corners easily observed in everyday life, whereas **diffraction of visible light** around the same doorway is not noticeably seen?",
+      "options": [
+        "Sound waves are transverse whereas light waves are longitudinal",
+        "The wavelength of sound ($\\sim 0.1$–$1\\text{ m}$) is comparable to the doorway width, whereas the wavelength of visible light ($\\sim 5 \\times 10^{-7}\\text{ m}$) is far smaller than the doorway",
+        "Visible light waves cannot undergo diffraction in air",
+        "Sound waves travel faster than light waves in air"
+      ],
+      "ans": 1,
+      "exp": "Pronounced diffraction requires the obstacle/aperture size $a$ to be **comparable to the wavelength $\\lambda$**. Sound wavelengths match household doorway widths, while visible light wavelengths are millions of times smaller.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
