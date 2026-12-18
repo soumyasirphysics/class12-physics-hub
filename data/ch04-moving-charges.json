@@ -1210,6 +1210,137 @@
       ],
       "ans": 1,
       "exp": "$r = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\propto \\sqrt{\\frac{m}{q}} \\implies \\sqrt{1/1} : \\sqrt{2/1} : \\sqrt{4/2} = 1 : \\sqrt{2} : \\sqrt{2}$."
+    },
+    {
+      "id": "dr-ch04-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): A uniform magnetic field cannot change the speed or kinetic energy of a moving charged particle.\nReason (R): The magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ always acts perpendicular to velocity $\\vec{v}$, so the instantaneous power $\\vec{F}\\cdot\\vec{v} = 0$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — A magnetic field only deflects the velocity direction, never its magnitude (speed).\n2. **Check (R): True** — By cross-product property, $\\vec{F} \\perp \\vec{v}$, so work done $dW = \\vec{F}\\cdot\\vec{v}\\,dt = 0$.\n3. **\"BECAUSE\" Test:** Kinetic energy stays constant **BECAUSE** magnetic force does zero work ($\\Delta K = W = 0$). Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Doubling the number of turns $N$ in the coil of a moving-coil galvanometer doubles both its current sensitivity and its voltage sensitivity.\nReason (R): Doubling $N$ doubles current sensitivity $I_S = \\frac{NBA}{k}$, but the coil resistance $R$ also doubles, leaving voltage sensitivity $V_S = \\frac{NBA}{kR}$ unchanged.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Only current sensitivity doubles; voltage sensitivity does NOT double.\n2. **Check (R): True** — Doubling turns doubles wire length and resistance ($R' = 2R$), so $V_S' = \\frac{(2N)BA}{k(2R)} = V_S$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Two long straight parallel wires carrying electric currents in the same direction attract each other.\nReason (R): A long straight current-carrying conductor produces concentric circular magnetic field lines in planes perpendicular to the conductor.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Parallel currents attract with force per unit length $f = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$.\n2. **Check (R): True** — By the right-hand thumb rule, $\\vec{B}$ forms closed concentric circles around the wire.\n3. **\"BECAUSE\" Test:** Antiparallel currents ALSO produce circular field lines yet **repel**! Attraction specifically requires the cross-product direction of $\\vec{F} = I(\\vec{L}\\times\\vec{B})$ for same-direction currents. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "A proton and an $\\alpha$-particle enter a uniform magnetic field $\\vec{B}$ perpendicularly with the **same kinetic energy** $K$. The ratio of the radii of their circular trajectories ($r_p : r_\\alpha$) is:",
+      "options": [
+        "$1 : 1$",
+        "$1 : 2$",
+        "$2 : 1$",
+        "$1 : 4$"
+      ],
+      "ans": 0,
+      "exp": "Radius in terms of kinetic energy is $r = \\frac{\\sqrt{2mK}}{qB} \\propto \\frac{\\sqrt{m}}{q}$. Thus $\\frac{r_p}{r_\\alpha} = \\sqrt{\\frac{m_p}{m_\\alpha}} \\times \\frac{q_\\alpha}{q_p} = \\sqrt{\\frac{1}{4}} \\times \\frac{2}{1} = \\frac{1}{2} \\times 2 = \\mathbf{1 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "A single-turn circular coil of radius $R$ carrying current $I$ produces a magnetic field $B$ at its center. If the same wire is rewound into a circular coil of **2 turns** carrying the same current $I$, the new magnetic field at the center becomes:",
+      "options": [
+        "$2B$",
+        "$4B$",
+        "$B/2$",
+        "$B/4$"
+      ],
+      "ans": 1,
+      "exp": "Same wire length gives $2\\pi R = n(2\\pi R') \\implies R' = R/n$. Hence $B' = \\frac{\\mu_0 n I}{2(R/n)} = n^2 B$. For $n = 2$ turns, $B' = 2^2 B = \\mathbf{4B}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "A galvanometer of coil resistance $G = 50\\,\\Omega$ shows full-scale deflection for a current $I_g = 2\\text{ mA}$. To convert it into a **voltmeter of range $0$–$10\\text{ V}$**, the series resistance required is:",
+      "options": [
+        "$495\\,\\Omega$",
+        "$5000\\,\\Omega$",
+        "$4950\\,\\Omega$",
+        "$5050\\,\\Omega$"
+      ],
+      "ans": 2,
+      "exp": "Using $R = \\frac{V}{I_g} - G = \\frac{10}{2 \\times 10^{-3}} - 50 = 5000 - 50 = \\mathbf{4950\\,\\Omega}$ connected in series.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "A charged particle of mass $m$ and charge $q$ enters a uniform magnetic field $\\vec{B}$ with speed $v$ at an angle $\\theta$ ($0^\\circ \\lt \\theta \\lt 90^\\circ$) to $\\vec{B}$. The **pitch** of its helical path is:",
+      "options": [
+        "$\\frac{2\\pi m v\\sin\\theta}{qB}$",
+        "$\\frac{2\\pi m v\\cos\\theta}{qB}$",
+        "$\\frac{m v\\sin\\theta}{qB}$",
+        "$\\frac{2\\pi m v}{qB}$"
+      ],
+      "ans": 1,
+      "exp": "Pitch is the horizontal distance covered along $\\vec{B}$ in one time period $T = \\frac{2\\pi m}{qB}$ by the parallel velocity component $v_\\parallel = v\\cos\\theta$: $p = v_\\parallel T = \\mathbf{\\frac{2\\pi m v\\cos\\theta}{qB}}$. *(Radius uses $v\\sin\\theta$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
