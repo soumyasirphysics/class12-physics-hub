@@ -1432,6 +1432,502 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch06-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): A bright electric spark is often observed across the contacts of a switch when a circuit containing a large inductor coil carrying steady current is suddenly switched off.\nReason (R): Breaking the circuit abruptly makes the rate of decay of current ($dI/dt$) extremely large, inducing a huge self-induced EMF $\\varepsilon = -L\\frac{dI}{dt}$ across the tiny switch gap that ionizes the air.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Opening a high-inductance DC circuit routinely produces a visible spark across the switch contacts.\n2. **Check (R): True** — Current drops to zero in a tiny fraction of a second, so $|\\varepsilon| = L\\left|\\frac{dI}{dt}\\right|$ spikes to hundreds or thousands of volts, breaking down the narrow air gap.\n3. **\"BECAUSE\" Test:** The spark appears at break **BECAUSE** abrupt interruption produces a huge self-induced EMF across the gap. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): When a closed conducting rectangular loop moves purely translationally at constant velocity entirely inside a uniform magnetic field, a steady current is induced in it.\nReason (R): As long as the entire loop stays inside a uniform magnetic field without rotating or deforming, the magnetic flux $\\Phi = BA\\cos\\theta$ linked with it remains constant ($d\\Phi/dt = 0$), so zero net EMF is induced.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Pure translation entirely within a uniform magnetic field induces equal and opposite motional EMFs in opposite sides, yielding zero net EMF and zero current.\n2. **Check (R): True** — Neither $B$, $A$, nor $\\theta$ changes, so $\\frac{d\\Phi}{dt} = 0 \\implies \\varepsilon = 0$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Resistance coils inside standard laboratory resistance boxes are made using double-wound wire (wire folded back on itself before winding).\nReason (R): Equal currents flowing in opposite directions through the two adjacent halves produce equal and opposite magnetic fluxes that cancel out, minimizing self-inductance $L$ to nearly zero.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Non-inductive double winding is standard practice for precision resistance coils.\n2. **Check (R): True** — Opposite currents in paired adjacent strands cancel each other's magnetic field, keeping net flux linkage $\\Phi \\approx 0$ and thus $L \\approx 0$.\n3. **\"BECAUSE\" Test:** Coils are double-wound **BECAUSE** cancelling opposite magnetic fluxes eliminates unwanted self-inductance. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a bar magnet falls vertically through a closed horizontal copper ring, its downward acceleration is less than $g$, whereas through a cut (slotted) copper ring its acceleration equals $g$.\nReason (R): In a cut (slotted) copper ring, no EMF is induced across its ends when the bar magnet falls through it.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — In a closed ring, induced current produces an opposing magnetic pole by Lenz's law (slowing the magnet so $a \\lt g$); in a cut ring, no current flows so no opposing magnetic force acts ($a = g$).\n2. **Check (R): False** — Classic board trap! Changing magnetic flux **still induces an EMF** across the open ends of the cut ring — only the **induced current** is zero because the circuit is open.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The mutual inductance $M$ between two coils depends on their relative orientation and distance of separation.\nReason (R): Self-inductance $L$ of a coil is the electromagnetic analogue of mass (inertia) in mechanics because it opposes any change in electric current.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Mutual inductance depends on how much flux from one coil links the other, which varies strongly with separation and orientation ($M = 0$ when axes are perpendicular).\n2. **Check (R): True** — Just as mass resists changes in velocity ($F = ma$), self-inductance resists changes in current ($\\varepsilon = -L\\,dI/dt$).\n3. **\"BECAUSE\" Test:** Both statements are independently true, but the mechanical analogy of self-inductance does NOT explain why mutual inductance depends on orientation and separation. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In an AC generator, the magnitude of induced EMF is maximum at the instant when the plane of the rotating armature coil is parallel to the uniform magnetic field.\nReason (R): When the plane of the coil is parallel to the magnetic field, the magnetic flux linked with the coil is also maximum.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — When the coil plane is parallel to $\\vec{B}$, its area normal makes $\\theta = 90^\\circ$ with $\\vec{B}$, giving maximum induced EMF $\\varepsilon = NBA\\omega\\sin 90^\\circ = NBA\\omega$.\n2. **Check (R): False** — At $\\theta = 90^\\circ$, magnetic flux $\\Phi = NBA\\cos 90^\\circ = \\mathbf{0}$ (flux is zero, while its *rate of change* $d\\Phi/dt$ is maximum!).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Doubling the number of turns per unit length ($n$) of a long air-core solenoid while keeping its length $l$ and cross-sectional area $A$ fixed doubles its self-inductance $L$.\nReason (R): The self-inductance of a long air-core solenoid is $L = \\mu_0 n^2 A l$, so doubling $n$ quadruples $L$ to $4L$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Because $L$ scales with the **square** of turns per unit length ($n^2$), doubling $n$ makes $L$ four times larger, not twice.\n2. **Check (R): True** — From $L = \\mu_0 n^2 A l$, replacing $n \\to 2n$ gives $L' = \\mu_0 (2n)^2 A l = 4L$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq6",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "A jet plane with a metallic wingspan of $25\\text{ m}$ flies horizontally at a speed of $1800\\text{ km h}^{-1}$ in a region where the vertical component of the magnetic field is $2.5 \\times 10^{-4}\\text{ T}$. The motional EMF developed between the tips of its wings is:",
+      "options": [
+        "$1.25\\text{ V}$",
+        "$3.125\\text{ V}$",
+        "$6.25\\text{ V}$",
+        "$11.25\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "Convert speed to SI: $v = 1800 \\times \\frac{5}{18} = 500\\text{ m s}^{-1}$. Motional EMF $\\varepsilon = B_V l v = (2.5 \\times 10^{-4})(25)(500) = \\mathbf{3.125\\text{ V}}$. *(Trap: always convert $\\text{km h}^{-1}$ to $\\text{m s}^{-1}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "A flat circular coil of $100$ turns and cross-sectional area $0.05\\text{ m}^2$ is placed with its plane perpendicular to a uniform magnetic field of $0.4\\text{ T}$. If the coil is rotated through **$180^\\circ$** about a diameter in $0.2\\text{ s}$, the magnitude of average induced EMF is:",
+      "options": [
+        "$10\\text{ V}$",
+        "$20\\text{ V}$",
+        "$40\\text{ V}$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "Initial flux linkage $\\Phi_1 = +NBA = (100)(0.4)(0.05) = +2.0\\text{ Wb}$. After a $180^\\circ$ flip, $\\Phi_2 = -2.0\\text{ Wb}$, so $|\\Delta\\Phi| = 2NBA = 4.0\\text{ Wb}$. Hence $|\\varepsilon| = \\frac{4.0}{0.2} = \\mathbf{20\\text{ V}}$. *(Trap: forgetting the factor of $2$ for a $180^\\circ$ reversal wrongly gives $10\\text{ V}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq8",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "The SI unit of magnetic flux is the weber ($\\text{Wb}$). Expressed in terms of SI base units, $1\\text{ Wb}$ is equivalent to:",
+      "options": [
+        "$\\text{kg m}^2\\text{ s}^{-2}\\text{ A}^{-1}$",
+        "$\\text{kg m s}^{-2}\\text{ A}^{-1}$",
+        "$\\text{kg m}^2\\text{ s}^{-3}\\text{ A}^{-1}$",
+        "$\\text{kg m}^2\\text{ s}^{-2}\\text{ A}^{-2}$"
+      ],
+      "ans": 0,
+      "exp": "Since $\\varepsilon = d\\Phi/dt$, $1\\text{ Wb} = 1\\text{ V}\\cdot\\text{s} = \\left(\\frac{\\text{J}}{\\text{C}}\\right)\\cdot\\text{s} = \\frac{\\text{kg m}^2\\text{ s}^{-2}}{\\text{A s}}\\cdot\\text{s} = \\mathbf{\\text{kg m}^2\\text{ s}^{-2}\\text{ A}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "Current in a circuit containing a coil falls uniformly from $5.0\\text{ A}$ to $0.0\\text{ A}$ in $0.1\\text{ s}$, inducing an average EMF of $200\\text{ V}$. The self-inductance $L$ of the circuit is:",
+      "options": [
+        "$2\\text{ H}$",
+        "$4\\text{ H}$",
+        "$8\\text{ H}$",
+        "$0.4\\text{ H}$"
+      ],
+      "ans": 1,
+      "exp": "From $|\\varepsilon| = L\\frac{\\Delta I}{\\Delta t} \\implies L = \\frac{|\\varepsilon|\\,\\Delta t}{\\Delta I} = \\frac{200 \\times 0.1}{5.0} = \\mathbf{4\\text{ H}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq10",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The dimensional formula of **self-inductance ($L$)** (and mutual inductance $M$) is:",
+      "options": [
+        "$[M L^2 T^{-2} A^{-1}]$",
+        "$[M L^2 T^{-2} A^{-2}]$",
+        "$[M L^2 T^{-3} A^{-2}]$",
+        "$[M L T^{-2} A^{-2}]$"
+      ],
+      "ans": 1,
+      "exp": "Using stored magnetic energy $U = \\frac{1}{2}LI^2$, $[L] = \\frac{[U]}{[I^2]} = \\frac{[M L^2 T^{-2}]}{[A^2]} = \\mathbf{[M L^2 T^{-2} A^{-2}]}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "An AC generator armature coil has $100$ turns and cross-sectional area $0.04\\text{ m}^2$. It rotates at a constant angular speed of $50\\text{ rad s}^{-1}$ in a uniform magnetic field of $0.5\\text{ T}$. The peak (maximum) EMF induced in the coil is:",
+      "options": [
+        "$50\\text{ V}$",
+        "$100\\text{ V}$",
+        "$200\\text{ V}$",
+        "$50\\sqrt{2}\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "Peak EMF of an AC generator: $\\varepsilon_0 = NBA\\omega = (100)(0.5)(0.04)(50) = 50 \\times 2 = \\mathbf{100\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq12",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "Two long coaxial solenoids of identical length $l$ have radii $r_1$ and $r_2$ ($r_1 \\lt r_2$) with total turns $N_1$ and $N_2$ respectively. The mutual inductance $M$ of this coaxial pair in air is:",
+      "options": [
+        "$\\frac{\\mu_0 N_1 N_2 \\pi r_1^2}{l}$",
+        "$\\frac{\\mu_0 N_1 N_2 \\pi r_2^2}{l}$",
+        "$\\frac{\\mu_0 N_1 N_2 \\pi r_1 r_2}{l}$",
+        "$\\frac{\\mu_0 N_1 N_2 \\pi (r_2^2 - r_1^2)}{l}$"
+      ],
+      "ans": 0,
+      "exp": "Magnetic flux linkage exists only over the cross-sectional area of the **inner** solenoid ($\\pi r_1^2$), giving $M = \\mathbf{\\frac{\\mu_0 N_1 N_2 \\pi r_1^2}{l}}$ (independent of $r_2$ as long as $r_2 \\gt r_1$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq13",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A pair of adjacent coils has a mutual inductance of $M = 1.5\\text{ H}$. If the current in the primary coil changes from $0$ to $20\\text{ A}$ in $0.5\\text{ s}$, the **change in magnetic flux linkage** ($\\Delta\\Phi$) with the secondary coil is:",
+      "options": [
+        "$15\\text{ Wb}$",
+        "$30\\text{ Wb}$",
+        "$60\\text{ Wb}$",
+        "$7.5\\text{ Wb}$"
+      ],
+      "ans": 1,
+      "exp": "By definition of mutual inductance, $\\Delta\\Phi = M\\,\\Delta I = 1.5 \\times (20 - 0) = \\mathbf{30\\text{ Wb}}$. *(Trap: $0.5\\text{ s}$ is not needed for flux change — dividing by $0.5\\text{ s}$ gives induced EMF $60\\text{ V}$, not flux linkage!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq1",
+      "type": "Conceptual MCQ",
+      "q": "The north pole of a bar magnet is pushed straight toward a closed circular conducting loop lying in the plane of the page. Viewed from the magnet's side, the direction of the induced current in the loop is:",
+      "options": [
+        "Clockwise",
+        "Anticlockwise",
+        "Zero",
+        "Alternating"
+      ],
+      "ans": 1,
+      "exp": "By Lenz's law, the near face of the loop must acquire **North polarity** to repel the approaching North pole. Looking directly at a North face, current circulates **anticlockwise**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq2",
+      "type": "Trap-Check MCQ",
+      "q": "A closed metallic ring lies in the plane of the page to the **right** of a long straight wire carrying a steady upward current $I$. If the upward current $I$ in the wire **decreases** steadily, the induced current in the ring flows:",
+      "options": [
+        "Clockwise",
+        "Anticlockwise",
+        "Zero",
+        "First clockwise, then anticlockwise"
+      ],
+      "ans": 0,
+      "exp": "To the right of an upward current, the magnetic field points **into the page** ($\\otimes$). As $I$ decreases, the inward flux decreases; by Lenz's law, the ring induces a **clockwise** current to reinforce the inward ($\\otimes$) field.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq3",
+      "type": "Numerical MCQ",
+      "q": "A straight conducting rod of length $l = 0.5\\text{ m}$ slides at a constant velocity $v = 4\\text{ m s}^{-1}$ on frictionless U-shaped conducting rails in a uniform perpendicular magnetic field $B = 0.5\\text{ T}$. If the total loop resistance is $R = 2\\,\\Omega$, the external mechanical force required to maintain this constant speed is:",
+      "options": [
+        "$0.125\\text{ N}$",
+        "$0.25\\text{ N}$",
+        "$0.50\\text{ N}$",
+        "$1.00\\text{ N}$"
+      ],
+      "ans": 0,
+      "exp": "Induced EMF $\\varepsilon = Blv = (0.5)(0.5)(4) = 1.0\\text{ V}$, so $I = \\varepsilon/R = 0.5\\text{ A}$. Opposing magnetic force $F = IlB = \\frac{B^2 l^2 v}{R} = (0.5)(0.5)(0.5) = \\mathbf{0.125\\text{ N}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq4",
+      "type": "Numerical MCQ",
+      "q": "A conducting rod of length $l = 1\\text{ m}$ slides at a steady speed $v = 2\\text{ m s}^{-1}$ perpendicular to a uniform magnetic field $B = 1\\text{ T}$ on frictionless rails connected to a $4\\,\\Omega$ resistor. The rate of Joule heat dissipation (power) in the resistor is:",
+      "options": [
+        "$0.5\\text{ W}$",
+        "$1.0\\text{ W}$",
+        "$2.0\\text{ W}$",
+        "$4.0\\text{ W}$"
+      ],
+      "ans": 1,
+      "exp": "Using $P = \\frac{\\varepsilon^2}{R} = \\frac{B^2 l^2 v^2}{R} = \\frac{(1)^2(1)^2(2)^2}{4} = \\frac{4}{4} = \\mathbf{1.0\\text{ W}}$ (exactly equal to the mechanical power $Fv$ supplied by the external pulling agent).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq5",
+      "type": "Trap-Check MCQ",
+      "q": "A bicycle wheel with **$10$ metallic spokes**, each of length $L = 0.5\\text{ m}$, rotates at angular speed $\\omega = 40\\text{ rad s}^{-1}$ in a plane perpendicular to a uniform magnetic field $B = 0.2\\text{ T}$. The induced EMF between the **central axle and the outer metallic rim** is:",
+      "options": [
+        "$1.0\\text{ V}$",
+        "$10.0\\text{ V}$",
+        "$2.0\\text{ V}$",
+        "$20.0\\text{ V}$"
+      ],
+      "ans": 0,
+      "exp": "All $10$ spokes are connected in **parallel** between the central axle and the outer rim, so the net EMF equals that of a **single spoke** (independent of spoke count!): $\\varepsilon = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2}(0.2)(40)(0.5)^2 = \\mathbf{1.0\\text{ V}}$. *(Trap: multiplying by $10$ wrongly gives $10.0\\text{ V}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq6",
+      "type": "Numerical MCQ",
+      "q": "A closed coil of $50$ turns and total resistance $20\\,\\Omega$ is placed in a magnetic field. If the magnetic flux linked with each turn changes from $0.08\\text{ Wb}$ to $0.02\\text{ Wb}$, the total **induced charge ($q$)** that flows through the coil is:",
+      "options": [
+        "$0.03\\text{ C}$",
+        "$0.15\\text{ C}$",
+        "$0.30\\text{ C}$",
+        "$3.0\\text{ C}$"
+      ],
+      "ans": 1,
+      "exp": "Total induced charge $q = \\frac{N|\\Delta\\Phi|}{R} = \\frac{50 \\times (0.08 - 0.02)}{20} = \\frac{3.0}{20} = \\mathbf{0.15\\text{ C}}$ (completely independent of how fast the flux changes).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq7",
+      "type": "Numerical MCQ",
+      "q": "Two inductor coils of self-inductances $L_1 = 4\\text{ mH}$ and $L_2 = 9\\text{ mH}$ are coupled tightly with **ideal ($100\\%$) magnetic flux coupling** ($k = 1$). Their mutual inductance $M$ is:",
+      "options": [
+        "$5\\text{ mH}$",
+        "$6\\text{ mH}$",
+        "$6.5\\text{ mH}$",
+        "$13\\text{ mH}$"
+      ],
+      "ans": 1,
+      "exp": "Using the coupling coefficient relation $M = k\\sqrt{L_1 L_2}$ with $k = 1$: $M = \\sqrt{4 \\times 9} = \\sqrt{36} = \\mathbf{6\\text{ mH}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq8",
+      "type": "Numerical MCQ",
+      "q": "Two inductors of self-inductances $L_1 = 4\\text{ H}$ and $L_2 = 6\\text{ H}$ having a mutual inductance $M = 1\\text{ H}$ are connected in **series aiding** (so their magnetic fluxes reinforce each other). The equivalent self-inductance of the combination is:",
+      "options": [
+        "$8\\text{ H}$",
+        "$10\\text{ H}$",
+        "$11\\text{ H}$",
+        "$12\\text{ H}$"
+      ],
+      "ans": 3,
+      "exp": "For series-aiding coupled inductors, $L_{\\text{eq}} = L_1 + L_2 + 2M = 4 + 6 + 2(1) = \\mathbf{12\\text{ H}}$. *(In series opposing, $L_{\\text{eq}} = L_1 + L_2 - 2M = 8\\text{ H}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq9",
+      "type": "Numerical MCQ",
+      "q": "Two inductors of self-inductances $L_1 = 6\\text{ mH}$ and $L_2 = 3\\text{ mH}$ are connected in **parallel** far apart (negligible mutual inductance, $M = 0$). Their equivalent inductance is:",
+      "options": [
+        "$2\\text{ mH}$",
+        "$4.5\\text{ mH}$",
+        "$9\\text{ mH}$",
+        "$18\\text{ mH}$"
+      ],
+      "ans": 0,
+      "exp": "With zero mutual coupling, parallel inductors combine like parallel resistors: $L_{\\text{eq}} = \\frac{L_1 L_2}{L_1 + L_2} = \\frac{6 \\times 3}{6 + 3} = \\frac{18}{9} = \\mathbf{2\\text{ mH}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq10",
+      "type": "Conceptual MCQ",
+      "q": "The **magnetic energy density** (magnetic energy stored per unit volume) inside a long air-core current-carrying solenoid where the uniform magnetic field is $B$ is given by:",
+      "options": [
+        "$\\frac{1}{2}\\mu_0 B^2$",
+        "$\\frac{B^2}{2\\mu_0}$",
+        "$\\frac{B}{2\\mu_0}$",
+        "$\\frac{B^2}{\\mu_0}$"
+      ],
+      "ans": 1,
+      "exp": "Substituting $L = \\mu_0 n^2 Al$ and $I = B/(\\mu_0 n)$ into $u_B = \\frac{\\frac{1}{2}LI^2}{Al}$ gives $u_B = \\mathbf{\\frac{B^2}{2\\mu_0}}$ (analogous to electric energy density $u_E = \\frac{1}{2}\\varepsilon_0 E^2$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq11",
+      "type": "Numerical MCQ",
+      "q": "A steady current of $2\\text{ A}$ flowing through a coil of $200$ turns produces a magnetic flux of $5 \\times 10^{-4}\\text{ Wb}$ linked with **each turn** of the coil. The self-inductance $L$ of the coil is:",
+      "options": [
+        "$0.25\\text{ mH}$",
+        "$25\\text{ mH}$",
+        "$50\\text{ mH}$",
+        "$100\\text{ mH}$"
+      ],
+      "ans": 2,
+      "exp": "From total flux linkage $N\\Phi = LI \\implies L = \\frac{N\\Phi}{I} = \\frac{200 \\times 5 \\times 10^{-4}}{2} = 0.05\\text{ H} = \\mathbf{50\\text{ mH}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-mcq12",
+      "type": "Trap-Check MCQ",
+      "q": "A straight horizontal conducting rod of length $L$ falls freely from rest under gravity in a uniform horizontal magnetic field $B$ directed perpendicular to the rod. The magnitude of motional EMF induced across the ends of the rod after time $t$ is:",
+      "options": [
+        "Zero",
+        "$\\frac{1}{2}BLgt$",
+        "$BLgt$",
+        "$BLgt^2$"
+      ],
+      "ans": 2,
+      "exp": "After free-fall time $t$, the downward speed is $v = gt$ (mutually perpendicular to both $\\vec{L}$ and $\\vec{B}$). Hence motional EMF $\\varepsilon = BLv = \\mathbf{BLgt}$ (increases linearly with time $t$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
