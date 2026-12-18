@@ -1260,6 +1260,664 @@
       "boards": [
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch14-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): The electrical conductivity of an intrinsic semiconductor increases rapidly with a rise in temperature.\nReason (R): As temperature increases, more covalent bonds break thermally, producing an exponential rise in the number density of free electrons and holes that far outweighs the slight decrease in carrier mobility.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Unlike metals, semiconductors have a negative temperature coefficient of resistivity, so conductivity rises sharply on heating.\n2. **Check (R): True** — Thermal excitation across the small band gap ($E_g \\sim 1\\text{ eV}$) increases $n_i$ exponentially, dominating over increased lattice scattering.\n3. **\"BECAUSE\" Test:** Semiconductor conductivity rises with temperature **BECAUSE** thermal breaking of covalent bonds exponentially multiplies electron–hole pairs. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): An $n$-type extrinsic semiconductor carries a net negative electric charge because it contains a large excess of free electrons over holes.\nReason (R): Every pentavalent donor atom added to the crystal is electrically neutral as a whole; when it donates a free conduction electron, it leaves behind an immobile positively charged donor ion, keeping the entire $n$-type crystal strictly electrically neutral.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Classic board trap! Both $n$-type and $p$-type extrinsic semiconductors are **strictly electrically neutral** as a whole.\n2. **Check (R): True** — Total negative charge (free electrons + valence electrons) equals total positive charge (fixed donor ions + lattice nuclei + holes), giving zero net charge.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a $p$-$n$ junction diode is reverse-biased, the width of the depletion layer increases and virtually zero majority-carrier current flows across the junction.\nReason (R): The external reverse-bias voltage opposes the diffusion of majority carriers by increasing the effective barrier height from $V_0$ to $(V_0 + V)$, pulling majority electrons and holes away from the junction.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Reverse biasing widens the depletion region and cuts off majority-carrier diffusion almost completely.\n2. **Check (R): True** — The applied reverse field reinforces the internal barrier field, raising the effective potential hill to $V_0 + V$ and drawing majority carriers back toward the terminals.\n3. **\"BECAUSE\" Test:** The depletion layer widens and majority current stops **BECAUSE** reverse bias raises the barrier height to $V_0 + V$ and pulls majority carriers away from the junction. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): At absolute zero temperature ($T = 0\\text{ K}$), a pure (intrinsic) silicon crystal behaves as a perfect electrical insulator.\nReason (R): At $T = 0\\text{ K}$, the conduction band of pure silicon is completely filled with electrons while its valence band is completely empty.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — At $0\\text{ K}$, no thermal energy is available to break covalent bonds, so zero free carriers exist and silicon acts as an insulator.\n2. **Check (R): False** — It is the exact opposite: at $0\\text{ K}$, the **valence band is completely filled** and the **conduction band is completely empty**.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In an unbiased $p$-$n$ junction at thermal equilibrium, the net current across the junction is zero because diffusion current is exactly balanced by an equal and opposite drift current.\nReason (R): A full-wave rectifier converts both the positive and negative half-cycles of an alternating voltage into a unidirectional pulsating DC output.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Dynamic equilibrium exists at an unbiased junction with $I_{\\text{diffusion}} = I_{\\text{drift}}$ in opposite directions, yielding $I_{\\text{net}} = 0$.\n2. **Check (R): True** — A full-wave rectifier conducts during both half-cycles to produce continuous unidirectional pulses.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but how a full-wave rectifier works does NOT explain why net current is zero in an unbiased $p$-$n$ junction. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Silicon ($E_g \\approx 1.1\\text{ eV}$) and germanium ($E_g \\approx 0.7\\text{ eV}$) are semiconductors, whereas diamond ($E_g \\approx 5.4\\text{ eV}$) is an insulator even though all three elements belong to Group 14.\nReason (R): In electrical insulators, the valence band and conduction band overlap each other so that electrons cannot jump across any energy gap.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Stronger interatomic bonding in diamond creates a huge energy gap ($5.4\\text{ eV} \\gt 3\\text{ eV}$), making it an insulator despite having 4 valence electrons like Si and Ge.\n2. **Check (R): False** — Overlapping valence and conduction bands characterize **metals (conductors)**, whereas insulators have a wide forbidden energy gap ($E_g \\gt 3\\text{ eV}$).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a $50\\text{ Hz}$ AC mains input is applied to a half-wave rectifier, the fundamental ripple frequency of the pulsating DC output is $100\\text{ Hz}$.\nReason (R): A half-wave rectifier passes only one half-cycle per input cycle, so its output ripple frequency equals the input AC frequency ($50\\text{ Hz}$), whereas a full-wave rectifier doubles it to $100\\text{ Hz}$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — In a half-wave rectifier, one output pulse appears per full input period $T$, so $f_{\\text{out}} = f_{\\text{in}} = 50\\text{ Hz}$ (not $100\\text{ Hz}$).\n2. **Check (R): True** — Half-wave rectification preserves the input frequency ($50\\text{ Hz}$), while full-wave rectification produces two pulses per cycle ($100\\text{ Hz}$).\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "To convert pure silicon into a **$p$-type** extrinsic semiconductor, it must be doped with a small controlled amount of:",
+      "options": [
+        "Trivalent impurity atoms such as Boron ($\\text{B}$), Aluminium ($\\text{Al}$), or Indium ($\\text{In}$)",
+        "Pentavalent impurity atoms such as Phosphorus ($\\text{P}$), Arsenic ($\\text{As}$), or Antimony ($\\text{Sb}$)",
+        "Tetravalent atoms such as Germanium ($\\text{Ge}$)",
+        "Noble gas atoms such as Neon ($\\text{Ne}$)"
+      ],
+      "ans": 0,
+      "exp": "**Trivalent (Group 13)** acceptor atoms ($\\text{B}, \\text{Al}, \\text{In}$) have 3 valence electrons, leaving a deficiency (a **hole**) in one of the 4 covalent bonds with silicon, producing a **$p$-type** semiconductor.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq8",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "The two fundamental physical processes responsible for the formation of a depletion region and barrier potential in a $p$-$n$ junction are:",
+      "options": [
+        "Conduction and Radiation",
+        "Diffusion and Drift",
+        "Ionization and Thermionic emission",
+        "Diffraction and Interference"
+      ],
+      "ans": 1,
+      "exp": "Concentration gradients drive **diffusion** of majority carriers across the junction, uncovering immobile ions that set up an internal electric field driving opposite **drift** of minority carriers until equilibrium is reached.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "A **full-wave rectifier** circuit is fed with an alternating voltage of frequency $50\\text{ Hz}$. The fundamental ripple frequency of the pulsating DC output across the load resistor is:",
+      "options": [
+        "$25\\text{ Hz}$",
+        "$50\\text{ Hz}$",
+        "$100\\text{ Hz}$",
+        "$200\\text{ Hz}$"
+      ],
+      "ans": 2,
+      "exp": "In a full-wave rectifier, both positive and negative half-cycles produce unidirectional output pulses, so two pulses occur per input cycle: $f_{\\text{out}} = 2f_{\\text{in}} = 2 \\times 50 = \\mathbf{100\\text{ Hz}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq10",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "At room temperature ($300\\text{ K}$), the forbidden energy band gap ($E_g$) of **silicon ($\\text{Si}$)** and **germanium ($\\text{Ge}$)** are approximately:",
+      "options": [
+        "$1.1\\text{ eV}$ and $0.7\\text{ eV}$",
+        "$0.7\\text{ eV}$ and $1.1\\text{ eV}$",
+        "$5.4\\text{ eV}$ and $1.1\\text{ eV}$",
+        "$0.1\\text{ eV}$ and $0.3\\text{ eV}$"
+      ],
+      "ans": 0,
+      "exp": "Standard room-temperature band gaps: Silicon $E_g \\approx \\mathbf{1.1\\text{ eV}}$ and Germanium $E_g \\approx \\mathbf{0.7\\text{ eV}}$ (whereas diamond has $E_g \\approx 5.4\\text{ eV}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "In an **$n$-type** extrinsic semiconductor at room temperature, the majority charge carriers and minority charge carriers are respectively:",
+      "options": [
+        "Electrons and Holes ($n_e \\gg n_h$)",
+        "Holes and Electrons ($n_h \\gg n_e$)",
+        "Protons and Electrons",
+        "Electrons and Positive donor ions"
+      ],
+      "ans": 0,
+      "exp": "Pentavalent doping supplies abundant conduction electrons while suppressing thermally generated holes via $n_e n_h = n_i^2$, so **electrons are majority carriers** and **holes are minority carriers** ($n_e \\gg n_h$). *(Donor ions are immobile, not charge carriers!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq12",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "The approximate threshold (cut-in / knee) voltage of a standard **silicon** $p$-$n$ junction diode and a **germanium** $p$-$n$ junction diode in forward bias at room temperature are respectively:",
+      "options": [
+        "$0.3\\text{ V}$ and $0.7\\text{ V}$",
+        "$0.7\\text{ V}$ and $0.3\\text{ V}$",
+        "$1.5\\text{ V}$ and $0.7\\text{ V}$",
+        "$5.0\\text{ V}$ and $1.0\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "In forward bias, current rises sharply above the cut-in (knee) voltage: approximately **$\\mathbf{0.7\\text{ V}}$ for silicon** and **$\\mathbf{0.3\\text{ V}}$ for germanium**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq13",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "Pure silicon at $300\\text{ K}$ has equal electron and hole concentrations of $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. Doping with indium raises the hole concentration to $n_h = 4.5 \\times 10^{22}\\text{ m}^{-3}$. The new electron concentration ($n_e$) in the doped silicon is:",
+      "options": [
+        "$3.0 \\times 10^9\\text{ m}^{-3}$",
+        "$4.5 \\times 10^{10}\\text{ m}^{-3}$",
+        "$5.0 \\times 10^9\\text{ m}^{-3}$",
+        "$1.5 \\times 10^{10}\\text{ m}^{-3}$"
+      ],
+      "ans": 2,
+      "exp": "By the mass-action law $n_e n_h = n_i^2$: $n_e = \\frac{n_i^2}{n_h} = \\frac{(1.5 \\times 10^{16})^2}{4.5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}} = 0.5 \\times 10^{10} = \\mathbf{5.0 \\times 10^9\\text{ m}^{-3}}$. *(Classic NCERT example!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-pyq14",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "When a $p$-$n$ junction diode is **forward-biased** by an external battery, how do the **depletion layer width** and **effective potential barrier height** change?",
+      "options": [
+        "Both increase",
+        "Depletion width increases and barrier height decreases",
+        "Depletion width decreases and barrier height increases",
+        "Both decrease"
+      ],
+      "ans": 3,
+      "exp": "Forward bias opposes the built-in electric field, reducing the barrier height to $(V_0 - V)$ and pushing majority carriers toward the junction so **both depletion width and barrier height decrease**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq1",
+      "type": "Numerical MCQ",
+      "q": "In the forward-bias $I$-$V$ characteristics of a silicon diode, increasing the forward voltage from $0.7\\text{ V}$ to $0.8\\text{ V}$ causes the forward current to rise from $10\\text{ mA}$ to $20\\text{ mA}$. The **dynamic resistance ($r_d$)** of the diode in this region is:",
+      "options": [
+        "$5\\,\\Omega$",
+        "$10\\,\\Omega$",
+        "$40\\,\\Omega$",
+        "$100\\,\\Omega$"
+      ],
+      "ans": 1,
+      "exp": "Dynamic resistance $r_d = \\frac{\\Delta V}{\\Delta I} = \\frac{0.8 - 0.7}{(20 - 10) \\times 10^{-3}} = \\frac{0.1}{10^{-2}} = \\mathbf{10\\,\\Omega}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq2",
+      "type": "Conceptual MCQ",
+      "q": "Inside the depletion region of an unbiased $p$-$n$ junction, the built-in internal electric field ($\\vec{E}_i$) is directed:",
+      "options": [
+        "From the $p$-side to the $n$-side",
+        "From the $n$-side to the $p$-side",
+        "Parallel to the plane of the junction",
+        "Zero everywhere inside the depletion layer"
+      ],
+      "ans": 1,
+      "exp": "Diffusion leaves immobile **positive donor ions** on the $n$-side and immobile **negative acceptor ions** on the $p$-side, so the internal electric field points **from the $n$-side toward the $p$-side** (opposing further diffusion).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq3",
+      "type": "Trap-Check MCQ",
+      "q": "What primarily exists inside the **depletion region** of an unbiased $p$-$n$ junction?",
+      "options": [
+        "Abundant free electrons and mobile holes",
+        "Only neutral silicon atoms with zero net space charge",
+        "Immobile ionized donor ($+$) ions on the $n$-side and immobile ionized acceptor ($-$) ions on the $p$-side, depleted of mobile carriers",
+        "Mobile positive donor ions and mobile negative acceptor ions"
+      ],
+      "ans": 2,
+      "exp": "The region is called the *depletion* (space-charge) region because it is depleted of **mobile** charge carriers, leaving behind **fixed, immobile ionized donor ($+$) and acceptor ($-$) cores**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq4",
+      "type": "Numerical MCQ",
+      "q": "An **ideal** $p$-$n$ junction diode (zero forward resistance, infinite reverse resistance) is connected in series with a $500\\,\\Omega$ resistor across a $5\\text{ V}$ DC battery. The circuit currents when the diode is **forward-biased** and **reverse-biased** are respectively:",
+      "options": [
+        "$10\\text{ mA}$ and $0\\text{ mA}$",
+        "$0\\text{ mA}$ and $10\\text{ mA}$",
+        "$10\\text{ mA}$ and $10\\text{ mA}$",
+        "$100\\text{ mA}$ and $0\\text{ mA}$"
+      ],
+      "ans": 0,
+      "exp": "In forward bias, an ideal diode acts as a closed switch ($R_f = 0$), so $I = \\frac{5}{500} = 0.01\\text{ A} = \\mathbf{10\\text{ mA}}$. In reverse bias, it acts as an open switch ($R_r = \\infty$), so $I = \\mathbf{0\\text{ mA}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq5",
+      "type": "Trap-Check MCQ",
+      "q": "A practical silicon diode with a constant forward barrier voltage of $0.7\\text{ V}$ (and negligible bulk resistance) is connected in **forward bias** in series with a $430\\,\\Omega$ resistor across a $5.0\\text{ V}$ DC battery. The current flowing through the resistor is:",
+      "options": [
+        "$11.6\\text{ mA}$",
+        "$10.0\\text{ mA}$",
+        "$1.6\\text{ mA}$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "Subtracting the $0.7\\text{ V}$ diode barrier drop leaves $V_R = 5.0 - 0.7 = 4.3\\text{ V}$ across the resistor. Hence $I = \\frac{4.3}{430} = 0.01\\text{ A} = \\mathbf{10.0\\text{ mA}}$. *(Trap: forgetting to subtract $0.7\\text{ V}$ wrongly gives $11.6\\text{ mA}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq6",
+      "type": "Conceptual MCQ",
+      "q": "In the energy band diagram of an **$n$-type** extrinsic semiconductor, where is the **donor energy level ($E_D$)** located?",
+      "options": [
+        "Just below the bottom of the conduction band (separated by $\\sim 0.01$–$0.05\\text{ eV}$)",
+        "Just above the top of the valence band",
+        "Exactly at the center of the forbidden energy gap",
+        "Inside the valence band"
+      ],
+      "ans": 0,
+      "exp": "The extra fifth valence electron of a pentavalent donor is weakly bound, placing the **donor energy level $E_D$ just below the conduction band** so room-temperature thermal energy easily excites electrons into the conduction band.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq7",
+      "type": "Conceptual MCQ",
+      "q": "In the energy band diagram of a **$p$-type** extrinsic semiconductor, where is the **acceptor energy level ($E_A$)** located?",
+      "options": [
+        "Just below the bottom of the conduction band",
+        "Just above the top of the valence band (separated by $\\sim 0.01$–$0.05\\text{ eV}$)",
+        "Exactly midway between the valence and conduction bands",
+        "Above the top of the conduction band"
+      ],
+      "ans": 1,
+      "exp": "Trivalent impurities introduce vacant **acceptor levels $E_A$ just above the top of the valence band**, allowing valence electrons to hop up easily even at room temperature and leave behind abundant mobile holes.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq8",
+      "type": "Trap-Check MCQ",
+      "q": "A piece of copper (metal) and a piece of pure silicon (semiconductor) are both cooled from room temperature ($300\\text{ K}$) down to $100\\text{ K}$. How do their electrical resistivities change?",
+      "options": [
+        "Both resistivities decrease",
+        "Both resistivities increase",
+        "Copper's resistivity decreases, whereas silicon's resistivity increases",
+        "Copper's resistivity increases, whereas silicon's resistivity decreases"
+      ],
+      "ans": 2,
+      "exp": "Metals have a positive temperature coefficient of resistivity (cooling reduces lattice vibrations, so **copper's resistivity decreases**). Semiconductors have a negative coefficient (cooling sharply reduces thermally generated carriers, so **silicon's resistivity increases**).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "When a $p$-$n$ junction diode is **reverse-biased** (well below its breakdown voltage), the tiny reverse saturation current (of the order of microamperes) is caused by:",
+      "options": [
+        "Diffusion of majority charge carriers across the junction",
+        "Drift of thermally generated minority charge carriers across the junction",
+        "Flow of immobile donor and acceptor ions",
+        "Breakdown of all covalent bonds in the crystal"
+      ],
+      "ans": 1,
+      "exp": "Reverse bias blocks majority-carrier diffusion, while the strong reverse electric field sweeps thermally generated **minority carriers** (electrons from $p$-side, holes from $n$-side) across the junction as **drift current**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq10",
+      "type": "Numerical MCQ",
+      "q": "A $p$-$n$ junction diode has its **$p$-side** at potential $V_A$ and its **$n$-side** at potential $V_B$. For which pair of potentials is the diode **forward-biased**?",
+      "options": [
+        "$V_A = -5\\text{ V},\\; V_B = -2\\text{ V}$",
+        "$V_A = 0\\text{ V},\\; V_B = +2\\text{ V}$",
+        "$V_A = -2\\text{ V},\\; V_B = -5\\text{ V}$",
+        "$V_A = +2\\text{ V},\\; V_B = +5\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "Forward bias requires the $p$-side to be at a **higher potential** than the $n$-side ($V_A \\gt V_B$). Checking each option: $-2\\text{ V} \\gt -5\\text{ V}$ gives $V_A - V_B = +3\\text{ V} \\gt 0$, so **Option (C)** is forward-biased.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq11",
+      "type": "Numerical MCQ",
+      "q": "Two identical **ideal** diodes $D_1$ and $D_2$ are connected in parallel with opposite polarities ($D_1$ forward-biased, $D_2$ reverse-biased), and this parallel branch is connected in series with a $100\\,\\Omega$ resistor across a $10\\text{ V}$ DC battery. The current drawn from the battery is:",
+      "options": [
+        "Zero",
+        "$0.1\\text{ A}$",
+        "$0.2\\text{ A}$",
+        "$0.05\\text{ A}$"
+      ],
+      "ans": 1,
+      "exp": "Ideal forward-biased $D_1$ acts as a short circuit ($0\\,\\Omega$) while reverse-biased $D_2$ acts as an open circuit ($\\infty$). Thus the entire $10\\text{ V}$ drops across the $100\\,\\Omega$ resistor, giving $I = \\frac{10}{100} = \\mathbf{0.1\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq12",
+      "type": "Conceptual MCQ",
+      "q": "If the **doping concentration** on both sides of a $p$-$n$ junction is increased heavily, how does the width of the depletion layer change?",
+      "options": [
+        "Increases significantly",
+        "Decreases significantly",
+        "Remains completely unchanged",
+        "Becomes infinite"
+      ],
+      "ans": 1,
+      "exp": "Heavy doping packs far more ionized atoms per unit volume, so a much **narrower depletion width** suffices to uncover enough space charge to establish the barrier potential.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq13",
+      "type": "Conceptual MCQ",
+      "q": "In a **centre-tap full-wave rectifier** using two junction diodes $D_1$ and $D_2$ connected across a load resistor $R_L$, how do the diodes operate during a complete cycle of the AC input?",
+      "options": [
+        "$D_1$ conducts during one half-cycle while $D_2$ is off, and $D_2$ conducts during the alternate half-cycle while $D_1$ is off, sending current in the same direction through $R_L$",
+        "Both $D_1$ and $D_2$ conduct simultaneously during the positive half-cycle and both remain off during the negative half-cycle",
+        "Only $D_1$ conducts throughout the entire cycle while $D_2$ acts as a spare",
+        "Current flows in opposite directions through $R_L$ during alternate half-cycles"
+      ],
+      "ans": 0,
+      "exp": "The centre-tap transformer feeds opposite phases to $D_1$ and $D_2$: **$D_1$ and $D_2$ conduct alternately** during successive half-cycles, routing unidirectional current through $R_L$ during both half-cycles.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq14",
+      "type": "Conceptual MCQ",
+      "q": "What is the function of a **capacitor** connected in parallel across the load resistor $R_L$ at the output stage of a full-wave rectifier?",
+      "options": [
+        "To step up the AC voltage before rectification",
+        "To reverse the polarity of the DC output",
+        "To act as a filter that reduces AC ripples and produces a nearly steady DC output voltage",
+        "To block DC current from entering the load resistor"
+      ],
+      "ans": 2,
+      "exp": "A parallel **capacitor filter** charges rapidly to the peak voltage during each pulse and discharges slowly through $R_L$ between peaks, smoothing the pulsating output into nearly steady DC.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq15",
+      "type": "Conceptual MCQ",
+      "q": "In semiconductor physics, what does a **hole** physically represent?",
+      "options": [
+        "A vacant electron state in the valence band carrying an effective positive charge ($+e$)",
+        "A free proton moving through the crystal lattice",
+        "A positron emitted by radioactive decay inside silicon",
+        "An extra free electron trapped in the conduction band"
+      ],
+      "ans": 0,
+      "exp": "When a valence electron breaks free from a covalent bond, the resulting **unfilled vacancy in the valence band** acts as a mobile quasiparticle of effective charge $+e$, called a **hole**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq16",
+      "type": "Trap-Check MCQ",
+      "q": "When a steady electric field is applied across an intrinsic semiconductor at room temperature, free electrons and holes drift in **opposite directions**. The total conventional electric current ($I$) in the semiconductor is:",
+      "options": [
+        "Zero, because electron and hole currents cancel out",
+        "$I = I_e - I_h$",
+        "Due to free electrons only, since holes cannot move",
+        "$I = I_e + I_h$, because opposite charges moving in opposite directions produce conventional currents in the same direction"
+      ],
+      "ans": 3,
+      "exp": "Holes ($+e$) drift along $\\vec{E}$ while electrons ($-e$) drift opposite to $\\vec{E}$; therefore both produce conventional current **along $\\vec{E}$**, and their contributions **add**: $\\mathbf{I = I_e + I_h}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq17",
+      "type": "Conceptual MCQ",
+      "q": "If $n_e, n_h$ are the electron and hole number densities and $\\mu_e, \\mu_h$ are their respective mobilities in a semiconductor, the total electrical conductivity ($\\sigma$) of the semiconductor is:",
+      "options": [
+        "$\\sigma = e(n_e \\mu_e + n_h \\mu_h)$",
+        "$\\sigma = e(n_e \\mu_e - n_h \\mu_h)$",
+        "$\\sigma = \\frac{e}{n_e \\mu_e + n_h \\mu_h}$",
+        "$\\sigma = e(n_e + n_h)\\sqrt{\\mu_e \\mu_h}$"
+      ],
+      "ans": 0,
+      "exp": "Adding the electron and hole drift current densities $J = e(n_e\\mu_e + n_h\\mu_h)E$ directly yields $\\mathbf{\\sigma = e(n_e \\mu_e + n_h \\mu_h)}$ (which reduces to $n_i e(\\mu_e + \\mu_h)$ for an intrinsic semiconductor).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq18",
+      "type": "Trap-Check MCQ",
+      "q": "In the forward-bias $I$-$V$ characteristic of a silicon diode, the current stays negligibly small until the applied voltage reaches $\\approx 0.7\\text{ V}$ and then shoots up steeply. This characteristic voltage is known as the:",
+      "options": [
+        "Breakdown voltage",
+        "Knee (or threshold / cut-in) voltage",
+        "Stopping potential",
+        "Hall voltage"
+      ],
+      "ans": 1,
+      "exp": "The forward voltage ($\\approx 0.7\\text{ V}$ for Si, $\\approx 0.3\\text{ V}$ for Ge) required to overcome the built-in barrier potential so strong forward conduction begins is called the **knee (or cut-in / threshold) voltage**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq19",
+      "type": "Conceptual MCQ",
+      "q": "Why is a $p$-$n$ junction diode classified as a **non-ohmic** circuit element?",
+      "options": [
+        "Because it has zero electrical resistance at all voltages",
+        "Because it obeys Ohm's law strictly in both forward and reverse bias",
+        "Because its $I$-$V$ characteristic is non-linear and asymmetric ($I$ does not vary proportionally with $V$, and depends on voltage polarity)",
+        "Because it only operates with alternating current"
+      ],
+      "ans": 2,
+      "exp": "A diode's current rises exponentially in forward bias and stays tiny in reverse bias, violating both linearity and polarity symmetry required by Ohm's law—making it strictly **non-ohmic**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq20",
+      "type": "Numerical MCQ",
+      "q": "Pure silicon ($n_i = 1.0 \\times 10^{16}\\text{ m}^{-3}$) is doped with phosphorus donor atoms at a concentration of $N_D = 1.0 \\times 10^{22}\\text{ m}^{-3}$. Assuming complete ionization ($n_e \\approx N_D$), the minority **hole concentration ($n_h$)** at room temperature is:",
+      "options": [
+        "$1.0 \\times 10^6\\text{ m}^{-3}$",
+        "$1.0 \\times 10^{10}\\text{ m}^{-3}$",
+        "$1.0 \\times 10^{16}\\text{ m}^{-3}$",
+        "$1.0 \\times 10^{22}\\text{ m}^{-3}$"
+      ],
+      "ans": 1,
+      "exp": "By the mass-action law $n_e n_h = n_i^2$, minority hole concentration $n_h = \\frac{n_i^2}{n_e} = \\frac{(1.0 \\times 10^{16})^2}{1.0 \\times 10^{22}} = \\frac{10^{32}}{10^{22}} = \\mathbf{1.0 \\times 10^{10}\\text{ m}^{-3}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch14-mcq21",
+      "type": "Conceptual MCQ",
+      "q": "According to energy band theory of solids, which classification of **metals**, **semiconductors**, and **insulators** by forbidden energy gap ($E_g$) is **CORRECT**?",
+      "options": [
+        "Metals: $E_g = 0$ (overlapping/partially filled bands); Semiconductors: $E_g \\lt 3\\text{ eV}$; Insulators: $E_g \\gt 3\\text{ eV}$",
+        "Metals: $E_g \\gt 3\\text{ eV}$; Semiconductors: $E_g = 0$; Insulators: $E_g \\lt 3\\text{ eV}$",
+        "Metals: $E_g \\approx 1.1\\text{ eV}$; Semiconductors: $E_g = 0$; Insulators: $E_g \\gt 3\\text{ eV}$",
+        "Metals, semiconductors, and insulators all have $E_g \\gt 3\\text{ eV}$"
+      ],
+      "ans": 0,
+      "exp": "In energy band theory: **metals** have overlapping or partially filled bands ($E_g = 0$), **semiconductors** have small gaps ($E_g \\lt 3\\text{ eV}$, e.g. Si $1.1\\text{ eV}$, Ge $0.7\\text{ eV}$), and **insulators** have wide gaps ($E_g \\gt 3\\text{ eV}$, e.g. diamond $5.4\\text{ eV}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
