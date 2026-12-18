@@ -862,6 +862,17 @@
       ],
       "mistake": "Claiming total electrostatic energy stays conserved when a charged capacitor is connected to an uncharged one.",
       "fix": "Total **charge** is conserved, but **electrostatic energy is ALWAYS lost** ($\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 > 0$) as heat/spark!"
+    },
+    {
+      "id": "tr-opp-polarity-share",
+      "title": "Opposite-Polarity Capacitor Sharing Sign Flip Trap",
+      "mistake": "Blindly applying $V_c = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}$ and $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$ even when the **positive plate of $C_1$ is joined to the negative plate of $C_2$**.",
+      "fix": "When **opposite-polarity** plates are connected, net charge partially cancels, so **both signs flip**: $V_c = \\frac{|C_1 V_1 - C_2 V_2|}{C_1 + C_2}$ and $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 + V_2)^2$. Notice that energy lost as heat is much **larger** because opposite charges neutralize each other!",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "drills": [
