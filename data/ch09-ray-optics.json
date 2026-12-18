@@ -1252,6 +1252,155 @@
       ],
       "ans": 1,
       "exp": "<b>Step 1 (1.5M):</b> $f = \\frac{D^2 - d^2}{4D} = \\frac{100^2 - 20^2}{4 \\times 100} = \\frac{9600}{400} = 24\\text{ cm}$.<br><b>Step 2 (1.5M):</b> Object size $O = \\sqrt{I_1 I_2} = \\sqrt{9 \\times 4} = 6\\text{ cm}$."
+    },
+    {
+      "id": "dr-ch09-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): Total Internal Reflection (TIR) cannot take place when light travels from an optically rarer medium into an optically denser medium.\nReason (R): When light enters an optically denser medium from a rarer medium, the refracted ray bends toward the normal ($r \\lt i$), so the angle of refraction can never reach $90^\\circ$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — TIR strictly requires light to travel from denser to rarer medium at $i \\gt i_c$.\n2. **Check (R): True** — By Snell's law, $\\mu_1 \\sin i = \\mu_2 \\sin r$ with $\\mu_2 \\gt \\mu_1$ forces $\\sin r \\lt \\sin i \\implies r \\lt i$, so $r$ never reaches $90^\\circ$.\n3. **\"BECAUSE\" Test:** TIR cannot occur from rarer to denser **BECAUSE** bending toward the normal prevents $r$ from ever reaching $90^\\circ$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A glass convex lens ($\\mu_g = 1.5$) completely immersed in a transparent liquid of refractive index $\\mu_l = 1.65$ behaves as a diverging lens.\nReason (R): The focal length of a thin spherical lens depends solely on the radii of curvature of its two surfaces and is independent of the surrounding medium.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — By Lens Maker's formula, $\\frac{1}{f} = \\left(\\frac{\\mu_g}{\\mu_l} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$. Since $\\mu_g \\lt \\mu_l$, the factor $\\left(\\frac{1.5}{1.65} - 1\\right)$ turns **negative**, making $f \\lt 0$ (diverging).\n2. **Check (R): False** — Focal length depends strongly on the relative refractive index $\\mu_g/\\mu_l$ of the lens with respect to the surrounding medium.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a compound microscope, the objective lens is chosen with a very small focal length and small aperture.\nReason (R): The final image produced by a compound microscope is virtual and inverted with respect to the original object.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Small $f_o$ maximizes magnifying power ($m \\approx \\frac{L}{f_o}\\frac{D}{f_e}$), while small aperture keeps rays paraxial and minimizes spherical aberration.\n2. **Check (R): True** — The objective forms a real inverted intermediate image, which the eyepiece magnifies into a virtual image inverted relative to the object.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but the virtual/inverted nature of the final image does NOT explain why $f_o$ must be kept very small. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "A biconvex lens made of glass ($\\mu = 1.5$) has both faces of equal radius of curvature $20\\text{ cm}$. Its focal length in air is:",
+      "options": [
+        "$+10\\text{ cm}$",
+        "$+20\\text{ cm}$",
+        "$+40\\text{ cm}$",
+        "$-20\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "For a biconvex lens, $R_1 = +20\\text{ cm}$ and $R_2 = -20\\text{ cm}$. By Lens Maker's formula, $\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{20} - \\frac{1}{-20}\\right) = 0.5 \\times \\frac{2}{20} = \\frac{1}{20} \\implies f = \\mathbf{+20\\text{ cm}}$. *(Shortcut: for equiconvex glass with $\\mu = 1.5$, always $f = R$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "Two thin lenses of powers $+6\\text{ D}$ and $-2\\text{ D}$ are placed coaxially in contact. The focal length of the equivalent lens combination is:",
+      "options": [
+        "$+25\\text{ cm}$",
+        "$-25\\text{ cm}$",
+        "$+12.5\\text{ cm}$",
+        "$+50\\text{ cm}$"
+      ],
+      "ans": 0,
+      "exp": "Net power $P = P_1 + P_2 = +6 + (-2) = +4\\text{ D}$. Equivalent focal length $f = \\frac{100}{P}\\text{ cm} = \\frac{100}{4} = \\mathbf{+25\\text{ cm}}$ (converging).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "An equilateral glass prism ($A = 60^\\circ$) produces an angle of minimum deviation $\\delta_m = 30^\\circ$ for a monochromatic ray. The refractive index of the prism material is:",
+      "options": [
+        "$1.5$",
+        "$\\sqrt{3}$",
+        "$\\sqrt{2}$",
+        "$1.25$"
+      ],
+      "ans": 2,
+      "exp": "By the prism formula, $\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin(A/2)} = \\frac{\\sin\\left(\\frac{60^\\circ + 30^\\circ}{2}\\right)}{\\sin 30^\\circ} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{1/\\sqrt{2}}{1/2} = \\mathbf{\\sqrt{2}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "An astronomical refracting telescope in **normal adjustment** (final image at infinity) has an objective of focal length $f_o = 100\\text{ cm}$ and an eyepiece of focal length $f_e = 5\\text{ cm}$. Its magnifying power magnitude and tube length are respectively:",
+      "options": [
+        "$20$ and $95\\text{ cm}$",
+        "$20$ and $105\\text{ cm}$",
+        "$500$ and $105\\text{ cm}$",
+        "$25$ and $100\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "In normal adjustment, $|M| = \\frac{f_o}{f_e} = \\frac{100}{5} = \\mathbf{20}$ and tube length $L = f_o + f_e = 100 + 5 = \\mathbf{105\\text{ cm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch09-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "For a thin flint-glass prism, the refractive indices for violet, yellow, and red light are $\\mu_v = 1.62$, $\\mu_y = 1.60$, and $\\mu_r = 1.59$ respectively. The **dispersive power ($\\omega$)** of the glass is:",
+      "options": [
+        "$0.02$",
+        "$0.05$",
+        "$0.10$",
+        "$0.03$"
+      ],
+      "ans": 1,
+      "exp": "Dispersive power $\\omega = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1} = \\frac{1.62 - 1.59}{1.60 - 1} = \\frac{0.03}{0.60} = \\mathbf{0.05}$. *(Note: $\\omega$ is dimensionless and independent of prism angle $A$.)*",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
