@@ -1247,6 +1247,42 @@
       ],
       "ans": 3,
       "exp": "In a rectangular loop, area exits at a constant rate ($dA/dt = bv$), producing constant EMF; in a circular loop, the boundary chord length varies continuously."
+    },
+    {
+      "id": "dr-coil-k",
+      "type": "Numerical MCQ",
+      "q": "Two coils of self-inductances $L_1 = 4\\text{ mH}$ and $L_2 = 9\\text{ mH}$ are connected in series with aiding magnetic fluxes. If the equivalent inductance of the combination is $19\\text{ mH}$, what is their coefficient of coupling $k$?",
+      "options": [
+        "$0.25$",
+        "$0.50$",
+        "$0.75$",
+        "$1.00$"
+      ],
+      "ans": 1,
+      "exp": "For series aiding fluxes, $L_s = L_1 + L_2 + 2M \\implies 19 = 4 + 9 + 2M \\implies 2M = 6 \\implies M = 3\\text{ mH}$. Therefore, $k = \\frac{M}{\\sqrt{L_1 L_2}} = \\frac{3}{\\sqrt{4 \\times 9}} = \\frac{3}{6} = \\mathbf{0.50}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-coil-parallel",
+      "type": "Trap-Check MCQ",
+      "q": "Two identical coils, each of self-inductance $L = 6\\text{ mH}$, are connected in **parallel** with a mutual inductance $M = 2\\text{ mH}$ such that their magnetic fluxes **aid** each other. The equivalent inductance $L_p$ is:",
+      "options": [
+        "$2\\text{ mH}$",
+        "$3\\text{ mH}$",
+        "$4\\text{ mH}$",
+        "$16\\text{ mH}$"
+      ],
+      "ans": 2,
+      "exp": "For parallel coils with aiding fluxes, use **$-2M$** in the denominator: $L_p = \\frac{L_1 L_2 - M^2}{L_1 + L_2 - 2M} = \\frac{6 \\times 6 - 2^2}{6 + 6 - 2(2)} = \\frac{32}{8} = \\mathbf{4\\text{ mH}}$. *(Trap: using $+2M$ gives $2\\text{ mH}$, which is the opposing-flux value!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
