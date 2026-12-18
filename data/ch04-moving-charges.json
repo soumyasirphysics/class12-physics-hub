@@ -1339,6 +1339,538 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch04-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): In a moving-coil galvanometer, cylindrical concave magnetic poles and a cylindrical soft-iron core are used to produce a radial magnetic field.\nReason (R): In a radial magnetic field, the plane of the coil always remains parallel to the magnetic field lines ($\\theta = 90^\\circ$ between area vector $\\vec{A}$ and $\\vec{B}$), making the deflecting torque $\\tau = NIAB$ independent of angle and producing a linear scale ($I \\propto \\phi$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Concave pole pieces combined with a central soft-iron cylinder concentrate and direct field lines radially.\n2. **Check (R): True** — Radial lines keep $\\vec{A} \\perp \\vec{B}$ at every deflection angle, so $\\sin 90^\\circ = 1 \\implies NIAB = k\\phi \\implies I \\propto \\phi$ (uniform linear scale).\n3. **\"BECAUSE\" Test:** A radial magnetic field is created **BECAUSE** it keeps $\\tau = NIAB$ constant for all coil orientations and yields a linear scale. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): The time period of revolution of a charged particle moving in a circular path inside a uniform perpendicular magnetic field increases linearly with its speed $v$.\nReason (R): Although the circular radius $r = \\frac{mv}{qB}$ increases linearly with speed $v$, the time period $T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{qB}$ is completely independent of both speed $v$ and radius $r$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Doubling speed doubles the circumference $2\\pi r$, so the particle completes its larger circle in the exact same time $T$.\n2. **Check (R): True** — Speed $v$ cancels out in $T = \\frac{2\\pi (mv/qB)}{v} = \\frac{2\\pi m}{qB}$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): An ideal ammeter has zero resistance, whereas an ideal voltmeter has infinite resistance.\nReason (R): An ammeter is connected in series (so zero resistance ensures it does not alter the circuit current), while a voltmeter is connected in parallel (so infinite resistance ensures it draws zero current from the branch being measured).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Ideal resistances are $R_A = 0$ for an ammeter and $R_V = \\infty$ for a voltmeter.\n2. **Check (R): True** — A measuring instrument must disturb the circuit as little as possible: zero series drop for an ammeter and zero parallel bypass current for a voltmeter.\n3. **\"BECAUSE\" Test:** Ideal ammeters have zero resistance and ideal voltmeters have infinite resistance **BECAUSE** of their series and parallel connections respectively. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A closed current-carrying loop of arbitrary shape placed in a uniform magnetic field always experiences zero net translational force.\nReason (R): A closed current-carrying loop placed in a uniform magnetic field always experiences zero net torque as well.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — For any closed loop in uniform $\\vec{B}$, $\\vec{F}_{\\text{net}} = I\\left(\\oint d\\vec{l}\\right) \\times \\vec{B} = \\vec{0}$ because the closed vector sum $\\oint d\\vec{l} = \\vec{0}$.\n2. **Check (R): False** — The loop experiences a non-zero torque $\\vec{\\tau} = \\vec{m} \\times \\vec{B}$ whenever its magnetic moment $\\vec{m}$ is not parallel or antiparallel to $\\vec{B}$.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Two parallel beams of electrons moving in the same direction in free space at non-relativistic speeds ($v \\ll c$) repel each other.\nReason (R): The magnetic field at the center of a circular current-carrying loop is directed along its axis perpendicular to the plane of the loop.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Moving electron beams experience both electrostatic repulsion ($F_e$) and magnetic attraction ($F_m$, like parallel currents); since $F_m / F_e = v^2 / c^2 \\lt 1$, electrostatic repulsion dominates and the beams **repel**. *(Unlike neutral wires, which carry zero net charge!)*\n2. **Check (R): True** — By the right-hand rule, $\\vec{B}$ at the center of a circular loop points axially perpendicular to its plane.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but the axial field of a circular loop does NOT explain why parallel electron beams repel. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A low-resistance shunt is connected in parallel across a moving-coil galvanometer to convert it into an ammeter of higher current range.\nReason (R): Connecting a shunt resistor in parallel increases the net effective resistance of the converted ammeter above the galvanometer's own coil resistance $G$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — The parallel shunt $S = \\frac{I_g G}{I - I_g}$ safely bypasses the excess current $(I - I_g)$ around the delicate galvanometer coil.\n2. **Check (R): False** — Adding a shunt in parallel **decreases** the net resistance to $R_A = \\frac{GS}{G + S}$, which is smaller than both $G$ and $S$.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Inside an infinitely long straight **solid** cylindrical conductor carrying a uniform steady current $I$, the magnetic field is zero at every interior point.\nReason (R): By Ampere's circuital law, at radial distance $r \\lt R$ inside a solid wire of radius $R$, the enclosed current is $I_{\\text{enc}} = I\\frac{r^2}{R^2}$, giving $B = \\frac{\\mu_0 I r}{2\\pi R^2} \\propto r$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Inside a **solid** wire, $B$ is zero only on the central axis ($r = 0$) and grows linearly with $r$ up to the surface ($B = 0$ everywhere inside applies only to a *hollow* thin-walled pipe!).\n2. **Check (R): True** — Applying $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$ gives $B(2\\pi r) = \\mu_0 I(r^2/R^2) \\implies B = \\frac{\\mu_0 I r}{2\\pi R^2} \\propto r$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq5",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "A galvanometer of coil resistance $G = 15\\,\\Omega$ gives full-scale deflection for a current $I_g = 4\\text{ mA}$. To convert it into an **ammeter of range $0$–$6\\text{ A}$**, the shunt resistance required is approximately:",
+      "options": [
+        "$0.01\\,\\Omega$ in parallel",
+        "$0.01\\,\\Omega$ in series",
+        "$10\\,\\Omega$ in parallel",
+        "$1500\\,\\Omega$ in series"
+      ],
+      "ans": 0,
+      "exp": "Using $S = \\frac{I_g G}{I - I_g} = \\frac{(4 \\times 10^{-3})(15)}{6 - 0.004} = \\frac{0.06}{5.996} \\approx \\mathbf{0.01\\,\\Omega}$ ($10\\text{ m}\\Omega$) connected in **parallel**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq6",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "An electron moving with velocity $\\vec{v} = 2 \\times 10^6\\,\\hat{i}\\text{ m s}^{-1}$ enters a region of crossed uniform electric field $\\vec{E}$ and magnetic field $\\vec{B} = 0.5\\,\\hat{k}\\text{ T}$ and passes **undeflected** (velocity selector). The required electric field $\\vec{E}$ is:",
+      "options": [
+        "$10^6\\,\\hat{j}\\text{ V m}^{-1}$",
+        "$-10^6\\,\\hat{j}\\text{ V m}^{-1}$",
+        "$4 \\times 10^6\\,\\hat{j}\\text{ V m}^{-1}$",
+        "$10^6\\,\\hat{k}\\text{ V m}^{-1}$"
+      ],
+      "ans": 0,
+      "exp": "For zero net Lorentz force, $\\vec{F} = q(\\vec{E} + \\vec{v} \\times \\vec{B}) = \\vec{0} \\implies \\vec{E} = -(\\vec{v} \\times \\vec{B}) = -\\big[(2 \\times 10^6\\,\\hat{i}) \\times (0.5\\,\\hat{k})\\big] = -(-10^6\\,\\hat{j}) = \\mathbf{+10^6\\,\\hat{j}\\text{ V m}^{-1}}$. *(Independent of charge sign!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq7",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "Two long straight parallel wires separated by $10\\text{ cm}$ in air carry steady currents of $5\\text{ A}$ and $10\\text{ A}$ in **opposite directions**. The magnetic force per unit length between them is:",
+      "options": [
+        "$10^{-4}\\text{ N m}^{-1}$ (attractive)",
+        "$10^{-4}\\text{ N m}^{-1}$ (repulsive)",
+        "$2 \\times 10^{-4}\\text{ N m}^{-1}$ (repulsive)",
+        "$5 \\times 10^{-5}\\text{ N m}^{-1}$ (attractive)"
+      ],
+      "ans": 1,
+      "exp": "Force per unit length $f = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{(2 \\times 10^{-7})(5)(10)}{0.10} = \\mathbf{10^{-4}\\text{ N m}^{-1}}$. Because the currents are in **opposite directions**, the force is **repulsive**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq8",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "A long straight solenoid of length $0.5\\text{ m}$ has $500$ closely wound turns and carries a steady current of $2\\text{ A}$. The magnetic field well inside the solenoid along its axis is:",
+      "options": [
+        "$2\\pi \\times 10^{-4}\\text{ T}$",
+        "$4\\pi \\times 10^{-4}\\text{ T}$",
+        "$8\\pi \\times 10^{-4}\\text{ T}$",
+        "$16\\pi \\times 10^{-4}\\text{ T}$"
+      ],
+      "ans": 2,
+      "exp": "Turns per unit length $n = \\frac{N}{L} = \\frac{500}{0.5} = 1000\\text{ m}^{-1}$. Hence $B = \\mu_0 n I = (4\\pi \\times 10^{-7})(1000)(2) = \\mathbf{8\\pi \\times 10^{-4}\\text{ T}}$ ($\\approx 2.51\\text{ mT}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq9",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The SI unit of the magnetic permeability of free space ($\\mu_0$) is:",
+      "options": [
+        "$\\text{T m A}^{-1}$ (or $\\text{N A}^{-2}$)",
+        "$\\text{T A m}^{-1}$",
+        "$\\text{N A}^2$",
+        "$\\text{Wb m}^{-2}$"
+      ],
+      "ans": 0,
+      "exp": "From $B = \\frac{\\mu_0 I}{2\\pi r}$, $\\mu_0 = \\frac{2\\pi r B}{I} \\to \\mathbf{\\text{T m A}^{-1}}$. From $f = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$, it is also $\\mathbf{\\text{N A}^{-2}}$ (or $\\text{H m}^{-1}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq10",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "A square coil of side $10\\text{ cm}$ having $20$ turns carries a steady current of $5\\text{ A}$. It is placed in a uniform magnetic field of $0.8\\text{ T}$ such that the **normal to the plane of the coil** makes an angle of $30^\\circ$ with the field. The torque acting on the coil is:",
+      "options": [
+        "$0.2\\text{ N m}$",
+        "$0.4\\text{ N m}$",
+        "$0.69\\text{ N m}$",
+        "$0.8\\text{ N m}$"
+      ],
+      "ans": 1,
+      "exp": "Area $A = (0.10\\text{ m})^2 = 0.01\\text{ m}^2$. Torque $\\tau = NIAB\\sin\\theta = (20)(5)(0.01)(0.8)\\sin 30^\\circ = (1)(0.8)(0.5) = \\mathbf{0.4\\text{ N m}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq11",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "An electron of charge magnitude $e$ revolves in a circular orbit of radius $r$ with uniform speed $v$. The magnitude of its orbital magnetic dipole moment $m$ is:",
+      "options": [
+        "$evr$",
+        "$\\frac{evr}{2}$",
+        "$\\frac{ev}{2r}$",
+        "$\\frac{2ev}{r}$"
+      ],
+      "ans": 1,
+      "exp": "Equivalent orbital current $I = \\frac{e}{T} = \\frac{ev}{2\\pi r}$. Magnetic dipole moment $m = I A = \\left(\\frac{ev}{2\\pi r}\\right)(\\pi r^2) = \\mathbf{\\frac{evr}{2}}$ (also written as $m = \\frac{e}{2m_e}L$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-pyq12",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A circular wire loop of radius $R$ carries a steady current $I$. The ratio of the magnetic field at its **center** to the magnetic field at an **axial point at distance $x = \\sqrt{3}\\,R$** from the center is:",
+      "options": [
+        "$2 : 1$",
+        "$4 : 1$",
+        "$8 : 1$",
+        "$1 : 8$"
+      ],
+      "ans": 2,
+      "exp": "Axial field $B_{\\text{axial}} = \\frac{\\mu_0 I R^2}{2(R^2 + x^2)^{3/2}}$. Substituting $x = \\sqrt{3}\\,R$ gives $(R^2 + 3R^2)^{3/2} = (4R^2)^{3/2} = 8R^3$, so $B_{\\text{axial}} = \\frac{1}{8}\\left(\\frac{\\mu_0 I}{2R}\\right) = \\frac{B_{\\text{center}}}{8}$. Thus $B_{\\text{center}} : B_{\\text{axial}} = \\mathbf{8 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq1",
+      "type": "Numerical MCQ",
+      "q": "A proton ($^1_1\\text{H}$), a deuteron ($^2_1\\text{H}$), and an $\\alpha$-particle ($^4_2\\text{He}$) are accelerated from rest through the **same potential difference $V$** and enter a uniform perpendicular magnetic field $B$. The ratio of the radii of their circular paths ($r_p : r_d : r_\\alpha$) is:",
+      "options": [
+        "$1 : 1 : 1$",
+        "$1 : \\sqrt{2} : \\sqrt{2}$",
+        "$1 : 2 : 2$",
+        "$1 : \\sqrt{2} : 1$"
+      ],
+      "ans": 1,
+      "exp": "For acceleration through potential $V$, $r = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\propto \\sqrt{\\frac{m}{q}}$. Hence $r_p : r_d : r_\\alpha = \\sqrt{\\frac{1}{1}} : \\sqrt{\\frac{2}{1}} : \\sqrt{\\frac{4}{2}} = \\mathbf{1 : \\sqrt{2} : \\sqrt{2}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq2",
+      "type": "Numerical MCQ",
+      "q": "A proton and an $\\alpha$-particle enter a uniform perpendicular magnetic field $\\vec{B}$ with the **same linear momentum $p$**. The ratio of the radii of their circular orbits ($r_p : r_\\alpha$) is:",
+      "options": [
+        "$1 : 1$",
+        "$1 : 2$",
+        "$2 : 1$",
+        "$4 : 1$"
+      ],
+      "ans": 2,
+      "exp": "Radius in terms of momentum is $r = \\frac{p}{qB} \\propto \\frac{1}{q}$. Therefore $\\frac{r_p}{r_\\alpha} = \\frac{q_\\alpha}{q_p} = \\frac{2e}{e} = \\mathbf{2 : 1}$. *(Summary trick: same $K \\to 1:1$, same $p \\to 2:1$, same $V \\to 1:\\sqrt{2}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq3",
+      "type": "Numerical MCQ",
+      "q": "A thin semicircular wire arc of radius $R$ carries a steady current $I$. The magnitude of the magnetic field at its center of curvature $O$ is:",
+      "options": [
+        "$\\frac{\\mu_0 I}{2R}$",
+        "$\\frac{\\mu_0 I}{4R}$",
+        "$\\frac{\\mu_0 I}{2\\pi R}$",
+        "$\\frac{\\mu_0 I}{4\\pi R}$"
+      ],
+      "ans": 1,
+      "exp": "For a circular arc subtending angle $\\theta$ (in radians) at the center, $B = \\frac{\\mu_0 I \\theta}{4\\pi R}$. Substituting $\\theta = \\pi$ for a semicircle gives $B = \\mathbf{\\frac{\\mu_0 I}{4R}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq4",
+      "type": "Conceptual MCQ",
+      "q": "Two concentric coplanar circular loops of radii $R$ and $2R$ carry steady currents $I$ and $2I$ respectively in **opposite senses** (one clockwise, the other anticlockwise). The net magnetic field at their common center is:",
+      "options": [
+        "Zero",
+        "$\\frac{\\mu_0 I}{R}$",
+        "$\\frac{\\mu_0 I}{2R}$",
+        "$\\frac{\\mu_0 I}{4R}$"
+      ],
+      "ans": 0,
+      "exp": "Inner loop field $B_1 = \\frac{\\mu_0 I}{2R}$; outer loop field $B_2 = \\frac{\\mu_0 (2I)}{2(2R)} = \\frac{\\mu_0 I}{2R}$. Because the currents flow in opposite senses, their fields oppose and cancel exactly to **zero**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq5",
+      "type": "Numerical MCQ",
+      "q": "Two identical circular coils, each of radius $R$ carrying current $I$, are placed with their centers coinciding and their **planes mutually perpendicular**. The magnitude of the resultant magnetic field at their common center is:",
+      "options": [
+        "Zero",
+        "$\\frac{\\mu_0 I}{R}$",
+        "$\\frac{\\mu_0 I}{\\sqrt{2}\\,R}$",
+        "$\\frac{\\mu_0 I}{2R}$"
+      ],
+      "ans": 2,
+      "exp": "Each coil produces $B_0 = \\frac{\\mu_0 I}{2R}$ perpendicular to the other's field. Vector addition gives $B_{\\text{net}} = \\sqrt{B_0^2 + B_0^2} = \\sqrt{2}\\,B_0 = \\sqrt{2}\\left(\\frac{\\mu_0 I}{2R}\\right) = \\mathbf{\\frac{\\mu_0 I}{\\sqrt{2}\\,R}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq6",
+      "type": "Trap-Check MCQ",
+      "q": "A rigid semicircular wire of radius $R$ carrying a steady current $I$ lies in a plane perpendicular to a uniform magnetic field $\\vec{B}$. The magnitude of the net magnetic force acting on the semicircular wire is:",
+      "options": [
+        "$\\pi I R B$",
+        "$2 I R B$",
+        "$I R B$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "For any curved wire in a uniform magnetic field, $\\vec{F} = I(\\vec{L}_{\\text{eff}} \\times \\vec{B})$, where $\\vec{L}_{\\text{eff}}$ is the straight displacement vector between the two endpoints (the diameter $2R$). Hence $F = I(2R)B = \\mathbf{2IRB}$. *(Trap: do not use arc length $\\pi R$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq7",
+      "type": "Trap-Check MCQ",
+      "q": "A rectangular coil of $N$ turns and area $A$ carrying current $I$ is placed in a uniform magnetic field $B$ such that the **plane of the coil** makes an angle of $30^\\circ$ with $\\vec{B}$. The magnitude of the torque acting on the coil is:",
+      "options": [
+        "$\\frac{1}{2}NIAB$",
+        "$\\frac{\\sqrt{3}}{2}NIAB$",
+        "$NIAB$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "In $\\tau = NIAB\\sin\\theta$, $\\theta$ is the angle between $\\vec{B}$ and the **normal** to the coil! Since the **plane** makes $30^\\circ$ with $\\vec{B}$, the normal makes $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$, giving $\\tau = NIAB\\sin 60^\\circ = \\mathbf{\\frac{\\sqrt{3}}{2}NIAB}$. *(Equivalently $\\tau = NIAB\\cos\\alpha$ where $\\alpha$ is the plane angle.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq8",
+      "type": "Numerical MCQ",
+      "q": "The magnetic field at a perpendicular distance of $2\\text{ cm}$ from a very long straight wire carrying a steady current in air is $10^{-5}\\text{ T}$. The current flowing in the wire is:",
+      "options": [
+        "$0.5\\text{ A}$",
+        "$1.0\\text{ A}$",
+        "$2.0\\text{ A}$",
+        "$10\\text{ A}$"
+      ],
+      "ans": 1,
+      "exp": "Using $B = \\frac{\\mu_0 I}{2\\pi r} \\implies I = \\frac{B r}{2 \\times 10^{-7}} = \\frac{(10^{-5})(2 \\times 10^{-2})}{2 \\times 10^{-7}} = \\mathbf{1.0\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "If the magnetic field deep inside the center of a very long current-carrying solenoid is $B_0 = \\mu_0 n I$, then the magnetic field on its axis right at either **end face** of the solenoid is:",
+      "options": [
+        "$B_0$",
+        "$B_0 / 2$",
+        "$2B_0$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "Due to field lines flaring outward at the ends (only half the infinite length contributes on one side), the axial field at either end drops to exactly $\\mathbf{B_0 / 2} = \\frac{1}{2}\\mu_0 n I$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq10",
+      "type": "Numerical MCQ",
+      "q": "Two very long straight parallel wires $P$ and $Q$ separated by $10\\text{ cm}$ carry currents $I_1 = 4\\text{ A}$ and $I_2 = 12\\text{ A}$ in the **same direction**. At what perpendicular distance from wire $P$ (between the wires) is the net magnetic field zero?",
+      "options": [
+        "$2.5\\text{ cm}$",
+        "$5.0\\text{ cm}$",
+        "$7.5\\text{ cm}$",
+        "$3.3\\text{ cm}$"
+      ],
+      "ans": 0,
+      "exp": "Between same-direction currents, the fields oppose. Setting $\\frac{\\mu_0 I_1}{2\\pi x} = \\frac{\\mu_0 I_2}{2\\pi(10 - x)} \\implies \\frac{4}{x} = \\frac{12}{10 - x} \\implies 40 - 4x = 12x \\implies x = \\mathbf{2.5\\text{ cm}}$ from wire $P$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq11",
+      "type": "Conceptual MCQ",
+      "q": "A soft flexible helical metallic spring is suspended vertically from a rigid support. When a steady direct current $I$ is passed through the spring, the spring:",
+      "options": [
+        "Elongates (stretches)",
+        "Compresses (contracts)",
+        "Oscillates continuously up and down",
+        "Remains unchanged in length"
+      ],
+      "ans": 1,
+      "exp": "Every pair of adjacent turns carries current in the **same direction** (parallel currents), so neighboring turns attract each other magnetically and the spring **compresses (contracts)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq12",
+      "type": "Numerical MCQ",
+      "q": "A moving-coil galvanometer of resistance $G = 36\\,\\Omega$ is shunted with a resistor $S = 4\\,\\Omega$. What fraction of the total main circuit current passes through the galvanometer?",
+      "options": [
+        "$1/9$",
+        "$1/10$",
+        "$9/10$",
+        "$1/4$"
+      ],
+      "ans": 1,
+      "exp": "In a parallel current divider, the fraction entering the galvanometer is $\\frac{I_g}{I} = \\frac{S}{G + S} = \\frac{4}{36 + 4} = \\frac{4}{40} = \\mathbf{1/10}$ ($10\\%$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq13",
+      "type": "Numerical MCQ",
+      "q": "Two moving-coil galvanometers $M_1$ ($R_1 = 10\\,\\Omega, N_1 = 30, A_1 = 3.6 \\times 10^{-3}\\text{ m}^2, B_1 = 0.25\\text{ T}$) and $M_2$ ($R_2 = 14\\,\\Omega, N_2 = 42, A_2 = 1.8 \\times 10^{-3}\\text{ m}^2, B_2 = 0.50\\text{ T}$) have identical spring constants $k$. The ratio of their **voltage sensitivities** ($V_{S2} : V_{S1}$) is:",
+      "options": [
+        "$1 : 1$",
+        "$7 : 5$",
+        "$5 : 7$",
+        "$2 : 1$"
+      ],
+      "ans": 0,
+      "exp": "Voltage sensitivity $V_S = \\frac{NBA}{kR}$. Therefore $\\frac{V_{S2}}{V_{S1}} = \\frac{N_2 B_2 A_2 R_1}{N_1 B_1 A_1 R_2} = \\frac{42 \\times 0.50 \\times 1.8 \\times 10}{30 \\times 0.25 \\times 3.6 \\times 14} = \\frac{7}{5} \\times \\frac{5}{7} = \\mathbf{1 : 1}$. *(Classic NCERT ratio: current sensitivity ratio is $7 : 5$, while voltage sensitivity ratio is $1 : 1$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch04-mcq14",
+      "type": "Conceptual MCQ",
+      "q": "In Ampere's Circuital Law $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$, if a closed Amperian loop encloses **zero net current** ($I_{\\text{enc}} = 0$), which statement is necessarily true?",
+      "options": [
+        "The magnetic field $\\vec{B}$ is zero at every point along the loop",
+        "The line integral $\\oint \\vec{B}\\cdot d\\vec{l}$ around the loop is zero, though $\\vec{B}$ itself may be non-zero",
+        "No electric current exists anywhere outside the loop",
+        "The Amperian loop must be a perfect circle"
+      ],
+      "ans": 1,
+      "exp": "Zero enclosed current guarantees only that the **closed line integral $\\oint \\vec{B}\\cdot d\\vec{l} = 0$**; currents located *outside* the loop still produce a non-zero magnetic field $\\vec{B}$ at points along the loop whose positive and negative contributions cancel around the closed path.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
