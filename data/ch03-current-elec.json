@@ -1120,6 +1120,137 @@
       ],
       "ans": 2,
       "exp": "By the Maximum Power Transfer Theorem, $P_{\\max} = \\mathcal{E}^2/(4r)$ occurs at $R = r$."
+    },
+    {
+      "id": "dr-ch03-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): When a cell supplies current to an external circuit (discharging), its terminal potential difference $V$ is always less than its EMF $E$.\nReason (R): Current flowing through the cell's internal resistance $r$ produces an internal potential drop $Ir$, giving $V = E - Ir$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — During discharging ($I \\gt 0$), terminal voltage drops below open-circuit EMF.\n2. **Check (R): True** — Overcoming internal resistance $r$ consumes potential $Ir$, so $V = E - Ir$.\n3. **\"BECAUSE\" Test:** Terminal voltage $V$ is less than $E$ **BECAUSE** internal drop $Ir$ subtracts from $E$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The electrical resistivity $\\rho$ of a metallic conductor increases with an increase in temperature.\nReason (R): On heating a metal, the number density of free electrons ($n$) decreases sharply while the average relaxation time ($\\tau$) remains constant.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Metals have a positive temperature coefficient of resistivity ($\\alpha \\gt 0$).\n2. **Check (R): False** — In metals, free-electron density $n$ is practically **independent** of temperature; resistivity $\\rho = \\frac{m}{ne^2\\tau}$ rises because lattice vibrations increase collisions and **decrease relaxation time $\\tau$**.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Kirchhoff's Junction Rule ($\\sum I = 0$) is a direct consequence of the law of conservation of electric charge.\nReason (R): Kirchhoff's Loop Rule ($\\sum \\Delta V = 0$) follows from the law of conservation of energy in an electrostatic field.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Charge cannot accumulate at a junction in steady state, so incoming current equals outgoing current.\n2. **Check (R): True** — Moving a unit charge around any closed loop produces zero net work because the electrostatic field is conservative.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but the Loop Rule (energy conservation) does NOT explain the Junction Rule (charge conservation). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "A metallic wire of resistance $R$ and resistivity $\\rho$ is uniformly stretched to **double its original length** at constant temperature. Its new resistance and new resistivity are respectively:",
+      "options": [
+        "$2R$ and $2\\rho$",
+        "$4R$ and $\\rho$",
+        "$4R$ and $4\\rho$",
+        "$2R$ and $\\rho$"
+      ],
+      "ans": 1,
+      "exp": "Stretching keeps volume $V = Al$ constant, so doubling length ($l' = 2l$) halves cross-sectional area ($A' = A/2$), giving $R' = n^2 R = 2^2 R = \\mathbf{4R}$. Resistivity $\\mathbf{\\rho}$ depends only on material and temperature, so it stays unchanged.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "A steady electric current flows through a metallic conductor of **non-uniform cross-section**. Which of the following quantities remains **constant** along the entire length of the conductor?",
+      "options": [
+        "Current density",
+        "Electric field",
+        "Drift speed",
+        "Electric current"
+      ],
+      "ans": 3,
+      "exp": "By charge conservation in steady state, **electric current $I$** is identical across every cross-section. Current density ($J = I/A$), drift speed ($v_d = I/neA$), and electric field ($E = \\rho J = \\rho I/A$) all vary inversely with area $A$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "A storage battery of EMF $12\\text{ V}$ and internal resistance $0.5\\,\\Omega$ is **being charged** by a DC charger with a constant current of $4\\text{ A}$. The terminal potential difference across the battery during charging is:",
+      "options": [
+        "$10\\text{ V}$",
+        "$12\\text{ V}$",
+        "$14\\text{ V}$",
+        "$16\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "During **charging**, current enters the positive terminal, so terminal voltage exceeds EMF: $V = E + Ir = 12 + (4)(0.5) = 12 + 2 = \\mathbf{14\\text{ V}}$. *(Trap: $V = E - Ir = 10\\text{ V}$ applies only to discharging!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch03-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "Four resistors $P = 2\\,\\Omega$, $Q = 4\\,\\Omega$, $R = 3\\,\\Omega$, and $S = 6\\,\\Omega$ form a Wheatstone bridge with a $10\\,\\Omega$ galvanometer connected across the central diagonal. The equivalent resistance between the battery terminals is:",
+      "options": [
+        "$3.6\\,\\Omega$",
+        "$5.0\\,\\Omega$",
+        "$7.5\\,\\Omega$",
+        "$15.0\\,\\Omega$"
+      ],
+      "ans": 0,
+      "exp": "Check balance: $\\frac{P}{Q} = \\frac{2}{4} = \\frac{1}{2}$ and $\\frac{R}{S} = \\frac{3}{6} = \\frac{1}{2}$. The bridge is **balanced**, so the $10\\,\\Omega$ branch carries zero current. Top branch $= 2 + 4 = 6\\,\\Omega$ in parallel with bottom branch $= 3 + 6 = 9\\,\\Omega \\implies R_{\\text{eq}} = \\frac{6 \\times 9}{6 + 9} = \\frac{54}{15} = \\mathbf{3.6\\,\\Omega}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
