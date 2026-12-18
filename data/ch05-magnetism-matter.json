@@ -1056,6 +1056,155 @@
       ],
       "ans": 1,
       "exp": "A uniform field exerts zero net force; attraction occurs because the bar magnet's **non-uniform field** pulls the nearer induced opposite pole more strongly than it repels the farther like pole."
+    },
+    {
+      "id": "dr-ch05-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): The net magnetic flux through any closed surface is always zero ($\\oint \\vec{B}\\cdot d\\vec{A} = 0$).\nReason (R): Isolated magnetic monopoles do not exist; magnetic field lines always form closed continuous loops.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — This is Gauss's law in magnetism: net flux entering any closed surface equals the flux leaving it.\n2. **Check (R): True** — North and south poles always occur in equal and opposite pairs, so every magnetic field line forms a closed loop.\n3. **\"BECAUSE\" Test:** Net magnetic flux through a closed surface is always zero **BECAUSE** magnetic monopoles do not exist and every line entering must exit. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A diamagnetic specimen placed in a non-uniform magnetic field tends to move from the stronger to the weaker part of the field.\nReason (R): Diamagnetic materials have a small positive magnetic susceptibility ($\\chi \\gt 0$) that decreases rapidly with rising temperature.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Diamagnetic substances are weakly repelled by magnetic fields and migrate toward weaker field regions.\n2. **Check (R): False** — Diamagnetic materials have a small **negative** susceptibility ($-1 \\le \\chi \\lt 0$) and are practically **independent of temperature** (the $1/T$ drop describes *paramagnets*, not diamagnets).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Cutting a uniform bar magnet transversely into two equal halves halves its magnetic dipole moment $M$, while its pole strength $m$ remains unchanged.\nReason (R): Magnetic dipole moment $\\vec{M}$ is a vector directed from the south pole to the north pole inside a bar magnet.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — A transverse cut keeps cross-sectional area (and pole strength $m$) unchanged while halving magnetic length ($2l \\to l$), so $M' = ml = M/2$.\n2. **Check (R): True** — By convention, dipole moment $\\vec{M}$ points from S-pole to N-pole inside the magnet.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but the direction of $\\vec{M}$ does NOT explain why halving length halves magnitude $M$. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "Which of the following correctly describes the magnetic susceptibility ($\\chi$) and relative permeability ($\\mu_r$) of a **diamagnetic** material?",
+      "options": [
+        "$-1 \\le \\chi \\lt 0$ and $0 \\le \\mu_r \\lt 1$",
+        "$\\chi \\gt 0$ and $\\mu_r \\gt 1$",
+        "$\\chi \\gg 1$ and $\\mu_r \\gg 1$",
+        "$\\chi = 0$ and $\\mu_r = 1$"
+      ],
+      "ans": 0,
+      "exp": "Diamagnetic materials oppose the applied field, so $-1 \\le \\chi \\lt 0$ (with $\\chi = -1$ for an ideal superconductor). Since $\\mu_r = 1 + \\chi$, this gives **$0 \\le \\mu_r \\lt 1$**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "A bar magnet of magnetic dipole moment $M$ is cut **longitudinally** (along its length) into two identical halves. The magnetic dipole moment of each half is:",
+      "options": [
+        "$M$",
+        "$M/2$",
+        "$M/4$",
+        "$2M$"
+      ],
+      "ans": 1,
+      "exp": "A longitudinal cut halves the cross-sectional area, halving pole strength ($m' = m/2$) while keeping length $2l$ unchanged: $M' = (m/2)(2l) = \\mathbf{M/2}$. *(Both transverse and longitudinal equal cuts give $M/2$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "If the absolute temperature $T$ of a paramagnetic substance is **doubled**, its magnetic susceptibility $\\chi$ becomes:",
+      "options": [
+        "Doubled",
+        "Four times",
+        "Halved",
+        "Unchanged"
+      ],
+      "ans": 2,
+      "exp": "By Curie's Law for paramagnetic materials, $\\chi = \\frac{C}{T} \\propto \\frac{1}{T}$. Doubling the Kelvin temperature $T$ makes $\\chi$ **halved**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "The work done in rotating a magnetic dipole of moment $M$ in a uniform magnetic field $B$ from its position of **stable equilibrium** ($\\theta = 0^\\circ$) to **unstable equilibrium** ($\\theta = 180^\\circ$) is:",
+      "options": [
+        "$0$",
+        "$MB$",
+        "$2MB$",
+        "$-2MB$"
+      ],
+      "ans": 2,
+      "exp": "Using $W = MB(\\cos\\theta_1 - \\cos\\theta_2) = MB(\\cos 0^\\circ - \\cos 180^\\circ) = MB(1 - (-1)) = \\mathbf{2MB}$. *(Trap: rotating from $0^\\circ$ to $90^\\circ$ takes $MB$; full flip $0^\\circ \\to 180^\\circ$ takes $2MB$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch05-pyq5",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "At a certain place on Earth, the horizontal component of Earth's magnetic field is $\\sqrt{3}$ times its vertical component ($B_H = \\sqrt{3}\\,B_V$). The **angle of dip ($\\delta$)** at that place is:",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "ans": 0,
+      "exp": "Since $\\tan\\delta = \\frac{B_V}{B_H} = \\frac{B_V}{\\sqrt{3}\\,B_V} = \\frac{1}{\\sqrt{3}}$, the angle of dip is $\\delta = \\mathbf{30^\\circ}$. *(Trap: swapping $B_H/B_V$ wrongly gives $60^\\circ$!)*",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
