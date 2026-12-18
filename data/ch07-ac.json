@@ -1396,6 +1396,538 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch07-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): A capacitor blocks steady direct current (DC) in a circuit while allowing alternating current (AC) to pass through easily.\nReason (R): Capacitive reactance $X_C = \\frac{1}{2\\pi f C}$ becomes infinite for steady DC ($f = 0$), whereas it drops to a finite small value as AC frequency $f$ increases.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Once charged, a capacitor acts as an open circuit for steady DC but continuously charges and discharges with AC.\n2. **Check (R): True** — Putting $f = 0$ in $X_C = \\frac{1}{2\\pi f C}$ yields $X_C \\to \\infty$, whereas higher $f$ gives lower reactance.\n3. **\"BECAUSE\" Test:** A capacitor blocks DC and passes AC **BECAUSE** $X_C = \\frac{1}{2\\pi f C}$ is infinite at $f = 0$ and finite for AC. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): In a series LCR AC circuit, the RMS voltage $V$ of the source is always equal to the simple algebraic sum of the RMS voltages across the resistor, inductor, and capacitor ($V = V_R + V_L + V_C$).\nReason (R): Because $V_L$ leads $V_R$ by $\\pi/2$ and $V_C$ lags $V_R$ by $\\pi/2$, the RMS source voltage is given by the phasor sum $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$, so $V_L$ or $V_C$ can individually exceed $V$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Only *instantaneous* voltages add algebraically; RMS voltages are out of phase and NEVER add algebraically ($V \\neq V_R + V_L + V_C$).\n2. **Check (R): True** — Since $V_L$ and $V_C$ are $180^\\circ$ out of phase, $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$, allowing $V_L$ or $V_C$ to exceed $V$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Long-distance electrical power transmission from power stations is carried out at very high alternating voltages using step-up transformers.\nReason (R): For a given transmitted power $P = VI$, stepping up the voltage $V$ reduces the line current $I = P/V$ proportionally, drastically lowering Joule heat loss ($P_{\\text{loss}} = I^2 R_{\\text{line}} \\propto 1/V^2$) in the transmission cables.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Grid power is stepped up to hundreds of kilovolts before long-distance transmission.\n2. **Check (R): True** — Reducing $I$ by a factor of $n$ cuts transmission cable heat loss $I^2 R_{\\text{line}}$ by a factor of $n^2$.\n3. **\"BECAUSE\" Test:** Power is transmitted at very high voltage **BECAUSE** lowering current $I = P/V$ sharply reduces $I^2 R_{\\text{line}}$ heat loss. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a soft-iron core is inserted into an air-core inductor coil connected in series with a glowing electric bulb across an AC supply, the brightness of the bulb decreases.\nReason (R): Inserting a soft-iron core decreases the self-inductance $L$ and inductive reactance $X_L$ of the coil, thereby reducing the circuit impedance.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Inserting a soft-iron core boosts $L \\to \\mu_r L$, raising $X_L$ and total impedance $Z$, which lowers current $I$ and dims the bulb.\n2. **Check (R): False** — A soft-iron core **increases** (not decreases) both $L$ and $X_L$ dramatically.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): A $220\\text{ V}$ AC mains supply is more dangerous to touch than a $220\\text{ V}$ DC supply.\nReason (R): The resonant frequency $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ of a series LCR circuit is completely independent of the ohmic resistance $R$ of the circuit.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — $220\\text{ V}$ AC is its RMS value, so it peaks at $\\pm 220\\sqrt{2} \\approx \\pm 311\\text{ V}$ (peak-to-peak $622\\text{ V}$), whereas $220\\text{ V}$ DC stays constant at $220\\text{ V}$.\n2. **Check (R): True** — Resonant frequency $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ depends solely on $L$ and $C$, not on $R$.\n3. **\"BECAUSE\" Test:** Both statements are independently true facts, but the resistance-independence of $f_0$ does NOT explain why $220\\text{ V}$ AC is more dangerous than $220\\text{ V}$ DC. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): An ordinary moving-coil DC ammeter connected directly in an AC circuit shows zero average deflection over a complete cycle.\nReason (R): The root-mean-square (RMS) value of a sinusoidal alternating current over a complete cycle is also zero.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — The deflecting torque reverses every half-cycle (averaging to zero over a full cycle), so pointer inertia holds the needle at zero.\n2. **Check (R): False** — Squaring the current makes both half-cycles positive, giving a non-zero RMS value $I_{\\text{rms}} = I_0 / \\sqrt{2} \\neq 0$ (which hot-wire AC ammeters measure via $I^2 R$ heating).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): An ideal step-up transformer violates the law of conservation of energy because it delivers a higher output power at the secondary coil than the input power supplied to the primary coil.\nReason (R): A transformer steps up voltage at the expense of current without amplifying power; in an ideal transformer $P_s = P_p$ ($V_s I_s = V_p I_p$), and in a practical transformer $P_s \\lt P_p$ due to core and copper losses.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — A transformer strictly obeys energy conservation and never creates extra power.\n2. **Check (R): True** — Stepping up voltage lowers current in the same ratio so $V_s I_s = V_p I_p$ ideally, and practical efficiency is always $\\lt 100\\%$.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq6",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "A series LCR circuit has $L = 2\\text{ H}$, $C = 32\\,\\mu\\text{F}$, and $R = 10\\,\\Omega$. The resonant angular frequency ($\\omega_0$) of the circuit is:",
+      "options": [
+        "$62.5\\text{ rad s}^{-1}$",
+        "$125\\text{ rad s}^{-1}$",
+        "$250\\text{ rad s}^{-1}$",
+        "$500\\text{ rad s}^{-1}$"
+      ],
+      "ans": 1,
+      "exp": "Resonant angular frequency $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{2 \\times 32 \\times 10^{-6}}} = \\frac{1}{\\sqrt{64 \\times 10^{-6}}} = \\frac{1}{8 \\times 10^{-3}} = \\mathbf{125\\text{ rad s}^{-1}}$. *(Independent of $R$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2022",
+      "q": "In an AC circuit, the instantaneous voltage and current are given by $V = 200\\sin(100\\pi t)\\text{ V}$ and $I = 10\\sin\\left(100\\pi t + \\frac{\\pi}{3}\\right)\\text{ A}$. The average power dissipated in the circuit is:",
+      "options": [
+        "$250\\text{ W}$",
+        "$500\\text{ W}$",
+        "$1000\\text{ W}$",
+        "$2000\\text{ W}$"
+      ],
+      "ans": 1,
+      "exp": "Here $V_0 = 200\\text{ V}$, $I_0 = 10\\text{ A}$, and phase difference $\\phi = \\pi/3 = 60^\\circ$. Average power $P_{\\text{avg}} = \\frac{1}{2}V_0 I_0 \\cos\\phi = \\frac{1}{2}(200)(10)\\cos 60^\\circ = 1000 \\times 0.5 = \\mathbf{500\\text{ W}}$. *(Trap: forgetting the $1/2$ factor when using peak values wrongly gives $1000\\text{ W}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq8",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "A pure inductor of self-inductance $L = \\frac{1}{\\pi}\\text{ H}$ is connected across a $220\\text{ V}, 50\\text{ Hz}$ AC mains supply. The inductive reactance ($X_L$) and the RMS current flowing through the inductor are respectively:",
+      "options": [
+        "$50\\,\\Omega$ and $4.4\\text{ A}$",
+        "$100\\,\\Omega$ and $2.2\\text{ A}$",
+        "$100\\,\\Omega$ and $1.1\\text{ A}$",
+        "$200\\,\\Omega$ and $1.1\\text{ A}$"
+      ],
+      "ans": 1,
+      "exp": "Inductive reactance $X_L = 2\\pi f L = 2\\pi(50)\\left(\\frac{1}{\\pi}\\right) = \\mathbf{100\\,\\Omega}$. RMS current $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{X_L} = \\frac{220}{100} = \\mathbf{2.2\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "A sinusoidal alternating voltage has an RMS value of $220\\text{ V}$. Its peak (maximum) value $V_0$ is approximately:",
+      "options": [
+        "$156\\text{ V}$",
+        "$220\\text{ V}$",
+        "$311\\text{ V}$",
+        "$440\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "Peak voltage $V_0 = \\sqrt{2}\\,V_{\\text{rms}} = 1.414 \\times 220 \\approx \\mathbf{311\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq10",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The average (mean) value of a sinusoidal alternating current $I = I_0\\sin(\\omega t)$ over one **positive half-cycle** ($0$ to $T/2$) is:",
+      "options": [
+        "Zero",
+        "$\\frac{I_0}{\\sqrt{2}}$",
+        "$\\frac{2I_0}{\\pi}$",
+        "$\\frac{I_0}{\\pi}$"
+      ],
+      "ans": 2,
+      "exp": "Integrating over one half-cycle gives $I_{\\text{avg}} = \\frac{2}{T}\\int_0^{T/2} I_0\\sin(\\omega t)\\,dt = \\mathbf{\\frac{2I_0}{\\pi}} \\approx 0.637\\,I_0$. *(Over a full cycle, the average is zero.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "A transformer of efficiency **$80\\%$** operates on a $200\\text{ V}$ AC primary supply drawing a primary current of $5\\text{ A}$. If the secondary output voltage is $400\\text{ V}$, the secondary output current is:",
+      "options": [
+        "$2.0\\text{ A}$",
+        "$2.5\\text{ A}$",
+        "$4.0\\text{ A}$",
+        "$8.0\\text{ A}$"
+      ],
+      "ans": 0,
+      "exp": "Input power $P_{\\text{in}} = V_p I_p = 200 \\times 5 = 1000\\text{ W}$. Output power $P_{\\text{out}} = \\eta P_{\\text{in}} = 0.80 \\times 1000 = 800\\text{ W}$. Hence secondary current $I_s = \\frac{P_{\\text{out}}}{V_s} = \\frac{800}{400} = \\mathbf{2.0\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq12",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "When a series LCR AC circuit is driven at a frequency **below** its resonant frequency ($f \\lt f_0$), the circuit behaves predominantly as:",
+      "options": [
+        "Inductive, with current lagging the applied voltage",
+        "Capacitive, with current leading the applied voltage",
+        "Purely resistive, with current in phase with voltage",
+        "Inductive, with current leading the applied voltage"
+      ],
+      "ans": 1,
+      "exp": "For $f \\lt f_0$, $X_C = \\frac{1}{2\\pi f C} \\gt X_L = 2\\pi f L$. Therefore capacitive reactance dominates: the circuit is **capacitive** and **current leads voltage**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-pyq13",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "A pure capacitor of capacitance $C = \\frac{100}{\\pi}\\,\\mu\\text{F}$ is connected across a $200\\text{ V}, 50\\text{ Hz}$ AC source. The capacitive reactance ($X_C$) and the RMS current in the circuit are respectively:",
+      "options": [
+        "$100\\,\\Omega$ and $2.0\\text{ A}$",
+        "$50\\,\\Omega$ and $4.0\\text{ A}$",
+        "$100\\,\\Omega$ and $0.5\\text{ A}$",
+        "$200\\,\\Omega$ and $1.0\\text{ A}$"
+      ],
+      "ans": 0,
+      "exp": "Capacitive reactance $X_C = \\frac{1}{2\\pi f C} = \\frac{1}{2\\pi(50)\\left(\\frac{100}{\\pi} \\times 10^{-6}\\right)} = \\frac{1}{10^{-2}} = \\mathbf{100\\,\\Omega}$. RMS current $I_{\\text{rms}} = \\frac{200}{100} = \\mathbf{2.0\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq1",
+      "type": "Trap-Check MCQ",
+      "q": "In a series LCR AC circuit, the RMS voltages measured individually across $R$, $L$, and $C$ are $V_R = 40\\text{ V}$, $V_L = 80\\text{ V}$, and $V_C = 50\\text{ V}$. The RMS voltage of the AC source is:",
+      "options": [
+        "$170\\text{ V}$",
+        "$70\\text{ V}$",
+        "$50\\text{ V}$",
+        "$10\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "By the LCR phasor diagram, $V = \\sqrt{V_R^2 + (V_L - V_C)^2} = \\sqrt{40^2 + (80 - 50)^2} = \\sqrt{40^2 + 30^2} = \\mathbf{50\\text{ V}}$. *(Trap: never add RMS voltages algebraically to get $170\\text{ V}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq2",
+      "type": "Numerical MCQ",
+      "q": "The frequency of household AC mains in India is $50\\text{ Hz}$. How many times does the alternating current reverse its direction in **$1\\text{ second}$**, and how long does it take to rise from zero to its first peak ($I_0$)?",
+      "options": [
+        "$50\\text{ times}$ and $\\frac{1}{100}\\text{ s}$",
+        "$100\\text{ times}$ and $\\frac{1}{200}\\text{ s}$",
+        "$100\\text{ times}$ and $\\frac{1}{100}\\text{ s}$",
+        "$50\\text{ times}$ and $\\frac{1}{200}\\text{ s}$"
+      ],
+      "ans": 1,
+      "exp": "AC reverses direction twice in every cycle, so $2f = \\mathbf{100\\text{ times}}$ per second. Time from zero to first peak is one quarter-cycle: $t = \\frac{T}{4} = \\frac{1}{4f} = \\mathbf{\\frac{1}{200}\\text{ s}}$ ($5\\text{ ms}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq3",
+      "type": "Numerical MCQ",
+      "q": "A coil of resistance $R = 6\\,\\Omega$ and inductive reactance $X_L = 8\\,\\Omega$ is connected across a $100\\text{ V}$ AC supply. The **wattless component** of the RMS current ($I_{\\text{rms}}\\sin\\phi$) is:",
+      "options": [
+        "$6\\text{ A}$",
+        "$8\\text{ A}$",
+        "$10\\text{ A}$",
+        "$4\\text{ A}$"
+      ],
+      "ans": 1,
+      "exp": "Impedance $Z = \\sqrt{R^2 + X_L^2} = \\sqrt{6^2 + 8^2} = 10\\,\\Omega$, so $I_{\\text{rms}} = \\frac{100}{10} = 10\\text{ A}$. Since $\\sin\\phi = \\frac{X_L}{Z} = \\frac{8}{10} = 0.8$, wattless current $= I_{\\text{rms}}\\sin\\phi = 10 \\times 0.8 = \\mathbf{8\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq4",
+      "type": "Conceptual MCQ",
+      "q": "The phase difference between the voltage across the inductor ($V_L$) and the voltage across the capacitor ($V_C$) in a series LCR AC circuit is always:",
+      "options": [
+        "$0$",
+        "$\\pi / 4$",
+        "$\\pi / 2$",
+        "$\\pi$ ($180^\\circ$)"
+      ],
+      "ans": 3,
+      "exp": "Relative to the common series current $I$, $V_L$ leads by $+\\pi/2$ while $V_C$ lags by $-\\pi/2$. Hence the phase difference between $V_L$ and $V_C$ is $\\frac{\\pi}{2} - \\left(-\\frac{\\pi}{2}\\right) = \\mathbf{\\pi}$ ($180^\\circ$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq5",
+      "type": "Numerical MCQ",
+      "q": "A series RL circuit has ohmic resistance $R = 10\\,\\Omega$ and inductive reactance $X_L = 10\\sqrt{3}\\,\\Omega$. The phase angle $\\phi$ by which the applied AC voltage leads the circuit current is:",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "ans": 2,
+      "exp": "Using $\\tan\\phi = \\frac{X_L}{R} = \\frac{10\\sqrt{3}}{10} = \\sqrt{3} \\implies \\phi = \\mathbf{60^\\circ}$ ($\\pi/3$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq6",
+      "type": "Numerical MCQ",
+      "q": "A pure $100\\,\\Omega$ resistor is connected across a $220\\text{ V}, 50\\text{ Hz}$ AC mains supply. The **average power** consumed by the resistor over one full cycle is:",
+      "options": [
+        "$242\\text{ W}$",
+        "$484\\text{ W}$",
+        "$968\\text{ W}$",
+        "Zero"
+      ],
+      "ans": 1,
+      "exp": "For a pure resistor ($\\cos\\phi = 1$), $P_{\\text{avg}} = \\frac{V_{\\text{rms}}^2}{R} = \\frac{(220)^2}{100} = \\frac{48400}{100} = \\mathbf{484\\text{ W}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq7",
+      "type": "Conceptual MCQ",
+      "q": "The graphs plotted for **inductive reactance ($X_L$) vs. frequency ($f$)** and **capacitive reactance ($X_C$) vs. frequency ($f$)** are respectively:",
+      "options": [
+        "A straight line through the origin and a rectangular hyperbola",
+        "A rectangular hyperbola and a straight line through the origin",
+        "Both straight lines through the origin",
+        "A horizontal line and a rectangular hyperbola"
+      ],
+      "ans": 0,
+      "exp": "Since $X_L = (2\\pi L)f \\propto f$, $X_L$ vs. $f$ is a **straight line through the origin**. Since $X_C = \\frac{1}{(2\\pi C)f} \\propto \\frac{1}{f}$, $X_C$ vs. $f$ is a **rectangular hyperbola**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq8",
+      "type": "Trap-Check MCQ",
+      "q": "A series LCR circuit is initially in **resonance** with an AC source. If the capacitor is suddenly **removed** (shorted out) while keeping $R$, $L$, and the AC source unchanged, how do the circuit impedance $Z$ and RMS current $I$ change?",
+      "options": [
+        "$Z$ decreases and $I$ increases",
+        "$Z$ increases and $I$ decreases",
+        "Both $Z$ and $I$ remain unchanged",
+        "$Z$ becomes zero and $I$ becomes infinite"
+      ],
+      "ans": 1,
+      "exp": "At resonance, $X_L = X_C$ cancels reactance so impedance is at its absolute **minimum** ($Z = R$) and current is **maximum**. Removing $C$ leaves $Z' = \\sqrt{R^2 + X_L^2} \\gt R$, so **$Z$ increases and $I$ decreases**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "In a series LCR circuit at **resonance**, the power factor ($\\cos\\phi$) and the phase difference ($\\phi$) between source voltage and current are respectively:",
+      "options": [
+        "$0$ and $90^\\circ$",
+        "$1$ and $0^\\circ$",
+        "$0.5$ and $60^\\circ$",
+        "$1$ and $90^\\circ$"
+      ],
+      "ans": 1,
+      "exp": "At resonance ($X_L = X_C$), the circuit behaves purely resistively: phase difference $\\phi = \\mathbf{0^\\circ}$ and power factor $\\cos 0^\\circ = \\mathbf{1}$ (maximum power dissipation).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq10",
+      "type": "Numerical MCQ",
+      "q": "If both the inductance $L$ and the capacitance $C$ of a series LCR circuit are **doubled**, its resonant frequency $f_0$ becomes:",
+      "options": [
+        "$f_0 / 4$",
+        "$f_0 / 2$",
+        "$2f_0$",
+        "Unchanged"
+      ],
+      "ans": 1,
+      "exp": "Since $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$, substituting $L' = 2L$ and $C' = 2C$ gives $f_0' = \\frac{1}{2\\pi\\sqrt{(2L)(2C)}} = \\frac{1}{2}\\left(\\frac{1}{2\\pi\\sqrt{LC}}\\right) = \\mathbf{f_0 / 2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq11",
+      "type": "Conceptual MCQ",
+      "q": "Why is a **soft-iron core** preferred over hard steel for constructing the core of a practical AC power transformer?",
+      "options": [
+        "Soft iron has high magnetic permeability and low hysteresis energy loss per cycle",
+        "Soft iron has very high electrical resistance and low magnetic permeability",
+        "Soft iron retains strong permanent magnetization after switching off",
+        "Soft iron eliminates copper winding resistance completely"
+      ],
+      "ans": 0,
+      "exp": "Soft iron provides **high magnetic permeability** (confining magnetic flux tightly between primary and secondary coils) and a narrow $B$-$H$ loop that ensures **very low hysteresis energy loss** during every AC magnetization cycle.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq12",
+      "type": "Trap-Check MCQ",
+      "q": "A **choke coil** (a coil of high self-inductance $L$ and negligible resistance $R$) is preferred over an ohmic resistor to limit current in an AC circuit because:",
+      "options": [
+        "It increases the frequency of the AC mains",
+        "It limits AC current with negligible average power loss as heat",
+        "It limits both AC and steady DC currents equally well",
+        "It steps up the applied AC voltage"
+      ],
+      "ans": 1,
+      "exp": "Because $R \\approx 0$, a choke coil limits AC via inductive reactance $X_L = \\omega L$ with $\\phi \\approx 90^\\circ$, making average power wasted as heat ($P = V_{\\text{rms}} I_{\\text{rms}}\\cos\\phi \\approx 0$) negligible compared to $I^2 R$ loss in a resistor.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq13",
+      "type": "Numerical MCQ",
+      "q": "An ideal step-down transformer reduces $2200\\text{ V}$ AC to $220\\text{ V}$ AC and delivers a secondary current of $50\\text{ A}$ to a load. The turns ratio ($N_s : N_p$) and the primary current ($I_p$) are respectively:",
+      "options": [
+        "$1 : 10$ and $5\\text{ A}$",
+        "$10 : 1$ and $5\\text{ A}$",
+        "$1 : 10$ and $500\\text{ A}$",
+        "$10 : 1$ and $500\\text{ A}$"
+      ],
+      "ans": 0,
+      "exp": "Turns ratio $\\frac{N_s}{N_p} = \\frac{V_s}{V_p} = \\frac{220}{2200} = \\mathbf{1 : 10}$. For an ideal transformer, $I_p = \\frac{V_s}{V_p}I_s = \\frac{1}{10} \\times 50 = \\mathbf{5\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch07-mcq14",
+      "type": "Conceptual MCQ",
+      "q": "An alternating voltage $V = V_0\\sin(\\omega t)$ is applied across a purely capacitive circuit of capacitance $C$. The instantaneous alternating current $I$ in the circuit is given by:",
+      "options": [
+        "$I_0\\sin(\\omega t - \\pi/2)$",
+        "$I_0\\sin(\\omega t + \\pi/2)$",
+        "$I_0\\sin(\\omega t)$",
+        "$I_0\\sin(\\omega t + \\pi)$"
+      ],
+      "ans": 1,
+      "exp": "Instantaneous current $I = \\frac{dq}{dt} = C\\frac{d}{dt}(V_0\\sin\\omega t) = (\\omega C V_0)\\cos(\\omega t) = \\mathbf{I_0\\sin(\\omega t + \\pi/2)}$ (current leads applied voltage by $\\pi/2$ in a pure capacitor).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
