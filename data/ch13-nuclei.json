@@ -965,7 +965,6 @@
       "id": "drl-13",
       "type": "1M MCQ (ISC/WBCHSE)",
       "boards": [
-        "ISC",
         "WBCHSE"
       ],
       "q": "The fraction of a radioactive sample that remains **undecayed** after **three half-lives ($3T_{1/2}$)** is:",
@@ -982,7 +981,6 @@
       "id": "drl-14",
       "type": "1M MCQ (ISC/WBCHSE)",
       "boards": [
-        "ISC",
         "WBCHSE"
       ],
       "q": "The relation between **mean life ($\\tau$)** and **half-life ($T_{1/2}$)** of a radioactive isotope is:",
@@ -1016,7 +1014,6 @@
       "id": "drl-16",
       "type": "1M MCQ (ISC/WBCHSE)",
       "boards": [
-        "ISC",
         "WBCHSE"
       ],
       "q": "In a nuclear fission reactor, **heavy water ($\\text{D}_2\\text{O}$)** or **graphite** is primarily used as a:",
@@ -1051,7 +1048,6 @@
       "id": "drl-18",
       "type": "1M MCQ (ISC/WBCHSE)",
       "boards": [
-        "ISC",
         "WBCHSE"
       ],
       "q": "A radioactive nuclide decays simultaneously via two independent modes with half-lives $T_1 = 6\\text{ h}$ and $T_2 = 12\\text{ h}$. Its **effective half-life ($T_{\\text{eff}}$)** is:",
