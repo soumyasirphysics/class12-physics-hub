@@ -792,6 +792,28 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "f-coil-series",
+      "name": "Series Combination of Coils (Inductors)",
+      "expr": "$$L_s = L_1 + L_2 + \\dots + L_n \\quad (M = 0)$$\n$$L_s = L_1 + L_2 \\pm 2M \\quad (\\text{with coupling } M)$$",
+      "units": "Use **+2M** when magnetic fluxes aid (same winding sense) and **-2M** when fluxes oppose. SI unit: henry (H).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "f-coil-parallel",
+      "name": "Parallel Combination of Coils (Inductors)",
+      "expr": "$$\\frac{1}{L_p} = \\frac{1}{L_1} + \\frac{1}{L_2} + \\dots + \\frac{1}{L_n} \\quad (M = 0)$$\n$$L_p = \\frac{L_1 L_2 - M^2}{L_1 + L_2 \\mp 2M} \\quad (\\text{with coupling } M)$$",
+      "units": "For 2 uncoupled coils: $L_p = \\frac{L_1 L_2}{L_1 + L_2}$. With coupling $M$: use **-2M** in denominator for aiding fluxes and **+2M** for opposing fluxes.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "traps": [
