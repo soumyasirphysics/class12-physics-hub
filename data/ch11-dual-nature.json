@@ -1036,6 +1036,155 @@
       ],
       "ans": 2,
       "exp": "$K_2 = 2h\\nu - \\phi_0 = 2(h\\nu - \\phi_0) + \\phi_0 = 2K + \\phi_0 > 2K$."
+    },
+    {
+      "id": "dr-ch11-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): For incident light of frequency above threshold ($\\nu \\gt \\nu_0$), increasing its intensity increases the photoelectric current while leaving the stopping potential $V_0$ unchanged.\nReason (R): Higher intensity supplies more photons per second (ejecting more photoelectrons), whereas the energy of each individual photon ($h\\nu$) stays unchanged, keeping $eV_0 = h\\nu - \\phi_0$ constant.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Saturation photocurrent is directly proportional to intensity, whereas stopping potential depends only on frequency and the metal.\n2. **Check (R): True** — One photon interacts with one electron; higher intensity only increases photon flux, not single-photon energy $h\\nu$.\n3. **\"BECAUSE\" Test:** Photocurrent rises while $V_0$ remains constant **BECAUSE** photon count increases without changing individual photon energy $h\\nu$. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): No photoelectric emission takes place from a metal surface if the frequency of incident light is below its threshold frequency $\\nu_0$, no matter how high the light intensity is.\nReason (R): The work function $\\phi_0$ of a photosensitive metal increases linearly with the intensity of incident radiation.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — If $\\nu \\lt \\nu_0$, each photon has energy $h\\nu \\lt \\phi_0$, so no single photon can liberate an electron regardless of how many photons strike per second.\n2. **Check (R): False** — Work function $\\phi_0 = h\\nu_0$ is a fixed intrinsic property of the metal surface and is completely **independent** of light intensity.\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): If an electron and a proton have the same kinetic energy $K$, the electron has a significantly longer de Broglie wavelength than the proton.\nReason (R): A photon carries linear momentum $p = h/\\lambda$ even though its rest mass is zero.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Since $\\lambda = \\frac{h}{\\sqrt{2mK}} \\propto \\frac{1}{\\sqrt{m}}$ and $m_e \\ll m_p$, the lighter electron has a much larger de Broglie wavelength ($\\lambda_e \\approx 43\\,\\lambda_p$).\n2. **Check (R): True** — Photons are relativistic massless particles carrying energy $E = h\\nu$ and momentum $p = E/c = h/\\lambda$.\n3. **\"BECAUSE\" Test:** Both statements are true facts, but photon momentum does NOT explain why an electron has a longer wavelength than a proton at equal $K$ (mass difference $m_e \\lt m_p$ does). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "For a given photosensitive metal, the graph between stopping potential ($V_0$) on the y-axis and frequency ($\\nu$) of incident radiation on the x-axis is a straight line. The **slope** of this line is equal to:",
+      "options": [
+        "$h$",
+        "$h / e$",
+        "$e / h$",
+        "$\\phi_0 / e$"
+      ],
+      "ans": 1,
+      "exp": "From Einstein's photoelectric equation, $eV_0 = h\\nu - \\phi_0 \\implies V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$. Comparing with $y = mx + c$, the slope is $\\mathbf{h/e}$ — a universal constant independent of the metal. *(Trap: writing $h$ instead of $h/e$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "An electron is accelerated from rest through a potential difference of $100\\text{ V}$. Its de Broglie wavelength is approximately:",
+      "options": [
+        "$12.27\\text{ Å}$",
+        "$0.1227\\text{ Å}$",
+        "$1.227\\text{ Å}$",
+        "$122.7\\text{ Å}$"
+      ],
+      "ans": 2,
+      "exp": "Using the electron shortcut $\\lambda = \\frac{12.27}{\\sqrt{V}}\\text{ Å} = \\frac{12.27}{\\sqrt{100}}\\text{ Å} = \\frac{12.27}{10} = \\mathbf{1.227\\text{ Å}}$ (or $0.1227\\text{ nm}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "Monochromatic photons of energy $5.0\\text{ eV}$ strike a metal surface having work function $\\phi_0 = 2.2\\text{ eV}$. The stopping potential required to stop the fastest photoelectrons is:",
+      "options": [
+        "$2.8\\text{ V}$",
+        "$7.2\\text{ V}$",
+        "$2.2\\text{ V}$",
+        "$5.0\\text{ V}$"
+      ],
+      "ans": 0,
+      "exp": "Maximum kinetic energy $K_{\\max} = E - \\phi_0 = 5.0 - 2.2 = 2.8\\text{ eV}$. Since $K_{\\max} = eV_0$, the stopping potential is $V_0 = \\mathbf{2.8\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "A proton and an $\\alpha$-particle are accelerated from rest through the **same potential difference** $V$. The ratio of their de Broglie wavelengths ($\\lambda_p : \\lambda_\\alpha$) is:",
+      "options": [
+        "$1 : 2\\sqrt{2}$",
+        "$2 : 1$",
+        "$4 : 1$",
+        "$2\\sqrt{2} : 1$"
+      ],
+      "ans": 3,
+      "exp": "Using $\\lambda = \\frac{h}{\\sqrt{2mqV}} \\propto \\frac{1}{\\sqrt{mq}}$: $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = \\sqrt{8} = \\mathbf{2\\sqrt{2} : 1}$. *(Trap: at equal kinetic energy $K$, the ratio is $2 : 1$; at equal voltage $V$, charge $q_\\alpha = 2q_p$ also enters!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch11-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "In the **Davisson–Germer experiment** demonstrating electron diffraction from a nickel crystal, the sharpest intensity peak at scattering angle $\\phi = 50^\\circ$ occurs at an accelerating voltage of:",
+      "options": [
+        "$44\\text{ V}$",
+        "$54\\text{ V}$",
+        "$64\\text{ V}$",
+        "$68\\text{ V}$"
+      ],
+      "ans": 1,
+      "exp": "A pronounced constructive interference bump appears at $\\phi = 50^\\circ$ for accelerating voltage $V = \\mathbf{54\\text{ V}}$, where the experimental Bragg wavelength ($1.65\\text{ Å}$) closely matches de Broglie's formula ($1.67\\text{ Å}$).",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
