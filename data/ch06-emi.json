@@ -1283,6 +1283,155 @@
         "ISC",
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch06-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): Lenz's law is a direct consequence of the law of conservation of energy.\nReason (R): Mechanical work must be done against the opposing magnetic force to sustain the flux change, and this work converts into electrical energy (Joule heat) in the closed circuit.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Lenz's law guarantees that induced current never creates free energy out of nothing.\n2. **Check (R): True** — Because the induced polarity opposes the motion, an external agent must perform mechanical work, which transforms into $I^2Rt$ electrical energy.\n3. **\"BECAUSE\" Test:** Lenz's law obeys energy conservation **BECAUSE** the opposition forces external mechanical work to supply the exact electrical energy generated. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): If a bar magnet is pushed into a closed conducting coil twice as fast, the total induced charge $q$ flowing through the coil also doubles.\nReason (R): Halving the time $\\Delta t$ doubles the induced EMF $\\varepsilon = -N\\frac{\\Delta\\Phi}{\\Delta t}$, whereas total induced charge $q = \\frac{N\\Delta\\Phi}{R}$ is completely independent of the time taken.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Pushing faster doubles induced EMF and current, but for half the duration, so the total charge $q = I\\Delta t$ stays **unchanged**.\n2. **Check (R): True** — Since $q = \\frac{N\\Delta\\Phi}{R}$, $\\Delta t$ cancels out completely.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Inserting a soft-iron core inside a long solenoid greatly increases its self-inductance $L$.\nReason (R): The self-inductance of a linear solenoid is independent of the magnitude of current flowing through it.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Self-inductance $L = \\mu_r \\mu_0 n^2 A l$ scales with relative permeability $\\mu_r$, which is huge for soft iron.\n2. **Check (R): True** — $L$ depends purely on coil geometry ($n, A, l$) and core material ($\\mu_r$), not on current $I$.\n3. **\"BECAUSE\" Test:** Both statements are true, but independence from current $I$ does NOT explain why soft iron increases $L$ (that comes from high $\\mu_r$). Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "The magnetic flux linked with a closed coil of resistance $10\\,\\Omega$ varies with time $t$ as $\\Phi(t) = 5t^2 + 4t + 1$ (in $\\text{Wb}$). The magnitude of induced current in the coil at $t = 2\\text{ s}$ is:",
+      "options": [
+        "$1.4\\text{ A}$",
+        "$2.4\\text{ A}$",
+        "$2.9\\text{ A}$",
+        "$24\\text{ A}$"
+      ],
+      "ans": 1,
+      "exp": "Induced EMF magnitude $|\\varepsilon| = \\left|\\frac{d\\Phi}{dt}\\right| = 10t + 4$. At $t = 2\\text{ s}$, $|\\varepsilon| = 10(2) + 4 = 24\\text{ V}$. Therefore induced current $I = \\frac{|\\varepsilon|}{R} = \\frac{24}{10} = \\mathbf{2.4\\text{ A}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "A conducting rod of length $L$ is rotated with uniform angular velocity $\\omega$ about one of its ends in a plane perpendicular to a uniform magnetic field $B$. The EMF induced between the two ends of the rod is:",
+      "options": [
+        "$B\\omega L^2$",
+        "$\\frac{1}{2}B\\omega L$",
+        "$\\frac{1}{2}B\\omega L^2$",
+        "$2B\\omega L^2$"
+      ],
+      "ans": 2,
+      "exp": "Each element $dr$ at distance $r$ moves with speed $v = \\omega r$, so $\\varepsilon = \\int_0^L B(\\omega r)\\,dr = \\mathbf{\\frac{1}{2}B\\omega L^2}$. *(Shortcut: average speed $v_{\\text{avg}} = \\frac{1}{2}\\omega L \\implies \\varepsilon = B v_{\\text{avg}} L$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "Two coils have a mutual inductance of $M = 1.5\\text{ H}$. If the current in the primary coil changes uniformly from $0$ to $20\\text{ A}$ in $0.05\\text{ s}$, the magnitude of average EMF induced in the secondary coil is:",
+      "options": [
+        "$60\\text{ V}$",
+        "$300\\text{ V}$",
+        "$600\\text{ V}$",
+        "$150\\text{ V}$"
+      ],
+      "ans": 2,
+      "exp": "Using $|\\varepsilon| = M\\frac{\\Delta I}{\\Delta t} = 1.5 \\times \\frac{20 - 0}{0.05} = 1.5 \\times 400 = \\mathbf{600\\text{ V}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "A steady current of $4\\text{ A}$ flows through an inductor coil of self-inductance $L = 0.5\\text{ H}$. The magnetic energy stored in the coil is:",
+      "options": [
+        "$1\\text{ J}$",
+        "$2\\text{ J}$",
+        "$4\\text{ J}$",
+        "$8\\text{ J}$"
+      ],
+      "ans": 2,
+      "exp": "Stored magnetic energy $U = \\frac{1}{2}LI^2 = \\frac{1}{2}(0.5)(4)^2 = 0.25 \\times 16 = \\mathbf{4\\text{ J}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch06-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "The soft-iron cores of transformers and AC motors are **laminated** (built from thin insulated sheets) primarily to minimize energy loss due to:",
+      "options": [
+        "Copper (Joule) loss",
+        "Magnetic flux leakage",
+        "Eddy currents",
+        "Hysteresis loss"
+      ],
+      "ans": 2,
+      "exp": "Lamination breaks up large closed conducting paths inside the metal core, sharply increasing electrical resistance and reducing circulating **eddy currents** and their $I^2R$ heating loss. *(Hysteresis is minimized by choosing soft iron, not lamination.)*",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
