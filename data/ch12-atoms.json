@@ -1107,6 +1107,155 @@
       ],
       "ans": 1,
       "exp": "$\\frac{N(90^\\circ)}{N(60^\\circ)} = \\frac{\\sin^4 30^\\circ}{\\sin^4 45^\\circ} = \\frac{(1/2)^4}{(1/\\sqrt{2})^4} = \\frac{1/16}{1/4} = \\frac{1}{4}$."
+    },
+    {
+      "id": "dr-ch12-ar3",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2024",
+      "q": "Assertion (A): The total mechanical energy of an electron in any stationary Bohr orbit of a hydrogen atom is always negative.\nReason (R): The electron is bound to the positively charged nucleus by an attractive electrostatic force, so positive external work (ionization energy) must be supplied to free it to infinity ($E = 0$).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Total energy $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ is negative for every finite orbit $n$.\n2. **Check (R): True** — Because electrostatic attraction binds the electron to the nucleus, external energy $+|E_n|$ is needed to bring it to the free state ($E = 0$ at $r \\to \\infty$).\n3. **\"BECAUSE\" Test:** Total energy is negative **BECAUSE** the electron is in a bound state requiring positive energy to escape to $E = 0$. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar4",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In a hydrogen atom, as an electron jumps to a higher Bohr orbit (increasing $n$), its kinetic energy increases while its potential energy decreases.\nReason (R): With increasing $n$, kinetic energy $K_n = +\\frac{13.6}{n^2}\\text{ eV}$ decreases, whereas potential energy $U_n = -\\frac{27.2}{n^2}\\text{ eV}$ becomes less negative (increases toward zero).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — The exact opposite happens as $n$ increases: kinetic energy **decreases** (electron slows down as $v_n \\propto 1/n$) and potential energy **increases** (moves from $-27.2\\text{ eV}$ toward $0$).\n2. **Check (R): True** — Both expressions $K_n = +13.6/n^2\\text{ eV}$ and $U_n = -27.2/n^2\\text{ eV}$ and their trends with $n$ are completely accurate.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-ar5",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): In Rutherford's $\\alpha$-particle scattering experiment, the vast majority of $\\alpha$-particles pass straight through the thin gold foil with negligible deflection.\nReason (R): The orbital angular momentum of an electron in a stationary Bohr orbit is quantized as $L = \\frac{nh}{2\\pi}$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Most of an atom is empty space, with the positively charged nucleus confined to a tiny central region ($\\sim 10^{-15}\\text{ m}$).\n2. **Check (R): True** — Bohr's second postulate states $L = mvr = \\frac{nh}{2\\pi}$ (later justified by de Broglie standing waves $2\\pi r = n\\lambda$).\n3. **\"BECAUSE\" Test:** Both statements are true facts, but quantization of electron angular momentum does NOT explain why $\\alpha$-particles pass straight through empty atomic space. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq1",
+      "type": "Board PYQ",
+      "year": "CBSE 2024",
+      "q": "The total energy of an electron in the ground state of a hydrogen atom is $-13.6\\text{ eV}$. Its kinetic energy ($K$) and potential energy ($U$) in this state are respectively:",
+      "options": [
+        "$-13.6\\text{ eV}$ and $+27.2\\text{ eV}$",
+        "$+27.2\\text{ eV}$ and $-13.6\\text{ eV}$",
+        "$+13.6\\text{ eV}$ and $-27.2\\text{ eV}$",
+        "$+6.8\\text{ eV}$ and $-20.4\\text{ eV}$"
+      ],
+      "ans": 2,
+      "exp": "For every Bohr orbit, $K = -E$ and $U = 2E$. Given $E = -13.6\\text{ eV}$, kinetic energy $K = \\mathbf{+13.6\\text{ eV}}$ (always positive!) and potential energy $U = 2(-13.6) = \\mathbf{-27.2\\text{ eV}}$. *(Quick check: $K + U = +13.6 - 27.2 = -13.6\\text{ eV}$.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq2",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "If the radius of the first Bohr orbit of a hydrogen atom is $a_0$, then the radius of the **third Bohr orbit ($n = 3$)** is:",
+      "options": [
+        "$3a_0$",
+        "$9a_0$",
+        "$a_0 / 3$",
+        "$a_0 / 9$"
+      ],
+      "ans": 1,
+      "exp": "Bohr orbit radius scales as $r_n = n^2 a_0$. For $n = 3$, $r_3 = 3^2 a_0 = \\mathbf{9a_0}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq3",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "An $\\alpha$-particle with initial kinetic energy $K$ directed head-on toward a stationary gold nucleus has a distance of closest approach $r_0$. If its initial kinetic energy is **doubled** ($2K$), the new distance of closest approach becomes:",
+      "options": [
+        "$r_0 / 2$",
+        "$r_0 / 4$",
+        "$2r_0$",
+        "$r_0 / \\sqrt{2}$"
+      ],
+      "ans": 0,
+      "exp": "At closest approach, $K = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r_0} \\implies r_0 \\propto \\frac{1}{K}$. Doubling kinetic energy ($K \\to 2K$) halves the distance of closest approach to $\\mathbf{r_0 / 2}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq4",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2024",
+      "q": "When electrons in a sample of hydrogen atoms are excited to the $n = 4$ level and return to the ground state ($n = 1$), the **maximum number of distinct emission spectral lines** observed is:",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$10$"
+      ],
+      "ans": 2,
+      "exp": "Maximum distinct spectral lines from level $n$ to ground state: $N = \\frac{n(n - 1)}{2} = \\frac{4 \\times 3}{2} = \\mathbf{6}$ (transitions: $4\\to3, 4\\to2, 4\\to1, 3\\to2, 3\\to1, 2\\to1$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch12-pyq5",
+      "type": "Board PYQ",
+      "year": "ISC 2024",
+      "q": "Using Rydberg's formula $\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, the ratio of the **shortest wavelength in the Lyman series** to the **shortest wavelength in the Balmer series** of hydrogen is:",
+      "options": [
+        "$4 : 1$",
+        "$1 : 2$",
+        "$2 : 1$",
+        "$1 : 4$"
+      ],
+      "ans": 3,
+      "exp": "Shortest wavelength (series limit) corresponds to $n_2 = \\infty$. For Lyman ($n_1 = 1$), $\\lambda_{L,\\min} = \\frac{1}{R}$. For Balmer ($n_1 = 2$), $\\frac{1}{\\lambda_{B,\\min}} = \\frac{R}{4} \\implies \\lambda_{B,\\min} = \\frac{4}{R}$. Hence $\\frac{\\lambda_{L,\\min}}{\\lambda_{B,\\min}} = \\mathbf{1 : 4}$.",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
