@@ -69,6 +69,34 @@
         {
           "q": "How do you find the least count of a screw gauge?",
           "a": "$\\text{LC} = \\frac{\\text{Pitch}}{\\text{Total circular scale divisions}} = \\frac{1\\text{ mm}}{100} = 0.01\\text{ mm} = 0.001\\text{ cm}$."
+        },
+        {
+          "q": "What does the slope of the $V$–$I$ graph represent (when $V$ is on the $y$-axis and $I$ on the $x$-axis)?",
+          "a": "The slope $\\frac{\\Delta V}{\\Delta I}$ equals the **resistance $R$** of the wire. *(Caution: if $I$ is plotted on the $y$-axis and $V$ on the $x$-axis, the slope gives conductance $1/R$, so $R = 1/\\text{slope}$.)*"
+        },
+        {
+          "q": "Why should current be passed only for a short duration while taking each reading?",
+          "a": "Continuous current causes Joule heating ($H = I^2Rt$), raising the wire temperature and increasing its resistance, which causes the $V$–$I$ plot to bend away from a straight line."
+        },
+        {
+          "q": "What is zero error in a screw gauge, and how do you apply zero correction?",
+          "a": "When the studs touch cleanly and the circular scale zero does not coincide with the reference line, the reading is **zero error** ($+$ if zero is below the line, $-$ if above). **Zero correction** is always subtracted algebraically: $\\text{True } d = \\text{Observed } d - (\\pm \\text{Zero Error})$."
+        },
+        {
+          "q": "Why do we measure the wire diameter at three different places in two mutually perpendicular directions?",
+          "a": "A drawn wire may not be perfectly uniform or circular in cross-section; averaging perpendicular readings at three spots eliminates non-uniformity and ellipticity errors—crucial since $\\rho \\propto d^2$."
+        },
+        {
+          "q": "Does specific resistance ($\\rho$) change if the given wire is stretched to double its length?",
+          "a": "**No.** Resistivity $\\rho$ is an intrinsic material property depending only on nature of material and temperature—never on length or thickness (though resistance $R$ becomes $4R$)."
+        },
+        {
+          "q": "What is the role of the rheostat in this circuit?",
+          "a": "Connected via one lower fixed terminal and the upper sliding terminal, it acts as a **variable resistor** to smoothly adjust current $I$ and voltage $V$ across multiple readings without opening the circuit."
+        },
+        {
+          "q": "Why is Ohm's law not obeyed by a tungsten bulb filament or a $p$-$n$ junction diode?",
+          "a": "A bulb filament heats up rapidly (changing $R$ with $T$), while a diode is a non-ohmic device whose $I$–$V$ curve is non-linear and asymmetric with bias polarity."
         }
       ]
     },
@@ -139,6 +167,34 @@
         {
           "q": "What happens to the null point if the battery and galvanometer are interchanged?",
           "a": "The **null point remains unchanged** because the balanced Wheatstone condition $P/Q = R/S$ stays mathematically identical."
+        },
+        {
+          "q": "State the working principle of a Meter Bridge.",
+          "a": "It works on the **balanced Wheatstone bridge principle**: when galvanometer current $I_g = 0$ at null length $l$, $\\frac{R}{X} = \\frac{l}{100 - l} \\implies X = R\\left(\\frac{100 - l}{l}\\right)$."
+        },
+        {
+          "q": "Why should the jockey be tapped gently and NEVER dragged along the bridge wire?",
+          "a": "Dragging scrapes the wire, making its cross-section non-uniform and changing resistance per unit length ($\\lambda$), which invalidates the formula $P/Q = l/(100 - l)$."
+        },
+        {
+          "q": "What is end error, and how do we minimize it during the experiment?",
+          "a": "Extra contact/solder resistance at the $0\\text{ cm}$ and $100\\text{ cm}$ copper strip joints shifts the true zero ends. Interchanging $R$ and $X$ in the two gaps and averaging the two values cancels end error."
+        },
+        {
+          "q": "Why is a Meter Bridge unsuitable for measuring very low ($< 1\\,\\Omega$) or very high ($> 10^5\\,\\Omega$) resistances?",
+          "a": "For very low $X$, lead and copper-strip contact resistances become comparable to $X$; for very high $X$, circuit current becomes too tiny to produce detectable galvanometer deflection near balance."
+        },
+        {
+          "q": "Why must the $100\\text{ cm}$ bridge wire have a strictly uniform area of cross-section?",
+          "a": "The relation $P/Q = l/(100-l)$ assumes resistance is strictly proportional to length ($R \\propto l$), which holds only if cross-sectional area $A$ and resistivity $\\rho$ are uniform throughout."
+        },
+        {
+          "q": "Why is constantan or manganin used for the bridge wire instead of copper?",
+          "a": "Constantan/manganin has **high resistivity** (giving measurable resistance in $1\\text{ m}$ length) and a **very low temperature coefficient $\\alpha$** (so slight heating does not alter its resistance)."
+        },
+        {
+          "q": "How do you verify your Meter Bridge connections before searching for the null point?",
+          "a": "Tap the jockey first near the $0\\text{ cm}$ end and then near the $100\\text{ cm}$ end; the galvanometer must deflect in **opposite directions**. One-sided deflection signals a loose connection or wrong resistance value."
         }
       ]
     },
@@ -209,6 +265,34 @@
         {
           "q": "What is a shunt, and why is a resistance box never used to pass heavy currents?",
           "a": "A shunt is a low parallel resistance bypassing excess current; resistance box coils are thin manganin wires that can overheat or burn under heavy current."
+        },
+        {
+          "q": "How does the equivalent resistance in series ($R_s$) and parallel ($R_p$) compare with the individual resistances $r_1$ and $r_2$?",
+          "a": "In **series**, $R_s = r_1 + r_2$ is always **greater than the largest** individual resistance; in **parallel**, $R_p = \\frac{r_1 r_2}{r_1 + r_2}$ is always **smaller than the smallest** individual resistance."
+        },
+        {
+          "q": "Why must all unused plugs in a resistance box be twisted tightly into their sockets?",
+          "a": "A loose plug introduces unpredictable contact resistance in series with the box, making the actual resistance higher than the value read from the unplugged keys."
+        },
+        {
+          "q": "Why are the resistance coils inside a standard resistance box wound double-folded (bifilar winding)?",
+          "a": "Double-folding sends current in opposite directions through adjacent halves of the wire, cancelling the magnetic field and eliminating **self-inductance** (non-inductive winding)."
+        },
+        {
+          "q": "Does a slight drop in battery EMF during the experiment shift the Meter Bridge null point?",
+          "a": "**No.** At null balance ($I_g = 0$), the balance condition $R/X = l/(100 - l)$ is completely independent of battery EMF (though very low EMF slightly reduces sensitivity)."
+        },
+        {
+          "q": "Why is an infinity ($\\infty$) plug provided in a resistance box?",
+          "a": "The $\\infty$ plug bridges an open air gap with no coil underneath; pulling it out introduces infinite resistance and cleanly breaks the circuit."
+        },
+        {
+          "q": "Why are household electrical appliances wired in parallel rather than in series?",
+          "a": "In parallel, every appliance receives the full rated mains voltage ($220\\text{ V}$), operates with its own independent switch, and a fault in one branch does not cut off the others."
+        },
+        {
+          "q": "What happens to your experimental value of $R_s$ if there is a loose terminal screw in the right gap?",
+          "a": "Extra contact resistance adds directly in series, causing the experimentally measured $R_s$ to come out noticeably **higher** than the theoretical sum $r_1 + r_2$."
         }
       ]
     },
@@ -284,6 +368,34 @@
         {
           "q": "What is the full-scale deflection current $I_g$ if a galvanometer has $30$ divisions on each side?",
           "a": "$I_g = n k = 30 \\times k$."
+        },
+        {
+          "q": "Why is this called the half-deflection method, and under what condition does $G = S$?",
+          "a": "With $K_2$ closed, shunt $S$ is adjusted until deflection $\\theta$ drops exactly to $\\theta/2$. Provided $R \\gg G$, main current $I$ stays practically unchanged, so current splits equally ($I/2$ each) through $G$ and $S$, giving $G \\approx S$."
+        },
+        {
+          "q": "Why do we choose the initial deflection $\\theta$ to be an even number of divisions (e.g. 20, 24, 28, 30)?",
+          "a": "Choosing an even $\\theta$ ensures half-deflection $\\theta/2$ lands exactly on a whole-number scale mark (10, 12, 14, 15), avoiding visual estimation errors between divisions."
+        },
+        {
+          "q": "Why must high resistance $R$ be unplugged BEFORE closing key $K_1$?",
+          "a": "A galvanometer coil has very low current rating ($\\sim 0.5$–$1\\text{ mA}$). Closing $K_1$ with $R = 0$ would send heavy current through the coil, violently banging the pointer or burning out the galvanometer."
+        },
+        {
+          "q": "What is the difference between figure of merit ($k$) and current sensitivity ($I_S$)?",
+          "a": "**Figure of merit** $k = I/\\theta$ is current per unit division ($\\text{A div}^{-1}$), whereas **current sensitivity** $I_S = \\theta/I = 1/k$ is deflection per unit current ($\\text{div A}^{-1}$)—they are exact reciprocals."
+        },
+        {
+          "q": "Why does a moving-coil galvanometer use concave pole pieces and a soft-iron core?",
+          "a": "Together they create a strong **radial magnetic field** so the coil plane stays parallel to $\\vec{B}$ at every angle ($\\tau = NIAB$), ensuring deflection $\\theta$ is strictly linear with current $I$."
+        },
+        {
+          "q": "Do the galvanometer resistance $G$ and figure of merit $k$ depend on the EMF of the cell used?",
+          "a": "**No.** Both $G$ and $k$ are intrinsic constants of the galvanometer coil, spring, and magnet—independent of cell EMF $E$ or external resistors $R, S$."
+        },
+        {
+          "q": "Why should the initial deflection $\\theta$ be kept reasonably large (around 20–30 divisions) rather than 4–6 divisions?",
+          "a": "A larger $\\theta$ minimizes the fractional reading error ($\\Delta\\theta/\\theta$) when locating exact half-deflection $\\theta/2$."
         }
       ]
     },
@@ -354,6 +466,34 @@
         {
           "q": "Why cannot a moving-coil galvanometer measure AC directly?",
           "a": "AC reverses direction $100$ times per second ($50\\text{ Hz}$); due to coil inertia, the pointer cannot follow rapid reversals and merely vibrates about zero (average torque $= 0$)."
+        },
+        {
+          "q": "State the exact formulas used to calculate the series multiplier $R$ (voltmeter) and parallel shunt $S$ (ammeter).",
+          "a": "For voltmeter of range $V$: $R = \\frac{V}{I_g} - G$. For ammeter of range $I$: $S = \\frac{I_g G}{I - I_g}$, where $I_g = nk$ is full-scale galvanometer current."
+        },
+        {
+          "q": "What happens if an ammeter is connected in parallel or a voltmeter in series by mistake?",
+          "a": "An **ammeter in parallel** draws massive short-circuit current due to its tiny resistance and may burn out; a **voltmeter in series** adds huge resistance, blocking circuit current so the circuit stops working."
+        },
+        {
+          "q": "Why do we cut a calculated length of wire ($l = \\frac{S\\pi r^2}{\\rho}$) as shunt instead of using a normal resistance box?",
+          "a": "An ammeter shunt is typically a fraction of an ohm ($0.05$–$0.5\\,\\Omega$), whereas ordinary lab resistance boxes start at $1\\,\\Omega$ and have appreciable plug-contact resistance."
+        },
+        {
+          "q": "How do you verify the accuracy of your converted voltmeter or ammeter in the lab?",
+          "a": "Connect the **converted voltmeter in parallel** with a standard voltmeter (or **converted ammeter in series** with a standard ammeter) across a rheostat-controlled circuit, and check that the error $(V' - V)$ stays near zero."
+        },
+        {
+          "q": "Which has higher resistance: a $0$–$3\\text{ V}$ voltmeter or a $0$–$10\\text{ V}$ voltmeter made from the same galvanometer?",
+          "a": "The **$0$–$10\\text{ V}$ voltmeter** has higher resistance, since total voltmeter resistance $R_V = V/I_g$ increases linearly with range $V$."
+        },
+        {
+          "q": "What is the effective (net) resistance of a converted voltmeter and a converted ammeter?",
+          "a": "Converted voltmeter: $R_V = G + R = V/I_g$ (very high). Converted ammeter: $R_A = \\frac{GS}{G + S} < S$ (very low)."
+        },
+        {
+          "q": "Why is the shunt wire wound snugly around the galvanometer terminals with zero extra loose length?",
+          "a": "Because $S$ is very small, even $1$–$2\\text{ cm}$ of extra unmeasured lead length adds significant percentage error to $S$, shifting the ammeter range."
         }
       ]
     },
@@ -424,6 +564,34 @@
         {
           "q": "What is the role of the hollow wooden sonometer box?",
           "a": "It acts as a **resonance sound box**, amplifying the faint vibrations of the wire through forced vibrations of the enclosed air column."
+        },
+        {
+          "q": "State the working formula for AC mains frequency $f$ using a sonometer and electromagnet.",
+          "a": "At resonance, wire frequency $n = \\frac{1}{2l}\\sqrt{\\frac{T}{m}} = 2f$, so AC mains frequency is $f = \\frac{n}{2} = \\frac{1}{4l}\\sqrt{\\frac{T}{m}}$, where $T = Mg$ and $m = \\pi r^2 \\rho_{\\text{wire}}$."
+        },
+        {
+          "q": "What type of waves are formed on the sonometer wire, and how is resonance detected?",
+          "a": "**Transverse stationary (standing) waves** are formed between the two bridges. At resonance, amplitude becomes maximum and a tiny inverted V-shaped **paper rider** placed at the midpoint violently flutters and falls off."
+        },
+        {
+          "q": "Why must the electromagnet pole be placed right above the exact midpoint between the two bridges?",
+          "a": "In the fundamental mode, the **antinode** (maximum vibration amplitude) lies at the exact midpoint; placing the magnet there transfers maximum periodic driving energy to the wire."
+        },
+        {
+          "q": "If the suspended load $M$ is increased to $4$ times its value, how does the resonating length $l$ change?",
+          "a": "Since $f = \\text{constant}$, $l \\propto \\sqrt{T} \\propto \\sqrt{M}$. Increasing $M$ by $4\\times$ makes the resonating length **double ($2l$)**."
+        },
+        {
+          "q": "Why is a step-down transformer ($6\\text{ V}$–$12\\text{ V}$ AC) used instead of plugging the electromagnet directly into $220\\text{ V}$ mains?",
+          "a": "Direct $220\\text{ V}$ mains risks electric shock and overheats the low-resistance electromagnet coil; a step-down transformer supplies safe low-voltage AC at the **exact same $50\\text{ Hz}$ frequency**."
+        },
+        {
+          "q": "What is the shape of the $l^2$ versus tension $T$ graph, and what does its slope give?",
+          "a": "Since $l^2 = \\left(\\frac{1}{16 f^2 m}\\right)T$, the graph is a **straight line through the origin** with slope $= \\frac{1}{16 f^2 m}$, from which $f = \\frac{1}{4\\sqrt{m \\cdot \\text{slope}}}$."
+        },
+        {
+          "q": "What happens if the AC supply to the electromagnet is replaced by a DC battery?",
+          "a": "DC creates a **steady (constant)** magnetic pull, so the iron wire bends slightly downward once and stays stationary—no periodic driving force, hence **no sustained vibrations or resonance**."
         }
       ]
     },
@@ -920,6 +1088,34 @@
         {
           "q": "How can you increase the sensitivity of a potentiometer?",
           "a": "By **reducing the potential gradient $k = V/L$**—either by using a longer potentiometer wire or by increasing series rheostat resistance to lower the primary current."
+        },
+        {
+          "q": "State the working principle of a potentiometer and define potential gradient ($k$).",
+          "a": "When a steady current flows through a wire of uniform cross-section, potential drop across any segment is directly proportional to its length: $V = kl$. **Potential gradient** $k = V/l$ is the potential drop per unit length ($\\text{V m}^{-1}$ or $\\text{V cm}^{-1}$)."
+        },
+        {
+          "q": "What essential condition must the auxiliary (driver) battery EMF $E_0$ satisfy compared to the test cells $E_1, E_2$?",
+          "a": "The total potential drop across the potentiometer wire must be **strictly greater** than the EMF of each test cell ($E_0 > E_1, E_2$); otherwise no null point can exist on the wire."
+        },
+        {
+          "q": "Why must the positive terminals of the driver battery and all test cells be connected to the SAME zero end ($A$)?",
+          "a": "This makes the test cell EMF **oppose** the potential drop along wire $AB$ so they can cancel to zero at the null point. Reversing polarity makes them add up, giving one-sided deflection."
+        },
+        {
+          "q": "In the internal-resistance experiment, why is $l_2$ always smaller than $l_1$?",
+          "a": "With shunt $R$ open, the potentiometer balances full open-circuit EMF ($E = kl_1$). Closing $K_2$ draws current through $R$, reducing terminal voltage to $V = E - Ir < E$, so $l_2 = V/k < l_1$."
+        },
+        {
+          "q": "Does the internal resistance $r$ of a cell stay fixed forever, or what factors affect it?",
+          "a": "It increases as the cell ages/discharges, increases with electrode separation, decreases with larger immersed plate area, and depends on electrolyte concentration and temperature."
+        },
+        {
+          "q": "What happens to the balancing length $l$ if you increase the rheostat resistance in the primary (driver) circuit?",
+          "a": "Increasing rheostat resistance reduces driver current $I$ and lowers potential gradient $k = I\\lambda$; hence a **longer wire length $l = E/k$** is needed to balance the same cell EMF."
+        },
+        {
+          "q": "Why is a potentiometer wire usually $400\\text{ cm}$ to $1000\\text{ cm}$ long instead of $100\\text{ cm}$?",
+          "a": "Greater wire length $L$ produces a **smaller potential gradient** ($k = V/L$), spreading the same EMF over a longer balancing length, which sharply increases **sensitivity** and reduces percentage error."
         }
       ]
     },
