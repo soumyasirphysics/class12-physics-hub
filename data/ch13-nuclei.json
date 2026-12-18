@@ -1207,6 +1207,628 @@
       "boards": [
         "WBCHSE"
       ]
+    },
+    {
+      "id": "dr-ch13-ar6",
+      "type": "Assertion-Reason",
+      "year": "CBSE 2025",
+      "q": "Assertion (A): Nuclear density is virtually the same for all atomic nuclei—from light nuclei like $^4_2\\text{He}$ to heavy nuclei like $^{238}_{92}\\text{U}$—and is independent of mass number $A$.\nReason (R): Since nuclear radius obeys $R = R_0 A^{1/3}$, nuclear volume $V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi R_0^3 A$ is directly proportional to $A$, cancelling the mass $M \\approx A m_N$ in $\\rho = \\frac{M}{V} = \\frac{3m_N}{4\\pi R_0^3}$.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Nuclear matter is nearly incompressible, with constant density $\\rho \\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$ across the periodic table.\n2. **Check (R): True** — Both nuclear mass ($\\propto A$) and nuclear volume ($\\propto R^3 \\propto A$) scale linearly with $A$, so $A$ cancels out completely in $\\rho = M/V$.\n3. **\"BECAUSE\" Test:** Nuclear density is independent of $A$ **BECAUSE** $R = R_0 A^{1/3}$ makes volume proportional to $A$, cancelling mass $A m_N$. Direct explanation → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar7",
+      "type": "Assertion-Reason",
+      "year": "ISC 2024",
+      "q": "Assertion (A): The total rest mass of a stable bound atomic nucleus is always greater than the sum of the individual rest masses of its constituent free protons and neutrons.\nReason (R): When free nucleons bind together to form a nucleus, a small fraction of mass (the mass defect $\\Delta m$) is converted into binding energy ($\\Delta m c^2$) and released, making the actual nuclear mass strictly less than the sum of constituent nucleon masses.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — A bound nucleus is always **lighter** than the sum of its separated free protons and neutrons ($M \\lt Zm_p + Nm_n$).\n2. **Check (R): True** — The missing mass $\\Delta m = [Zm_p + (A - Z)m_n] - M$ corresponds to the binding energy released during nuclear formation.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar8",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): Thermonuclear fusion of light nuclei (such as deuterium and tritium) requires extremely high temperatures of the order of $10^7$–$10^9\\text{ K}$.\nReason (R): Positively charged nuclei experience strong electrostatic Coulomb repulsion at close range, so extremely high thermal kinetic energies are needed to bring them within the short range ($\\sim 1$–$2\\text{ fm}$) of the attractive nuclear force.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 0,
+      "exp": "1. **Check (A): True** — Controlled and stellar fusion require ultra-high plasma temperatures to initiate.\n2. **Check (R): True** — Nuclei must overcome the Coulomb barrier ($sim 400\\text{ keV}$ for protons) before short-range nuclear attraction can lock them together.\n3. **\"BECAUSE\" Test:** Fusion demands ultra-high temperatures **BECAUSE** high kinetic energy is essential to overcome electrostatic repulsion and reach the short range of the nuclear force. Direct cause-and-effect → **Option (A)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar9",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The binding energy per nucleon ($E_{bn}$) remains nearly constant ($\\approx 8.0$–$8.75\\text{ MeV}$) for nuclei of intermediate mass numbers ($30 \\lt A \\lt 170$).\nReason (R): This constancy of binding energy per nucleon occurs because the nuclear force is a long-range force that acts equally between every pair of nucleons across the entire nucleus.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — The $E_{bn}$ vs. $A$ curve displays a broad flat plateau around $8.0$–$8.75\\text{ MeV}$ across middle-weight nuclei.\n2. **Check (R): False** — A long-range force would make $E_{bn}$ grow linearly with $A$; constancy proves that the nuclear force is **short-range** and exhibits **saturation** (each nucleon interacts only with its immediate neighbors).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar10",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The strong nuclear force between two protons, two neutrons, or a proton and a neutron at the same separation ($\\sim 1\\text{ fm}$) is practically identical (charge-independent).\nReason (R): In nuclear fission of a heavy nucleus like $^{235}_{92}\\text{U}$, the binding energy per nucleon of the daughter fragments is higher than that of the parent uranium nucleus.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 1,
+      "exp": "1. **Check (A): True** — Nuclear attraction does not depend on electric charge ($F_{nn} \\approx F_{pp} \\approx F_{np}$), though protons also feel a much weaker Coulomb repulsion.\n2. **Check (R): True** — Moving from $A \\approx 235$ ($\\sim 7.6\\text{ MeV/nucleon}$) to $A \\approx 120$ ($\\sim 8.5\\text{ MeV/nucleon}$) increases binding energy per nucleon.\n3. **\"BECAUSE\" Test:** Both statements are independently true, but higher daughter binding energy in fission does NOT explain why the nuclear force is charge-independent. Hence **Option (B)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar11",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): When a heavy nucleus ($A \\approx 240$) splits into two lighter nuclei ($A \\approx 120$ each), a large amount of energy is released.\nReason (R): Energy is released in nuclear fission because the total binding energy of the two lighter daughter nuclei is less than the total binding energy of the original heavy parent nucleus.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 2,
+      "exp": "1. **Check (A): True** — Fission of a heavy nucleus releases roughly $200\\text{ MeV}$ of energy.\n2. **Check (R): False** — Energy is released precisely because the products are **more tightly bound**, meaning the total binding energy of the daughter nuclei is **greater** than that of the parent ($Q = \\text{BE}_{\\text{products}} - \\text{BE}_{\\text{parent}} \\gt 0$).\n3. **Verdict:** (A) is True and (R) is False → **Option (C)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-ar12",
+      "type": "Assertion-Reason",
+      "q": "Assertion (A): The nuclear force between any two nucleons remains strongly attractive even when their center-to-center separation drops below $0.5\\text{ fm}$.\nReason (R): The potential energy between two nucleons reaches a minimum around $r_0 \\approx 0.8\\text{ fm}$; the nuclear force is attractive for $r \\gt 0.8\\text{ fm}$ (up to $\\sim 3\\text{ fm}$) and becomes strongly repulsive for $r \\lt 0.8\\text{ fm}$, preventing the nucleus from collapsing.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "ans": 3,
+      "exp": "1. **Check (A): False** — Below $\\sim 0.8\\text{ fm}$, the nuclear force reverses and becomes intensely **repulsive**.\n2. **Check (R): True** — This repulsive core below $r_0 \\approx 0.8\\text{ fm}$ keeps nucleons at an equilibrium spacing and prevents gravitational/nuclear collapse.\n3. **Verdict:** (A) is False and (R) is True → **Option (D)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq7",
+      "type": "Board PYQ",
+      "year": "CBSE 2025",
+      "q": "Two atomic nuclei have mass numbers in the ratio $8 : 27$. The ratio of their **nuclear radii ($R_1 : R_2$)** and **nuclear densities ($\\rho_1 : \\rho_2$)** are respectively:",
+      "options": [
+        "$2 : 3$ and $1 : 1$",
+        "$2 : 3$ and $8 : 27$",
+        "$4 : 9$ and $1 : 1$",
+        "$8 : 27$ and $1 : 1$"
+      ],
+      "ans": 0,
+      "exp": "Using $R = R_0 A^{1/3}$, $\\frac{R_1}{R_2} = \\left(\\frac{8}{27}\\right)^{1/3} = \\mathbf{2 : 3}$. Because nuclear density is independent of mass number $A$, $\\rho_1 : \\rho_2 = \\mathbf{1 : 1}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq8",
+      "type": "Board PYQ",
+      "year": "CBSE 2023",
+      "q": "According to Einstein's mass–energy equivalence, the energy equivalent of **$1\\text{ atomic mass unit}$ ($1\\text{ u}$)** expressed in $\\text{MeV}$ is approximately:",
+      "options": [
+        "$931.5\\text{ MeV}$",
+        "$1.66\\text{ MeV}$",
+        "$0.511\\text{ MeV}$",
+        "$9.315\\text{ MeV}$"
+      ],
+      "ans": 0,
+      "exp": "Using $1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg}$ and $E = mc^2$: $E = \\frac{(1.6605 \\times 10^{-27})(2.998 \\times 10^8)^2}{1.602 \\times 10^{-13}\\text{ J/MeV}} \\approx \\mathbf{931.5\\text{ MeV}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq9",
+      "type": "Board PYQ",
+      "year": "ISC 2025",
+      "q": "The curve of binding energy per nucleon ($E_{bn}$) versus mass number ($A$) reaches its highest maximum value of approximately **$8.75\\text{ MeV}$** for the most stable nucleus:",
+      "options": [
+        "$^4_2\\text{He}$",
+        "$^{16}_8\\text{O}$",
+        "$^{56}_{26}\\text{Fe}$",
+        "$^{238}_{92}\\text{U}$"
+      ],
+      "ans": 2,
+      "exp": "The binding energy per nucleon curve peaks at **$^{56}_{26}\\text{Fe}$** with $E_{bn} \\approx 8.75\\text{ MeV}$ (dropping gradually to $7.6\\text{ MeV}$ for $^{238}_{92}\\text{U}$).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq10",
+      "type": "Board PYQ",
+      "year": "ISC 2023",
+      "q": "A heavy nucleus $X$ of mass number $A = 240$ and binding energy per nucleon $7.6\\text{ MeV}$ splits into two identical fragments $Y$ and $Z$, each of mass number $120$ and binding energy per nucleon $8.5\\text{ MeV}$. The total energy released in this fission process is:",
+      "options": [
+        "$108\\text{ MeV}$",
+        "$216\\text{ MeV}$",
+        "$180\\text{ MeV}$",
+        "$360\\text{ MeV}$"
+      ],
+      "ans": 1,
+      "exp": "Energy released $Q = \\text{BE}_{\\text{products}} - \\text{BE}_{\\text{parent}} = 2(120 \\times 8.5) - (240 \\times 7.6) = 240(8.5 - 7.6) = 240 \\times 0.9 = \\mathbf{216\\text{ MeV}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq11",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2025",
+      "q": "The pair of nuclides $^{14}_6\\text{C}$ and $^{14}_7\\text{N}$ are examples of:",
+      "options": [
+        "Isotopes",
+        "Isobars",
+        "Isotones",
+        "Isomers"
+      ],
+      "ans": 1,
+      "exp": "Nuclides having the **same mass number ($A = 14$)** but different atomic numbers ($Z = 6$ and $Z = 7$) are called **isobars**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq12",
+      "type": "Board PYQ",
+      "year": "WBCHSE 2023",
+      "q": "Which of the following pairs of atomic nuclei are **isotones** (possessing the exact same number of neutrons)?",
+      "options": [
+        "$^{12}_6\\text{C}$ and $^{14}_6\\text{C}$",
+        "$^{40}_{18}\\text{Ar}$ and $^{40}_{20}\\text{Ca}$",
+        "$^{14}_6\\text{C}$ and $^{16}_8\\text{O}$",
+        "$^1_1\\text{H}$ and $^3_1\\text{H}$"
+      ],
+      "ans": 2,
+      "exp": "For $^{14}_6\\text{C}$, neutron number $N = 14 - 6 = 8$; for $^{16}_8\\text{O}$, $N = 16 - 8 = 8$. Equal neutron number $N$ with different $Z$ defines **isotones**. *(Note: $^{12}_6\\text{C}$ & $^{14}_6\\text{C}$ are isotopes; $^{40}_{18}\\text{Ar}$ & $^{40}_{20}\\text{Ca}$ are isobars.)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq13",
+      "type": "Board PYQ",
+      "year": "CBSE 2021",
+      "q": "The number of **protons** and **neutrons** inside a $^{235}_{92}\\text{U}$ nucleus are respectively:",
+      "options": [
+        "$92$ and $235$",
+        "$92$ and $143$",
+        "$143$ and $92$",
+        "$235$ and $92$"
+      ],
+      "ans": 1,
+      "exp": "Atomic number $Z = \\mathbf{92}$ gives the number of protons, and neutron number $N = A - Z = 235 - 92 = \\mathbf{143}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-pyq14",
+      "type": "Board PYQ",
+      "year": "ISC 2022",
+      "q": "The order of magnitude of the **density of nuclear matter** inside any atomic nucleus is approximately:",
+      "options": [
+        "$10^3\\text{ kg m}^{-3}$",
+        "$10^{10}\\text{ kg m}^{-3}$",
+        "$10^{17}\\text{ kg m}^{-3}$",
+        "$10^{27}\\text{ kg m}^{-3}$"
+      ],
+      "ans": 2,
+      "exp": "Using $R_0 \\approx 1.2 \\times 10^{-15}\\text{ m}$ and $m_N \\approx 1.66 \\times 10^{-27}\\text{ kg}$, $\\rho = \\frac{3m_N}{4\\pi R_0^3} \\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3} \\sim \\mathbf{10^{17}\\text{ kg m}^{-3}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq1",
+      "type": "Numerical MCQ",
+      "q": "The nuclear radius of $^{27}_{13}\\text{Al}$ is measured to be $3.6\\text{ fm}$. The approximate nuclear radius of $^{125}_{52}\\text{Te}$ is:",
+      "options": [
+        "$4.8\\text{ fm}$",
+        "$5.4\\text{ fm}$",
+        "$6.0\\text{ fm}$",
+        "$7.2\\text{ fm}$"
+      ],
+      "ans": 2,
+      "exp": "From $R = R_0 A^{1/3}$, $\\frac{R_2}{R_1} = \\left(\\frac{125}{27}\\right)^{1/3} = \\frac{5}{3} \\implies R_2 = 3.6 \\times \\frac{5}{3} = \\mathbf{6.0\\text{ fm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq2",
+      "type": "Numerical MCQ",
+      "q": "If the radius of a $^{64}_{29}\\text{Cu}$ nucleus is $4.8\\text{ fm}$, then the radius of a $^8_4\\text{Be}$ nucleus is approximately:",
+      "options": [
+        "$1.2\\text{ fm}$",
+        "$2.4\\text{ fm}$",
+        "$3.2\\text{ fm}$",
+        "$9.6\\text{ fm}$"
+      ],
+      "ans": 1,
+      "exp": "Using $\\frac{R_{\\text{Be}}}{R_{\\text{Cu}}} = \\left(\\frac{8}{64}\\right)^{1/3} = \\frac{1}{2} \\implies R_{\\text{Be}} = \\frac{4.8}{2} = \\mathbf{2.4\\text{ fm}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq3",
+      "type": "Numerical MCQ",
+      "q": "According to Einstein's mass–energy relation $E = mc^2$, the energy equivalent of **$1\\text{ g}$** of matter completely converted into energy is ($c = 3 \\times 10^8\\text{ m s}^{-1}$):",
+      "options": [
+        "$9 \\times 10^{16}\\text{ J}$",
+        "$9 \\times 10^{13}\\text{ J}$",
+        "$3 \\times 10^{13}\\text{ J}$",
+        "$9 \\times 10^{10}\\text{ J}$"
+      ],
+      "ans": 1,
+      "exp": "Converting $1\\text{ g} = 10^{-3}\\text{ kg}$: $E = mc^2 = (10^{-3})(3 \\times 10^8)^2 = \\mathbf{9 \\times 10^{13}\\text{ J}}$. *(Trap: $9 \\times 10^{16}\\text{ J}$ is for $1\\text{ kg}$, not $1\\text{ g}$!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq4",
+      "type": "Trap-Check MCQ",
+      "q": "The mass defect of a helium nucleus ($^4_2\\text{He}$) is $\\Delta m = 0.0304\\text{ u}$. Taking $1\\text{ u} = 931.5\\text{ MeV}$, the **binding energy per nucleon** of $^4_2\\text{He}$ is approximately:",
+      "options": [
+        "$28.3\\text{ MeV}$",
+        "$14.15\\text{ MeV}$",
+        "$7.08\\text{ MeV}$",
+        "$3.54\\text{ MeV}$"
+      ],
+      "ans": 2,
+      "exp": "Total binding energy $E_b = 0.0304 \\times 931.5 \\approx 28.32\\text{ MeV}$. Dividing by mass number $A = 4$ gives $E_{bn} = \\frac{28.32}{4} = \\mathbf{7.08\\text{ MeV}}$. *(Trap: $28.3\\text{ MeV}$ is the total binding energy, not per nucleon!)*",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq5",
+      "type": "Numerical MCQ",
+      "q": "Two deuterons ($^2_1\\text{H}$), each having a binding energy per nucleon of $1.1\\text{ MeV}$, fuse to form a single $^4_2\\text{He}$ nucleus whose binding energy per nucleon is $7.0\\text{ MeV}$. The net energy released in this fusion reaction is:",
+      "options": [
+        "$5.9\\text{ MeV}$",
+        "$11.8\\text{ MeV}$",
+        "$23.6\\text{ MeV}$",
+        "$32.4\\text{ MeV}$"
+      ],
+      "ans": 2,
+      "exp": "Initial total BE $= 2 \\times (2 \\times 1.1) = 4.4\\text{ MeV}$; final total BE $= 4 \\times 7.0 = 28.0\\text{ MeV}$. Energy released $Q = 28.0 - 4.4 = \\mathbf{23.6\\text{ MeV}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq6",
+      "type": "Trap-Check MCQ",
+      "q": "Nucleus $P$ ($A = 56$) has a total binding energy of $490\\text{ MeV}$, whereas nucleus $Q$ ($A = 238$) has a total binding energy of $1809\\text{ MeV}$. Which statement correctly compares their nuclear stability?",
+      "options": [
+        "Nucleus $Q$ is more stable because its total binding energy is much larger",
+        "Nucleus $P$ is more stable because its binding energy per nucleon ($8.75\\text{ MeV}$) is greater than that of $Q$ ($7.60\\text{ MeV}$)",
+        "Both nuclei have identical stability",
+        "Nuclear stability depends solely on proton number $Z$"
+      ],
+      "ans": 1,
+      "exp": "Stability is determined by **binding energy per nucleon**, NOT total binding energy. Since $E_{bn}(P) = \\frac{490}{56} = 8.75\\text{ MeV} \\gt E_{bn}(Q) = \\frac{1809}{238} \\approx 7.60\\text{ MeV}$, **nucleus $P$ is more stable**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq7",
+      "type": "Numerical MCQ",
+      "q": "In the thermal-neutron-induced nuclear fission reaction $^1_0\\text{n} + ^{235}_{92}\\text{U} \\to ^{141}_{56}\\text{Ba} + ^{92}_{36}\\text{Kr} + x\\,^1_0\\text{n}$, the number of neutrons ($x$) released is:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "ans": 2,
+      "exp": "Conserving total mass number $A$: $1 + 235 = 141 + 92 + x \\implies 236 = 233 + x \\implies x = \\mathbf{3}$ (charge conservation $92 = 56 + 36$ is also satisfied).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq8",
+      "type": "Numerical MCQ",
+      "q": "In the deuterium–tritium fusion reaction $^2_1\\text{H} + ^3_1\\text{H} \\to ^4_2\\text{He} + X + 17.6\\text{ MeV}$, the unknown emitted particle $X$ is:",
+      "options": [
+        "A proton ($^1_1\\text{H}$)",
+        "A neutron ($^1_0\\text{n}$)",
+        "An electron ($^0_{-1}e$)",
+        "A positron ($^0_{+1}e$)"
+      ],
+      "ans": 1,
+      "exp": "Balancing mass number ($2 + 3 = 4 + A_X \\implies A_X = 1$) and atomic number ($1 + 1 = 2 + Z_X \\implies Z_X = 0$) uniquely identifies $X$ as a **neutron ($^1_0\\text{n}$)**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq9",
+      "type": "Conceptual MCQ",
+      "q": "On the binding energy per nucleon ($E_{bn}$) versus mass number ($A$) graph, sharp local peaks appear above neighboring elements at $^4_2\\text{He}$, $^{12}_6\\text{C}$, and $^{16}_8\\text{O}$. These peaks signify that:",
+      "options": [
+        "These even–even nuclei are exceptionally stable compared to their immediate neighbors",
+        "These nuclei readily undergo spontaneous fission at room temperature",
+        "The strong nuclear force vanishes inside these nuclei",
+        "These nuclei possess zero mass defect"
+      ],
+      "ans": 0,
+      "exp": "The sharp upward spikes at $^4_2\\text{He}$, $^{12}_6\\text{C}$, and $^{16}_8\\text{O}$ show that these tightly paired nuclei are **exceptionally stable** relative to adjacent mass numbers.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq10",
+      "type": "Numerical MCQ",
+      "q": "In a nuclear reaction $A + B \\to C + D$, the total rest mass of the reactants exceeds the total rest mass of the products by $0.005\\text{ u}$. Taking $1\\text{ u} = 931.5\\text{ MeV}$, the $Q$-value of this reaction is:",
+      "options": [
+        "$+4.66\\text{ MeV}$ (exothermic)",
+        "$-4.66\\text{ MeV}$ (endothermic)",
+        "$+46.6\\text{ MeV}$ (exothermic)",
+        "$-46.6\\text{ MeV}$ (endothermic)"
+      ],
+      "ans": 0,
+      "exp": "Using $Q = (m_{\\text{reactants}} - m_{\\text{products}}) \\times 931.5\\text{ MeV} = (+0.005)(931.5) = \\mathbf{+4.66\\text{ MeV}}$. Positive $Q$ means energy is released (**exothermic**).",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq11",
+      "type": "Conceptual MCQ",
+      "q": "If the $Q$-value of a nuclear reaction is **negative** ($Q \\lt 0$), which statement is necessarily true?",
+      "options": [
+        "The total mass of products is less than the total mass of reactants, and energy is released",
+        "The total mass of products is greater than the total mass of reactants, so external kinetic energy must be supplied (endothermic)",
+        "The reaction violates the law of conservation of mass–energy",
+        "The reaction occurs spontaneously without any input energy"
+      ],
+      "ans": 1,
+      "exp": "Negative $Q = (m_i - m_f)c^2 \\lt 0$ implies $m_f \\gt m_i$: kinetic energy is absorbed and converted into extra rest mass, making the reaction **endothermic**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq12",
+      "type": "Conceptual MCQ",
+      "q": "Why are **slow (thermal) neutrons** far more effective than protons or $\\alpha$-particles for triggering fission in $^{235}_{92}\\text{U}$?",
+      "options": [
+        "Neutrons have much greater mass than $\\alpha$-particles",
+        "Neutrons are electrically neutral and experience no electrostatic Coulomb repulsion from the positively charged uranium nucleus",
+        "Neutrons always travel at the speed of light $c$",
+        "Neutrons carry a negative electric charge that attracts the uranium nucleus"
+      ],
+      "ans": 1,
+      "exp": "Being **electrically neutral**, even very slow thermal neutrons ($E \\approx 0.025\\text{ eV}$) face zero Coulomb barrier and can easily penetrate the $^{235}_{92}\\text{U}$ nucleus to induce fission.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq13",
+      "type": "Conceptual MCQ",
+      "q": "Which of the following statements about the **strong nuclear force** is **INCORRECT**?",
+      "options": [
+        "It is the strongest of all fundamental forces in nature at separations of $\\sim 1\\text{ fm}$",
+        "It is practically charge-independent ($F_{nn} \\approx F_{pp} \\approx F_{np}$)",
+        "It is a short-range force that drops rapidly to zero beyond a few femtometres",
+        "It strictly obeys an inverse-square law ($F \\propto 1/r^2$) at all distances"
+      ],
+      "ans": 3,
+      "exp": "Unlike gravitational and electrostatic forces, the strong nuclear force is a **non-central, short-range force** that decays exponentially with distance and does **NOT** obey the inverse-square law.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq14",
+      "type": "Numerical MCQ",
+      "q": "The total binding energy of a deuteron ($^2_1\\text{H}$) is $2.22\\text{ MeV}$. What is the minimum energy of a $\\gamma$-ray photon required to split a deuteron completely into a free proton and a free neutron?",
+      "options": [
+        "$1.11\\text{ MeV}$",
+        "$2.22\\text{ MeV}$",
+        "$4.44\\text{ MeV}$",
+        "$931.5\\text{ MeV}$"
+      ],
+      "ans": 1,
+      "exp": "By definition, the **binding energy** ($2.22\\text{ MeV}$) is the minimum energy required to break a bound nucleus completely into its separated constituent nucleons.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq15",
+      "type": "Conceptual MCQ",
+      "q": "What is the primary physical process responsible for the immense energy continuously generated inside the core of the **Sun**?",
+      "options": [
+        "Controlled nuclear fission of $^{235}_{92}\\text{U}$ nuclei",
+        "Thermonuclear fusion of four protons (hydrogen nuclei) into a $^4_2\\text{He}$ nucleus via the proton–proton cycle",
+        "Chemical combustion of hydrogen and oxygen gases",
+        "Electrostatic discharge between solar plasma layers"
+      ],
+      "ans": 1,
+      "exp": "Inside the Sun's core ($T \\approx 1.5 \\times 10^7\\text{ K}$), four protons fuse through the **proton–proton cycle** into a $^4_2\\text{He}$ nucleus, releasing $\\approx 26.7\\text{ MeV}$ per cycle.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq16",
+      "type": "Numerical MCQ",
+      "q": "Each fission of a $^{235}_{92}\\text{U}$ nucleus releases approximately $200\\text{ MeV}$ ($3.2 \\times 10^{-11}\\text{ J}$) of energy. How many fissions must occur **per second** to produce a steady power output of $3.2\\text{ MW}$ ($3.2 \\times 10^6\\text{ W}$)?",
+      "options": [
+        "$10^{14}$",
+        "$10^{15}$",
+        "$10^{17}$",
+        "$10^{19}$"
+      ],
+      "ans": 2,
+      "exp": "Rate of fission $\\frac{N}{t} = \\frac{P}{E} = \\frac{3.2 \\times 10^6\\text{ J s}^{-1}}{3.2 \\times 10^{-11}\\text{ J}} = \\mathbf{10^{17}\\text{ fissions s}^{-1}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq17",
+      "type": "Trap-Check MCQ",
+      "q": "Comparing a single nuclear fission of $^{235}_{92}\\text{U}$ ($\\sim 200\\text{ MeV}$) with a single deuterium–tritium nuclear fusion ($\\sim 17.6\\text{ MeV}$), which statement is **CORRECT**?",
+      "options": [
+        "Fission releases more energy per reaction, while fusion releases more energy per nucleon (and per unit mass of fuel)",
+        "Fusion releases more energy per single reaction than fission",
+        "Fission releases more energy per unit mass of fuel than fusion",
+        "Both processes release the exact same energy per nucleon"
+      ],
+      "ans": 0,
+      "exp": "Per reaction, fission releases more ($200\\text{ MeV} \\gt 17.6\\text{ MeV}$); however, dividing by nucleon count shows fusion releases **$\\sim 3.5\\text{ MeV/nucleon}$** versus only **$\\sim 0.85\\text{ MeV/nucleon}$** for fission—making fusion far richer **per nucleon and per kilogram of fuel**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq18",
+      "type": "Numerical MCQ",
+      "q": "One atomic mass unit ($1\\text{ u}$) is defined as $\\frac{1}{12}$ of the mass of an unbound neutral carbon-12 ($^{12}_6\\text{C}$) atom. Its value in SI units (kilograms) is approximately:",
+      "options": [
+        "$9.11 \\times 10^{-31}\\text{ kg}$",
+        "$1.66 \\times 10^{-27}\\text{ kg}$",
+        "$1.60 \\times 10^{-19}\\text{ kg}$",
+        "$6.02 \\times 10^{-23}\\text{ kg}$"
+      ],
+      "ans": 1,
+      "exp": "Since $1\\text{ mole}$ of $^{12}\\text{C}$ ($6.022 \\times 10^{23}$ atoms) has mass $12\\text{ g} = 0.012\\text{ kg}$, $1\\text{ u} = \\frac{1}{12}\\left(\\frac{0.012}{6.022 \\times 10^{23}}\\right) \\approx \\mathbf{1.66 \\times 10^{-27}\\text{ kg}}$.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
+    },
+    {
+      "id": "dr-ch13-mcq19",
+      "type": "Numerical MCQ",
+      "q": "If the mass number $A$ of a nucleus increases by a factor of **$8$**, then its **nuclear volume ($V$)** and **nuclear surface area ($S$)** increase by factors of respectively:",
+      "options": [
+        "$2$ and $4$",
+        "$8$ and $4$",
+        "$8$ and $8$",
+        "$4$ and $2$"
+      ],
+      "ans": 1,
+      "exp": "From $R = R_0 A^{1/3}$, radius doubles ($8^{1/3} = 2$). Therefore volume $V \\propto R^3 \\propto A$ increases by **$8$**, while surface area $S \\propto R^2 \\propto A^{2/3} = 8^{2/3}$ increases by **$4$**.",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ]
     }
   ],
   "questions": [
