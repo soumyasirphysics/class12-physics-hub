@@ -1203,7 +1203,6 @@
       "ans": 2,
       "exp": "The first Polaroid halves unpolarized light to $I_1 = \\frac{I_0}{2}$. By Malus's Law, the second Polaroid transmits $I_2 = I_1 \\cos^2 60^\\circ = \\frac{I_0}{2}\\left(\\frac{1}{2}\\right)^2 = \\mathbf{\\frac{I_0}{8}}$. *(Trap: forgetting the first $1/2$ factor wrongly gives $I_0/4$!)*",
       "boards": [
-        "ISC",
         "WBCHSE"
       ]
     }
