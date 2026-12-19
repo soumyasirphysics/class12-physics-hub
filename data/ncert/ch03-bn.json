@@ -1,0 +1,374 @@
+{
+  "chapter": 3,
+  "lang": "bn",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch03-01",
+      "bucket": "ponder",
+      "ref": "NCERT 3.5 ও অনুশীলনী 3.13 • Points to Ponder",
+      "marks": "2M • #1 ধারণামূলক রিপিট",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "ইলেকট্রনের বিচলন বেগ মাত্র ~1 mm/s হওয়া সত্ত্বেও সুইচ টেপার সাথে সাথে বাল্ব জ্বলে ওঠে কেন?",
+      "q": "তামার তারে ইলেকট্রনের বিচলন বেগ $v_d$ মাত্র কয়েক $\\text{mm s}^{-1}$ (তাদের এলোমেলো তাপীয় বেগ $\\sim 10^5\\text{ m s}^{-1}$-এর তুলনায় অত্যন্ত কম)। তবুও সুইচ অন করার প্রায় **তাৎক্ষণিকভাবে** ঘরের বাল্ব জ্বলে ওঠে কেন?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "সুইচ অন করার সাথে সাথে সমগ্র বর্তনী জুড়ে প্রায় **আলোর বেগে** ($\\sim 3 \\times 10^8\\text{ m s}^{-1}$) একটি তড়িৎক্ষেত্র $\\vec{E}$ প্রতিষ্ঠিত হয়।",
+        "ধাতব তার সর্বদাই প্রচুর মুক্ত ইলেকট্রনে পূর্ণ থাকে ($n \\sim 10^{28}\\text{ m}^{-3}$), তাই বাল্বের ফিলামেন্টের ভেতরে থাকা ইলেকট্রনসহ সমস্ত ইলেকট্রন **একযোগে** বিচলিত হতে শুরু করে—কোনো ইলেকট্রনকে সুইচ থেকে বাল্ব পর্যন্ত ছুটে আসতে হয় না।",
+        "$v_d$ অতি ক্ষুদ্র হলেও মুক্ত ইলেকট্রনের ঘনত্ব $n$ বিশাল ($\\sim 10^{28}\\text{ m}^{-3}$) হওয়ায় $I = neAv_d$-এর মান অ্যাম্পিয়ার ক্রমের হয়।"
+      ],
+      "trap": "কখনোই লিখবে না যে \"ইলেকট্রন আলোর বেগে ছোটে\" বা \"তাপীয় বেগের কারণে তড়িৎ প্রবাহ হয়\"—এলোমেলো তাপীয় বেগের গড় শূন্য; কেবল তড়িৎক্ষেত্রের সংকেত আলোর বেগে সঞ্চালিত হয়।"
+    },
+    {
+      "id": "nc-ch03-02",
+      "bucket": "ponder",
+      "ref": "NCERT 3.2 ও Points to Ponder",
+      "marks": "2M • A-R ফাঁদ",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "তড়িৎ প্রবাহমাত্রা স্কেলার রাশি কিন্তু প্রবাহ ঘনত্ব j ভেক্টর রাশি কেন?",
+      "q": "তড়িৎ প্রবাহের মান ও প্রবাহের নির্দিষ্ট অভিমুখ থাকা সত্ত্বেও একে **স্কেলার** রাশি ধরা হয় কেন? **প্রবাহ ঘনত্ব ($\\vec{j}$)**-এর সাথে এর পার্থক্য দেখাও।",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "প্রকৃত ভেক্টর রাশিকে অবশ্যই **ভেক্টর যোগের ত্রিভুজ বা সামান্তরিক সূত্র** মেনে চলতে হয়। $I_1$ ও $I_2$ প্রবাহবাহী দুটি তার যেকোনো কোণ $\\theta$-তে একটি সংযোগবিন্দুতে মিলিত হলেও বহির্গামী প্রবাহ সর্বদা সাধারণ বীজগাণিতিক যোগফল $I = I_1 + I_2$ হয়, যা কোণ $\\theta$-এর ওপর নির্ভরশীল নয়।",
+        "তাই তড়িৎ প্রবাহমাত্রা $I$ একটি **স্কেলার রাশি** (বর্তনী চিত্রে তীরচিহ্ন কেবল আধান প্রবাহের অভিমুখ বোঝায়, ভেক্টর দিক নয়)।",
+        "অন্যদিকে, **প্রবাহ ঘনত্ব** $\\vec{j} = \\sigma\\vec{E}$ (প্রবাহের লম্ব প্রতি একক ক্ষেত্রফলের প্রবাহমাত্রা, $I = \\vec{j}\\cdot\\vec{A}$) একটি **ভেক্টর রাশি**, যার অভিমুখ ধনাত্মক আধানের গতির দিকে ($\\vec{E}$-এর অভিমুখে)।"
+      ],
+      "trap": "ভুলেও লিখবে না \"প্রবাহের অভিমুখ নেই তাই এটি স্কেলার\"—সঠিকভাবে লিখবে যে এটি **ভেক্টর যোগের সূত্র মেনে চলে না**।"
+    },
+    {
+      "id": "nc-ch03-03",
+      "bucket": "ponder",
+      "ref": "NCERT 3.8 • উপাদান নির্বাচন ক্লাসিক",
+      "marks": "2M • নিশ্চিত 2M প্রশ্ন",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "আদর্শ রোধ কুণ্ডলী তৈরিতে ম্যাঙ্গানিন / কনস্ট্যানটান সংকর ধাতু ব্যবহার করা হয় কেন?",
+      "q": "আদর্শ রোধ কুণ্ডলী ও রোধ বাক্স (Resistance box) তৈরিতে তামার মতো বিশুদ্ধ ধাতুর বদলে **ম্যাঙ্গানিন (Manganin)** বা **কনস্ট্যানটান (Constantan)** সংকর ধাতু ব্যবহার করা হয় কেন?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "**রোধাঙ্কের উষ্ণতা গুণাঙ্ক প্রায় শূন্য ($\\alpha \\approx 0$):** ঘরের তাপমাত্রা বা জুলের তাপীয় ক্রিয়ার ফলে উষ্ণতা পরিবর্তিত হলেও এদের রোধ প্রায় অপরিবর্তিত থাকে।",
+        "**উচ্চ রোধাঙ্ক ($\\rho$):** ছোট দৈর্ঘ্যের সংকর তার ব্যবহার করেই কম জায়গায় উচ্চ মানের আদর্শ রোধ তৈরি করা যায়।"
+      ],
+      "trap": "পূর্ণ ২/২ নম্বর পেতে **দুটি কারণই** (নগণ্য $\\alpha$ এবং উচ্চ $\\rho$) উল্লেখ করবে—কেবল একটি লিখলে ১ নম্বর কাটা যায়।"
+    },
+    {
+      "id": "nc-ch03-04",
+      "bucket": "ponder",
+      "ref": "NCERT 3.12 ও অনুশীলনী 3.13(b) • অসম প্রস্থচ্ছেদের ফাঁদ",
+      "marks": "2M • হাই-ফ্রিকোয়েন্সি A-R",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "কার্শফের সংরক্ষণ সূত্র এবং অসম প্রস্থচ্ছেদের পরিবাহীতে স্থায়ী প্রবাহ",
+      "q": "(ক) কার্শফের **সংযোগ সূত্র (Junction Rule)** এবং **বদ্ধ লুপ সূত্র (Loop Rule)** কোন দুটি মৌলিক সংরক্ষণ নীতির ওপর প্রতিষ্ঠিত?\n(খ) অসম প্রস্থচ্ছেদবিশিষ্ট একটি ধাতব পরিবাহীর মধ্য দিয়ে স্থায়ী তড়িৎ প্রবাহ চলছে। **প্রবাহমাত্রা ($I$), প্রবাহ ঘনত্ব ($j$), তড়িৎক্ষেত্র ($E$) এবং বিচলন বেগ ($v_d$)**—এদের মধ্যে কোনটি সমগ্র পরিবাহী বরাবর ধ্রুবক থাকবে?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(ক) **সংযোগ সূত্র ($\\sum I = 0$):** **তড়িৎ আধানের সংরক্ষণ নীতি** (স্থায়ী অবস্থায় সংযোগবিন্দুতে আধান জমতে পারে না)। **লুপ সূত্র ($\\sum \\Delta V = 0$):** **শক্তির সংরক্ষণ নীতি** (স্থিরতড়িৎ ক্ষেত্র সংরক্ষী)।",
+        "(খ) কেবল **প্রবাহমাত্রা ($I$)** সমগ্র পরিবাহী বরাবর ধ্রুবক থাকে।",
+        "বাকি তিনটি রাশি প্রস্থচ্ছেদের ক্ষেত্রফল $A$-এর ব্যস্তানুপাতিক: $j = \\frac{I}{A} \\propto \\frac{1}{A}$, $E = \\rho j = \\frac{\\rho I}{A} \\propto \\frac{1}{A}$ এবং $v_d = \\frac{I}{neA} \\propto \\frac{1}{A}$ (সরু প্রান্তে তিনটিই বৃদ্ধি পায়)।"
+      ],
+      "trap": "অনেকেই ভাবে পরিবাহীর ভেতর $E$ বা $v_d$ ধ্রুবক থাকে—এটি ভুল! প্রস্থচ্ছেদ $A$ পরিবর্তিত হলে কেবল **$I$** ধ্রুবক থাকে।"
+    },
+    {
+      "id": "nc-ch03-05",
+      "bucket": "numerical",
+      "ref": "NCERT সমাধানকৃত উদাহরণ 3.1",
+      "marks": "3M • বিচলন বেগ ক্লাসিক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "তামার তারে মুক্ত ইলেকট্রনের গড় বিচলন বেগ ও তাপীয় বেগের তুলনা",
+      "q": "$A = 1.0 \\times 10^{-7}\\text{ m}^2$ প্রস্থচ্ছেদযুক্ত একটি তামার তারের মধ্য দিয়ে $I = 1.5\\text{ A}$ তড়িৎ প্রবাহিত হচ্ছে। প্রতিটি তামার পরমাণু প্রায় একটি করে মুক্ত ইলেকট্রন দান করে ধরে নিয়ে ইলেকট্রনের গড় বিচলন বেগ নির্ণয় করো (তামার ঘনত্ব $= 9.0 \\times 10^3\\text{ kg m}^{-3}$, পারমাণবিক ভর $= 63.5\\text{ u}$)। $300\\text{ K}$ উষ্ণতায় ইলেকট্রনের তাপীয় বেগের ($\\sim 10^5\\text{ m s}^{-1}$) সাথে এর তুলনা করো।",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "প্রতি ঘনমিটারে তামার পরমাণুর সংখ্যা (= মুক্ত ইলেকট্রন ঘনত্ব): $n = \\frac{N_A \\cdot \\rho_m}{M} = \\frac{(6.023 \\times 10^{23})(9.0 \\times 10^3)}{63.5 \\times 10^{-3}} \\approx 8.5 \\times 10^{28}\\text{ m}^{-3}$।",
+        "$I = neAv_d$ থেকে: $v_d = \\frac{I}{neA} = \\frac{1.5}{(8.5 \\times 10^{28})(1.6 \\times 10^{-19})(1.0 \\times 10^{-7})}$।",
+        "হরের মান: $8.5 \\times 1.6 \\times 10^2 = 1.36 \\times 10^3$। অতএব $v_d = \\frac{1.5}{1.36 \\times 10^3} \\approx \\mathbf{1.1 \\times 10^{-3}\\text{ m s}^{-1}}$ ($1.1\\text{ mm s}^{-1}$)।",
+        "**তুলনা:** ইলেকট্রনের বিচলন বেগ $v_d$ তাদের এলোমেলো তাপীয় বেগের ($\\sim 10^5\\text{ m s}^{-1}$) তুলনায় প্রায় $10^{-8}$ গুণ ক্ষুদ্র।"
+      ],
+      "trap": "তামার মোলার ভর অবশ্যই **কেজি**-তে ($63.5 \\times 10^{-3}\\text{ kg mol}^{-1}$) নেবে, গ্রামে নয়—$10^{-3}$ ভুলে গেলে উত্তর ১০০০ গুণ ভুল আসবে!"
+    },
+    {
+      "id": "nc-ch03-06",
+      "bucket": "numerical",
+      "ref": "NCERT অনুশীলনী 3.5 • রিপিট ক্লাসিক",
+      "marks": "2M / 3M • বোর্ড নিশ্চিত অঙ্ক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "রোধ বৃদ্ধি (100 Ω → 117 Ω) থেকে হিটিং কুণ্ডলীর কার্যকরী উষ্ণতা নির্ণয়",
+      "q": "ঘরের উষ্ণতায় ($T_1 = 27.0^\\circ\\text{C}$) একটি হিটিং উপাদানের রোধ $R_1 = 100\\,\\Omega$। উপাদানটির রোধ বৃদ্ধি পেয়ে $R_2 = 117\\,\\Omega$ হলে তখন তার উষ্ণতা কত হবে? উপাদানের রোধের উষ্ণতা গুণাঙ্ক $\\alpha = 1.70 \\times 10^{-4}\\text{ }^\\circ\\text{C}^{-1}$।",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "রৈখিক উষ্ণতা সম্পর্ক: $R_2 = R_1[1 + \\alpha(T_2 - T_1)] \\implies T_2 - T_1 = \\frac{R_2 - R_1}{R_1 \\alpha}$।",
+        "মান বসিয়ে: $T_2 - 27.0 = \\frac{117 - 100}{100 \\times 1.70 \\times 10^{-4}} = \\frac{17}{1.70 \\times 10^{-2}} = 1000^\\circ\\text{C}$।",
+        "হিটিং উপাদানটির চূড়ান্ত উষ্ণতা: $T_2 = 1000 + 27.0 = \\mathbf{1027^\\circ\\text{C}}$।"
+      ],
+      "trap": "কেবল $\\Delta T = 1000^\\circ\\text{C}$ বের করেই থেমে যেও না! চূড়ান্ত উষ্ণতা পেতে অবশ্যই প্রাথমিক উষ্ণতা $T_1 = 27^\\circ\\text{C}$ যোগ করে $1027^\\circ\\text{C}$ লিখবে।"
+    },
+    {
+      "id": "nc-ch03-07",
+      "bucket": "numerical",
+      "ref": "NCERT অনুশীলনী 3.8 • চিহ্ন-ফাঁদ ক্লাসিক",
+      "marks": "3M • শীর্ষ কোষ অঙ্ক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "120 V DC উৎস দিয়ে 8 V সঞ্চয়ী ব্যাটারি চার্জিং (V = ε + Ir ফাঁদ)",
+      "q": "$8.0\\text{ V}$ তড়িচ্চালক বল ও $0.5\\,\\Omega$ অভ্যন্তরীণ রোধবিশিষ্ট একটি সঞ্চয়ী ব্যাটারিকে $15.5\\,\\Omega$ শ্রেণি রোধকের সাহায্যে একটি $120\\text{ V}$ DC উৎস দিয়ে **চার্জ** করা হচ্ছে। (ক) চার্জিং চলাকালীন ব্যাটারিটির প্রান্তীয় বিভব-প্রভেদ কত? (খ) চার্জিং বর্তনীতে শ্রেণি রোধক ব্যবহারের উদ্দেশ্য কী?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 158\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"54,72 54,32 124,32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"204,32 274,32 274,62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"54,82 54,126 274,126 274,110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"274\" y1=\"72\" x2=\"274\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"124\" y=\"23\" width=\"80\" height=\"18\" rx=\"3\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"2\"/><text x=\"164\" y=\"36\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">R = 15.5 Ω</text><line x1=\"40\" y1=\"72\" x2=\"68\" y2=\"72\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><line x1=\"46\" y1=\"82\" x2=\"62\" y2=\"82\" stroke=\"#ef4444\" stroke-width=\"3.8\"/><text x=\"37\" y=\"68\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"38\" y=\"92\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">−</text><text x=\"8\" y=\"81\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">120 V</text><line x1=\"260\" y1=\"62\" x2=\"288\" y2=\"62\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><line x1=\"266\" y1=\"72\" x2=\"282\" y2=\"72\" stroke=\"#f59e0b\" stroke-width=\"3.8\"/><text x=\"292\" y=\"65\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">+ 8 V</text><text x=\"292\" y=\"77\" font-size=\"11\" font-weight=\"800\" fill=\"#f59e0b\">−</text><rect x=\"265\" y=\"84\" width=\"18\" height=\"26\" rx=\"2\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><text x=\"288\" y=\"101\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">r=0.5Ω</text><polygon points=\"104,32 95,28 95,36\" fill=\"#10b981\"/><polygon points=\"274,54 270,45 278,45\" fill=\"#10b981\"/><text x=\"72\" y=\"21\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">I = 7 A →</text><text x=\"164\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">(+) প্রান্তে প্রবাহ প্রবেশ করে</text><text x=\"164\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">V = ε + Ir = 11.5 V</text></svg>",
+      "steps": [
+        "চার্জিং-এর সময় $120\\text{ V}$ উৎস $8.0\\text{ V}$ ব্যাটারির বিপরীতে কাজ করে, তাই কার্যকরী লব্ধি তড়িচ্চালক বল $\\varepsilon_{\\text{net}} = 120 - 8.0 = 112\\text{ V}$।",
+        "বর্তনীর মোট রোধ: $R_{\\text{total}} = R + r = 15.5 + 0.5 = 16.0\\,\\Omega$।",
+        "ব্যাটারির ধনাত্মক প্রান্তে **প্রবেশকারী** চার্জিং প্রবাহ: $I = \\frac{112}{16.0} = \\mathbf{7.0\\text{ A}}$।",
+        "(ক) **চার্জিং অবস্থায় প্রান্তীয় বিভব:** $V = \\varepsilon + Ir = 8.0 + (7.0)(0.5) = 8.0 + 3.5 = \\mathbf{11.5\\text{ V}}$।",
+        "(খ) **শ্রেণি রোধকের উদ্দেশ্য:** এটি চার্জিং প্রবাহকে নিরাপদ সীমায় ($7\\text{ A}$) নিয়ন্ত্রণ করে। এটি না থাকলে প্রবাহ $112/0.5 = 224\\text{ A}$ হয়ে ব্যাটারিকে অতিরিক্ত উত্তপ্ত করে নষ্ট করে দিত।"
+      ],
+      "trap": "অধ্যায় ৩-এর #১ চিহ্ন-ভুল! **ডিসচার্জিং**-এ $V = \\varepsilon - Ir$, কিন্তু **চার্জিং**-এ প্রবাহ $+$ প্রান্তে প্রবেশ করে বলে **$V = \\varepsilon + Ir \\gt \\varepsilon$** হয়!"
+    },
+    {
+      "id": "nc-ch03-08",
+      "bucket": "numerical",
+      "ref": "NCERT অনুশীলনী 3.9 • আইকনিক 5M KVL",
+      "marks": "5M • নিশ্চিত কার্শফ অঙ্ক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "10 V অসমতুল্য ব্রিজ বর্তনীতে কার্শফের সূত্র প্রয়োগ (৬টি শাখার প্রবাহ নির্ণয়)",
+      "q": "নিচের চিত্রে প্রদর্শিত বর্তনীর প্রতিটি শাখায় তড়িৎ প্রবাহমাত্রা নির্ণয় করো ($AB = 10\\,\\Omega$, $BC = 5\\,\\Omega$, $AD = 5\\,\\Omega$, $DC = 10\\,\\Omega$, $BD = 5\\,\\Omega$, এবং $A$ ও $C$-এর মধ্যে $10\\,\\Omega$ রোধকের সাথে শ্রেণিতে যুক্ত $10\\text{ V}$ ব্যাটারি)।",
+      "qSvg": "<svg viewBox=\"0 0 340 202\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"76\" y1=\"84\" x2=\"170\" y2=\"26\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"26\" x2=\"264\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"76\" y1=\"84\" x2=\"170\" y2=\"142\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"142\" x2=\"264\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"104\" x2=\"170\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"162\" y=\"64\" width=\"16\" height=\"40\" rx=\"2\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><polyline points=\"76,84 76,176 126,176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"134\" y1=\"176\" x2=\"188\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"232,176 264,176 264,84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"164\" x2=\"126\" y2=\"188\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><line x1=\"134\" y1=\"169\" x2=\"134\" y2=\"183\" stroke=\"#ef4444\" stroke-width=\"3.6\"/><rect x=\"188\" y=\"168\" width=\"44\" height=\"16\" rx=\"2\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><circle cx=\"76\" cy=\"84\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"26\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"264\" cy=\"84\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"142\" r=\"3.2\" fill=\"currentColor\"/><text x=\"58\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"170\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">B</text><text x=\"273\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">C</text><text x=\"170\" y=\"157\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">D</text><text x=\"98\" y=\"47\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 Ω</text><text x=\"224\" y=\"47\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">5 Ω</text><text x=\"100\" y=\"128\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">5 Ω</text><text x=\"222\" y=\"128\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 Ω</text><text x=\"184\" y=\"88\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">5 Ω</text><text x=\"114\" y=\"170\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"139\" y=\"170\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">−</text><text x=\"130\" y=\"199\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">10 V</text><text x=\"210\" y=\"199\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 Ω</text></svg>",
+      "svg": "",
+      "steps": [
+        "ব্রিজের প্রতিসাম্য ব্যবহার করো ($A \\leftrightarrow C$ ও $B \\leftrightarrow D$ অদলবদল করলে রোধ অপরিবর্তিত থাকে): ধরি $AB$ (ও নির্গমন $DC$) শাখায় প্রবাহ $I_1$, $AD$ (ও নির্গমন $BC$) শাখায় $I_2$, ব্যাটারির মোট প্রবাহ $I = I_1 + I_2$, এবং $D \\to B$ বরাবর প্রবাহ $I_3 = I_2 - I_1$।",
+        "**$ABDA$ লুপে (KVL):** $10I_1 - 5I_3 - 5I_2 = 0 \\implies 2I_1 - (I_2 - I_1) - I_2 = 0 \\implies 3I_1 = 2I_2 \\implies I_2 = \\frac{3}{2}I_1$।",
+        "**বহিঃস্থ লুপে ($10\\text{ V} \\to A \\to D \\to C \\to 10\\,\\Omega$):** $10(I_1 + I_2) + 5I_2 + 10I_1 = 10 \\implies 20I_1 + 15I_2 = 10$।",
+        "$I_2 = \\frac{3}{2}I_1$ বসিয়ে: $20I_1 + 22.5I_1 = 10 \\implies 42.5I_1 = 10 \\implies \\mathbf{I_1 = \\frac{4}{17}\\text{ A}}$ ($AB$ ও $DC$)।",
+        "অতএব $\\mathbf{I_2 = \\frac{6}{17}\\text{ A}}$ ($AD$ ও $BC$), $\\mathbf{I_3 = I_2 - I_1 = \\frac{2}{17}\\text{ A}}$ (**$D$ থেকে $B$-এর দিকে**), এবং মোট প্রবাহ $\\mathbf{I = \\frac{10}{17}\\text{ A}}$।"
+      ],
+      "trap": "প্রথমেই হুইটস্টোন ব্রিজের শর্ত যাচাই করো: $\\frac{10}{5} \\neq \\frac{5}{10}$, অর্থাৎ ব্রিজটি **অসমতুল্য (Unbalanced)**—তাই মাঝের $5\\,\\Omega$ রোধকটি বাদ দেওয়া যাবে না!"
+    },
+    {
+      "id": "nc-ch03-09",
+      "bucket": "numerical",
+      "ref": "NCERT সমাধানকৃত উদাহরণ 3.6 • ঘনক প্রতিসাম্য",
+      "marks": "3M / 5M • টপার ক্লাসিক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "১২টি রোধকের ঘনক বর্তনীতে কর্ণ বরাবর তুল্য রোধ (R_eq = 5R/6)",
+      "q": "প্রতিটি $R = 1\\,\\Omega$ মানের $12$ টি অভিন্ন রোধক দিয়ে তৈরি একটি ঘনকাকৃতি বর্তনীর কর্ণীয় বিপরীত শীর্ষবিন্দু $A$ ও $C'$-এর মধ্যে নগণ্য অভ্যন্তরীণ রোধযুক্ত একটি $10\\text{ V}$ ব্যাটারি যুক্ত করা হল। বর্তনীটির তুল্য রোধ $R_{\\text{eq}}$ এবং ঘনকের প্রতিটি বাহুর মধ্য দিয়ে তড়িৎ প্রবাহ নির্ণয় করো।",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 180\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"152\" x2=\"140\" y2=\"152\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"152\" x2=\"60\" y2=\"72\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"152\" x2=\"102\" y2=\"118\" stroke=\"#3b82f6\" stroke-width=\"2.2\" stroke-dasharray=\"4 2\"/><line x1=\"60\" y1=\"72\" x2=\"140\" y2=\"72\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"60\" y1=\"72\" x2=\"102\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"152\" x2=\"140\" y2=\"72\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"152\" x2=\"182\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"102\" y1=\"118\" x2=\"102\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"1.9\" stroke-dasharray=\"4 2\"/><line x1=\"102\" y1=\"118\" x2=\"182\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.9\" stroke-dasharray=\"4 2\"/><line x1=\"102\" y1=\"38\" x2=\"182\" y2=\"38\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"182\" y1=\"118\" x2=\"182\" y2=\"38\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"140\" y1=\"72\" x2=\"182\" y2=\"38\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"22\" y1=\"152\" x2=\"58\" y2=\"152\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"56,152 48,148 48,156\" fill=\"#ef4444\"/><line x1=\"184\" y1=\"38\" x2=\"218\" y2=\"38\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"218,38 210,34 210,42\" fill=\"#ef4444\"/><circle cx=\"60\" cy=\"152\" r=\"4\" fill=\"#ef4444\"/><circle cx=\"182\" cy=\"38\" r=\"4\" fill=\"#ef4444\"/><text x=\"20\" y=\"144\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">I = 12 A</text><text x=\"53\" y=\"170\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"180\" y=\"27\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">C'</text><text x=\"208\" y=\"28\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">I = 12 A</text><text x=\"202\" y=\"70\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">● ৩ প্রবেশ: I/3 = 4 A</text><text x=\"202\" y=\"92\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">● ৬ মধ্যবর্তী: I/6 = 2 A</text><text x=\"202\" y=\"114\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">● ৩ নির্গম: I/3 = 4 A</text><text x=\"202\" y=\"142\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">R_eq = (5/6)R</text></svg>",
+      "steps": [
+        "প্রবেশবিন্দু $A$-তে ত্রি-মুখী প্রতিসাম্যের কারণে মোট প্রবাহ $I$ সমান ৩ ভাগে বিভক্ত হয়ে **$A$-সংলগ্ন ৩টি বাহুতে** $\\frac{I}{3}$ করে প্রবাহিত হয়।",
+        "ওই ৩টি বাহুর অপর প্রান্তে প্রতিটি প্রবাহ প্রতিসমভাবে ২ ভাগে বিভক্ত হয়, ফলে **মধ্যবর্তী ৬টি বাহুর** প্রতিটিতে $\\frac{I}{6}$ প্রবাহ চলে।",
+        "নির্গমবিন্দু $C'$-সংলগ্ন ৩টি কোণে দুটি করে $\\frac{I}{6}$ প্রবাহ মিলিত হয়ে **$C'$-এ প্রবেশকারী ৩টি বাহুতে** পুনরায় $\\frac{I}{3}$ প্রবাহ তৈরি করে।",
+        "$A$ থেকে $C'$ পর্যন্ত যেকোনো ৩-বাহু পথে KVL প্রয়োগ করে: $\\varepsilon = \\left(\\frac{I}{3}\\right)R + \\left(\\frac{I}{6}\\right)R + \\left(\\frac{I}{3}\\right)R = \\frac{5}{6}IR \\implies R_{\\text{eq}} = \\frac{\\varepsilon}{I} = \\mathbf{\\frac{5}{6}R = \\frac{5}{6}\\,\\Omega}$।",
+        "মোট প্রবাহ: $I = \\frac{10}{5/6} = \\mathbf{12\\text{ A}}$; বাহুগুলির প্রবাহ **$\\mathbf{4\\text{ A}}$** (প্রবেশের ৩টি ও নির্গমের ৩টি বাহু) এবং **$\\mathbf{2\\text{ A}}$** (মাঝের ৬টি বাহু)।"
+      ],
+      "trap": "৬টি জটিল লুপ সমীকরণ লিখতে যেও না—$I/3 \\to I/6 \\to I/3$ প্রতিসাম্য ব্যবহার করলে পুরো ঘনকটি মাত্র ৪ লাইনে সমাধান হয়ে যায়!"
+    },
+    {
+      "id": "nc-ch03-10",
+      "bucket": "graph",
+      "ref": "NCERT চিত্র 3.9–3.11 • আবশ্যিক লেখচিত্র",
+      "marks": "3M • নিশ্চিত লেখচিত্র প্রশ্ন",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "রোধাঙ্ক ρ বনাম উষ্ণতা T লেখচিত্র: তামা, নাইক্রোম ও অর্ধপরিবাহী",
+      "q": "(ক) **তামা** (বিশুদ্ধ ধাতু), (খ) **নাইক্রোম** (সংকর ধাতু), এবং (গ) **অর্ধপরিবাহীর** (Si / Ge) ক্ষেত্রে পরম উষ্ণতা $T$-এর সাথে রোধাঙ্ক $\\rho$-এর পরিবর্তনের লেখচিত্র অঙ্কন করো। $\\rho = \\frac{m}{ne^2\\tau}$ সূত্রের সাহায্যে ব্যাখ্যা করো কেন ধাতুতে $\\rho$ বাড়ে কিন্তু অর্ধপরিবাহীতে কমে।",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 360 136\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"104\" x2=\"108\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"104\" x2=\"20\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 22 101 Q 54 96 100 28\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><text x=\"9\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">ρ</text><text x=\"103\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"64\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">তামা (ধাতু)</text><line x1=\"140\" y1=\"104\" x2=\"228\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"140\" y1=\"104\" x2=\"140\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"140\" y1=\"54\" x2=\"220\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/><text x=\"129\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">ρ</text><text x=\"223\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"184\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">নাইক্রোম (সংকর)</text><line x1=\"260\" y1=\"104\" x2=\"348\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"104\" x2=\"260\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 268 24 Q 286 84 342 96\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.5\"/><text x=\"249\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">ρ</text><text x=\"343\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"304\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">অর্ধপরিবাহী</text></svg>",
+      "steps": [
+        "**সূত্র সংযোগ:** $\\rho = \\frac{m}{ne^2\\tau}$, যেখানে $n$ হল মুক্ত আধানবাহকের ঘনত্ব এবং $\\tau$ হল সংঘর্ষের মধ্যবর্তী গড় শিথিলকরণ সময় (Relaxation time)।",
+        "(ক) **তামা (ধাতু):** উষ্ণতা বাড়লে $n$ প্রায় ধ্রুবক থাকে, কিন্তু কেলাস আয়নের কম্পন বাড়ায় $\\tau$ **কমে যায়** $\\implies \\rho$ **বৃদ্ধি পায়** (নিম্ন উষ্ণতায় অরৈখিক, ঘরের উষ্ণতায় রৈখিক; $\\alpha \\gt 0$)।",
+        "(খ) **নাইক্রোম (সংকর ধাতু):** $T \\to 0$ অবস্থাতেও এর **উচ্চ অবশিষ্ট রোধাঙ্ক** থাকে এবং $T$-এর সাথে খুব সামান্য রৈখিক বৃদ্ধি ঘটে ($\\alpha$ অতি ক্ষুদ্র)।",
+        "(গ) **অর্ধপরিবাহী (Si / Ge):** উষ্ণতা বাড়লে সমযোজী বন্ধন ভেঙে মুক্ত বাহকের ঘনত্ব $n$ **সূচকীয় হারে বৃদ্ধি পায়**, যা $\\tau$-এর সামান্য হ্রাসকে সম্পূর্ণ ছাপিয়ে যায় $\\implies \\rho$ **দ্রুত হ্রাস পায়** ($\\alpha \\lt 0$)।"
+      ],
+      "trap": "নাইক্রোমের রেখাটি কখনোই মূলবিন্দু $(0,0)$ থেকে শুরু করবে না! এর মূল বৈশিষ্ট্য হল **বড় y-ছেদাংশ** (অবশিষ্ট রোধাঙ্ক) এবং খুব মৃদু ঢাল।"
+    },
+    {
+      "id": "nc-ch03-11",
+      "bucket": "graph",
+      "ref": "NCERT 3.10 • #1 কেস-স্টাডি লেখচিত্র",
+      "marks": "3M • বোর্ড গাণিতিক লেখচিত্র",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "কোষের V–I লেখচিত্র থেকে তড়িচ্চালক বল ε, অভ্যন্তরীণ রোধ r ও বহিঃস্থ রোধ R নির্ণয়",
+      "q": "নিচের সরলরৈখিক লেখচিত্রে একটি তড়িৎ কোষ থেকে টানা প্রবাহমাত্রা $I$-এর সাথে প্রান্তীয় বিভব-প্রভেদ $V$-এর পরিবর্তন দেখানো হয়েছে। লেখচিত্র থেকে নির্ণয় করো:\n(ক) কোষটির **তড়িচ্চালক বল ($\\varepsilon$)**,\n(খ) কোষটির **অভ্যন্তরীণ রোধ ($r$)**, এবং\n(গ) $I = 1.0\\text{ A}$ প্রবাহে বহিঃস্থ লোড রোধ $R$।",
+      "qSvg": "<svg viewBox=\"0 0 320 168\" width=\"100%\" style=\"max-width:335px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"52\" y1=\"134\" x2=\"290\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"52\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"290,134 282,130 282,138\" fill=\"currentColor\"/><polygon points=\"52,18 48,26 56,26\" fill=\"currentColor\"/><line x1=\"52\" y1=\"38\" x2=\"252\" y2=\"134\" stroke=\"#3b82f6\" stroke-width=\"2.8\"/><circle cx=\"52\" cy=\"38\" r=\"3.8\" fill=\"#ef4444\"/><circle cx=\"152\" cy=\"86\" r=\"3.2\" fill=\"#f59e0b\"/><circle cx=\"252\" cy=\"134\" r=\"3.8\" fill=\"#10b981\"/><line x1=\"52\" y1=\"86\" x2=\"152\" y2=\"86\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"152\" y1=\"86\" x2=\"152\" y2=\"134\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"12\" y=\"25\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">V (V)</text><text x=\"274\" y=\"153\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">I (A)</text><text x=\"26\" y=\"42\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">6.0</text><text x=\"26\" y=\"90\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">3.0</text><text x=\"38\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">0</text><text x=\"143\" y=\"151\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">1.0</text><text x=\"243\" y=\"151\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">2.0</text></svg>",
+      "svg": "",
+      "steps": [
+        "প্রান্তীয় বিভবের সমীকরণ $V = \\varepsilon - Ir$ ($y = c + mx$ আকারের সরলরেখা, যার y-ছেদাংশ $\\varepsilon$ এবং নতি $-r$)।",
+        "(ক) **তড়িচ্চালক বল ($\\varepsilon$):** $I = 0$ অবস্থায় (মুক্ত বর্তনী, y-ছেদাংশ) $V$-এর মান $\\implies \\mathbf{\\varepsilon = 6.0\\text{ V}}$।",
+        "(খ) **অভ্যন্তরীণ রোধ ($r$):** রেখাটির নতির পরম মান (বা $V = 0$ বিন্দুতে $\\varepsilon / I_{\\max}$): $r = -\\frac{\\Delta V}{\\Delta I} = \\frac{6.0 - 0}{2.0 - 0} = \\mathbf{3.0\\,\\Omega}$।",
+        "(গ) **$I = 1.0\\text{ A}$ প্রবাহে বহিঃস্থ রোধ $R$:** লেখচিত্র থেকে (অথবা $V = 6.0 - 1.0 \\times 3.0$) $V = 3.0\\text{ V}$। অতএব $R = \\frac{V}{I} = \\frac{3.0}{1.0} = \\mathbf{3.0\\,\\Omega}$ (উল্লেখ্য, $R = r$ বিন্দুতেই সর্বোচ্চ ক্ষমতা হস্তান্তরিত হয়!)।"
+      ],
+      "trap": "সর্বদা লক্ষ করো লেখচিত্রটি $I = 0$ থেকে শুরু হয়েছে কি না! যদি y-অক্ষ শূন্য প্রবাহে না থাকে, তবে প্রথমে **নতি** থেকে $r$ বের করে $\\varepsilon = V + Ir$ সূত্রে $\\varepsilon$ নির্ণয় করবে।"
+    },
+    {
+      "id": "nc-ch03-12",
+      "bucket": "graph",
+      "ref": "NCERT 3.6 ও চিত্র 3.7 • অ-ওহমীয় লেখচিত্র",
+      "marks": "2M / 3M • কেস-স্টাডি প্রিয়",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "GaAs-এর অ-ওহমীয় I–V লেখচিত্র: ঋণাত্মক রোধ অঞ্চল চিহ্নিতকরণ",
+      "q": "**গ্যালিয়াম আর্সেনাইড (GaAs)**-এর $I$–$V$ বৈশিষ্ট্য লেখচিত্র অঙ্কন করে চিহ্নিত করো: (i) রৈখিক ওহমীয় অঞ্চল, (ii) অরৈখিক অঞ্চল, এবং (iii) **ঋণাত্মক গতিশীল রোধ (Negative differential resistance)** অঞ্চল। বাস্তব যন্ত্রগুলি কোন দুটি প্রধান উপায়ে ওহমের সূত্র লঙ্ঘন করে?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 320 165\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"44\" y1=\"138\" x2=\"294\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"138\" x2=\"44\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"294,138 286,134 286,142\" fill=\"currentColor\"/><polygon points=\"44,18 40,26 48,26\" fill=\"currentColor\"/><path d=\"M 44 138 L 96 96 Q 128 70 148 44\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><path d=\"M 148 44 Q 176 58 202 86\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3\"/><path d=\"M 202 86 Q 238 72 276 28\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><circle cx=\"148\" cy=\"44\" r=\"3.6\" fill=\"#ef4444\"/><circle cx=\"202\" cy=\"86\" r=\"3.6\" fill=\"#ef4444\"/><line x1=\"148\" y1=\"44\" x2=\"148\" y2=\"138\" stroke=\"#ef4444\" stroke-opacity=\"0.4\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"202\" y1=\"86\" x2=\"202\" y2=\"138\" stroke=\"#ef4444\" stroke-opacity=\"0.4\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"20\" y=\"25\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">I</text><text x=\"286\" y=\"155\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">V</text><text x=\"144\" y=\"34\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">D</text><text x=\"202\" y=\"102\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">E</text><text x=\"54\" y=\"128\" font-size=\"9.5\" font-weight=\"600\" fill=\"#3b82f6\">রৈখিক</text><text x=\"175\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#ef4444\">ঋণাত্মক রোধ</text><text x=\"175\" y=\"129\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">(dI/dV &lt; 0)</text></svg>",
+      "steps": [
+        "GaAs-এ প্রবাহমাত্রা $I$ প্রথমে $V$-এর সাথে রৈখিকভাবে বাড়ে, এরপর অরৈখিকভাবে শীর্ষবিন্দু $D$-তে পৌঁছায় এবং **$DE$ অঞ্চলে $V$ বাড়লেও $I$ হ্রাস পায়**; পরে পুনরায় বাড়তে থাকে।",
+        "**$DE$ অঞ্চলে** $\\frac{dI}{dV} \\lt 0$ (ঋণাত্মক নতি), অর্থাৎ গতিশীল রোধ $\\frac{dV}{dI} \\lt 0$ — এটিই **ঋণাত্মক রোধ অঞ্চল** (এখানে **একই প্রবাহ $I$-এর জন্য একাধিক বিভব $V$** পাওয়া যায়)।",
+        "**ওহমের সূত্রের সীমাবদ্ধতা:** (১) $V$ ও $I$ সমানুপাতিক থাকে না; (২) $I$-এর মান $V$-এর চিহ্নের ওপর নির্ভর করে (যেমন p-n জংশন ডায়োড); (৩) $V$ ও $I$-এর সম্পর্ক অনন্য (Unique) নয় (GaAs)।"
+      ],
+      "trap": "ঋণাত্মক রোধের পাঠ্যবইয়ের নির্দিষ্ট উদাহরণটি মনে রেখো: **GaAs (গ্যালিয়াম আর্সেনাইড)**—সিলিকন বা তামা নয়!"
+    },
+    {
+      "id": "nc-ch03-13",
+      "bucket": "exemplar",
+      "ref": "NCERT 3.5 ও Exemplar • তার টানার ফাঁদ",
+      "marks": "3M • 95+ পার্থক্যকারী",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "তার টেনে n গুণ লম্বা করলে: R হয় n²R, ρ অপরিবর্তিত এবং v_d কমে হয় v_d/n",
+      "q": "স্থির উষ্ণতায় $l$ দৈর্ঘ্য, $A$ প্রস্থচ্ছেদ ও $R$ রোধবিশিষ্ট একটি সুষম ধাতব তারকে **টেনে সুষমভাবে $n$ গুণ লম্বা** ($l' = nl$) করা হল। (ক) নতুন রোধাঙ্ক $\\rho'$, (খ) নতুন রোধ $R'$, এবং (গ) দুই প্রান্তে **একই স্থির বিভব-প্রভেদ $V$** প্রয়োগ করলে ইলেকট্রনের নতুন বিচলন বেগ $v_d'$ নির্ণয় করো।",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(ক) **রোধাঙ্ক ($\\rho'$):** কেবল উপাদান ও উষ্ণতার ওপর নির্ভর করে, জ্যামিতিক আকারের ওপর নয় $\\implies \\mathbf{\\rho' = \\rho}$ (অপরিবর্তিত)।",
+        "(খ) **রোধ ($R'$):** তারের আয়তন ধ্রুবক থাকে ($A'l' = Al \\implies A' = \\frac{A}{n}$)। অতএব $R' = \\rho\\frac{l'}{A'} = \\rho\\frac{nl}{A/n} = \\mathbf{n^2 R}$ (দৈর্ঘ্য দ্বিগুণ করলে $R$ হয় $4R$; $0.1\\%$ টানলে $\\frac{\\Delta R}{R} \\approx 2\\frac{\\Delta l}{l} = 0.2\\%$)।",
+        "(গ) **বিচলন বেগ ($v_d'$):** $v_d = \\frac{eE\\tau}{m} = \\frac{eV\\tau}{ml}$ হওয়ায় স্থির $V$ ও স্থির উষ্ণতায় ($\\tau$ ধ্রুবক) $v_d \\propto \\frac{1}{l} \\implies \\mathbf{v_d' = \\frac{v_d}{n}}$।"
+      ],
+      "trap": "লক্ষ করো **$V$ স্থির** না **$I$ স্থির**! $V$ স্থির থাকলে $v_d \\propto 1/l$ (কমে); কিন্তু যদি একই **প্রবাহ $I$** পাঠানো হয়, তবে $A$ কমায় $v_d = \\frac{I}{neA}$ বেড়ে $n$ গুণ হয়!"
+    },
+    {
+      "id": "nc-ch03-14",
+      "bucket": "exemplar",
+      "ref": "NCERT 3.11 ও Exemplar • সমান্তরাল কোষ মোড়",
+      "marks": "3M • হাই-ROI অঙ্ক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "দুটি অসমান কোষের সমান্তরাল সমবায়: সমমেরু বনাম বিপরীত মেরু সংযোগ",
+      "q": "$\\varepsilon_1 = 4\\text{ V}, \\varepsilon_2 = 2\\text{ V}$ তড়িচ্চালক বল এবং $r_1 = 1\\,\\Omega, r_2 = 2\\,\\Omega$ অভ্যন্তরীণ রোধবিশিষ্ট দুটি কোষকে সমান্তরালে যুক্ত করা হল। তুল্য তড়িচ্চালক বল $\\varepsilon_{\\text{eq}}$ ও তুল্য অভ্যন্তরীণ রোধ $r_{\\text{eq}}$ নির্ণয় করো যখন:\n(ক) উভয়ের ধনাত্মক প্রান্ত একসাথে যুক্ত (**সমমেরু**), এবং\n(খ) প্রথম কোষের ধনাত্মক প্রান্ত দ্বিতীয় কোষের ঋণাত্মক প্রান্তের সাথে যুক্ত (**বিপরীত মেরু**)।",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "উভয় ক্ষেত্রেই তুল্য অভ্যন্তরীণ রোধ সমান: $\\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2} = \\frac{1}{1} + \\frac{1}{2} = \\frac{3}{2} \\implies \\mathbf{r_{\\text{eq}} = \\frac{2}{3}\\,\\Omega}$।",
+        "(ক) **সমমেরু সংযোগ:** $\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2} = \\frac{(4)(2) + (2)(1)}{1 + 2} = \\mathbf{\\frac{10}{3}\\text{ V} \\approx 3.33\\text{ V}}$।",
+        "(খ) **বিপরীত মেরু সংযোগ:** $\\varepsilon_2$-এর পরিবর্তে $-\\varepsilon_2$ বসিয়ে: $\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 - \\varepsilon_2 r_1}{r_1 + r_2} = \\frac{(4)(2) - (2)(1)}{1 + 2} = \\frac{6}{3} = \\mathbf{2.0\\text{ V}}$ ($\\varepsilon_1 r_2 \\gt \\varepsilon_2 r_1$ হওয়ায় লব্ধি ধনাত্মক প্রান্ত $\\varepsilon_1$-এর দিকে থাকে)।"
+      ],
+      "trap": "$r_1 = r_2$ না হলে কখনোই গড় $\\frac{\\varepsilon_1 + \\varepsilon_2}{2}$ করবে না! এবং একটি কোষ উল্টে দিলেও $r_{\\text{eq}}$ সর্বদা $\\frac{r_1 r_2}{r_1 + r_2}$ থাকে।"
+    },
+    {
+      "id": "nc-ch03-15",
+      "bucket": "exemplar",
+      "ref": "NCERT 3.9 ও Exemplar • ক্ষমতা ও বাল্ব ক্লাসিক",
+      "marks": "3M • বোর্ড ধারণামূলক ক্লাসিক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "উচ্চ বিভবে তড়িৎ সঞ্চালন (P_loss ∝ 1/V²) এবং শ্রেণি বনাম সমান্তরালে দুটি বাল্ব",
+      "q": "(ক) দেখাও কেন $R_c$ রোধবিশিষ্ট দীর্ঘ পরিবাহী তারের মাধ্যমে $P$ তড়িৎ ক্ষমতা **অতি উচ্চ বিভব $V$-তে** সঞ্চালন করা হয়।\n(খ) $(220\\text{ V}, 40\\text{ W})$ এবং $(220\\text{ V}, 100\\text{ W})$ চিহ্নিত দুটি বাল্বকে একটি $220\\text{ V}$ উৎসের সাথে প্রথমে **শ্রেণিতে** এবং পরে **সমান্তরালে** যুক্ত করা হল। কোন ক্ষেত্রে কোন বাল্বটি বেশি উজ্জ্বলভাবে জ্বলবে?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(ক) $V$ বিভবে $P$ ক্ষমতা সরবরাহ করতে তারের প্রবাহ $I = \\frac{P}{V}$। তারে তাপরূপে অপচিত ক্ষমতা $P_{\\text{loss}} = I^2 R_c = \\mathbf{\\frac{P^2 R_c}{V^2}} \\propto \\frac{1}{V^2}$। বিভব $V$ বহুগুণ বাড়ালে তাপীয় অপচয় নাটকীয়ভাবে কমে যায়।",
+        "(খ) রেটিং থেকে বাল্বের রোধ $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$, তাই **কম ওয়াটের $40\\text{ W}$ বাল্বের রোধ বেশি** ($R_{40} \\gt R_{100}$)।",
+        "**শ্রেণি সমবায়ে (সমান প্রবাহ $I$):** প্রকৃত ব্যয়িত ক্ষমতা $P = I^2 R \\propto R$, তাই **$40\\text{ W}$ বাল্বটি বেশি উজ্জ্বলভাবে জ্বলবে** (এবং আগে ফিউজ হওয়ার ঝুঁকি থাকবে!)।",
+        "**সমান্তরাল সমবায়ে (সমান বিভব $220\\text{ V}$):** প্রকৃত ব্যয়িত ক্ষমতা $P = \\frac{V^2}{R} \\propto \\frac{1}{R}$, তাই **$100\\text{ W}$ বাল্বটি বেশি উজ্জ্বলভাবে জ্বলবে**।"
+      ],
+      "trap": "সবসময় $100\\text{ W}$ বাল্ব বেশি জ্বলবে ভাবা মারাত্মক ভুল—**শ্রেণি সমবায়ে কম ওয়াটের বাল্বের** রোধ বেশি বলে সেটিই বেশি তাপ ($I^2R$) ও আলো দেয়!"
+    },
+    {
+      "id": "nc-ch03-16",
+      "bucket": "numerical",
+      "ref": "NCERT অনুশীলনী 3.10 • ISC ও WBCHSE ক্লাসিক",
+      "marks": "3M / 5M • মিটার ব্রিজ নিশ্চিত",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "মিটার ব্রিজ: অজানা রোধ X নির্ণয়, মোটা তামার পাত ও অদলবদল ফাঁদ",
+      "q": "একটি মিটার ব্রিজে ডান ফাঁকে $Y = 12.5\\,\\Omega$ রোধ থাকলে $A$ প্রান্ত থেকে $l_1 = 39.5\\text{ cm}$ দূরত্বে নিস্পন্দ বিন্দু পাওয়া যায়।\n(ক) বাম ফাঁকের অজানা রোধ $X$-এর মান নির্ণয় করো।\n(খ) মিটার ব্রিজে রোধকগুলির সংযোগে **মোটা তামার পাত** ব্যবহার করা হয় কেন?\n(গ) $X$ এবং $Y$-এর স্থান **পরস্পর অদলবদল** করলে নতুন নিস্পন্দ বিন্দু কোথায় পাওয়া যাবে?\n(ঘ) নিস্পন্দ অবস্থায় **গ্যালভানোমিটার ও কোষের স্থান অদলবদল** করলে গ্যালভানোমিটারে কি কোনো প্রবাহ দেখা যাবে?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 178\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"36,114 36,34 72,34\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"5\" stroke-linejoin=\"round\"/><line x1=\"122\" y1=\"34\" x2=\"218\" y2=\"34\" stroke=\"#f59e0b\" stroke-width=\"5\"/><polyline points=\"268,34 304,34 304,114\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"5\" stroke-linejoin=\"round\"/><rect x=\"72\" y=\"26\" width=\"50\" height=\"16\" rx=\"2\" fill=\"rgba(59,130,246,0.16)\" stroke=\"#3b82f6\" stroke-width=\"2\"/><rect x=\"218\" y=\"26\" width=\"50\" height=\"16\" rx=\"2\" fill=\"rgba(16,185,129,0.16)\" stroke=\"#10b981\" stroke-width=\"2\"/><line x1=\"36\" y1=\"114\" x2=\"304\" y2=\"114\" stroke=\"#3b82f6\" stroke-width=\"3.2\"/><line x1=\"170\" y1=\"34\" x2=\"170\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"70\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"170\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"currentColor\">G</text><polyline points=\"170,83 170,96 142,96 142,111\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"142,113 138.5,105 145.5,105\" fill=\"#ef4444\"/><circle cx=\"170\" cy=\"34\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"36\" cy=\"114\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"304\" cy=\"114\" r=\"3.4\" fill=\"currentColor\"/><polyline points=\"36,114 36,154 164,154\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polyline points=\"172,154 304,154 304,114\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"164\" y1=\"143\" x2=\"164\" y2=\"165\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><line x1=\"172\" y1=\"148\" x2=\"172\" y2=\"160\" stroke=\"#ef4444\" stroke-width=\"3.8\"/><text x=\"97\" y=\"19\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">X (8.16 Ω)</text><text x=\"243\" y=\"19\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">Y = 12.5 Ω</text><text x=\"170\" y=\"21\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#f59e0b\">মোটা তামার পাত</text><text x=\"131\" y=\"106\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">J</text><text x=\"22\" y=\"118\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"311\" y=\"118\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">C</text><text x=\"89\" y=\"131\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">l₁ = 39.5 cm</text><text x=\"223\" y=\"131\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">100 − l₁ = 60.5 cm</text><text x=\"168\" y=\"174\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#ef4444\">চালক কোষ</text></svg>",
+      "steps": [
+        "(ক) প্রতিমিত হুইটস্টোন ব্রিজের শর্ত অনুযায়ী: $\\frac{X}{Y} = \\frac{l_1}{100 - l_1} \\implies X = 12.5 \\times \\frac{39.5}{100 - 39.5} = 12.5 \\times \\frac{39.5}{60.5} = \\mathbf{8.16\\,\\Omega}$।",
+        "(খ) **মোটা তামার পাতের** রোধাঙ্ক $\\rho$ অতি ক্ষুদ্র এবং প্রস্থচ্ছেদ $A$ বড় হওয়ায় এদের নিজস্ব রোধ ($R = \\rho l / A$) নগণ্য হয়, ফলে ব্রিজের অনুপাতে অতিরিক্ত **প্রান্তীয় ত্রুটি (End error)** ঢোকে না।",
+        "(গ) **$X$ ও $Y$ অদলবদল করলে:** নিস্পন্দ দৈর্ঘ্য দুটি সরাসরি উল্টে যায়: $A$ প্রান্ত থেকে $l_1' = 100 - 39.5 = \\mathbf{60.5\\text{ cm}}$।",
+        "(ঘ) **কোষ ও গ্যালভানোমিটার অদলবদল করলে:** হুইটস্টোন প্রতিসাম্যের শর্ত $\\frac{X}{Y} = \\frac{R_{AJ}}{R_{JC}}$ অবিকল বজায় থাকে, তাই গ্যালভানোমিটারে **কোনো প্রবাহ বা বিক্ষেপ থাকবে না (শূন্য প্রবাহ)**।"
+      ],
+      "trap": "মিটার ব্রিজে সর্বোচ্চ নির্ভুলতা পেতে $Y$-এর মান এমন নেওয়া হয় যাতে নিস্পন্দ বিন্দু তারের মাঝামাঝি ($40\\text{ cm}$ থেকে $60\\text{ cm}$)-এ পড়ে।"
+    },
+    {
+      "id": "nc-ch03-17",
+      "bucket": "exemplar",
+      "ref": "NCERT অনুশীলনী 3.12 • ISC ও WBCHSE পোটেনশিওমিটার",
+      "marks": "3M / 5M • নিশ্চিত যন্ত্র প্রশ্ন",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "পোটেনশিওমিটার: ভোল্টমিটারের চেয়ে শ্রেষ্ঠত্ব, অভ্যন্তরীণ রোধ r ও নিস্পন্দ-ফাঁদ",
+      "q": "(ক) কোষের তড়িচ্চালক বল পরিমাপে **ভোল্টমিটারের চেয়ে পোটেনশিওমিটার শ্রেয়** কেন?\n(খ) একটি পোটেনশিওমিটার তারে কোনো কোষের নিস্পন্দ দৈর্ঘ্য $l_1 = 76.3\\text{ cm}$। কোষটির সাথে সমান্তরালে $R = 9.5\\,\\Omega$ রোধ যুক্ত করলে নিস্পন্দ দৈর্ঘ্য কমে $l_2 = 64.8\\text{ cm}$ হয়। কোষটির **অভ্যন্তরীণ রোধ $r$** নির্ণয় করো।\n(গ) পোটেনশিওমিটারের **সুবেদিতা (Sensitivity)** বাড়ানোর দুটি উপায় লেখো এবং তারের ওপর **নিস্পন্দ বিন্দু না পাওয়ার দুটি কারণ** উল্লেখ করো।",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 194\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"34,94 34,28 92,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><line x1=\"92\" y1=\"17\" x2=\"92\" y2=\"39\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><line x1=\"100\" y1=\"22\" x2=\"100\" y2=\"34\" stroke=\"#ef4444\" stroke-width=\"3.8\"/><line x1=\"100\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.7\"/><text x=\"157\" y=\"32\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">(K₁)</text><line x1=\"168\" y1=\"28\" x2=\"210\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.7\"/><rect x=\"210\" y=\"21\" width=\"54\" height=\"14\" rx=\"2\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><line x1=\"224\" y1=\"39\" x2=\"250\" y2=\"17\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"252,15 244,17 248,22\" fill=\"#3b82f6\"/><polyline points=\"264,28 306,28 306,94\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><line x1=\"34\" y1=\"94\" x2=\"306\" y2=\"94\" stroke=\"#f59e0b\" stroke-width=\"3.4\"/><circle cx=\"34\" cy=\"94\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"306\" cy=\"94\" r=\"3.4\" fill=\"currentColor\"/><line x1=\"34\" y1=\"81\" x2=\"232\" y2=\"81\" stroke=\"#10b981\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"/><text x=\"133\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">নিস্পন্দ দৈর্ঘ্য l (l₁ / l₂)</text><polyline points=\"34,94 34,134 92,134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><line x1=\"92\" y1=\"124\" x2=\"92\" y2=\"144\" stroke=\"#10b981\" stroke-width=\"2.2\"/><line x1=\"99\" y1=\"128\" x2=\"99\" y2=\"140\" stroke=\"#10b981\" stroke-width=\"3.6\"/><line x1=\"99\" y1=\"134\" x2=\"112\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.7\"/><rect x=\"112\" y=\"128\" width=\"26\" height=\"12\" rx=\"2\" fill=\"rgba(16,185,129,0.16)\" stroke=\"#10b981\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"134\" x2=\"182\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.7\"/><circle cx=\"194\" cy=\"134\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"194\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">G</text><polyline points=\"206,134 234,134 234,98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><polygon points=\"234,95 230.5,103 237.5,103\" fill=\"#ef4444\"/><polyline points=\"62,134 62,170 84,170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"84\" y=\"163\" width=\"44\" height=\"14\" rx=\"2\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><line x1=\"128\" y1=\"170\" x2=\"138\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"149\" y=\"174\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">(K₂)</text><polyline points=\"160,170 166,170 166,134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"62\" cy=\"134\" r=\"2.8\" fill=\"currentColor\"/><circle cx=\"166\" cy=\"134\" r=\"2.8\" fill=\"currentColor\"/><text x=\"83\" y=\"21\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"96\" y=\"12\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#ef4444\">ε_d</text><text x=\"237\" y=\"14\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">R_h</text><text x=\"19\" y=\"98\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"313\" y=\"98\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">B</text><text x=\"242\" y=\"109\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">J</text><text x=\"83\" y=\"124\" font-size=\"9.5\" font-weight=\"800\" fill=\"#10b981\">+</text><text x=\"112\" y=\"121\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">ε, r</text><text x=\"106\" y=\"190\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">R = 9.5 Ω</text></svg>",
+      "steps": [
+        "(ক) **ভোল্টমিটারের চেয়ে শ্রেষ্ঠত্ব:** নিস্পন্দ বিন্দুতে পোটেনশিওমিটার পরীক্ষামূলক কোষ থেকে **শূন্য প্রবাহ** টানে ($I = 0 \\implies V = \\varepsilon - Ir = \\varepsilon$), অর্থাৎ অসীম রোধের আদর্শ ভোল্টমিটারের মতো কাজ করে। বাস্তব ভোল্টমিটার কিছু প্রবাহ টানে বলে প্রকৃত $\\varepsilon$-এর চেয়ে কম মান ($V \\lt \\varepsilon$) দেখায়।",
+        "(খ) **অভ্যন্তরীণ রোধ $r$:** চাবি $K_2$ খোলা থাকলে $\\varepsilon = k l_1$; $R$-সহ $K_2$ বন্ধ করলে $V = k l_2$। অতএব $r = R\\left(\\frac{\\varepsilon}{V} - 1\\right) = R\\left(\\frac{l_1 - l_2}{l_2}\\right) = 9.5 \\times \\frac{76.3 - 64.8}{64.8} = 9.5 \\times \\frac{11.5}{64.8} \\approx \\mathbf{1.69\\,\\Omega}$।",
+        "(গ) **সুবেদিতা বৃদ্ধি** মানে **বিভব নতিমাত্রা (Potential gradient) $k = \\frac{V_{AB}}{L}$ কমানো**: (১) **অধিক দৈর্ঘ্যের** সুষম তার $L$ ব্যবহার করে, অথবা (২) শ্রেণিতে যুক্ত রিওস্ট্যাট $R_h$ দিয়ে **প্রাথমিক বর্তনীর প্রবাহ কমিয়ে**।",
+        "**নিস্পন্দ বিন্দু না পাওয়ার দুটি কারণ:** (১) চালক কোষের তড়িচ্চালক বল $\\varepsilon_d$ পরীক্ষামূলক কোষের $\\varepsilon$-এর চেয়ে কম ($V_{AB} \\lt \\varepsilon$); (২) চালক কোষ ও পরীক্ষামূলক কোষের ধনাত্মক প্রান্ত দুটি একই প্রান্ত $A$-তে যুক্ত না করা।"
+      ],
+      "trap": "পরিচিত বিপরীত-ফাঁদ: **উচ্চ সুবেদিতা = ক্ষুদ্র বিভব নতিমাত্রা $k$** (প্রতি ভোল্টে বেশি নিস্পন্দ দৈর্ঘ্য)। কখনোই লিখবে না যে \"বিভব নতিমাত্রা বাড়ালে সুবেদিতা বাড়ে\"!"
+    }
+  ]
+}
