@@ -1,0 +1,333 @@
+{
+  "chapter": 11,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch11-01",
+      "bucket": "ponder",
+      "ref": "NCERT 11.4 • #1 Conceptual Repeat",
+      "marks": "3M • Guaranteed Board Theory",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Three key features of the photoelectric effect that classical wave theory FAILED to explain",
+      "q": "State **three experimental observations** of the photoelectric effect that **classical wave theory of light completely failed to explain**, and briefly show how Einstein's photon picture resolves each.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "**1. Existence of Threshold Frequency ($\\nu_0$):** Wave theory predicts *any* frequency can eject electrons if intensity is made high enough. Experimentally, **zero emission occurs below $\\nu_0$** regardless of intensity (photon picture: single photon energy $h\\nu$ must exceed work function $\\phi_0 = h\\nu_0$).",
+        "**2. $K_{\\max}$ is Independent of Intensity:** Wave theory predicts higher intensity (larger $\\vec{E}_0$) must kick electrons out with higher kinetic energy. Experimentally, **$K_{\\max}$ depends ONLY on frequency $\\nu$**, NOT intensity (higher intensity only sends more photons per second $\\implies$ higher photocurrent).",
+        "**3. Instantaneous Emission ($\\lt 10^{-9}\\text{ s}$):** Wave energy spreads uniformly over billions of surface atoms, requiring hours for one electron to accumulate $\\phi_0$. Experimentally, emission is **instantaneous** because one photon transfers its entire energy $h\\nu$ to one electron in a single elastic-like collision."
+      ],
+      "trap": "Always name **all three** failures (Threshold $\\nu_0$, Intensity-independent $K_{\\max}$, Instantaneous emission) to guarantee full 3/3 marks!"
+    },
+    {
+      "id": "nc-ch11-02",
+      "bucket": "ponder",
+      "ref": "NCERT 11.5 • Einstein's Photoelectric Equation",
+      "marks": "2M / 3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Einstein's photoelectric equation & why emitted photoelectrons have energies from 0 to K_max",
+      "q": "(a) Write **Einstein's photoelectric equation** in terms of (i) frequency $\\nu$ and threshold frequency $\\nu_0$, and (ii) wavelength $\\lambda$ and threshold wavelength $\\lambda_0$.\n(b) Even when **monochromatic** light ($\\nu \\gt \\nu_0$) hits a clean metal surface, why do emitted photoelectrons emerge with a **continuous range of kinetic energies from $0$ up to $K_{\\max}$** rather than all having the same $K_{\\max}$?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **(i) Frequency form:** $K_{\\max} = eV_0 = h\\nu - \\phi_0 = \\mathbf{h(\\nu - \\nu_0)}$.",
+        "**(ii) Wavelength form:** $K_{\\max} = eV_0 = \\mathbf{hc\\left(\\frac{1}{\\lambda} - \\frac{1}{\\lambda_0}\\right)}$ (emission requires **$\\lambda \\le \\lambda_0$**).",
+        "(b) **Why energies span $0$ to $K_{\\max}$:** The work function $\\phi_0$ is the *minimum* energy needed by the most loosely bound **surface** electrons. Electrons liberated from **deeper layers** inside the metal lose part of their kinetic energy in **inelastic collisions** with lattice ions on their way to the surface, emerging with any energy $0 \\le K \\le K_{\\max}$."
+      ],
+      "trap": "Watch the threshold inequality flip! Emission needs frequency **$\\nu \\gt \\nu_0$**, which means wavelength **$\\lambda \\lt \\lambda_0$** (shorter wavelength = higher energy!)."
+    },
+    {
+      "id": "nc-ch11-03",
+      "bucket": "ponder",
+      "ref": "NCERT 11.6 • Particle Nature & Photon Properties",
+      "marks": "2M • High-Frequency A-R",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Key properties of a Photon: rest mass = 0, momentum h/λ, zero deflection in E & B fields",
+      "q": "State **four fundamental properties of a photon**. Explain why a photon beam is **not deflected** by electric or magnetic fields, and what happens to a photon's **energy and momentum** when light enters glass from vacuum.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "**Four key properties:** (1) Travels in vacuum at $c = 3 \\times 10^8\\text{ m s}^{-1}$ with **zero rest mass** ($m_0 = 0$); (2) Energy $E = h\\nu = \\frac{hc}{\\lambda}$ and momentum $p = \\frac{E}{c} = \\frac{h}{\\lambda}$; (3) **Electrically neutral** ($q = 0$); (4) In photon–particle collisions, total energy and total momentum are conserved, **but the number of photons may NOT be conserved** (photons can be absorbed or created).",
+        "**Zero deflection in $\\vec{E}$ and $\\vec{B}$:** Because a photon carries **zero electric charge ($q = 0$)**, Lorentz force $\\vec{F} = q(\\vec{E} + \\vec{v} \\times \\vec{B}) = \\mathbf{0}$.",
+        "**Entering glass ($n \\gt 1$):** Frequency $\\nu$ is strictly unchanged, so **photon energy $E = h\\nu$ remains UNCHANGED** (while speed drops to $c/n$ and wavelength drops to $\\lambda/n$)."
+      ],
+      "trap": "Classic CBSE A–R trap: \"Photon number is conserved in every collision\" — **FALSE!** In photoelectric absorption, 1 photon disappears completely while transferring its energy to an electron."
+    },
+    {
+      "id": "nc-ch11-04",
+      "bucket": "ponder",
+      "ref": "NCERT 11.7 & Points to Ponder • Matter Waves",
+      "marks": "2M • Board Conceptual Favorite",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why wave nature is NOT observed for macroscopic objects & charge independence of de Broglie λ",
+      "q": "(a) A bullet of mass $0.04\\text{ kg}$ moves at $1.0\\text{ km s}^{-1}$. Calculate its **de Broglie wavelength** and explain why we never observe diffraction or wave effects for macroscopic everyday objects.\n(b) Does the de Broglie wavelength $\\lambda = \\frac{h}{p}$ depend on the **charge** of a particle? Why do **neutral neutrons** show crystal diffraction?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Given $m = 0.04\\text{ kg}$, $v = 1000\\text{ m s}^{-1}$: $\\lambda = \\frac{h}{mv} = \\frac{6.63 \\times 10^{-34}}{(0.04)(1000)} = \\mathbf{1.66 \\times 10^{-35}\\text{ m}}$.",
+        "Because Planck's constant $h = 6.63 \\times 10^{-34}\\text{ J s}$ is unimaginably small, $\\lambda$ for macroscopic masses is **billions of times smaller than a proton** ($\\sim 10^{-15}\\text{ m}$) — far too tiny compared to any slit or obstacle to exhibit observable diffraction.",
+        "(b) **Charge independence:** de Broglie wavelength $\\lambda = \\frac{h}{mv}$ depends **ONLY on mass $m$ and velocity $v$** (momentum), NOT on charge! Hence **neutral thermal neutrons** also have matter waves ($\\lambda \\sim 1.4\\text{ Å}$ at $300\\text{ K}$) and undergo Bragg diffraction in crystals (only the accelerating-voltage shortcut $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ requires a charged particle)."
+      ],
+      "trap": "Do NOT write \"matter waves are electromagnetic waves\"—matter waves are **probability waves** associated with *all* moving particles (even electrically neutral neutrons!), and unlike EM waves their speed depends on particle velocity."
+    },
+    {
+      "id": "nc-ch11-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 11.1 • X-Ray Cutoff Classic",
+      "marks": "2M / 3M • Direct Scoring Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electrons accelerated by 30 kV: maximum X-ray frequency & minimum wavelength (Ex. 11.1)",
+      "q": "Find the (a) **maximum frequency ($\\nu_{\\max}$)**, and (b) **minimum wavelength ($\\lambda_{\\min}$)** of X-rays produced by electrons accelerated through a potential difference of $V = 30\\text{ kV}$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Maximum kinetic energy gained by each electron: $K = eV = (1.6 \\times 10^{-19})(30 \\times 10^3) = 4.8 \\times 10^{-15}\\text{ J}$ ($30\\text{ keV}$).",
+        "(a) **Maximum X-ray frequency** (when $100\\%$ of $K$ converts into a single X-ray photon, $h\\nu_{\\max} = eV$): $\\nu_{\\max} = \\frac{eV}{h} = \\frac{4.8 \\times 10^{-15}}{6.63 \\times 10^{-34}} = \\mathbf{7.24 \\times 10^{18}\\text{ Hz}}$.",
+        "(b) **Minimum X-ray wavelength:** $\\lambda_{\\min} = \\frac{c}{\\nu_{\\max}} = \\frac{3.0 \\times 10^8}{7.24 \\times 10^{18}} = 4.14 \\times 10^{-11}\\text{ m} = \\mathbf{0.0414\\text{ nm}}$ ($0.414\\text{ Å}$)."
+      ],
+      "trap": "Handy board verification shortcut: $\\lambda_{\\min}\\text{ (in Å)} \\approx \\frac{12400}{V\\text{ (in volts)}} = \\frac{12400}{30000} = 0.413\\text{ Å}$ — great for instant answer checking!"
+    },
+    {
+      "id": "nc-ch11-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 11.2 • #1 Photoelectric Numerical",
+      "marks": "3M • Guaranteed Board Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Caesium metal (φ₀ = 2.14 eV) irradiated by 6 × 10¹⁴ Hz light: K_max, V₀ & v_max (Ex. 11.2)",
+      "q": "The work function of caesium metal is $\\phi_0 = 2.14\\text{ eV}$. When light of frequency $\\nu = 6 \\times 10^{14}\\text{ Hz}$ is incident on the metal surface, photoemission occurs. Calculate:\n(a) the **maximum kinetic energy ($K_{\\max}$)** of the emitted electrons (in eV and J),\n(b) the **stopping potential ($V_0$)**, and\n(c) the **maximum speed ($v_{\\max}$)** of the emitted photoelectrons.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Energy of each incident photon: $E = h\\nu = (6.63 \\times 10^{-34})(6 \\times 10^{14}) = 3.978 \\times 10^{-19}\\text{ J}$.",
+        "Convert $E$ to $\\text{eV}$: $E = \\frac{3.978 \\times 10^{-19}}{1.6 \\times 10^{-19}} = 2.486\\text{ eV}$.",
+        "(a) **Maximum KE:** $K_{\\max} = E - \\phi_0 = 2.486 - 2.14 = \\mathbf{0.346\\text{ eV}}$ ($\\approx 0.35\\text{ eV}$, or $5.54 \\times 10^{-20}\\text{ J}$).",
+        "(b) **Stopping potential:** $V_0 = \\frac{K_{\\max}}{e} = \\mathbf{0.346\\text{ V}}$ ($\\approx 0.35\\text{ V}$).",
+        "(c) **Maximum speed:** $v_{\\max} = \\sqrt{\\frac{2K_{\\max}}{m_e}} = \\sqrt{\\frac{2(5.54 \\times 10^{-20})}{9.11 \\times 10^{-31}}} = \\sqrt{1.216 \\times 10^{11}} \\approx \\mathbf{3.49 \\times 10^5\\text{ m s}^{-1}}$ ($349\\text{ km s}^{-1}$)."
+      ],
+      "trap": "NEVER plug $K_{\\max}$ in **eV** into $v_{\\max} = \\sqrt{2K_{\\max}/m_e}$! Always convert $K_{\\max}$ to **Joules** (multiply by $1.6 \\times 10^{-19}$) before calculating speed!"
+    },
+    {
+      "id": "nc-ch11-07",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 11.4 • He-Ne Laser Photon Flux",
+      "marks": "3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "He-Ne laser (λ = 632.8 nm, P = 9.42 mW): photon energy, momentum & photons/sec (Ex. 11.4)",
+      "q": "Monochromatic light of wavelength $\\lambda = 632.8\\text{ nm}$ is produced by a helium-neon laser with emitted power $P = 9.42\\text{ mW}$.\n(a) Find the **energy** and **momentum** of each photon in the light beam.\n(b) How many **photons per second**, on average, arrive at a target irradiated by this beam?\n(c) How fast does a **hydrogen atom** ($m_H = 1.66 \\times 10^{-27}\\text{ kg}$) have to travel to have the same momentum as that of the photon?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Photon energy:** $E = \\frac{hc}{\\lambda} = \\frac{(6.63 \\times 10^{-34})(3.0 \\times 10^8)}{632.8 \\times 10^{-9}} = \\mathbf{3.14 \\times 10^{-19}\\text{ J}}$ ($1.96\\text{ eV}$).",
+        "**Photon momentum:** $p = \\frac{h}{\\lambda} = \\frac{6.63 \\times 10^{-34}}{632.8 \\times 10^{-9}} = \\mathbf{1.05 \\times 10^{-27}\\text{ kg m s}^{-1}}$.",
+        "(b) **Photons arriving per second:** $N = \\frac{P}{E} = \\frac{9.42 \\times 10^{-3}}{3.14 \\times 10^{-19}} = \\mathbf{3.0 \\times 10^{16}\\text{ photons s}^{-1}}$.",
+        "(c) **Hydrogen atom speed ($m_H v = p$):** $v = \\frac{p}{m_H} = \\frac{1.05 \\times 10^{-27}}{1.66 \\times 10^{-27}} = \\mathbf{0.63\\text{ m s}^{-1}}$."
+      ],
+      "trap": "Notice the clean textbook cancellation: $9.42 / 3.14 = 3.00$ exactly! Also remember that **total beam power $P$ does NOT change individual photon energy $E = hc/\\lambda$** — higher power only increases photon count $N$."
+    },
+    {
+      "id": "nc-ch11-08",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 11.6 & 11.7 • Cut-off Voltage & Work Function",
+      "marks": "3M • High-Frequency Twin Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Stopping potential from ν₀ (Ex. 11.6: 2.03 V) & Work function from Argon laser (Ex. 11.7: 2.16 eV)",
+      "q": "(a) **NCERT Ex 11.6:** The threshold frequency for a certain metal is $\\nu_0 = 3.3 \\times 10^{14}\\text{ Hz}$. If light of frequency $\\nu = 8.2 \\times 10^{14}\\text{ Hz}$ is incident on the metal, predict the **cut-off (stopping) voltage $V_0$** for photoelectric emission.\n(b) **NCERT Ex 11.7:** Light of wavelength $\\lambda = 488\\text{ nm}$ from an argon laser requires a stopping potential of $V_0 = 0.38\\text{ V}$ for a metal emitter. Calculate the **work function $\\phi_0$** (in eV) of the emitter.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) From $eV_0 = h(\\nu - \\nu_0)$: $V_0 = \\frac{h(\\nu - \\nu_0)}{e} = \\frac{(6.63 \\times 10^{-34})(8.2 - 3.3) \\times 10^{14}}{1.6 \\times 10^{-19}}$.",
+        "Calculate: $V_0 = \\frac{6.63 \\times 4.9 \\times 10^{-20}}{1.6 \\times 10^{-19}} = \\frac{3.249}{1.6} = \\mathbf{2.03\\text{ V}}$.",
+        "(b) Photon energy for $\\lambda = 488\\text{ nm}$: $E = \\frac{hc}{\\lambda e} = \\frac{(6.626 \\times 10^{-34})(3.0 \\times 10^8)}{(488 \\times 10^{-9})(1.6 \\times 10^{-19})} = 2.546\\text{ eV}$.",
+        "Work function: $\\phi_0 = E - eV_0 = 2.546 - 0.38 = \\mathbf{2.166\\text{ eV}}$ ($\\approx 2.16\\text{–}2.17\\text{ eV}$)."
+      ],
+      "trap": "Quick eV shortcut for any wavelength in nanometres: **$E\\text{ (in eV)} \\approx \\frac{1242}{\\lambda\\text{ (in nm)}}$** ($1242/488 = 2.545\\text{ eV}$) — saves precious minutes and prevents power-of-10 slips!"
+    },
+    {
+      "id": "nc-ch11-09",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 11.8 & 11.9 • Electron de Broglie Classic",
+      "marks": "3M • Guaranteed Matter-Wave Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "de Broglie wavelength & momentum of a 56 V electron (Ex. 11.8) & 120 eV electron (Ex. 11.9)",
+      "q": "(a) **NCERT Ex 11.8:** Calculate the **momentum** and **de Broglie wavelength** of electrons accelerated through a potential difference of $V = 56\\text{ V}$.\n(b) **NCERT Ex 11.9:** Calculate the **momentum, speed, and de Broglie wavelength** of an electron with kinetic energy $K = 120\\text{ eV}$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **For $V = 56\\text{ V}$ electron:** Momentum $p = \\sqrt{2m_e eV} = \\sqrt{2(9.11 \\times 10^{-31})(1.6 \\times 10^{-19})(56)} = \\sqrt{1.633 \\times 10^{-47}} = \\mathbf{4.04 \\times 10^{-24}\\text{ kg m s}^{-1}}$.",
+        "de Broglie wavelength: $\\lambda = \\frac{h}{p} = \\frac{6.63 \\times 10^{-34}}{4.04 \\times 10^{-24}} = \\mathbf{0.164\\text{ nm}}$ ($1.64\\text{ Å}$; shortcut check: $\\frac{1.227}{\\sqrt{56}} = 0.164\\text{ nm}$).",
+        "(b) **For $K = 120\\text{ eV}$ electron:** $K = 120 \\times 1.6 \\times 10^{-19} = 1.92 \\times 10^{-17}\\text{ J}$.",
+        "Momentum: $p = \\sqrt{2m_e K} = \\sqrt{2(9.11 \\times 10^{-31})(1.92 \\times 10^{-17})} = \\mathbf{5.91 \\times 10^{-24}\\text{ kg m s}^{-1}}$.",
+        "Speed: $v = \\frac{p}{m_e} = \\frac{5.91 \\times 10^{-24}}{9.11 \\times 10^{-31}} = \\mathbf{6.49 \\times 10^6\\text{ m s}^{-1}}$. Wavelength: $\\lambda = \\frac{1.227}{\\sqrt{120}} = \\mathbf{0.112\\text{ nm}}$ ($1.12\\text{ Å}$)."
+      ],
+      "trap": "The famous shortcut **$\\lambda = \\frac{1.227}{\\sqrt{V}}\\text{ nm} = \\frac{12.27}{\\sqrt{V}}\\text{ Å}$** works **ONLY for ELECTRONS** — NEVER apply $12.27/\\sqrt{V}$ to protons, neutrons, or $\\alpha$-particles!"
+    },
+    {
+      "id": "nc-ch11-10",
+      "bucket": "graph",
+      "ref": "NCERT Figs. 11.3 & 11.4 • #1 Mandatory Board Plots",
+      "marks": "3M • Guaranteed Graph Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Photoelectric current I vs. collector potential V: Effect of Intensity vs. Effect of Frequency",
+      "q": "Plot the variation of **photoelectric current ($I$)** with **collector plate potential ($V$)** for:\n(a) **different intensities** ($I_3 \\gt I_2 \\gt I_1$) at a fixed frequency $\\nu \\gt \\nu_0$, and\n(b) **different frequencies** ($\\nu_3 \\gt \\nu_2 \\gt \\nu_1$) at a fixed intensity.\nClearly explain what stays constant and what changes in each graph.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 360 166\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"12\" y1=\"120\" x2=\"168\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"168,120 161,116.5 161,123.5\" fill=\"currentColor\"/><line x1=\"78\" y1=\"130\" x2=\"78\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"78,16 74.5,23 81.5,23\" fill=\"currentColor\"/><path d=\"M 38 120 C 52 116, 66 54, 96 42 L 160 42\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><path d=\"M 38 120 C 52 118, 66 76, 96 66 L 160 66\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><path d=\"M 38 120 C 52 119, 66 96, 96 90 L 160 90\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.2\"/><circle cx=\"38\" cy=\"120\" r=\"3.4\" fill=\"#f59e0b\"/><text x=\"84\" y=\"23\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">I</text><text x=\"160\" y=\"133\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">+V</text><text x=\"38\" y=\"134\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#f59e0b\">−V₀</text><text x=\"148\" y=\"38\" font-size=\"8.8\" font-weight=\"800\" fill=\"#ef4444\">I₃</text><text x=\"148\" y=\"62\" font-size=\"8.8\" font-weight=\"800\" fill=\"#3b82f6\">I₂</text><text x=\"148\" y=\"86\" font-size=\"8.8\" font-weight=\"800\" fill=\"#10b981\">I₁</text><text x=\"90\" y=\"148\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"currentColor\">(a) Fixed ν, I₃ &gt; I₂ &gt; I₁</text><text x=\"90\" y=\"160\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#f59e0b\">Same V₀, different I_sat</text><line x1=\"180\" y1=\"10\" x2=\"180\" y2=\"162\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><line x1=\"192\" y1=\"120\" x2=\"348\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"348,120 341,116.5 341,123.5\" fill=\"currentColor\"/><line x1=\"274\" y1=\"130\" x2=\"274\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"274,16 270.5,23 277.5,23\" fill=\"currentColor\"/><path d=\"M 204 120 C 228 112, 250 56, 294 50 L 342 50\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><path d=\"M 228 120 C 246 112, 262 60, 294 50\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><path d=\"M 252 120 C 262 112, 272 64, 294 50\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.2\"/><circle cx=\"204\" cy=\"120\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"228\" cy=\"120\" r=\"3\" fill=\"#3b82f6\"/><circle cx=\"252\" cy=\"120\" r=\"3\" fill=\"#10b981\"/><text x=\"280\" y=\"23\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">I</text><text x=\"340\" y=\"133\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">+V</text><text x=\"204\" y=\"134\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#ef4444\">−V₀₃</text><text x=\"228\" y=\"134\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#3b82f6\">−V₀₂</text><text x=\"252\" y=\"134\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#10b981\">−V₀₁</text><text x=\"316\" y=\"43\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"currentColor\">Same I_sat</text><text x=\"270\" y=\"148\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"currentColor\">(b) Fixed I, ν₃ &gt; ν₂ &gt; ν₁</text><text x=\"270\" y=\"160\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#ef4444\">Higher ν → Larger |V₀|</text></svg>",
+      "steps": [
+        "(a) **Varying Intensity ($I_3 \\gt I_2 \\gt I_1$, fixed $\\nu$):** Higher intensity means more photons/second $\\implies$ **saturation current increases linearly** ($I_{\\text{sat},3} \\gt I_{\\text{sat},2} \\gt I_{\\text{sat},1}$). Because each photon still carries the same energy $h\\nu$, all three curves converge to the **EXACT SAME stopping potential $-V_0$**.",
+        "(b) **Varying Frequency ($\\nu_3 \\gt \\nu_2 \\gt \\nu_1$, fixed intensity):** Higher frequency gives photoelectrons higher $K_{\\max} = h\\nu - \\phi_0$, requiring a **more negative stopping potential** ($|V_{03}| \\gt |V_{02}| \\gt |V_{01}|$).",
+        "All three frequency curves merge into the **same saturation current** (when photon flux is held constant so total photoelectrons emitted per second stay identical)."
+      ],
+      "trap": "Double-check your labels: **Varying Intensity** = same $-V_0$, fanned-out top plateaus; **Varying Frequency** = fanned-out $-V_0$ intercepts on the negative V-axis, merged top plateau!"
+    },
+    {
+      "id": "nc-ch11-11",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 11.5 & CBSE PYQ • #1 Graph-Extraction Case Study",
+      "marks": "3M / 4M • Guaranteed Graph Drill",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Stopping potential V₀ vs. Frequency ν for two metals A & B: parallel slope h/e & work function",
+      "q": "The graph below shows the variation of stopping potential **$V_0$** with incident frequency **$\\nu$** for two photosensitive metals **$A$** and **$B$**.\n(a) Why are the two straight lines strictly **parallel** to each other? What physical ratio does their **slope** represent?\n(b) Which metal ($A$ or $B$) has the **higher work function $\\phi_0$** and which has the **longer threshold wavelength $\\lambda_0$**?\n(c) What does the negative y-intercept magnitude **$P$** of Metal $A$ represent?",
+      "qSvg": "<svg viewBox=\"0 0 330 176\" width=\"100%\" style=\"max-width:345px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"56\" y1=\"114\" x2=\"306\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"306,114 298,110 298,118\" fill=\"currentColor\"/><line x1=\"56\" y1=\"164\" x2=\"56\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"56,14 52,22 60,22\" fill=\"currentColor\"/><line x1=\"118\" y1=\"114\" x2=\"218\" y2=\"24\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"118\" y1=\"114\" x2=\"56\" y2=\"170\" stroke=\"#3b82f6\" stroke-opacity=\"0.45\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"178\" y1=\"114\" x2=\"278\" y2=\"24\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><circle cx=\"118\" cy=\"114\" r=\"3.6\" fill=\"#3b82f6\"/><circle cx=\"178\" cy=\"114\" r=\"3.6\" fill=\"#ef4444\"/><text x=\"22\" y=\"24\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">V₀ (V)</text><text x=\"292\" y=\"131\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">ν (Hz)</text><text x=\"118\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">ν₀A</text><text x=\"178\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">ν₀B</text><text x=\"206\" y=\"48\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">Metal A</text><text x=\"266\" y=\"48\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">Metal B</text><text x=\"44\" y=\"128\" font-size=\"10\" fill=\"currentColor\">0</text><text x=\"64\" y=\"158\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">−P</text></svg>",
+      "svg": "",
+      "steps": [
+        "Rewrite Einstein's equation in straight-line form ($y = mx + c$): $\\mathbf{V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}}$.",
+        "(a) **Why parallel & Slope:** The slope is $\\mathbf{\\frac{h}{e}}$, which is a **universal constant** completely independent of the nature of the metal—hence the lines for ALL metals are strictly parallel!",
+        "(b) **Higher work function:** Since $\\phi_0 = h\\nu_0$ and $\\nu_{0B} \\gt \\nu_{0A}$, **Metal $B$ has the higher work function** ($\\phi_{0B} \\gt \\phi_{0A}$). Since $\\lambda_0 = c/\\nu_0$, **Metal $A$ has the longer threshold wavelength** ($\\lambda_{0A} \\gt \\lambda_{0B}$).",
+        "(c) **Negative y-intercept ($P$):** Setting $\\nu = 0$ gives $V_0 = -\\frac{\\phi_{0A}}{e}$, so magnitude **$P = \\frac{\\phi_{0A}}{e}$** (multiplying $P$ by $e$ gives work function $\\phi_{0A}$!)."
+      ],
+      "trap": "Check the **y-axis label** before writing the slope! For **$V_0$ vs. $\\nu$**, slope $= \\mathbf{h/e}$ and y-intercept $= -\\phi_0/e$; for **$K_{\\max}$ vs. $\\nu$**, slope $= \\mathbf{h}$ and y-intercept $= -\\phi_0$!"
+    },
+    {
+      "id": "nc-ch11-12",
+      "bucket": "graph",
+      "ref": "NCERT 11.7 & Board PYQ • de Broglie Slope Trap",
+      "marks": "2M / 3M • High-Frequency Graph Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "de Broglie wavelength λ vs. 1/√V for two equal-charge particles A & B: identifying heavier mass",
+      "q": "The straight-line graph below plots the de Broglie wavelength **$\\lambda$** against **$1/\\sqrt{V}$** for two particles **$A$** and **$B$** carrying the **same electric charge $q$**.\n(a) Write the expression for the **slope** of the $\\lambda$ vs. $1/\\sqrt{V}$ line.\n(b) Which particle ($A$ or $B$) has the **smaller mass** (and which is **heavier**)?\n(c) For a given accelerating potential $V$, which particle has the **larger linear momentum $p$**?",
+      "qSvg": "<svg viewBox=\"0 0 325 166\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"46\" y1=\"136\" x2=\"300\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"300,136 292,132 292,140\" fill=\"currentColor\"/><line x1=\"46\" y1=\"136\" x2=\"46\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"46,16 42,24 50,24\" fill=\"currentColor\"/><line x1=\"46\" y1=\"136\" x2=\"210\" y2=\"28\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"46\" y1=\"136\" x2=\"270\" y2=\"76\" stroke=\"#10b981\" stroke-width=\"2.6\"/><text x=\"24\" y=\"26\" font-size=\"12\" font-weight=\"800\" fill=\"currentColor\">λ</text><text x=\"276\" y=\"153\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">1 / √V</text><text x=\"34\" y=\"150\" font-size=\"10\" fill=\"currentColor\">0</text><text x=\"216\" y=\"34\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">Particle A</text><text x=\"274\" y=\"80\" font-size=\"10.5\" font-weight=\"800\" fill=\"#10b981\">Particle B</text><text x=\"150\" y=\"154\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"currentColor\">(Both carry identical charge q)</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) Since $\\lambda = \\frac{h}{\\sqrt{2mqV}} = \\left(\\frac{h}{\\sqrt{2mq}}\\right)\\frac{1}{\\sqrt{V}}$, plotting $\\lambda$ vs. $\\frac{1}{\\sqrt{V}}$ yields a straight line through the origin with **slope $= \\mathbf{\\frac{h}{\\sqrt{2mq}}}$**.",
+        "(b) **Mass comparison:** For identical charge $q$, $\\text{slope} \\propto \\frac{1}{\\sqrt{m}}$ (larger slope $\\implies$ smaller mass!). Since line $A$ is steeper than line $B$, **Particle $A$ has the SMALLER mass** and **Particle $B$ is HEAVIER** ($m_B \\gt m_A$ — e.g., $A$ = proton, $B$ = deuteron).",
+        "(c) **Larger momentum at fixed $V$:** From $p = \\sqrt{2mqV} \\propto \\sqrt{m}$ (or $p = h/\\lambda$), the heavier particle with smaller $\\lambda$ — **Particle $B$** — has the **larger linear momentum**."
+      ],
+      "trap": "Classic inverse-slope trap: steeper $\\lambda$ vs. $1/\\sqrt{V}$ line does NOT mean heavier mass—it means **LIGHTER mass** ($\\text{slope} \\propto 1/\\sqrt{mq}$)!"
+    },
+    {
+      "id": "nc-ch11-13",
+      "bucket": "exemplar",
+      "ref": "NCERT Exemplar & Solved Ex. 11.4 • p/d/α Ratios + Linear Plots",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Proton vs. α-particle de Broglie ratios (same V, same K, same v) + I_p vs. Intensity & K_max vs. ν",
+      "q": "(a) Find the ratio of de Broglie wavelengths **$\\lambda_p / \\lambda_\\alpha$** for a **proton** and an **$\\alpha$-particle** accelerated/moving with: (i) the **same potential difference $V$**, (ii) the **same kinetic energy $K$**, and (iii) the **same speed $v$**.\n(b) Sketch the graphs of (i) photocurrent $I_p$ vs. intensity (for $\\nu \\gt \\nu_0$) and (ii) $K_{\\max}$ vs. frequency $\\nu$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 355 156\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26\" y1=\"122\" x2=\"162\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"162,122 155,118.5 155,125.5\" fill=\"currentColor\"/><line x1=\"26\" y1=\"122\" x2=\"26\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"26,16 22.5,23 29.5,23\" fill=\"currentColor\"/><line x1=\"26\" y1=\"122\" x2=\"148\" y2=\"30\" stroke=\"#10b981\" stroke-width=\"2.6\"/><text x=\"12\" y=\"24\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">I_p</text><text x=\"132\" y=\"136\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">Intensity</text><text x=\"94\" y=\"150\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#10b981\">(a) I_p ∝ Intensity (ν &gt; ν₀)</text><line x1=\"176\" y1=\"10\" x2=\"176\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><line x1=\"204\" y1=\"96\" x2=\"344\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"344,96 337,92.5 337,99.5\" fill=\"currentColor\"/><line x1=\"204\" y1=\"142\" x2=\"204\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"204,16 200.5,23 207.5,23\" fill=\"currentColor\"/><line x1=\"252\" y1=\"96\" x2=\"334\" y2=\"24\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"252\" y1=\"96\" x2=\"204\" y2=\"138\" stroke=\"#3b82f6\" stroke-opacity=\"0.45\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/><circle cx=\"252\" cy=\"96\" r=\"3.4\" fill=\"#ef4444\"/><text x=\"210\" y=\"24\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">K_max</text><text x=\"336\" y=\"110\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">ν</text><text x=\"252\" y=\"110\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ef4444\">ν₀</text><text x=\"208\" y=\"140\" font-size=\"9\" font-weight=\"800\" fill=\"#f59e0b\">−φ₀</text><text x=\"284\" y=\"42\" font-size=\"9\" font-weight=\"800\" fill=\"#3b82f6\">Slope = h</text><text x=\"274\" y=\"152\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#3b82f6\">(b) K_max = hν − φ₀</text></svg>",
+      "steps": [
+        "Use mass and charge ratios $m_\\alpha = 4m_p$ and $q_\\alpha = 2q_p$:",
+        "(a)(i) **Same accelerating voltage $V$:** $\\lambda = \\frac{h}{\\sqrt{2mqV}} \\propto \\frac{1}{\\sqrt{mq}} \\implies \\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = \\mathbf{2\\sqrt{2} : 1}$.",
+        "(a)(ii) **Same kinetic energy $K$:** $\\lambda = \\frac{h}{\\sqrt{2mK}} \\propto \\frac{1}{\\sqrt{m}} \\implies \\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha}{m_p}} = \\sqrt{4} = \\mathbf{2 : 1}$.",
+        "(a)(iii) **Same speed $v$:** $\\lambda = \\frac{h}{mv} \\propto \\frac{1}{m} \\implies \\frac{\\lambda_p}{\\lambda_\\alpha} = \\frac{m_\\alpha}{m_p} = \\mathbf{4 : 1}$.",
+        "(b) **(i) $I_p$ vs. Intensity:** Straight line passing through origin ($I_p \\propto \\text{Intensity}$). **(ii) $K_{\\max}$ vs. $\\nu$:** Straight line starting at $(\\nu_0, 0)$ with slope **$h$** and negative y-intercept **$-\\phi_0$**."
+      ],
+      "trap": "Never mix up **same $V$ ($2\\sqrt{2}$)** with **same $K$ ($2$)**! Under the same voltage $V$, an $\\alpha$-particle gains **twice the kinetic energy** ($K_\\alpha = 2eV = 2K_p$) because its charge is $2e$!"
+    },
+    {
+      "id": "nc-ch11-14",
+      "bucket": "exemplar",
+      "ref": "NCERT Exemplar Ch 11 • Photon vs. Electron Same-λ Twist",
+      "marks": "3M • Topper Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "A photon and a non-relativistic electron have the SAME wavelength λ: compare momentum & energy",
+      "q": "An electromagnetic photon and a non-relativistic electron (mass $m$, speed $v \\ll c$) have the **exact same wavelength $\\lambda$**.\n(a) Compare their **linear momenta** ($p_{\\text{ph}}$ vs. $p_e$).\n(b) Prove that the ratio of the **photon's energy ($E_{\\text{ph}}$)** to the **electron's kinetic energy ($K_e$)** equals **$\\frac{2c}{v}$** — which one carries vastly more energy?\n(c) What if they instead had the **same total energy**? Which would have the shorter wavelength?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Linear momentum:** Since $p = \\frac{h}{\\lambda}$ holds identically for both photons and matter waves, equal $\\lambda$ guarantees **EXACTLY EQUAL momentum**: $\\mathbf{p_{\\text{ph}} = p_e = \\frac{h}{\\lambda}}$ (ratio $1 : 1$).",
+        "(b) **Energy ratio:** Photon energy $E_{\\text{ph}} = pc = \\frac{hc}{\\lambda}$, while electron kinetic energy $K_e = \\frac{p^2}{2m} = \\frac{1}{2}pv$.",
+        "Dividing the two: $\\mathbf{\\frac{E_{\\text{ph}}}{K_e} = \\frac{pc}{\\frac{1}{2}pv} = \\frac{2c}{v} \\gg 1}$ (since $v \\ll c$). Thus the **photon carries vastly greater energy** than an electron of the same wavelength!",
+        "(c) **Same energy $E$:** $\\lambda_{\\text{ph}} = \\frac{hc}{E}$ while $\\lambda_e = \\frac{h}{\\sqrt{2mE}} \\implies \\frac{\\lambda_e}{\\lambda_{\\text{ph}}} = \\sqrt{\\frac{E}{2mc^2}} \\ll 1$ (for $E \\ll 0.511\\text{ MeV}$), so the **electron has a much shorter wavelength** (which is why electron microscopes beat optical microscopes in resolution!)."
+      ],
+      "trap": "Classic MCQ killer: Same $\\lambda \\implies$ **same momentum $p$**, NOT same energy! And same energy $E \\implies$ **electron has MUCH shorter $\\lambda$** than a photon."
+    },
+    {
+      "id": "nc-ch11-15",
+      "bucket": "exemplar",
+      "ref": "ISC & WBCHSE Classic (Old NCERT 11.8) • Davisson–Germer Experiment",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Davisson–Germer Experiment: experimental proof of de Broglie electron waves (54 V, 50°)",
+      "q": "(a) State the aim and key experimental result of the **Davisson–Germer experiment** using a nickel crystal ($d = 0.91\\text{ Å}$, interplanar spacing $D = 2.15\\text{ Å}$).\n(b) Verify quantitatively how the diffraction peak observed at **$V = 54\\text{ V}$** and scattering angle **$\\phi = 50^\\circ$** confirmed de Broglie's hypothesis.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 166\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"136\" y=\"18\" width=\"46\" height=\"28\" rx=\"4\" fill=\"rgba(59,130,246,0.16)\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><text x=\"159\" y=\"36\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">e⁻ Gun</text><line x1=\"159\" y1=\"46\" x2=\"159\" y2=\"118\" stroke=\"#ef4444\" stroke-width=\"2.4\"/><polygon points=\"159,90 155,81 163,81\" fill=\"#ef4444\"/><rect x=\"128\" y=\"118\" width=\"62\" height=\"18\" rx=\"3\" fill=\"rgba(16,185,129,0.18)\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"159\" y=\"131\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#10b981\">Ni Crystal</text><line x1=\"159\" y1=\"118\" x2=\"92\" y2=\"62\" stroke=\"#f59e0b\" stroke-width=\"2.4\"/><polygon points=\"116,82 125,83 120,90\" fill=\"#f59e0b\"/><path d=\"M 78 122 A 84 84 0 0 1 114 48\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"74\" y=\"46\" width=\"24\" height=\"18\" rx=\"3\" fill=\"rgba(245,158,11,0.22)\" stroke=\"#f59e0b\" stroke-width=\"1.8\" transform=\"rotate(-40 86 55)\"/><path d=\"M 159 86 A 32 32 0 0 0 135 97\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"1.8\"/><text x=\"126\" y=\"81\" font-size=\"10\" font-weight=\"800\" fill=\"#8b5cf6\">φ=50°</text><text x=\"20\" y=\"54\" font-size=\"9.5\" font-weight=\"800\" fill=\"#f59e0b\">Detector</text><text x=\"210\" y=\"48\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">Peak at V = 54 V</text><text x=\"210\" y=\"70\" font-size=\"9.6\" font-weight=\"700\" fill=\"currentColor\">Bragg: λ = 1.65 Å</text><text x=\"210\" y=\"90\" font-size=\"9.6\" font-weight=\"700\" fill=\"#3b82f6\">de Broglie: 1.67 Å</text><text x=\"210\" y=\"114\" font-size=\"9.4\" font-weight=\"800\" fill=\"#10b981\">Confirms wave nature</text><text x=\"210\" y=\"128\" font-size=\"9.4\" font-weight=\"800\" fill=\"#10b981\">of electrons!</text></svg>",
+      "steps": [
+        "(a) **Aim & Result:** To experimentally verify the **wave nature of moving electrons**. When a fine beam of electrons accelerated through $44\\text{–}68\\text{ V}$ struck a single nickel crystal, a sharp **constructive diffraction intensity maximum** appeared at accelerating voltage **$V = 54\\text{ V}$** and scattering angle **$\\phi = 50^\\circ$**.",
+        "(b) **Experimental wavelength (Bragg's diffraction law):** With grazing angle $\\theta = \\frac{180^\\circ - 50^\\circ}{2} = 65^\\circ$ and $n = 1$: $\\lambda_{\\text{exp}} = 2d\\sin\\theta = 2(0.91\\text{ Å})\\sin 65^\\circ = \\mathbf{1.65\\text{ Å}}$ (equivalently $D\\sin\\phi = 2.15\\sin 50^\\circ = 1.65\\text{ Å}$).",
+        "**Theoretical de Broglie wavelength at $V = 54\\text{ V}$:** $\\lambda_{\\text{th}} = \\frac{12.27}{\\sqrt{54}} = \\frac{12.27}{7.348} = \\mathbf{1.67\\text{ Å}}$.",
+        "The striking agreement between $1.65\\text{ Å}$ and $1.67\\text{ Å}$ directly confirmed de Broglie's wave hypothesis for matter."
+      ],
+      "trap": "Remember the exact pair of numbers: **$V = 54\\text{ V}$** and scattering angle **$\\phi = 50^\\circ$** (meaning Bragg grazing angle $\\theta = 65^\\circ$, NOT $50^\\circ$!)."
+    }
+  ]
+}
