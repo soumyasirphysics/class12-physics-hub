@@ -1,0 +1,335 @@
+{
+  "chapter": 7,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch07-01",
+      "bucket": "ponder",
+      "ref": "NCERT 7.2 & Points to Ponder • RMS vs. Peak",
+      "marks": "2M • #1 Conceptual Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why 220 V AC is more dangerous than 220 V DC & why a DC ammeter reads ZERO on AC",
+      "q": "(a) Household AC is rated at $220\\text{ V}, 50\\text{ Hz}$. Why is a $220\\text{ V}$ AC shock far more dangerous than a $220\\text{ V}$ DC shock?\n(b) Why does a moving-coil **DC ammeter** connected to an AC supply read **zero**, and what type of instrument is used instead to measure AC?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) The quoted $220\\text{ V}$ AC is its **RMS value**, NOT peak value. Its actual peak voltage reaches $V_0 = \\sqrt{2}\\,V_{\\text{rms}} = 1.414 \\times 220 \\approx \\mathbf{311\\text{ V}}$ ($+311\\text{ V}$ to $-311\\text{ V}$, i.e., $622\\text{ V}$ peak-to-peak), whereas $220\\text{ V}$ DC stays strictly constant at $220\\text{ V}$.",
+        "(b) A moving-coil DC ammeter deflects linearly with average current ($\\theta \\propto I$). Over one complete cycle of symmetric AC, the **average current is ZERO**, and at $50\\text{ Hz}$ the pointer's inertia cannot follow the rapid reversals $\\implies$ reads **zero**.",
+        "AC is measured using a **hot-wire ammeter**, whose deflection depends on Joule heating ($H \\propto I^2$, always positive regardless of current direction) and therefore reads the **RMS value**."
+      ],
+      "trap": "Never say \"average value of AC over a *half* cycle is zero\"—over a **full cycle** $I_{\\text{avg}} = 0$, whereas over a **half cycle** $I_{\\text{avg}} = \\frac{2I_0}{\\pi} \\approx 0.637 I_0$!"
+    },
+    {
+      "id": "nc-ch07-02",
+      "bucket": "ponder",
+      "ref": "NCERT 7.4, 7.5 & 7.7 • Wattless Current & DC Blocking",
+      "marks": "2M / 3M • Top A-R Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Zero average power in pure L & C (Wattless Current) + why C blocks DC while L passes DC",
+      "q": "(a) Prove that the average power dissipated over a full cycle in a **pure inductor** or **pure capacitor** is **zero**. Define **wattless current**.\n(b) Explain concisely why a capacitor **blocks DC** but allows AC to pass, whereas an ideal inductor **easily passes DC** but strongly opposes high-frequency AC.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Average AC power is $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$. In a pure inductor ($i$ lags $v$ by $\\phi = \\frac{\\pi}{2}$) and a pure capacitor ($i$ leads $v$ by $\\phi = \\frac{\\pi}{2}$), the power factor is $\\cos 90^\\circ = \\mathbf{0} \\implies \\mathbf{P_{\\text{avg}} = 0}$.",
+        "Energy drawn from the source during one quarter-cycle (stored in $\\vec{B}$ or $\\vec{E}$) is returned completely in the next quarter-cycle. The quadrature current component $I_{\\text{rms}}\\sin\\phi$ that consumes zero average power is called **wattless current**.",
+        "(b) For DC, frequency $f = 0$: **Capacitive reactance** $X_C = \\frac{1}{2\\pi f C} \\to \\infty$ (infinite opposition $\\implies$ blocks DC); **Inductive reactance** $X_L = 2\\pi f L = 0$ (zero opposition $\\implies$ passes DC, while opposing high-$f$ AC linearly)."
+      ],
+      "trap": "Does a capacitor physically allow electrons to jump across the dielectric gap in AC? **No!** Alternating charging and discharging of the plates maintains continuous current in the external wires."
+    },
+    {
+      "id": "nc-ch07-03",
+      "bucket": "ponder",
+      "ref": "NCERT 7.8 • #1 Transformer Theory Repeat",
+      "marks": "3M • Guaranteed Board Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why a transformer fails on DC, energy conservation in step-up & 4 energy losses",
+      "q": "(a) Can a **transformer** be used to step up a **DC voltage**? Explain why.\n(b) A step-up transformer increases voltage from $220\\text{ V}$ to $11{,}000\\text{ V}$—does this violate the Law of Conservation of Energy?\n(c) List **four major sources of energy loss** in a practical transformer and how each is minimized.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **No!** A transformer works on **mutual induction** ($\\varepsilon_s = -N_s\\frac{d\\Phi}{dt}$). A steady DC source produces a **constant magnetic flux** ($\\frac{d\\Phi}{dt} = 0$), so **zero emf** is induced in the secondary (and low primary coil resistance risks burning out the winding!).",
+        "(b) **No violation of energy conservation:** For an ideal transformer, input power equals output power ($V_p I_p = V_s I_s$). Stepping up voltage by $50\\times$ simultaneously **steps down current by $50\\times$**, keeping total power strictly conserved.",
+        "(c) **Four losses & remedies:** (1) **Flux leakage** $\\to$ wind primary & secondary coaxially on a closed soft-iron core; (2) **Copper / Joule loss ($I^2R$)** $\\to$ use **thick copper wires**; (3) **Eddy current loss** $\\to$ use a **laminated** core; (4) **Hysteresis loss** $\\to$ use **soft iron** (narrow $B$–$H$ loop)."
+      ],
+      "trap": "Always note that a transformer changes voltage and current, **NEVER the frequency $f$** of the AC supply!"
+    },
+    {
+      "id": "nc-ch07-04",
+      "bucket": "ponder",
+      "ref": "NCERT 7.6 & Points to Ponder • Phasor Addition Trap",
+      "marks": "2M • Board A-R Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "How V_L and V_C can individually exceed source voltage V in a series LCR circuit",
+      "q": "In a series LCR circuit driven by a $220\\text{ V}$ AC source at resonance, voltmeters across $L$ and $C$ each read **$1000\\text{ V}$**—nearly $5$ times the applied source voltage! Explain how this is physically possible without violating Kirchhoff's Loop Rule.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "AC voltages across $R$, $L$, and $C$ are **not in phase**, so they add as **phasors (vectors)**, NOT algebraically: $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$.",
+        "Because $V_L$ leads current $I$ by $+90^\\circ$ and $V_C$ lags $I$ by $-90^\\circ$, **$V_L$ and $V_C$ are strictly $180^\\circ$ out of phase** (instantaneously equal and opposite at every instant!).",
+        "At resonance ($V_L = V_C = 1000\\text{ V}$), their vector sum across the $LC$ combination is **$V_L - V_C = 0\\text{ V}$**, leaving the entire source voltage across the resistor ($V_R = V = 220\\text{ V}$) in full agreement with Kirchhoff's Loop Rule."
+      ],
+      "trap": "Never add AC voltmeter readings directly ($V_R + V_L + V_C \\neq V$)! Always combine them via the phasor identity $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$."
+    },
+    {
+      "id": "nc-ch07-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 7.1 & 7.2 • RMS & Peak Basics",
+      "marks": "2M / 3M • Direct Scoring Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "RMS current, net power in a 100 Ω resistor (Ex. 7.1) & Peak ↔ RMS conversions (Ex. 7.2)",
+      "q": "(a) **NCERT Ex 7.1:** A $100\\,\\Omega$ resistor is connected to a $220\\text{ V}, 50\\text{ Hz}$ AC supply. Find the **RMS current** in the circuit and the **net power consumed** over a full cycle.\n(b) **NCERT Ex 7.2:** (i) The peak voltage of an AC supply is $300\\text{ V}$; what is its RMS voltage? (ii) The RMS value of current in an AC circuit is $10\\text{ A}$; what is its peak current?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Given $R = 100\\,\\Omega$, $V_{\\text{rms}} = 220\\text{ V}$ (purely resistive $\\implies \\cos\\phi = 1$):",
+        "RMS current: $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{R} = \\frac{220}{100} = \\mathbf{2.20\\text{ A}}$.",
+        "Net average power over a full cycle: $P = V_{\\text{rms}} I_{\\text{rms}} = 220 \\times 2.20 = \\mathbf{484\\text{ W}}$ (equivalently $I_{\\text{rms}}^2 R = 4.84 \\times 100 = 484\\text{ W}$).",
+        "(b) (i) $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = \\frac{300}{1.414} \\approx \\mathbf{212.1\\text{ V}}$. (ii) $I_0 = \\sqrt{2}\\,I_{\\text{rms}} = 1.414 \\times 10 = \\mathbf{14.14\\text{ A}}$."
+      ],
+      "trap": "Any AC supply value stated without the word \"peak\" or \"maximum\" (e.g., \"$220\\text{ V}$ AC\") is **ALWAYS the RMS value**!"
+    },
+    {
+      "id": "nc-ch07-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 7.3, 7.4 & 7.5 • Pure L & Pure C",
+      "marks": "3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "RMS current & power in a 44 mH inductor (Ex. 7.3) and a 60 μF capacitor (Ex. 7.4–7.5)",
+      "q": "(a) **NCERT Ex 7.3:** A $44\\text{ mH}$ inductor is connected to a $220\\text{ V}, 50\\text{ Hz}$ AC supply. Determine the **RMS current** in the circuit.\n(b) **NCERT Ex 7.4:** A $60\\,\\mu\\text{F}$ capacitor is connected to a $110\\text{ V}, 60\\text{ Hz}$ AC supply. Determine the **RMS current** in the circuit.\n(c) **NCERT Ex 7.5:** What is the **net power absorbed** by each circuit over a complete cycle?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Pure Inductor ($L = 44 \\times 10^{-3}\\text{ H}, f = 50\\text{ Hz}$):** Inductive reactance $X_L = 2\\pi f L = 2\\pi(50)(44 \\times 10^{-3}) = 4.4\\pi \\approx 13.82\\,\\Omega$.",
+        "RMS current: $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{X_L} = \\frac{220}{13.82} \\approx \\mathbf{15.92\\text{ A}}$.",
+        "(b) **Pure Capacitor ($C = 60 \\times 10^{-6}\\text{ F}, f = 60\\text{ Hz}$):** Capacitive reactance $X_C = \\frac{1}{2\\pi f C} = \\frac{1}{2\\pi(60)(60 \\times 10^{-6})} = \\frac{1000}{7.2\\pi} \\approx 44.21\\,\\Omega$.",
+        "RMS current: $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{X_C} = \\frac{110}{44.21} \\approx \\mathbf{2.49\\text{ A}}$.",
+        "(c) **Net power absorbed:** **ZERO** in BOTH circuits because $\\phi = \\pm 90^\\circ \\implies P = V_{\\text{rms}} I_{\\text{rms}} \\cos 90^\\circ = \\mathbf{0}$ (ideal lossless elements)."
+      ],
+      "trap": "Watch the frequency carefully in Part (b): it is **$60\\text{ Hz}$** (NOT India's $50\\text{ Hz}$!) and **$110\\text{ V}$** (NOT $220\\text{ V}$)! Misreading $60\\text{ Hz}$ as $50\\text{ Hz}$ is the #1 careless slip here."
+    },
+    {
+      "id": "nc-ch07-07",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 7.6 • Iconic Series LCR",
+      "marks": "5M • #1 LCR Numerical Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Full Series LCR analysis (v = 283 sin 314t): Z, phase φ, power factor & P = 4800 W",
+      "q": "A sinusoidal voltage of peak value $283\\text{ V}$ and frequency $50\\text{ Hz}$ ($v = 283\\sin 314t$) is applied to a series LCR circuit in which $R = 3\\,\\Omega$, $L = 25.48\\text{ mH}$, and $C = 796\\,\\mu\\text{F}$. Find:\n(a) the **impedance $Z$** of the circuit,\n(b) the **phase difference $\\phi$** between voltage and current (state whether current leads or lags),\n(c) the **power factor** and **average power dissipated** in the circuit.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 345 170\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"68\" y1=\"106\" x2=\"178\" y2=\"106\" stroke=\"#10b981\" stroke-width=\"2.4\"/><polygon points=\"182,106 173,102 173,110\" fill=\"#10b981\"/><line x1=\"68\" y1=\"106\" x2=\"68\" y2=\"24\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><polygon points=\"68,20 64,29 72,29\" fill=\"#3b82f6\"/><line x1=\"68\" y1=\"106\" x2=\"68\" y2=\"152\" stroke=\"#8b5cf6\" stroke-width=\"2.2\"/><polygon points=\"68,156 64,147 72,147\" fill=\"#8b5cf6\"/><line x1=\"68\" y1=\"54\" x2=\"144\" y2=\"54\" stroke=\"currentColor\" stroke-opacity=\"0.32\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"144\" y1=\"106\" x2=\"144\" y2=\"54\" stroke=\"currentColor\" stroke-opacity=\"0.32\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"68\" y1=\"106\" x2=\"141\" y2=\"56\" stroke=\"#ef4444\" stroke-width=\"2.8\"/><polygon points=\"144,54 135,55.5 139.5,62\" fill=\"#ef4444\"/><path d=\"M 96 106 A 28 28 0 0 0 90 90\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><text x=\"102\" y=\"96\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">φ=53.1°</text><text x=\"150\" y=\"122\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">V_R, I</text><text x=\"14\" y=\"30\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">V_L (X_L=8Ω)</text><text x=\"14\" y=\"60\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">V_L−V_C</text><text x=\"14\" y=\"154\" font-size=\"10\" font-weight=\"800\" fill=\"#8b5cf6\">V_C (X_C=4Ω)</text><text x=\"148\" y=\"50\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">V</text><line x1=\"196\" y1=\"14\" x2=\"196\" y2=\"158\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><polygon points=\"218,128 310,128 310,44\" fill=\"rgba(59,130,246,0.1)\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"218\" y1=\"128\" x2=\"310\" y2=\"44\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><text x=\"264\" y=\"144\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">R = 3 Ω</text><text x=\"315\" y=\"92\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">4 Ω</text><text x=\"246\" y=\"76\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">Z = 5 Ω</text><text x=\"268\" y=\"25\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">Impedance Triangle</text><text x=\"268\" y=\"162\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">cos φ = R/Z = 0.6</text></svg>",
+      "steps": [
+        "Angular frequency $\\omega = 2\\pi f = 2\\pi(50) = 314\\text{ rad s}^{-1}$.",
+        "Reactances: $X_L = \\omega L = (314)(25.48 \\times 10^{-3}) \\approx \\mathbf{8.0\\,\\Omega}$; $X_C = \\frac{1}{\\omega C} = \\frac{1}{(314)(796 \\times 10^{-6})} \\approx \\mathbf{4.0\\,\\Omega}$.",
+        "(a) **Impedance:** $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{3^2 + (8 - 4)^2} = \\sqrt{9 + 16} = \\mathbf{5.0\\,\\Omega}$.",
+        "(b) **Phase difference:** $\\tan\\phi = \\frac{X_L - X_C}{R} = \\frac{4}{3} \\implies \\mathbf{\\phi = 53.1^\\circ}$. Since $X_L \\gt X_C$ (inductive circuit), **current lags voltage by $53.1^\\circ$**.",
+        "(c) **Power factor & Power:** $\\cos\\phi = \\frac{R}{Z} = \\frac{3}{5} = \\mathbf{0.6}$. With $V_{\\text{rms}} = \\frac{283}{\\sqrt{2}} \\approx 200\\text{ V}$ and $I_{\\text{rms}} = \\frac{200}{5} = 40\\text{ A}$, $P = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi = (200)(40)(0.6) = \\mathbf{4800\\text{ W}}$ (check: $I_{\\text{rms}}^2 R = 40^2 \\times 3 = 4800\\text{ W}$)."
+      ],
+      "trap": "Do NOT plug peak voltage $283\\text{ V}$ directly into $P = VI\\cos\\phi$! Convert to **$V_{\\text{rms}} = 283/\\sqrt{2} = 200\\text{ V}$** first, or use $P = \\frac{1}{2}V_0 I_0 \\cos\\phi$."
+    },
+    {
+      "id": "nc-ch07-08",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 7.8 (Old 7.11) • Resonance Classic",
+      "marks": "3M / 5M • Guaranteed Resonance Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Series LCR at resonance (5 H, 80 μF, 40 Ω, 230 V): ω₀, I_0, V_L, V_C & V_LC = 0",
+      "q": "A series LCR circuit with $L = 5.0\\text{ H}$, $C = 80\\,\\mu\\text{F}$, and $R = 40\\,\\Omega$ is connected to a variable-frequency $230\\text{ V}$ AC source.\n(a) Determine the **source angular frequency $\\omega_0$** that drives the circuit in resonance.\n(b) Obtain the **impedance**, **RMS current**, and **amplitude (peak) of current** at resonance.\n(c) Determine the **RMS potential drops** across $R$, $L$, $C$, and across the **$LC$ combination**.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Resonant angular frequency:** $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{5.0 \\times 80 \\times 10^{-6}}} = \\frac{1}{\\sqrt{400 \\times 10^{-6}}} = \\frac{1}{20 \\times 10^{-3}} = \\mathbf{50\\text{ rad s}^{-1}}$.",
+        "(b) At resonance, $X_L = X_C = \\omega_0 L = (50)(5.0) = 250\\,\\Omega$, so **impedance $Z = R = \\mathbf{40\\,\\Omega}$**.",
+        "RMS current: $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{R} = \\frac{230}{40} = \\mathbf{5.75\\text{ A}}$. Current amplitude (peak): $I_0 = \\sqrt{2}\\,I_{\\text{rms}} = 1.414 \\times 5.75 = \\mathbf{8.13\\text{ A}}$.",
+        "(c) **RMS voltage drops:** $V_R = I_{\\text{rms}} R = \\mathbf{230\\text{ V}}$; $V_L = I_{\\text{rms}} X_L = 5.75 \\times 250 = \\mathbf{1437.5\\text{ V}}$; $V_C = I_{\\text{rms}} X_C = 5.75 \\times 250 = \\mathbf{1437.5\\text{ V}}$.",
+        "**Across $LC$ combination:** Since $V_L$ and $V_C$ are $180^\\circ$ out of phase, $V_{LC} = |V_L - V_C| = 1437.5 - 1437.5 = \\mathbf{0\\text{ V}}$!"
+      ],
+      "trap": "Read carefully whether the question asks for **RMS current ($5.75\\text{ A}$)** or **current amplitude / peak ($8.13\\text{ A}$)**—and remember $V_{LC} = 0$, NOT $2875\\text{ V}$!"
+    },
+    {
+      "id": "nc-ch07-09",
+      "bucket": "numerical",
+      "ref": "NCERT 7.8 & Board PYQ • Transformer Efficiency Numerical",
+      "marks": "3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Step-down transformer (2200 V → 220 V, 11 kW): turns ratio, ideal I_p vs. 80% efficiency I_p",
+      "q": "A power transmission line feeds input power at $V_p = 2200\\text{ V}$ to a step-down transformer whose primary winding has $N_p = 4000$ turns. It delivers an output of $P_{\\text{out}} = 11\\text{ kW}$ at $V_s = 220\\text{ V}$ (at unity power factor).\n(a) Calculate the number of turns **$N_s$** in the secondary coil and the **secondary current $I_s$**.\n(b) Find the **primary current $I_p$** if the transformer is (i) **ideal ($100\\%$ efficient)** and (ii) **$80\\%$ efficient**.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Secondary turns:** Using $\\frac{N_s}{N_p} = \\frac{V_s}{V_p} \\implies N_s = 4000 \\times \\frac{220}{2200} = \\mathbf{400\\text{ turns}}$ (step-down ratio $k = 0.1$).",
+        "**Secondary current:** $I_s = \\frac{P_{\\text{out}}}{V_s} = \\frac{11{,}000}{220} = \\mathbf{50\\text{ A}}$.",
+        "(b)(i) **Ideal transformer ($\\eta = 100\\%$):** $P_{\\text{in}} = P_{\\text{out}} \\implies V_p I_p = 11{,}000 \\implies I_p = \\frac{11{,}000}{2200} = \\mathbf{5.0\\text{ A}}$.",
+        "(b)(ii) **Practical transformer ($\\eta = 80\\% = 0.80$):** $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} \\implies P_{\\text{in}} = \\frac{11{,}000}{0.80} = 13{,}750\\text{ W}$. Hence $I_p = \\frac{P_{\\text{in}}}{V_p} = \\frac{13{,}750}{2200} = \\mathbf{6.25\\text{ A}}$."
+      ],
+      "trap": "When efficiency $\\eta \\lt 100\\%$, NEVER use $\\frac{I_p}{I_s} = \\frac{V_s}{V_p}$! That ratio holds ONLY for an **ideal** transformer—with losses, always use $\\eta = \\frac{V_s I_s}{V_p I_p}$!"
+    },
+    {
+      "id": "nc-ch07-10",
+      "bucket": "graph",
+      "ref": "NCERT 7.4–7.6 • Mandatory Reactance & Impedance Plots",
+      "marks": "3M • Guaranteed Graph Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Variation of X_L, X_C, and Impedance Z with AC frequency f",
+      "q": "(a) On the same axes, sketch how **inductive reactance ($X_L$)** and **capacitive reactance ($X_C$)** vary with AC frequency $f$. Mark the intersection frequency $f_0$.\n(b) Plot the variation of **total impedance $Z$** of a series LCR circuit with frequency $f$, marking the capacitive and inductive regions.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 355 158\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26\" y1=\"126\" x2=\"164\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"164,126 157,122.5 157,129.5\" fill=\"currentColor\"/><line x1=\"26\" y1=\"126\" x2=\"26\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"26,16 22.5,23 29.5,23\" fill=\"currentColor\"/><line x1=\"26\" y1=\"126\" x2=\"148\" y2=\"26\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><path d=\"M 38 24 Q 58 84 154 114\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.4\"/><line x1=\"82\" y1=\"80\" x2=\"82\" y2=\"126\" stroke=\"#f59e0b\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"/><circle cx=\"82\" cy=\"80\" r=\"3.8\" fill=\"#f59e0b\"/><text x=\"12\" y=\"24\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">X</text><text x=\"158\" y=\"140\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">f</text><text x=\"76\" y=\"140\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">f₀</text><text x=\"112\" y=\"34\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">X_L ∝ f</text><text x=\"108\" y=\"103\" font-size=\"9.5\" font-weight=\"800\" fill=\"#10b981\">X_C ∝ 1/f</text><text x=\"92\" y=\"153\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">(a) X_L = X_C at f₀</text><line x1=\"178\" y1=\"12\" x2=\"178\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><line x1=\"202\" y1=\"126\" x2=\"342\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"342,126 335,122.5 335,129.5\" fill=\"currentColor\"/><line x1=\"202\" y1=\"126\" x2=\"202\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"202,16 198.5,23 205.5,23\" fill=\"currentColor\"/><path d=\"M 212 28 Q 232 94 266 94 Q 300 94 334 36\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><line x1=\"266\" y1=\"94\" x2=\"266\" y2=\"126\" stroke=\"#f59e0b\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"/><line x1=\"202\" y1=\"94\" x2=\"266\" y2=\"94\" stroke=\"#f59e0b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><circle cx=\"266\" cy=\"94\" r=\"3.8\" fill=\"#f59e0b\"/><text x=\"188\" y=\"24\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">Z</text><text x=\"188\" y=\"98\" font-size=\"9.5\" font-weight=\"800\" fill=\"#f59e0b\">R</text><text x=\"336\" y=\"140\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">f</text><text x=\"260\" y=\"140\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">f₀</text><text x=\"234\" y=\"42\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#10b981\">Cap.</text><text x=\"314\" y=\"42\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#3b82f6\">Ind.</text><text x=\"269\" y=\"153\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">(b) Z_min = R at f₀</text></svg>",
+      "steps": [
+        "(a) **$X_L = 2\\pi f L \\propto f$** is a straight line passing through the origin $(0,0)$. **$X_C = \\frac{1}{2\\pi f C} \\propto \\frac{1}{f}$** is a rectangular hyperbola falling from $\\infty$ at $f = 0$ toward $0$ as $f \\to \\infty$.",
+        "They intersect at the **resonant frequency $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$** where $X_L = X_C$.",
+        "(b) **Impedance $Z = \\sqrt{R^2 + (X_L - X_C)^2}$:** Reaches its **minimum value $Z_{\\min} = R$** at $f = f_0$ (purely resistive). For **$f \\lt f_0$**, $X_C \\gt X_L$ (circuit is **capacitive**, current leads voltage); for **$f \\gt f_0$**, $X_L \\gt X_C$ (circuit is **inductive**, current lags voltage)."
+      ],
+      "trap": "Do NOT let the $Z$ vs. $f$ curve touch zero at $f = f_0$! The minimum value at resonance is **$Z_{\\min} = R \\gt 0$**."
+    },
+    {
+      "id": "nc-ch07-11",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 7.16 • Series LCR Resonance Curve",
+      "marks": "3M • Board Graph Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Resonance curve (I₀ vs. ω) for small R₁ vs. large R₂ + Radio Tuning application",
+      "q": "Sketch the variation of current amplitude **$I_0$** with angular frequency **$\\omega$** for a series LCR circuit having the same $L$ and $C$ for two different resistances $R_1$ and $R_2$ ($R_1 \\lt R_2$). Explain why resistance $R$ must be kept small for sharp radio tuning, and state whether an **RL** or **RC** circuit can exhibit resonance.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 170\" width=\"100%\" style=\"max-width:345px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"42\" y1=\"140\" x2=\"306\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"306,140 298,136 298,144\" fill=\"currentColor\"/><line x1=\"42\" y1=\"140\" x2=\"42\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"42,16 38,24 46,24\" fill=\"currentColor\"/><line x1=\"168\" y1=\"28\" x2=\"168\" y2=\"140\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M 42 140 C 110 136, 144 106, 156 54 C 161 34, 165 28, 168 28 C 171 28, 175 34, 180 54 C 192 106, 226 134, 294 137\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><path d=\"M 42 140 C 102 136, 134 114, 152 94 C 160 85, 164 82, 168 82 C 172 82, 176 85, 184 94 C 202 114, 234 134, 294 138\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/><circle cx=\"168\" cy=\"28\" r=\"3.8\" fill=\"#3b82f6\"/><circle cx=\"168\" cy=\"82\" r=\"3.8\" fill=\"#ef4444\"/><text x=\"16\" y=\"24\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">I₀</text><text x=\"298\" y=\"156\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">ω</text><text x=\"168\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">ω₀ = 1/√(LC)</text><text x=\"180\" y=\"34\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">Small R₁ (Sharp peak)</text><text x=\"186\" y=\"84\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">Large R₂ &gt; R₁ (Flat)</text><text x=\"52\" y=\"60\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">ω₀ is same</text><text x=\"52\" y=\"73\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">for all R!</text></svg>",
+      "steps": [
+        "Peak current amplitude $I_0 = \\frac{V_0}{\\sqrt{R^2 + (\\omega L - \\frac{1}{\\omega C})^2}}$ reaches its maximum **$I_{\\max} = \\frac{V_0}{R}$** at $\\omega_0 = \\frac{1}{\\sqrt{LC}}$.",
+        "Because $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ is **independent of $R$**, both curves ($R_1$ and $R_2$) peak at the **exact same resonant frequency $\\omega_0$**.",
+        "For **smaller $R_1$**, the peak is **taller and sharper** (higher selectivity), allowing a radio receiver to amplify one target station strongly while rejecting nearby frequencies.",
+        "**Can RL or RC resonate?** **No!** Resonance requires cancellation of opposite reactances ($X_L = X_C$), so **BOTH $L$ and $C$ must be present**."
+      ],
+      "trap": "Students frequently shift the two peaks horizontally for $R_1$ and $R_2$—WRONG! Changing $R$ changes only the **height and sharpness**, NEVER the position of $\\omega_0$!"
+    },
+    {
+      "id": "nc-ch07-12",
+      "bucket": "graph",
+      "ref": "NCERT 7.4, 7.5 & CBSE Case Study • Unknown Element ID",
+      "marks": "3M / 4M • Case-Study Trigger",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Identifying unknown circuit elements (Box X & Box Y) from v(t)–i(t) phase waveforms",
+      "q": "Two unknown single circuit elements **Box $X$** and **Box $Y$** are connected separately to the same sinusoidal AC voltage $v(t) = V_0\\sin\\omega t$. The observed waveforms of voltage $v(t)$ (solid) and current $i(t)$ (dashed) are shown below.\n(a) Identify **Box $X$** and **Box $Y$** with exact phase justification.\n(b) What is the power factor of each box?\n(c) If **Box $X$, Box $Y$, and a resistor $R$** are connected in series such that their reactances become equal, what is the new phase difference between $v$ and $i$?",
+      "qSvg": "<svg viewBox=\"0 0 356 164\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"178\" y1=\"8\" x2=\"178\" y2=\"156\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><text x=\"90\" y=\"18\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"currentColor\">(a) Unknown Box X</text><line x1=\"20\" y1=\"80\" x2=\"164\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"164,80 157,76.5 157,83.5\" fill=\"currentColor\"/><line x1=\"24\" y1=\"132\" x2=\"24\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 24 80 C 35 58, 43 42, 54 42 C 65 42, 73 58, 84 80 C 95 102, 103 118, 114 118 C 125 118, 133 102, 144 80\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><path d=\"M 24 118 C 35 118, 43 102, 54 80 C 65 58, 73 42, 84 42 C 95 42, 103 58, 114 80 C 125 102, 133 118, 144 118\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.3\" stroke-dasharray=\"5 3\"/><text x=\"54\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">T/4</text><text x=\"84\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">T/2</text><text x=\"144\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"159\" y=\"94\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">t</text><text x=\"48\" y=\"36\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ef4444\">v(t)</text><text x=\"86\" y=\"36\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">i(t)</text><text x=\"268\" y=\"18\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"currentColor\">(b) Unknown Box Y</text><line x1=\"200\" y1=\"80\" x2=\"344\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"344,80 337,76.5 337,83.5\" fill=\"currentColor\"/><line x1=\"204\" y1=\"132\" x2=\"204\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 204 80 C 215 58, 223 42, 234 42 C 245 42, 253 58, 264 80 C 275 102, 283 118, 294 118 C 305 118, 313 102, 324 80\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><path d=\"M 204 42 C 215 42, 223 58, 234 80 C 245 102, 253 118, 264 118 C 275 118, 283 102, 294 80 C 305 58, 313 42, 324 42\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.3\" stroke-dasharray=\"5 3\"/><text x=\"234\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">T/4</text><text x=\"264\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">T/2</text><text x=\"324\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"339\" y=\"94\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">t</text><text x=\"236\" y=\"36\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ef4444\">v(t)</text><text x=\"208\" y=\"36\" font-size=\"9.5\" font-weight=\"800\" fill=\"#10b981\">i(t)</text><text x=\"178\" y=\"159\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"currentColor\">Solid red = Voltage v(t)  |  Dashed = Current i(t)</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) **Box $X$:** Voltage $v(t)$ reaches its positive peak at $t = T/4$, whereas current $i(t)$ reaches its positive peak a quarter-cycle later at $t = T/2$. Thus **current lags voltage by $\\frac{\\pi}{2}$** $\\implies$ **Box $X$ is a Pure Inductor ($L$)**.",
+        "**Box $Y$:** Current $i(t)$ starts at its positive peak at $t = 0$, a quarter-cycle *earlier* than $v(t)$ peaks at $t = T/4$. Thus **current leads voltage by $\\frac{\\pi}{2}$** $\\implies$ **Box $Y$ is a Pure Capacitor ($C$)**.",
+        "(b) **Power factor:** $\\cos\\phi = \\cos(\\pm 90^\\circ) = \\mathbf{0}$ for both pure elements.",
+        "(c) **Series LCR with $X_L = X_C$ (Resonance):** The opposing reactances cancel completely ($Z = R$), so the phase difference becomes **$\\phi = 0^\\circ$** ($v$ and $i$ are in phase, $\\cos\\phi = 1$)."
+      ],
+      "trap": "Use the **ELI the ICE man** mnemonic: in an **L** (Inductor), **E**MF leads **I**; in a **C** (Capacitor), **I** leads **E**MF!"
+    },
+    {
+      "id": "nc-ch07-13",
+      "bucket": "exemplar",
+      "ref": "NCERT Exemplar & Board 3M Classic • Bulb Brightness Drill",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Bulb in series with L or C: effect of iron core, frequency doubling, dielectric & DC",
+      "q": "An electric bulb is connected in series with an AC source and (i) an **air-cored inductor $L$**, or (ii) a **parallel-plate air capacitor $C$**. State with reason whether the bulb glows **brighter, dimmer, or goes out** when:\n(a) a **soft iron rod** is inserted inside the inductor $L$,\n(b) a **dielectric slab ($K \\gt 1$)** is inserted between the plates of $C$,\n(c) the **AC frequency $f$ is doubled** (for both $L$ and $C$), and\n(d) the AC source is replaced by a **DC source** of the same RMS voltage.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Iron rod into $L$:** Permeability $\\mu_r \\uparrow \\implies L \\uparrow \\implies X_L = 2\\pi f L \\uparrow \\implies Z \\uparrow \\implies I \\downarrow \\implies$ bulb glows **DIMMER**.",
+        "(b) **Dielectric slab into $C$:** $C \\to KC$ increases $\\implies X_C = \\frac{1}{2\\pi f C}$ **decreases** $\\implies Z \\downarrow \\implies I \\uparrow \\implies$ bulb glows **BRIGHTER**.",
+        "(c) **Frequency $f$ doubled:** With **$L$**, $X_L \\propto f$ doubles $\\implies I \\downarrow$ (**DIMMER**). With **$C$**, $X_C \\propto 1/f$ halves $\\implies I \\uparrow$ (**BRIGHTER**).",
+        "(d) **Replaced by DC ($f = 0$):** With **$L$**, $X_L = 0$ ($Z$ drops to $R_{\\text{bulb}}$) $\\implies$ bulb glows **BRIGHTER**. With **$C$**, $X_C \\to \\infty$ (capacitor blocks steady DC) $\\implies$ bulb **DOES NOT GLOW (goes out)**."
+      ],
+      "trap": "Every single part flips between $L$ and $C$! Just check $X_L = 2\\pi f L$ vs. $X_C = \\frac{1}{2\\pi f C}$—higher reactance ALWAYS means smaller current and a **dimmer** bulb."
+    },
+    {
+      "id": "nc-ch07-14",
+      "bucket": "exemplar",
+      "ref": "NCERT Exercise 7.7 & Power Factor • Radio Tuning + Choke Coil",
+      "marks": "3M • High-ROI Combo",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "AM Radio tuning range (800–1200 kHz, L = 200 μH) & why a Choke Coil beats a Resistor",
+      "q": "(a) **NCERT Ex 7.7:** A radio can tune over the AM broadcast band $800\\text{ kHz}$ to $1200\\text{ kHz}$. If its LC circuit has an effective inductance of $L = 200\\,\\mu\\text{H}$, calculate the range of its **variable capacitor $C$**.\n(b) Why is a **choke coil** preferred over an ordinary **ohmic resistor** to control AC current in fluorescent tube lights?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) At resonance $f = \\frac{1}{2\\pi\\sqrt{LC}} \\implies C = \\frac{1}{4\\pi^2 f^2 L}$ (note: lower frequency needs *larger* $C$).",
+        "For $f_1 = 800\\text{ kHz} = 8 \\times 10^5\\text{ Hz}$ and $L = 200 \\times 10^{-6}\\text{ H}$: $C_1 = \\frac{1}{4\\pi^2 (8 \\times 10^5)^2 (2 \\times 10^{-4})} = \\frac{1}{5.053 \\times 10^9} \\approx \\mathbf{198\\text{ pF}}$.",
+        "For $f_2 = 1200\\text{ kHz}$: using scaling $C \\propto \\frac{1}{f^2}$, $C_2 = C_1\\left(\\frac{800}{1200}\\right)^2 = 198 \\times \\frac{4}{9} \\approx \\mathbf{88\\text{ pF}}$. Required capacitance range: **$88\\text{ pF}$ to $198\\text{ pF}$**.",
+        "(b) **Choke coil vs. resistor:** A resistor limits AC by dissipating huge energy as waste Joule heat ($P = I^2R$, $\\cos\\phi = 1$). A choke coil has high $X_L = \\omega L$ and tiny resistance $r$, so its power factor $\\cos\\phi = \\frac{r}{\\sqrt{r^2 + \\omega^2 L^2}} \\approx 0$ — it limits AC current with **almost zero power loss**!"
+      ],
+      "trap": "Use the ratio shortcut $C_2 = C_1(f_1/f_2)^2 = 198 \\times (4/9) = 88\\text{ pF}$ to avoid repeating the $4\\pi^2$ calculation and prevent arithmetic slips!"
+    },
+    {
+      "id": "nc-ch07-15",
+      "bucket": "exemplar",
+      "ref": "ISC & WBCHSE Classic (Old NCERT Ex. 7.6) • LC Oscillations & Q-Factor",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "LC Oscillations (U_E ↔ U_B energy swap) & Quality Factor Q of a resonant LCR circuit",
+      "q": "(a) Explain how electrical energy oscillates between a charged capacitor $C$ and an inductor $L$ at frequency $\\omega_0 = \\frac{1}{\\sqrt{LC}}$. Why are practical LC oscillations **damped**?\n(b) Define the **Quality Factor ($Q$-factor)** of a series LCR circuit and compute $\\omega_0$ and $Q$ for $L = 2.0\\text{ H}$, $C = 32\\,\\mu\\text{F}$, and $R = 10\\,\\Omega$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 348 148\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"24\" width=\"90\" height=\"84\" rx=\"8\" fill=\"rgba(239,68,68,0.08)\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><text x=\"61\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">t = 0</text><text x=\"61\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">q = +q_m, i = 0</text><text x=\"61\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">U_E = max</text><text x=\"61\" y=\"99\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"currentColor\">U_B = 0</text><line x1=\"108\" y1=\"66\" x2=\"126\" y2=\"66\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"128,66 121,62 121,70\" fill=\"#f59e0b\"/><rect x=\"130\" y=\"24\" width=\"90\" height=\"84\" rx=\"8\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><text x=\"175\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">t = T / 4</text><text x=\"175\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">q = 0, i = i_m</text><text x=\"175\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">U_B = max</text><text x=\"175\" y=\"99\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"currentColor\">U_E = 0</text><line x1=\"222\" y1=\"66\" x2=\"240\" y2=\"66\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"242,66 235,62 235,70\" fill=\"#f59e0b\"/><rect x=\"244\" y=\"24\" width=\"90\" height=\"84\" rx=\"8\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#10b981\" stroke-width=\"1.6\"/><text x=\"289\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">t = T / 2</text><text x=\"289\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">q = −q_m, i = 0</text><text x=\"289\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">U_E = max</text><text x=\"289\" y=\"99\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"currentColor\">U_B = 0 (flipped)</text><text x=\"174\" y=\"132\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"currentColor\">Total Energy = q²/(2C) + ½Li² = constant  |  ω₀ = 1/√(LC)</text></svg>",
+      "steps": [
+        "(a) At $t = 0$, all energy is electrostatic in $C$: $U_E = \\frac{q_m^2}{2C}$. As $C$ discharges through $L$, current builds to $i_m$ at $t = T/4$, converting all energy into magnetic energy $U_B = \\frac{1}{2}Li_m^2$. Self-induced emf then recharges $C$ with opposite polarity at $t = T/2$, repeating continuously at $\\omega_0 = \\frac{1}{\\sqrt{LC}}$.",
+        "**Why practical oscillations damp:** Every real inductor has small ohmic resistance $R$ (wasting heat $I^2R$) and oscillating currents also radiate energy as **electromagnetic waves**.",
+        "(b) **$Q$-factor** measures sharpness of resonance: $Q = \\frac{\\omega_0 L}{R} = \\frac{1}{\\omega_0 CR} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ (dimensionless).",
+        "Here $\\omega_0 = \\frac{1}{\\sqrt{2.0 \\times 32 \\times 10^{-6}}} = \\frac{1}{8 \\times 10^{-3}} = \\mathbf{125\\text{ rad s}^{-1}}$, and $Q = \\frac{\\omega_0 L}{R} = \\frac{125 \\times 2.0}{10} = \\mathbf{25}$."
+      ],
+      "trap": "Higher $Q$-factor (smaller $R$, larger $L/C$ ratio) means **narrower bandwidth ($\\Delta\\omega = R/L$)** and **sharper tuning**—and remember $Q$ is strictly dimensionless!"
+    }
+  ]
+}
