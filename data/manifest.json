@@ -115,5 +115,124 @@
     12,
     13,
     14
-  ]
+  ],
+  "updatedAt": "2026-12-19T17:14:22.863Z",
+  "version": "20261219-224422",
+  "ncertCorner": {
+    "updatedAt": "2026-12-19T17:14:22.863Z",
+    "chapters": 14,
+    "files": 28,
+    "cardsPerLang": 212,
+    "totalLocalizedCards": 424,
+    "boards": {
+      "CBSE": 197,
+      "ISC": 212,
+      "WBCHSE": 212
+    },
+    "svgs": {
+      "question": 16,
+      "solution": 68,
+      "total": 84
+    },
+    "perChapter": {
+      "ch01": {
+        "total": 15,
+        "CBSE": 15,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 6
+      },
+      "ch02": {
+        "total": 16,
+        "CBSE": 16,
+        "ISC": 16,
+        "WBCHSE": 16,
+        "svgs": 6
+      },
+      "ch03": {
+        "total": 17,
+        "CBSE": 15,
+        "ISC": 17,
+        "WBCHSE": 17,
+        "svgs": 8
+      },
+      "ch04": {
+        "total": 16,
+        "CBSE": 16,
+        "ISC": 16,
+        "WBCHSE": 16,
+        "svgs": 7
+      },
+      "ch05": {
+        "total": 14,
+        "CBSE": 12,
+        "ISC": 14,
+        "WBCHSE": 14,
+        "svgs": 5
+      },
+      "ch06": {
+        "total": 15,
+        "CBSE": 14,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 6
+      },
+      "ch07": {
+        "total": 15,
+        "CBSE": 14,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 5
+      },
+      "ch08": {
+        "total": 12,
+        "CBSE": 12,
+        "ISC": 12,
+        "WBCHSE": 12,
+        "svgs": 4
+      },
+      "ch09": {
+        "total": 16,
+        "CBSE": 16,
+        "ISC": 16,
+        "WBCHSE": 16,
+        "svgs": 7
+      },
+      "ch10": {
+        "total": 15,
+        "CBSE": 13,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 6
+      },
+      "ch11": {
+        "total": 15,
+        "CBSE": 14,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 5
+      },
+      "ch12": {
+        "total": 15,
+        "CBSE": 14,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 5
+      },
+      "ch13": {
+        "total": 15,
+        "CBSE": 13,
+        "ISC": 15,
+        "WBCHSE": 15,
+        "svgs": 5
+      },
+      "ch14": {
+        "total": 16,
+        "CBSE": 13,
+        "ISC": 16,
+        "WBCHSE": 16,
+        "svgs": 9
+      }
+    }
+  }
 }
