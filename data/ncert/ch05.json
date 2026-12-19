@@ -1,0 +1,308 @@
+{
+  "chapter": 5,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch05-01",
+      "bucket": "ponder",
+      "ref": "NCERT 5.2, 5.3 & Ex. 5.1 • Gauss Law in Magnetism",
+      "marks": "2M / 3M • #1 Conceptual Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Gauss's Law in Magnetism (∮ B·dA = 0), closed loops & cutting a bar magnet",
+      "q": "(a) State **Gauss's Law for Magnetism** and explain its physical significance regarding magnetic field lines.\n(b) A bar magnet of magnetic moment $m$ and pole strength $q_m$ is cut into two equal halves (i) **transversely** (perpendicular to its length) and (ii) **longitudinally** (along its length). What happens to the **pole strength** and **magnetic moment** of each piece?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 350 166\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"115\" y=\"14\" width=\"60\" height=\"24\" fill=\"rgba(239,68,68,0.18)\" stroke=\"#ef4444\" stroke-width=\"1.8\"/><rect x=\"175\" y=\"14\" width=\"60\" height=\"24\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><text x=\"145\" y=\"30\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">N</text><text x=\"205\" y=\"30\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#3b82f6\">S</text><text x=\"175\" y=\"52\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">Original: length 2l, pole q_m, m = q_m(2l)</text><line x1=\"175\" y1=\"62\" x2=\"175\" y2=\"158\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><text x=\"88\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">(a) Transverse Cut</text><rect x=\"20\" y=\"88\" width=\"28\" height=\"24\" fill=\"rgba(239,68,68,0.18)\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><rect x=\"48\" y=\"88\" width=\"28\" height=\"24\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><text x=\"34\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">N</text><text x=\"62\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">S</text><line x1=\"88\" y1=\"82\" x2=\"88\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/><rect x=\"100\" y=\"88\" width=\"28\" height=\"24\" fill=\"rgba(239,68,68,0.18)\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><rect x=\"128\" y=\"88\" width=\"28\" height=\"24\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><text x=\"114\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">N</text><text x=\"142\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#3b82f6\">S</text><text x=\"88\" y=\"135\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">q_m same, length = l</text><text x=\"88\" y=\"151\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#10b981\">m' = m / 2</text><text x=\"262\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">(b) Longitudinal Cut</text><rect x=\"202\" y=\"84\" width=\"60\" height=\"13\" fill=\"rgba(239,68,68,0.18)\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><rect x=\"262\" y=\"84\" width=\"60\" height=\"13\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"232\" y=\"94\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ef4444\">N</text><text x=\"292\" y=\"94\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#3b82f6\">S</text><line x1=\"194\" y1=\"102\" x2=\"330\" y2=\"102\" stroke=\"#f59e0b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/><rect x=\"202\" y=\"107\" width=\"60\" height=\"13\" fill=\"rgba(239,68,68,0.18)\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><rect x=\"262\" y=\"107\" width=\"60\" height=\"13\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"232\" y=\"117\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ef4444\">N</text><text x=\"292\" y=\"117\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#3b82f6\">S</text><text x=\"262\" y=\"135\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">q_m' = q_m/2, length = 2l</text><text x=\"262\" y=\"151\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#10b981\">m' = m / 2</text></svg>",
+      "steps": [
+        "(a) **Gauss's Law for Magnetism:** The net magnetic flux through any closed surface is always zero: $\\mathbf{\\oint \\vec{B}\\cdot d\\vec{A} = 0}$.",
+        "**Physical significance:** Isolated magnetic poles (**monopoles**) do NOT exist—poles always appear in equal and opposite N–S pairs, so every magnetic field line entering a closed surface must exit it (forming **closed continuous loops**, unlike electrostatic field lines).",
+        "(b) **(i) Transverse cut:** Cross-sectional area is unchanged so **pole strength stays $q_m$**, while length halves ($2l \\to l$) $\\implies \\mathbf{m' = q_m l = m/2}$.",
+        "**(ii) Longitudinal cut:** Cross-sectional area halves so **pole strength halves ($q_m/2$)**, while length stays $2l$ $\\implies \\mathbf{m' = (q_m/2)(2l) = m/2}$."
+      ],
+      "trap": "Students often think longitudinal cutting leaves $m$ unchanged—in **BOTH** transverse and longitudinal equal cuts, each half gets **$m' = m/2$** (only pole strength $q_m$ behaves differently!)."
+    },
+    {
+      "id": "nc-ch05-02",
+      "bucket": "ponder",
+      "ref": "NCERT 5.6 & Points to Ponder • Superconductors",
+      "marks": "2M • High-Frequency A-R",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why diamagnetism is universal, T-independent & why superconductors have χ = −1",
+      "q": "(a) Why is **diamagnetism** present in *all* materials, and why is diamagnetic susceptibility $\\chi$ **independent of temperature**?\n(b) What are the exact values of susceptibility $\\chi$ and relative permeability $\\mu_r$ for a **superconductor** (Meissner effect)?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Universal & $T$-independent:** An external field $\\vec{B}$ induces an opposing orbital magnetic moment in the paired orbital electrons of *every* atom (analogous to Lenz's law). Since this induced orbital change does not rely on aligning permanent atomic dipoles against thermal agitation, **diamagnetism occurs in all matter** (masked whenever permanent dipoles exist) and is **independent of temperature $T$**.",
+        "(b) **Superconductor (Perfect Diamagnet):** Below its critical temperature, a superconductor completely expels all magnetic field lines from its interior ($B_{\\text{inside}} = 0$, the **Meissner effect**).",
+        "Since $B = \\mu_0 \\mu_r H = 0 \\implies \\mathbf{\\mu_r = 0}$, and from $\\mu_r = 1 + \\chi \\implies \\mathbf{\\chi = -1}$."
+      ],
+      "trap": "Never write $\\chi = 0$ for a superconductor! $\\chi = 0$ is **vacuum** ($\\mu_r = 1$); a **superconductor** has **$\\chi = -1$** and **$\\mu_r = 0$**."
+    },
+    {
+      "id": "nc-ch05-03",
+      "bucket": "ponder",
+      "ref": "NCERT 5.2.3 & Ex. 5.1 • Solenoid & Non-Uniform B",
+      "marks": "2M • Conceptual Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Bar magnet as an equivalent solenoid & behavior in uniform vs. non-uniform B",
+      "q": "(a) Why does a current-carrying solenoid behave like a bar magnet? State one key difference between their field lines.\n(b) Does a bar magnet experience a **net force** and **torque** in (i) a **uniform** magnetic field and (ii) a **non-uniform** magnetic field (e.g., an iron nail near a bar magnet)?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Both a finite solenoid and a bar magnet produce **identical external and internal magnetic field line patterns**, and a freely suspended current-carrying solenoid aligns along the geographic North–South direction with dipole moment $m = NIA$. (Difference: a solenoid's field strength and polarity can be varied or reversed by changing current $I$.)",
+        "(b) **(i) Uniform $\\vec{B}$:** Forces on the N-pole ($+q_m\\vec{B}$) and S-pole ($-q_m\\vec{B}$) are equal and opposite, so **net force $F_{\\text{net}} = 0$**, while they form a couple producing **torque $\\tau = mB\\sin\\theta$** (zero only at $\\theta = 0^\\circ, 180^\\circ$).",
+        "**(ii) Non-uniform $\\vec{B}$:** Because $\\vec{B}$ differs at the two poles, the magnet experiences **BOTH a non-zero net translational force AND a torque** (an iron nail gets an induced opposite pole closer to the magnet where $B$ is stronger, creating net attraction)."
+      ],
+      "trap": "Do NOT claim a magnet always experiences zero net force—**$F_{\\text{net}} = 0$ holds ONLY in a UNIFORM magnetic field**!"
+    },
+    {
+      "id": "nc-ch05-04",
+      "bucket": "ponder",
+      "ref": "NCERT 5.6.3 • Ferromagnetism & Curie Temp",
+      "marks": "2M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Domain theory of ferromagnetism & transition above Curie temperature T_c",
+      "q": "Explain the origin of strong magnetization in **ferromagnetic** substances using **domain theory**. What happens to a ferromagnetic substance when it is heated above its **Curie temperature ($T_c$)**?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "In ferromagnetic materials (Fe, Co, Ni), strong quantum exchange coupling causes atomic dipoles to spontaneously align parallel inside microscopic regions (~$1\\text{ mm}$, ~$10^{11}$ atoms) called **domains**.",
+        "Without an external field, domains orient randomly so net magnetization is zero. In an external field $\\vec{B}$, domains aligned with $\\vec{B}$ **grow in size** and others **rotate toward $\\vec{B}$**, producing huge magnetization ($\\chi \\gg 1$).",
+        "**Above Curie temperature ($T \\gt T_c$):** Thermal agitation destroys the orderly domain structure, and the **ferromagnet transitions abruptly into a paramagnetic substance** (obeying Curie–Weiss law $\\chi = \\frac{C}{T - T_c}$)."
+      ],
+      "trap": "Heating a ferromagnet above $T_c$ turns it **paramagnetic** (NOT diamagnetic and NOT permanently non-magnetic—cooling it back below $T_c$ restores ferromagnetism)."
+    },
+    {
+      "id": "nc-ch05-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 5.2 • Equilibrium Classic",
+      "marks": "2M / 3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Stable vs. unstable equilibrium & potential energy of a bar magnet (Ex. 5.2)",
+      "q": "A short bar magnet placed with its axis at $30^\\circ$ to a uniform external magnetic field of $B = 0.15\\text{ T}$ has a magnetic moment of $m = 0.32\\text{ J T}^{-1}$. If the bar is free to rotate in the plane of the field, which orientations correspond to (a) **stable** and (b) **unstable** equilibrium? Calculate the **potential energy** of the magnet in each case.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Magnetic potential energy of a dipole in uniform $\\vec{B}$ is $U = -\\vec{m}\\cdot\\vec{B} = -mB\\cos\\theta$.",
+        "(a) **Stable equilibrium ($\\theta = 0^\\circ$, $\\vec{m}$ parallel to $\\vec{B}$):** Potential energy is minimum: $U_{\\min} = -mB\\cos 0^\\circ = -(0.32)(0.15)(1) = \\mathbf{-0.048\\text{ J}}$ (torque $\\tau = 0$).",
+        "(b) **Unstable equilibrium ($\\theta = 180^\\circ$, $\\vec{m}$ antiparallel to $\\vec{B}$):** Potential energy is maximum: $U_{\\max} = -mB\\cos 180^\\circ = +(0.32)(0.15) = \\mathbf{+0.048\\text{ J}}$ (torque $\\tau = 0$, but any slight nudge flips it back to $0^\\circ$)."
+      ],
+      "trap": "Notice the **minus sign** in $U = -mB\\cos\\theta$! Minimum energy ($-0.048\\text{ J}$) is **stable** ($\\theta = 0^\\circ$), while $U = 0$ occurs at $\\theta = 90^\\circ$ (maximum torque, NOT equilibrium!)."
+    },
+    {
+      "id": "nc-ch05-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 5.5 • Work & Torque Repeat",
+      "marks": "3M • High-Frequency Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Work done to rotate a bar magnet from 0° to 90° and 180° + torque (Ex. 5.5)",
+      "q": "A bar magnet of magnetic moment $m = 1.5\\text{ J T}^{-1}$ lies aligned with the direction of a uniform magnetic field $B = 0.22\\text{ T}$.\n(a) What is the amount of work required by an external torque to turn the magnet so as to align its magnetic moment (i) **normal** to the field ($90^\\circ$) and (ii) **opposite** to the field ($180^\\circ$)?\n(b) What is the **torque** on the magnet in cases (i) and (ii)?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Work done in rotating from $\\theta_1$ to $\\theta_2$: $W = U_2 - U_1 = mB(\\cos\\theta_1 - \\cos\\theta_2)$. Here $\\theta_1 = 0^\\circ$ and $mB = (1.5)(0.22) = 0.33\\text{ J}$.",
+        "(a)(i) **Normal to $\\vec{B}$ ($0^\\circ \\to 90^\\circ$):** $W_1 = mB(\\cos 0^\\circ - \\cos 90^\\circ) = 0.33(1 - 0) = \\mathbf{0.33\\text{ J}}$.",
+        "(a)(ii) **Opposite to $\\vec{B}$ ($0^\\circ \\to 180^\\circ$):** $W_2 = mB(\\cos 0^\\circ - \\cos 180^\\circ) = 0.33(1 - (-1)) = \\mathbf{0.66\\text{ J}}$.",
+        "(b) **Torque ($\\tau = mB\\sin\\theta$):** In case (i) at $90^\\circ$, $\\tau_1 = 0.33\\sin 90^\\circ = \\mathbf{0.33\\text{ N m}}$ (maximum). In case (ii) at $180^\\circ$, $\\tau_2 = 0.33\\sin 180^\\circ = \\mathbf{0}$."
+      ],
+      "trap": "Classic sign error in $W = mB(\\cos\\theta_1 - \\cos\\theta_2)$: for $180^\\circ$, $\\cos 180^\\circ = -1$, so $1 - (-1) = 2$ (giving $2mB = 0.66\\text{ J}$, NOT $0$!)."
+    },
+    {
+      "id": "nc-ch05-07",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 5.3 & 5.4 • Solenoid Moment & Torque",
+      "marks": "3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Magnetic moment & torque on a current-carrying solenoid (800 turns, 3.0 A)",
+      "q": "A closely wound solenoid of $N = 800$ turns and cross-sectional area $A = 2.5 \\times 10^{-4}\\text{ m}^2$ carries a current of $I = 3.0\\text{ A}$.\n(a) Explain in what sense it acts like a bar magnet and calculate its **associated magnetic moment $m$**.\n(b) If this solenoid is free to turn in a uniform horizontal magnetic field $B = 0.25\\text{ T}$ with its axis at $30^\\circ$ to $\\vec{B}$, find the **net force** and **torque** on it.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) A current-carrying solenoid produces an axial dipole field with one face acting as North pole (counter-clockwise current) and the opposite as South pole (clockwise current).",
+        "Magnetic moment: $m = NIA = (800)(3.0)(2.5 \\times 10^{-4}) = \\mathbf{0.60\\text{ A m}^2}$ (or $\\text{J T}^{-1}$), directed along the solenoid axis.",
+        "(b) Because $\\vec{B}$ is uniform, **net force $F_{\\text{net}} = 0$**.",
+        "Magnitude of torque: $\\tau = mB\\sin 30^\\circ = (0.60)(0.25)(0.5) = \\mathbf{0.075\\text{ N m}}$ (tending to align the solenoid axis parallel to $\\vec{B}$)."
+      ],
+      "trap": "In $m = NIA$, remember $\\theta$ in $\\tau = mB\\sin\\theta$ is the angle between the **solenoid axis** (direction of $\\vec{m}$) and $\\vec{B}$!"
+    },
+    {
+      "id": "nc-ch05-08",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 5.5 (Old 5.10) • Core Solenoid",
+      "marks": "3M / 5M • Topper Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Solenoid with ferromagnetic core (μ_r = 400): finding H, B, M, and I_M",
+      "q": "A solenoid has a core of material with relative permeability $\\mu_r = 400$. The windings of the solenoid are insulated from the core and carry a current of $I = 2\\text{ A}$. If the number of turns is $n = 1000$ per metre, calculate:\n(a) magnetic intensity $H$,\n(b) magnetization $M$,\n(c) net magnetic field $B$, and\n(d) the additional magnetizing current $I_M$ needed to produce the same $B$ without the core.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Magnetic intensity ($H$):** Depends ONLY on free conduction current (independent of core material!): $H = nI = (1000)(2) = \\mathbf{2.0 \\times 10^3\\text{ A m}^{-1}}$.",
+        "(b) **Magnetization ($M$):** Using $\\chi = \\mu_r - 1 = 400 - 1 = 399$: $M = \\chi H = (399)(2.0 \\times 10^3) = 7.98 \\times 10^5 \\approx \\mathbf{8.0 \\times 10^5\\text{ A m}^{-1}}$.",
+        "(c) **Net magnetic field ($B$):** $B = \\mu_r \\mu_0 H = (400)(4\\pi \\times 10^{-7})(2.0 \\times 10^3) = 0.32\\pi \\approx \\mathbf{1.0\\text{ T}}$.",
+        "(d) **Additional magnetizing current ($I_M$):** Without the core, $B = \\mu_0 n(I + I_M) = \\mu_r \\mu_0 nI \\implies I_M = (\\mu_r - 1)I = 399 \\times 2 = \\mathbf{798\\text{ A}}$ (showing how massively the core amplifies $B$!)."
+      ],
+      "trap": "Notice that **$H = nI$ does NOT change** when a core is inserted (only $B$ and $M$ jump by $\\mu_r$!), and both $H$ and $M$ share the exact same SI unit: **$\\text{A m}^{-1}$**."
+    },
+    {
+      "id": "nc-ch05-09",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 5.12 • Mandatory Board Drawing",
+      "marks": "2M / 3M • Guaranteed Diagram",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Magnetic field lines around Diamagnetic vs. Paramagnetic bars in uniform B",
+      "q": "Draw the behavior of magnetic field lines when (a) a **diamagnetic** bar and (b) a **paramagnetic** bar are placed in a uniform external magnetic field $\\vec{B}$. How does each material tend to move when placed in a **non-uniform** magnetic field?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 350 148\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"54\" y=\"54\" width=\"68\" height=\"28\" rx=\"4\" fill=\"rgba(239,68,68,0.14)\" stroke=\"#ef4444\" stroke-width=\"2\"/><text x=\"88\" y=\"72\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">Dia</text><path d=\"M 14 48 Q 88 20 162 48\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"162,48 154,42 153,49\" fill=\"#3b82f6\"/><path d=\"M 14 58 Q 88 34 162 58\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"162,58 154,52 153,59\" fill=\"#3b82f6\"/><path d=\"M 14 78 Q 88 102 162 78\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"162,78 153,77 154,84\" fill=\"#3b82f6\"/><path d=\"M 14 88 Q 88 116 162 88\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"162,88 153,87 154,94\" fill=\"#3b82f6\"/><text x=\"88\" y=\"126\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">(a) Diamagnetic (μ_r &lt; 1)</text><text x=\"88\" y=\"140\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#ef4444\">Field lines expelled</text><line x1=\"175\" y1=\"12\" x2=\"175\" y2=\"142\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><rect x=\"228\" y=\"54\" width=\"68\" height=\"28\" rx=\"4\" fill=\"rgba(16,185,129,0.16)\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"262\" y=\"72\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">Para</text><path d=\"M 188 38 Q 262 62 336 38\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><polygon points=\"336,38 327,37 329,44\" fill=\"#10b981\"/><path d=\"M 188 54 Q 262 66 336 54\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><polygon points=\"336,54 328,52 329,59\" fill=\"#10b981\"/><line x1=\"188\" y1=\"68\" x2=\"336\" y2=\"68\" stroke=\"#10b981\" stroke-width=\"1.6\"/><polygon points=\"336,68 328,64.5 328,71.5\" fill=\"#10b981\"/><path d=\"M 188 82 Q 262 70 336 82\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><polygon points=\"336,82 329,77 328,84\" fill=\"#10b981\"/><path d=\"M 188 98 Q 262 74 336 98\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><polygon points=\"336,98 329,92 327,99\" fill=\"#10b981\"/><text x=\"262\" y=\"126\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">(b) Paramagnetic (μ_r &gt; 1)</text><text x=\"262\" y=\"140\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#10b981\">Field lines concentrated</text></svg>",
+      "steps": [
+        "(a) **Diamagnetic bar ($\\mu_r \\lt 1$, $\\chi \\lt 0$):** Field lines are **weakly repelled / expelled** away from the bar, becoming sparser inside than outside.",
+        "(b) **Paramagnetic bar ($\\mu_r \\gt 1$, $\\chi \\gt 0$):** Field lines are **weakly attracted / concentrated** into the bar, becoming slightly denser inside (for ferromagnetic $\\mu_r \\gg 1$, lines crowd intensely inside).",
+        "**In a non-uniform magnetic field:** A **diamagnetic** material moves from **stronger to weaker** field regions (repelled), while a **paramagnetic** (and ferromagnetic) material moves from **weaker to stronger** field regions (attracted)."
+      ],
+      "trap": "Do NOT show zero field lines inside an ordinary diamagnet (like bismuth)—only a **superconductor** completely expels all lines; a normal diamagnet simply bends lines outward."
+    },
+    {
+      "id": "nc-ch05-10",
+      "bucket": "graph",
+      "ref": "NCERT 5.6 • Mandatory χ–T Plots",
+      "marks": "2M / 3M • Board Graph Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Variation of magnetic susceptibility χ with temperature T (Dia, Para, Ferro)",
+      "q": "Plot the variation of magnetic susceptibility $\\chi$ with absolute temperature $T$ for (a) **diamagnetic**, (b) **paramagnetic**, and (c) **ferromagnetic** materials. Also state the shape of the **$\\chi$ vs. $1/T$** graph for a paramagnetic material.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 360 140\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"58\" x2=\"108\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"106\" x2=\"20\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"84\" x2=\"102\" y2=\"84\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><text x=\"9\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">χ</text><text x=\"103\" y=\"53\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"64\" y=\"100\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">χ &lt; 0 (const.)</text><text x=\"64\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ef4444\">Diamagnetic</text><line x1=\"140\" y1=\"104\" x2=\"228\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"140\" y1=\"104\" x2=\"140\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 148 26 Q 162 84 222 96\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><text x=\"129\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">χ</text><text x=\"223\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"192\" y=\"54\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">χ ∝ 1/T</text><text x=\"184\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">Paramagnetic</text><line x1=\"260\" y1=\"104\" x2=\"348\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"104\" x2=\"260\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 264 30 L 296 34 Q 306 86 344 96\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"298\" y1=\"34\" x2=\"298\" y2=\"104\" stroke=\"#f59e0b\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"/><text x=\"249\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">χ</text><text x=\"343\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"298\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#f59e0b\">T_c</text><text x=\"328\" y=\"52\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#10b981\">Para</text><text x=\"304\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#10b981\">Ferromagnetic</text></svg>",
+      "steps": [
+        "(a) **Diamagnetic:** $\\chi$ is small, **negative**, and **independent of $T$** — a horizontal straight line lying *below* the $T$-axis.",
+        "(b) **Paramagnetic:** Obeys **Curie's Law** ($\\chi = \\frac{C}{T} \\propto \\frac{1}{T}$) — a rectangular hyperbola decreasing smoothly with $T$ in the first quadrant.",
+        "(c) **Ferromagnetic:** Very large positive $\\chi$ below Curie temperature $T_c$, dropping sharply at $T = T_c$ into a paramagnetic tail ($\\chi = \\frac{C}{T - T_c}$) for $T \\gt T_c$.",
+        "**$\\chi$ vs. $1/T$ for a paramagnet:** A **straight line passing through the origin** with positive slope equal to the Curie constant $C$."
+      ],
+      "trap": "Always draw the diamagnetic line **BELOW the $T$-axis** (negative $\\chi$)—drawing it above the axis loses full marks!"
+    },
+    {
+      "id": "nc-ch05-13",
+      "bucket": "graph",
+      "ref": "ISC & WBCHSE Board Classic • Hysteresis B–H Loop",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Hysteresis (B–H) loop comparison: Soft Iron (Electromagnet) vs. Steel (Permanent Magnet)",
+      "q": "On the same $B$–$H$ axes, sketch the **hysteresis loops** of **soft iron** and **steel**. Using retentivity, coercivity, and loop area, explain why **soft iron** is chosen for **electromagnets & transformer cores**, whereas **steel / Alnico** is chosen for **permanent magnets**.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 174\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36\" y1=\"86\" x2=\"208\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"208,86 201,82.5 201,89.5\" fill=\"currentColor\"/><line x1=\"120\" y1=\"162\" x2=\"120\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"120,12 116.5,19 123.5,19\" fill=\"currentColor\"/><path d=\"M 184 38 C 132 40 96 50 88 86 C 82 114 72 130 56 134 C 108 132 144 122 152 86 C 158 58 168 42 184 38 Z\" fill=\"rgba(245,158,11,0.12)\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><path d=\"M 172 26 C 144 28 114 38 108 86 C 104 122 92 142 68 146 C 96 144 126 134 132 86 C 136 50 148 30 172 26 Z\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"128\" y=\"21\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">B</text><text x=\"200\" y=\"79\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">H</text><rect x=\"218\" y=\"34\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#3b82f6\"/><text x=\"233\" y=\"43\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">Soft Iron</text><text x=\"218\" y=\"57\" font-size=\"9.2\" fill=\"currentColor\">• Tall, narrow loop</text><text x=\"218\" y=\"70\" font-size=\"9.2\" fill=\"currentColor\">• Low coercivity &amp; loss</text><text x=\"218\" y=\"83\" font-size=\"9.2\" font-weight=\"700\" fill=\"#10b981\">→ Electromagnets</text><rect x=\"218\" y=\"102\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f59e0b\"/><text x=\"233\" y=\"111\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">Steel</text><text x=\"218\" y=\"125\" font-size=\"9.2\" fill=\"currentColor\">• Wide loop (large area)</text><text x=\"218\" y=\"138\" font-size=\"9.2\" fill=\"currentColor\">• High coercivity</text><text x=\"218\" y=\"151\" font-size=\"9.2\" font-weight=\"700\" fill=\"#f59e0b\">→ Permanent magnets</text></svg>",
+      "steps": [
+        "**Area of the $B$–$H$ loop** equals the **hysteresis energy loss per unit volume per magnetization cycle** (dissipated as heat).",
+        "**Soft Iron (tall, narrow loop):** Has high permeability ($\\mu_r$), **low coercivity** (demagnetizes immediately when current stops), and **very small loop area** (minimal hysteresis heat loss in $50\\text{ Hz}$ AC cycles) $\\implies$ ideal for **electromagnets and transformer cores**.",
+        "**Steel / Alnico (wide loop):** Has **high retentivity** (strong residual magnetism) and **very high coercivity** (resists demagnetization by stray fields, heat, or mechanical shocks) $\\implies$ ideal for **permanent magnets**."
+      ],
+      "trap": "For transformer cores, **low hysteresis area + low coercivity** is critical (rapid AC cycling); for permanent magnets, **high coercivity** matters even more than retentivity so the magnet doesn't lose its polarity!"
+    },
+    {
+      "id": "nc-ch05-11",
+      "bucket": "exemplar",
+      "ref": "NCERT 5.6 & Board 3M Matrix • Material ID",
+      "marks": "3M • Guaranteed Identification Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Identifying Dia, Para & Ferro from χ and μ_r values + key textbook examples",
+      "q": "Three magnetic specimens $A, B, C$ have magnetic susceptibilities $\\chi_A = -1.66 \\times 10^{-5}$, $\\chi_B = +2.3 \\times 10^{-5}$, and $\\chi_C = +1500$.\n(a) Identify the magnetic class of $A, B, C$ and calculate the **relative permeability ($\\mu_r$)** of each.\n(b) Name two NCERT examples of each class and state how a rod of each aligns when freely suspended in a uniform $\\vec{B}$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Use $\\mu_r = 1 + \\chi$:",
+        "**Specimen $A$ ($\\chi_A = -1.66 \\times 10^{-5}$, small negative):** **Diamagnetic** (e.g., Bismuth, Copper, Water, Gold). $\\mu_r = 1 - 1.66 \\times 10^{-5} \\approx \\mathbf{0.999983}$ ($\\lt 1$). A freely suspended rod aligns **perpendicular** to $\\vec{B}$.",
+        "**Specimen $B$ ($\\chi_B = +2.3 \\times 10^{-5}$, small positive):** **Paramagnetic** (e.g., Aluminium, Oxygen, Sodium, Platinum). $\\mu_r = 1 + 2.3 \\times 10^{-5} = \\mathbf{1.000023}$ ($\\gt 1$). Aligns **parallel** to $\\vec{B}$.",
+        "**Specimen $C$ ($\\chi_C = +1500$, huge positive):** **Ferromagnetic** (e.g., Iron, Nickel, Cobalt, Gadolinium). $\\mu_r = 1 + 1500 = \\mathbf{1501}$ ($\\gg 1$). Aligns strongly **parallel** to $\\vec{B}$."
+      ],
+      "trap": "Watch the common sign trap: $\\chi$ is **negative** for diamagnets, but $\\mu_r = 1 + \\chi$ is ALWAYS **positive** ($0 \\le \\mu_r \\lt 1$)—relative permeability is NEVER negative!"
+    },
+    {
+      "id": "nc-ch05-12",
+      "bucket": "exemplar",
+      "ref": "NCERT Exemplar Ch 5 • Curie Law & Watch-Glass",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Curie's Law numerical (Kelvin trap) & Dia/Para liquid in a watch-glass",
+      "q": "(a) The susceptibility of a paramagnetic material is $\\chi_1 = 2.8 \\times 10^{-4}$ at $27^\\circ\\text{C}$. At what susceptibility value will it settle when cooled to $-73^\\circ\\text{C}$? What if the material were **diamagnetic**?\n(b) A paramagnetic liquid is placed in a watch-glass resting on two closely spaced magnetic pole pieces. Does the liquid show a **central elevation** or a **central depression**? What changes if the poles are moved far apart?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Convert temperatures to **Kelvin** first: $T_1 = 27 + 273 = 300\\text{ K}$, $T_2 = -73 + 273 = 200\\text{ K}$.",
+        "By Curie's Law ($\\chi \\propto \\frac{1}{T}$): $\\frac{\\chi_2}{\\chi_1} = \\frac{T_1}{T_2} \\implies \\chi_2 = (2.8 \\times 10^{-4}) \\times \\frac{300}{200} = \\mathbf{4.2 \\times 10^{-4}}$ (cooling increases $\\chi$!). If **diamagnetic**, $\\chi$ stays **completely unchanged**.",
+        "(b) **Closely spaced poles:** The magnetic field is **strongest at the center**. A paramagnetic liquid moves toward the stronger field, creating a **central elevation (heap)**. (A diamagnetic liquid forms a central depression.)",
+        "**Widely spaced poles:** The field is stronger near the poles and **weakest at the center**, so the paramagnetic liquid moves toward the edges, creating a **central depression**!"
+      ],
+      "trap": "Never substitute Celsius ($27^\\circ\\text{C}$ or $-73^\\circ\\text{C}$) directly into Curie's Law—you would even get a negative $\\chi$! Always convert to **Kelvin ($T = t + 273$)**."
+    },
+    {
+      "id": "nc-ch05-14",
+      "bucket": "exemplar",
+      "ref": "ISC & WBCHSE Classic • Earth's Magnetic Elements",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Earth's magnetic elements: angle of dip δ, B_H, B_V & Equator vs. Poles",
+      "q": "(a) Define the **angle of dip ($\\delta$)** and **magnetic declination ($\\theta$)** at a place. What is the angle of dip at the **magnetic equator** and at the **magnetic poles**?\n(b) At a certain location, the horizontal component of Earth's magnetic field is $B_H = 0.35\\text{ G}$ and the angle of dip is $\\delta = 60^\\circ$. Calculate the **total magnetic field $B$** and the **vertical component $B_V$** at that location.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 166\" width=\"100%\" style=\"max-width:345px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"48\" y1=\"36\" x2=\"176\" y2=\"36\" stroke=\"#10b981\" stroke-width=\"2.4\"/><polygon points=\"180,36 171,32 171,40\" fill=\"#10b981\"/><line x1=\"48\" y1=\"36\" x2=\"48\" y2=\"140\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polygon points=\"48,144 44,135 52,135\" fill=\"#3b82f6\"/><line x1=\"48\" y1=\"36\" x2=\"174\" y2=\"138\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><polygon points=\"178,141 168.5,138.5 174,132\" fill=\"#ef4444\"/><line x1=\"176\" y1=\"36\" x2=\"176\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"48\" y1=\"140\" x2=\"176\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><path d=\"M 88 36 A 40 40 0 0 1 79 61\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"114\" y=\"26\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#10b981\">B_H = B cos δ</text><text x=\"14\" y=\"96\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">B_V</text><text x=\"95\" y=\"57\" font-size=\"11.5\" font-weight=\"800\" fill=\"#f59e0b\">δ</text><text x=\"114\" y=\"104\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">B</text><text x=\"196\" y=\"54\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">B_V = B sin δ</text><text x=\"196\" y=\"76\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">tan δ = B_V / B_H</text><text x=\"196\" y=\"98\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">B = √(B_H² + B_V²)</text><text x=\"196\" y=\"124\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">Equator: δ = 0°</text><text x=\"196\" y=\"140\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">Poles: δ = 90°</text></svg>",
+      "steps": [
+        "(a) **Angle of dip ($\\delta$):** Angle made by Earth's net magnetic field $\\vec{B}$ with the horizontal in the magnetic meridian. **Declination ($\\theta$):** Acute angle between the geographic meridian and magnetic meridian.",
+        "At the **magnetic equator**, $\\vec{B}$ is purely horizontal ($B_V = 0 \\implies \\mathbf{\\delta = 0^\\circ}$). At the **magnetic poles**, $\\vec{B}$ is purely vertical ($B_H = 0 \\implies \\mathbf{\\delta = 90^\\circ}$).",
+        "(b) Using $B_H = B\\cos\\delta$: $B = \\frac{B_H}{\\cos 60^\\circ} = \\frac{0.35}{0.5} = \\mathbf{0.70\\text{ G}}$.",
+        "Vertical component: $B_V = B_H\\tan 60^\\circ = 0.35 \\times \\sqrt{3} \\approx \\mathbf{0.61\\text{ G}}$ (check: $\\sqrt{0.35^2 + 0.606^2} = 0.70\\text{ G}$)."
+      ],
+      "trap": "If a dip circle needle stays **vertical**, you are at a **magnetic pole** ($\\delta = 90^\\circ$, where an ordinary horizontal compass needle can point in *any* direction because $B_H = 0$!)."
+    }
+  ]
+}
