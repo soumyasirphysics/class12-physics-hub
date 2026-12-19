@@ -1,0 +1,273 @@
+{
+  "chapter": 8,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch08-01",
+      "bucket": "ponder",
+      "ref": "NCERT 8.2 • Displacement Current & Ampere–Maxwell Law",
+      "marks": "3M • #1 Conceptual Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Inconsistency in Ampere's Law for a charging capacitor & Displacement Current (I_d)",
+      "q": "Show how Ampere's Circuital Law gave an inconsistent result when applied to a **charging parallel-plate capacitor**. Write Maxwell's modified **Ampere–Maxwell Law**, define **displacement current ($I_d$)**, and prove that $I_d = I_c$ inside the capacitor gap.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 164\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"16\" y1=\"82\" x2=\"94\" y2=\"82\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><polygon points=\"62,82 52,77.5 52,86.5\" fill=\"#ef4444\"/><line x1=\"236\" y1=\"82\" x2=\"322\" y2=\"82\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><polygon points=\"292,82 282,77.5 282,86.5\" fill=\"#ef4444\"/><ellipse cx=\"94\" cy=\"82\" rx=\"12\" ry=\"48\" fill=\"rgba(239,68,68,0.16)\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><ellipse cx=\"236\" cy=\"82\" rx=\"12\" ry=\"48\" fill=\"rgba(59,130,246,0.16)\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"108\" y1=\"54\" x2=\"220\" y2=\"54\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"222,54 214,50.5 214,57.5\" fill=\"#3b82f6\"/><line x1=\"108\" y1=\"82\" x2=\"220\" y2=\"82\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"222,82 214,78.5 214,85.5\" fill=\"#3b82f6\"/><line x1=\"108\" y1=\"110\" x2=\"220\" y2=\"110\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><polygon points=\"222,110 214,106.5 214,113.5\" fill=\"#3b82f6\"/><ellipse cx=\"165\" cy=\"82\" rx=\"10\" ry=\"34\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/><polygon points=\"165,48 158,44 159,52\" fill=\"#10b981\"/><text x=\"48\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">I_c</text><text x=\"284\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">I_c</text><text x=\"94\" y=\"24\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">+q(t)</text><text x=\"236\" y=\"24\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#3b82f6\">−q(t)</text><text x=\"165\" y=\"38\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">B-loop</text><text x=\"196\" y=\"72\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">E(t) ↑</text><text x=\"168\" y=\"148\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"currentColor\">Inside gap: I_c = 0,  I_d = ε₀(dΦ_E/dt) = I_c</text></svg>",
+      "steps": [
+        "**The inconsistency:** For a circular loop around the wire, a flat surface cuts conduction current $I_c$ (giving $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_c$), whereas a bulging pot-shaped surface passing *between* the capacitor plates cuts NO wire ($I_c = 0$, wrongly giving $\\oint \\vec{B}\\cdot d\\vec{l} = 0$)—yet $B$ at the same loop must be unique!",
+        "**Maxwell's fix:** A time-varying electric flux $\\Phi_E$ between the plates acts as a source of magnetic field, defining **displacement current** $\\mathbf{I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}}$.",
+        "**Ampere–Maxwell Law:** $\\mathbf{\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0 \\frac{d\\Phi_E}{dt}\\right)}$.",
+        "**Proof of continuity ($I_d = I_c$):** Between plates of area $A$, $E = \\frac{q}{\\varepsilon_0 A} \\implies \\Phi_E = EA = \\frac{q}{\\varepsilon_0}$. Hence $I_d = \\varepsilon_0 \\frac{d}{dt}\\left(\\frac{q}{\\varepsilon_0}\\right) = \\frac{dq}{dt} = \\mathbf{I_c}$."
+      ],
+      "trap": "Does displacement current involve actual moving charges crossing the vacuum gap? **No!** $I_d$ arises purely from a **time-varying electric field** ($\\frac{dE}{dt}$), yet it produces the exact same magnetic field $\\vec{B}$ as conduction current $I_c$!"
+    },
+    {
+      "id": "nc-ch08-02",
+      "bucket": "ponder",
+      "ref": "NCERT 8.3 & Points to Ponder • Origin & Nature of EM Waves",
+      "marks": "2M / 3M • Top A-R Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why only an ACCELERATED charge radiates EM waves & transverse nature in vacuum",
+      "q": "(a) Distinguish between the fields produced by (i) a **stationary charge**, (ii) a charge moving with **uniform velocity**, and (iii) an **accelerating (oscillating) charge**. Which one generates electromagnetic waves?\n(b) State four fundamental properties of EM waves, including why their speed $c$ in vacuum is **independent of wavelength**.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) (i) **Stationary charge:** produces ONLY a static electric field $\\vec{E}$. (ii) **Uniform velocity:** produces steady $\\vec{E}$ and $\\vec{B}$ fields (no radiation!). (iii) **Accelerating / oscillating charge:** produces time-varying $\\vec{E}$ and $\\vec{B}$ that regenerate each other and radiate **electromagnetic waves** of frequency equal to the charge's oscillation frequency.",
+        "(b) **Four key properties:** (1) Strictly **transverse** ($\\vec{E} \\perp \\vec{B} \\perp \\vec{k}$, propagation along $\\vec{E} \\times \\vec{B}$); (2) Require **no material medium** to propagate; (3) $\\vec{E}$ and $\\vec{B}$ oscillate **in the same phase** with $\\frac{E_0}{B_0} = c$; (4) Carry both energy (shared equally: $u_E = u_B$) and linear momentum ($p = U/c$).",
+        "**Speed in vacuum:** $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} \\approx 3 \\times 10^8\\text{ m s}^{-1}$ depends solely on vacuum constants $\\mu_0, \\varepsilon_0$—so **Radio, Visible, X-rays, and Gamma rays all travel at the exact same speed $c$ in vacuum**!"
+      ],
+      "trap": "Classic CBSE A–R trap: \"Gamma rays travel faster than radio waves in vacuum\" — **FALSE!** Only frequency and energy are higher; vacuum speed **$c$ is identical for all 7 EM bands**."
+    },
+    {
+      "id": "nc-ch08-03",
+      "bucket": "ponder",
+      "ref": "NCERT 8.4 & Points to Ponder • Ozone, Greenhouse & Radiation Pressure",
+      "marks": "2M / 3M • Conceptual Favorite",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Ozone layer (UV), Greenhouse effect (IR heat waves) & Welders' protective goggles",
+      "q": "Give concise physical explanations for each:\n(a) Why are **infrared waves** often called **heat waves**, and how do they maintain Earth's warmth (**greenhouse effect**)?\n(b) Why do **welders** wear special glass goggles or face masks, and why is the stratospheric **ozone layer** critical for life?\n(c) Why do we not feel sunlight pushing us down even though EM waves exert **radiation pressure**?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Infrared (\"heat waves\"):** IR frequencies match the natural vibrational frequencies of water, $\\text{CO}_2$, and $\\text{NH}_3$ molecules, which readily absorb IR and convert it into thermal kinetic energy. Sunlight warms Earth, which re-radiates longer-wavelength **IR**; greenhouse gases ($\\text{CO}_2$, $\\text{H}_2\\text{O}$ vapor) trap this outgoing IR, keeping Earth's surface warm.",
+        "(b) **UV protection:** Electric welding arcs emit intense **ultraviolet (UV)** radiation that damages the retina; special glass absorbs UV strongly. Similarly, the stratospheric **ozone ($\\text{O}_3$) layer** absorbs harmful solar UV radiation before it reaches Earth's surface.",
+        "(c) **Tiny radiation pressure:** Because momentum $p = \\frac{U}{c}$ divides energy by $c = 3 \\times 10^8\\text{ m s}^{-1}$, sunlight intensity ($\\sim 10^3\\text{ W m}^{-2}$) exerts a minuscule pressure $P_{\\text{rad}} = \\frac{I}{c} \\sim 10^{-6}\\text{ Pa}$—imperceptible on human scales."
+      ],
+      "trap": "Do NOT confuse the two bands: **UV** is absorbed by the **ozone layer** and ordinary glass; **IR** is trapped by **greenhouse gases** ($\\text{CO}_2$, water vapor)!"
+    },
+    {
+      "id": "nc-ch08-04",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 8.1 • Charging Capacitor Classic",
+      "marks": "3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Charging circular capacitor (r = 12 cm, d = 5 mm, I = 0.15 A): C, dV/dt & I_d",
+      "q": "A parallel-plate capacitor made of two circular plates each of radius $r = 12\\text{ cm}$ separated by $d = 5.0\\text{ mm}$ is being charged by an external source with a constant charging current of $I = 0.15\\text{ A}$.\n(a) Calculate the **capacitance $C$** and the **rate of change of potential difference ($dV/dt$)** between the plates.\n(b) Obtain the **displacement current $I_d$** across the plates.\n(c) Is Kirchhoff's first rule (junction rule) valid at each plate of the capacitor?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Plate area: $A = \\pi r^2 = \\pi (0.12)^2 = 4.524 \\times 10^{-2}\\text{ m}^2$.",
+        "Capacitance: $C = \\frac{\\varepsilon_0 A}{d} = \\frac{(8.854 \\times 10^{-12})(4.524 \\times 10^{-2})}{5.0 \\times 10^{-3}} = 8.01 \\times 10^{-11}\\text{ F} = \\mathbf{80.1\\text{ pF}}$.",
+        "From $q = CV \\implies I = \\frac{dq}{dt} = C\\frac{dV}{dt} \\implies \\frac{dV}{dt} = \\frac{I}{C} = \\frac{0.15}{8.01 \\times 10^{-11}} = \\mathbf{1.87 \\times 10^9\\text{ V s}^{-1}}$.",
+        "(b) **Displacement current:** $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = \\varepsilon_0 A \\frac{d}{dt}\\left(\\frac{V}{d}\\right) = C\\frac{dV}{dt} = I = \\mathbf{0.15\\text{ A}}$.",
+        "(c) **Kirchhoff's junction rule:** **Yes!** Provided total current is defined as the sum of conduction and displacement currents ($I_c + I_d$): $I_c = 0.15\\text{ A}$ enters the plate and $I_d = 0.15\\text{ A}$ leaves into the gap."
+      ],
+      "trap": "Notice the direct shortcut in Part (b): you do NOT need to recompute $\\varepsilon_0 A (dE/dt)$ from scratch—$I_d$ always equals the instantaneous conduction current $I_c = 0.15\\text{ A}$!"
+    },
+    {
+      "id": "nc-ch08-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 8.8 • #1 EM Wave Equation Repeat",
+      "marks": "3M / 5M • Guaranteed Wave Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Extracting λ, ν, direction (−x), and full E-equation from B_y = 2×10⁻⁷ sin(500x + 1.5×10¹¹t)",
+      "q": "Suppose the magnetic field part of a plane electromagnetic wave in vacuum is given by:\n$$B_y = 2 \\times 10^{-7}\\sin(0.5 \\times 10^3 x + 1.5 \\times 10^{11} t)\\text{ T}$$\n(a) Find the **wavelength $\\lambda$** and **frequency $\\nu$** of the wave (and identify its EM spectrum band).\n(b) State the **direction of propagation** of the wave.\n(c) Write the complete expression for the **electric field $\\vec{E}$**.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Compare with the standard wave form $B_y = B_0\\sin(kx + \\omega t)$: $B_0 = 2 \\times 10^{-7}\\text{ T}$, $k = 0.5 \\times 10^3 = 500\\text{ m}^{-1}$, $\\omega = 1.5 \\times 10^{11}\\text{ rad s}^{-1}$.",
+        "(a) **Wavelength:** $\\lambda = \\frac{2\\pi}{k} = \\frac{2\\pi}{500} \\approx \\mathbf{1.26 \\times 10^{-2}\\text{ m}}$ ($1.26\\text{ cm}$). **Frequency:** $\\nu = \\frac{\\omega}{2\\pi} = \\frac{1.5 \\times 10^{11}}{2\\pi} \\approx \\mathbf{2.39 \\times 10^{10}\\text{ Hz}}$ ($23.9\\text{ GHz}$ $\\implies$ **Microwave** band).",
+        "(b) **Direction of propagation:** Because the phase has a **PLUS sign** $(kx + \\omega t)$, the wave propagates along the **negative $x$-axis ($-\\hat{i}$)**!",
+        "(c) **Electric field amplitude:** $E_0 = c B_0 = (3 \\times 10^8)(2 \\times 10^{-7}) = \\mathbf{60\\text{ V m}^{-1}}$.",
+        "**Direction of $\\vec{E}$:** Must satisfy $\\hat{E} \\times \\hat{B} = \\hat{k}_{\\text{prop}} = -\\hat{i}$. Given $\\hat{B} = +\\hat{j}$, since **$\\hat{k} \\times \\hat{j} = -\\hat{i}$**, $\\vec{E}$ oscillates along **$+z$ ($+\\hat{k}$)**: $\\mathbf{E_z = 60\\sin(0.5 \\times 10^3 x + 1.5 \\times 10^{11} t)\\text{ V m}^{-1}}$."
+      ],
+      "trap": "Two classic traps in one question: (1) A **plus sign** in $(kx + \\omega t)$ means **$-x$** propagation (not $+x$!); (2) Always verify the sign of $\\vec{E}$ using $\\hat{E} \\times \\hat{B} = \\hat{c}$!"
+    },
+    {
+      "id": "nc-ch08-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 8.9 • Intensity & E_rms / B_rms Classic",
+      "marks": "3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "100 W electric bulb (2.5% efficiency) at 3 m: finding E_rms = 2.9 V/m & B_rms = 9.6 nT",
+      "q": "About $5\\%$ of the power of a $100\\text{ W}$ light bulb is converted to visible radiation (assume $2.5\\%$ efficiency for a classic board variant: $P_{\\text{vis}} = 2.5\\text{ W}$).\n(a) Find the **average intensity $I$** of visible radiation at a distance of $r = 3\\text{ m}$ from the bulb (assuming isotropic point-source emission).\n(b) Calculate the **RMS electric field ($E_{\\text{rms}}$)** and **RMS magnetic field ($B_{\\text{rms}}$)** at $r = 3\\text{ m}$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Power radiated as visible EM waves: $P_{\\text{vis}} = 2.5\\% \\times 100\\text{ W} = 2.5\\text{ W}$.",
+        "Intensity spread over a sphere of radius $r = 3\\text{ m}$: $I = \\frac{P_{\\text{vis}}}{4\\pi r^2} = \\frac{2.5}{4\\pi(3)^2} = \\frac{2.5}{36\\pi} \\approx \\mathbf{2.21 \\times 10^{-2}\\text{ W m}^{-2}}$.",
+        "(b) Since total average energy density is $u_{\\text{avg}} = u_E + u_B = \\varepsilon_0 E_{\\text{rms}}^2$ (half electric, half magnetic) and $I = c\\,u_{\\text{avg}} = c\\varepsilon_0 E_{\\text{rms}}^2$:",
+        "$E_{\\text{rms}} = \\sqrt{\\frac{I}{c\\varepsilon_0}} = \\sqrt{\\frac{2.21 \\times 10^{-2}}{(3 \\times 10^8)(8.854 \\times 10^{-12})}} = \\sqrt{\\frac{2.21 \\times 10^{-2}}{2.656 \\times 10^{-3}}} = \\sqrt{8.32} \\approx \\mathbf{2.88\\text{ V m}^{-1}}$ ($\\approx 2.9\\text{ V m}^{-1}$).",
+        "RMS magnetic field: $B_{\\text{rms}} = \\frac{E_{\\text{rms}}}{c} = \\frac{2.88}{3 \\times 10^8} \\approx \\mathbf{9.6 \\times 10^{-9}\\text{ T}}$ ($9.6\\text{ nT}$)."
+      ],
+      "trap": "Be careful with the factor of $\\frac{1}{2}$: $I = c\\varepsilon_0 E_{\\text{rms}}^2$ (NO $\\frac{1}{2}$ when using **$E_{\\text{rms}}$**), whereas $I = \\frac{1}{2}c\\varepsilon_0 E_0^2$ (HAS $\\frac{1}{2}$ when using **peak $E_0$**)!"
+    },
+    {
+      "id": "nc-ch08-07",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 8.2 • AC Capacitor I_d & Inside B",
+      "marks": "3M • Topper Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "AC capacitor (R = 6 cm, 100 pF, 230 V, 300 rad/s): RMS I_d & peak B at r = 3 cm",
+      "q": "A parallel-plate capacitor made of circular plates of radius $R = 6.0\\text{ cm}$ has capacitance $C = 100\\text{ pF}$. It is connected to a $230\\text{ V}$ AC supply with angular frequency $\\omega = 300\\text{ rad s}^{-1}$.\n(a) What is the **RMS value of conduction current**?\n(b) Is conduction current equal to displacement current?\n(c) Determine the **amplitude of $\\vec{B}$** at a point $r = 3.0\\text{ cm}$ from the axis between the plates.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Capacitive reactance $X_C = \\frac{1}{\\omega C}$. Hence RMS conduction current is: $I_{\\text{rms}} = V_{\\text{rms}} \\omega C = (230)(300)(100 \\times 10^{-12}) = \\mathbf{6.9 \\times 10^{-6}\\text{ A}}$ ($6.9\\,\\mu\\text{A}$).",
+        "(b) **Yes!** Even for an alternating current, $I_c = I_d$ holds at every instant (and therefore for RMS and peak values too).",
+        "(c) Peak displacement current: $I_0 = \\sqrt{2}\\,I_{\\text{rms}} = 1.414 \\times 6.9 \\times 10^{-6} = 9.76 \\times 10^{-6}\\text{ A}$.",
+        "For an Amperian loop of radius $r = 3.0\\text{ cm} \\lt R$ inside the gap, enclosed displacement current is $I_{d,\\text{in}} = I_0\\left(\\frac{r^2}{R^2}\\right)$, giving $B_0(2\\pi r) = \\mu_0 I_0\\frac{r^2}{R^2} \\implies B_0 = \\frac{\\mu_0 r}{2\\pi R^2}I_0$.",
+        "Substitute $\\frac{\\mu_0}{2\\pi} = 2 \\times 10^{-7}$, $r = 0.03\\text{ m}$, $R = 0.06\\text{ m}$: $B_0 = \\frac{(2 \\times 10^{-7})(0.03)}{(0.06)^2}(9.76 \\times 10^{-6}) = \\mathbf{1.63 \\times 10^{-11}\\text{ T}}$."
+      ],
+      "trap": "Notice the question asks for the **amplitude (peak)** of $\\vec{B}$, NOT $B_{\\text{rms}}$—you MUST multiply $I_{\\text{rms}} = 6.9\\,\\mu\\text{A}$ by $\\sqrt{2}$ to get $I_0 = 9.76\\,\\mu\\text{A}$ first!"
+    },
+    {
+      "id": "nc-ch08-08",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 8.4 • Mandatory Board Drawing",
+      "marks": "2M / 3M • Guaranteed Sketch",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Sketching a plane-polarized EM wave (E along y, B along z, propagating along +x)",
+      "q": "Draw a neat, labeled diagram of a linearly polarized electromagnetic wave propagating along the **$+x$-axis** with its electric field $\\vec{E}$ along the **$y$-axis** and magnetic field $\\vec{B}$ along the **$z$-axis**. Write their wave equations and mark one wavelength $\\lambda$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 182\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"42\" y1=\"96\" x2=\"318\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"322,96 314,92 314,100\" fill=\"currentColor\"/><line x1=\"42\" y1=\"158\" x2=\"42\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"42,12 38,20 46,20\" fill=\"currentColor\"/><line x1=\"42\" y1=\"96\" x2=\"14\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"12,137 19.5,133 13.5,128.5\" fill=\"currentColor\"/><path d=\"M 42 96 C 74 32, 130 32, 162 96 C 194 160, 250 160, 282 96\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.5\"/><line x1=\"72\" y1=\"96\" x2=\"72\" y2=\"62\" stroke=\"#ef4444\" stroke-width=\"1.4\"/><polygon points=\"72,60 69,66 75,66\" fill=\"#ef4444\"/><line x1=\"102\" y1=\"96\" x2=\"102\" y2=\"49\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><polygon points=\"102,47 99,53 105,53\" fill=\"#ef4444\"/><line x1=\"132\" y1=\"96\" x2=\"132\" y2=\"62\" stroke=\"#ef4444\" stroke-width=\"1.4\"/><polygon points=\"132,60 129,66 135,66\" fill=\"#ef4444\"/><line x1=\"192\" y1=\"96\" x2=\"192\" y2=\"130\" stroke=\"#ef4444\" stroke-width=\"1.4\"/><polygon points=\"192,132 189,126 195,126\" fill=\"#ef4444\"/><line x1=\"222\" y1=\"96\" x2=\"222\" y2=\"143\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><polygon points=\"222,145 219,139 225,139\" fill=\"#ef4444\"/><line x1=\"252\" y1=\"96\" x2=\"252\" y2=\"130\" stroke=\"#ef4444\" stroke-width=\"1.4\"/><polygon points=\"252,132 249,126 255,126\" fill=\"#ef4444\"/><path d=\"M 42 96 C 48 134, 104 134, 162 96 C 220 58, 276 58, 282 96\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\" stroke-dasharray=\"5 2\"/><line x1=\"102\" y1=\"96\" x2=\"83\" y2=\"123\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"81,125 87.5,122 82.5,118\" fill=\"#3b82f6\"/><line x1=\"222\" y1=\"96\" x2=\"241\" y2=\"69\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"243,67 236.5,70 241.5,74\" fill=\"#3b82f6\"/><line x1=\"42\" y1=\"168\" x2=\"282\" y2=\"168\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"163\" x2=\"42\" y2=\"173\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><line x1=\"282\" y1=\"163\" x2=\"282\" y2=\"173\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"162\" y=\"179\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">One Wavelength λ</text><text x=\"50\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">E (y-axis)</text><text x=\"8\" y=\"151\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">B (z)</text><text x=\"292\" y=\"88\" font-size=\"10.5\" font-weight=\"800\" fill=\"#10b981\">c (x) →</text><text x=\"234\" y=\"28\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">E ⊥ B ⊥ c (in phase)</text></svg>",
+      "steps": [
+        "Wave equations (both strictly **in phase**—reaching zero, crest, and trough at the exact same points!): $\\vec{E} = E_0\\sin(kx - \\omega t)\\hat{j}$ and $\\vec{B} = B_0\\sin(kx - \\omega t)\\hat{k}$.",
+        "Verify the right-hand propagation rule: $\\hat{E} \\times \\hat{B} = \\hat{j} \\times \\hat{k} = \\mathbf{+\\hat{i}}$ ($+x$-direction).",
+        "**Drawing checklist:** (1) Label mutually orthogonal $x, y, z$ axes clearly; (2) Draw vertical $\\vec{E}$-arrows in the $xy$-plane and slanted $\\vec{B}$-arrows in the $xz$-plane; (3) Ensure $\\vec{E}$ and $\\vec{B}$ cross **zero at the exact same nodes**; (4) Mark one full wavelength $\\lambda$."
+      ],
+      "trap": "NEVER draw $\\vec{E}$ and $\\vec{B}$ shifted by $90^\\circ$ (out of phase)! In a travelling EM wave, $\\vec{E}$ and $\\vec{B}$ are **in the exact same phase** ($\\Delta\\phi = 0$), even though they are spatially perpendicular ($90^\\circ$ in space)."
+    },
+    {
+      "id": "nc-ch08-09",
+      "bucket": "graph",
+      "ref": "NCERT Table 8.1 • Complete 7-Band EM Spectrum",
+      "marks": "3M • #1 Board Scoring Table",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Complete Electromagnetic Spectrum: order of λ & ν, production & detection",
+      "q": "Arrange all **7 bands of the electromagnetic spectrum** in order of **decreasing wavelength** (increasing frequency & photon energy). State the primary **source of production** and **method of detection** for each band.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 360 154\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"18\" y=\"19\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">← Longer λ (Lower ν, E)</text><text x=\"342\" y=\"19\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ef4444\">Shorter λ (Higher ν, E) →</text><rect x=\"10\" y=\"34\" width=\"52\" height=\"44\" rx=\"3\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><rect x=\"64\" y=\"34\" width=\"48\" height=\"44\" rx=\"3\" fill=\"rgba(14,165,233,0.18)\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><rect x=\"114\" y=\"34\" width=\"46\" height=\"44\" rx=\"3\" fill=\"rgba(249,115,22,0.18)\" stroke=\"#f97316\" stroke-width=\"1.5\"/><rect x=\"162\" y=\"34\" width=\"36\" height=\"44\" rx=\"3\" fill=\"rgba(16,185,129,0.24)\" stroke=\"#10b981\" stroke-width=\"1.8\"/><rect x=\"200\" y=\"34\" width=\"46\" height=\"44\" rx=\"3\" fill=\"rgba(139,92,246,0.18)\" stroke=\"#8b5cf6\" stroke-width=\"1.5\"/><rect x=\"248\" y=\"34\" width=\"48\" height=\"44\" rx=\"3\" fill=\"rgba(236,72,153,0.18)\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><rect x=\"298\" y=\"34\" width=\"52\" height=\"44\" rx=\"3\" fill=\"rgba(239,68,68,0.22)\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"36\" y=\"60\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#3b82f6\">Radio</text><text x=\"88\" y=\"60\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#0ea5e9\">Micro</text><text x=\"137\" y=\"60\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#f97316\">IR</text><text x=\"180\" y=\"60\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#10b981\">Vis</text><text x=\"223\" y=\"60\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#8b5cf6\">UV</text><text x=\"272\" y=\"60\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ec4899\">X-ray</text><text x=\"324\" y=\"60\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ef4444\">Gamma</text><text x=\"36\" y=\"96\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"currentColor\">&gt;0.1 m</text><text x=\"88\" y=\"96\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"currentColor\">0.1m–1mm</text><text x=\"137\" y=\"96\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"currentColor\">1mm–700nm</text><text x=\"180\" y=\"110\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#10b981\">700–400nm</text><text x=\"223\" y=\"96\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"currentColor\">400–1nm</text><text x=\"272\" y=\"96\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"currentColor\">1–10⁻³nm</text><text x=\"324\" y=\"96\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"currentColor\">&lt;10⁻³nm</text><text x=\"180\" y=\"138\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"currentColor\">All travel in vacuum at c = 3 × 10⁸ m/s (c = νλ)</text></svg>",
+      "steps": [
+        "**Decreasing $\\lambda$ (Increasing $\\nu$):** **Radio** ($\\gt 0.1\\text{ m}$) $\\to$ **Microwaves** ($0.1\\text{ m}$–$1\\text{ mm}$) $\\to$ **Infrared** ($1\\text{ mm}$–$700\\text{ nm}$) $\\to$ **Visible** ($700$–$400\\text{ nm}$) $\\to$ **Ultraviolet** ($400$–$1\\text{ nm}$) $\\to$ **X-rays** ($1$–$10^{-3}\\text{ nm}$) $\\to$ **Gamma rays** ($\\lt 10^{-3}\\text{ nm}$).",
+        "**Production:** Radio = rapid acceleration of electrons in aerials/LC circuits; Microwaves = **Klystron / Magnetron / Gunn diode**; IR = vibration of hot atoms/molecules; UV = inner-shell electron transitions & special lamps; X-rays = fast electrons decelerating on a heavy metal target (X-ray tube); Gamma = **radioactive nuclear decay**.",
+        "**Detection:** Radio = receiver aerials; Microwaves = point-contact diodes; IR = **thermopiles / bolometer**; UV = photocells / photographic film; X-rays = Geiger tubes / ionization chamber; Gamma = ionization chamber / photographic film."
+      ],
+      "trap": "Memorize the mnemonic **R-M-I-V-U-X-G** (\"Rich Men In Vegas Use X-ray Glasses\") and remember **Microwaves** come from **Klystron/Magnetron valves**, whereas **Gamma rays** originate strictly from the **nucleus**!"
+    },
+    {
+      "id": "nc-ch08-10",
+      "bucket": "exemplar",
+      "ref": "NCERT 8.4 & Board PYQ • #1 3M Identification Drill",
+      "marks": "3M • Guaranteed Application Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Board Rapid-Fire: Identifying the EM wave from 6 classic real-world uses",
+      "q": "Identify the exact electromagnetic wave band associated with each of the following applications and arrange the identified bands in increasing order of frequency:\n(a) **RADAR** systems in aircraft navigation and microwave ovens,\n(b) **LASIK eye surgery** and water purifiers (killing germs),\n(c) **Night-vision cameras**, TV remote switches, and physiotherapy,\n(d) Studying **crystal structure** and diagnosing bone fractures,\n(e) **Destroying cancer cells** in radiotherapy, and\n(f) **Cellular mobile phones** and FM radio broadcasting.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Microwaves** (short wavelengths ideal for directional RADAR beams; resonant frequency matches water molecules in microwave ovens).",
+        "(b) **Ultraviolet (UV) rays** (can be focused into ultra-narrow high-precision beams for LASIK; sterilizes water).",
+        "(c) **Infrared (IR) rays** (emitted by warm bodies; penetrates haze/mist cleanly).",
+        "(d) **X-rays** (wavelength $\\sim 1\\text{ \\AA}$ matches interatomic crystal spacing; absorbed by dense bones).",
+        "(e) **Gamma ($\\gamma$) rays** (highest frequency & penetrating energy, destroys malignant cells).",
+        "(f) **Radio waves** (ultra-high frequency UHF band for mobile phones; $88$–$108\\text{ MHz}$ for FM). **Increasing frequency order:** Radio $\\lt$ Micro $\\lt$ IR $\\lt$ UV $\\lt$ X-ray $\\lt$ Gamma."
+      ],
+      "trap": "Students frequently confuse **LASIK eye surgery** (uses **UV**!) with **physiotherapy / muscular strain** (uses **IR**!), and **RADAR** (uses **Microwaves**) with **TV remotes** (uses **IR**)."
+    },
+    {
+      "id": "nc-ch08-11",
+      "bucket": "exemplar",
+      "ref": "NCERT Exercise 8.5 & 8.10 • Radio Band + Radiation Momentum",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Radio tuning wavelength band (7.5–12 MHz) & Radiation momentum/force (Ex. 8.10)",
+      "q": "(a) **NCERT Ex 8.5:** A radio can tune into any station in the $7.5\\text{ MHz}$ to $12\\text{ MHz}$ band. What is the corresponding **wavelength band**?\n(b) **NCERT Ex 8.10:** Light with an energy flux of $18\\text{ W cm}^{-2}$ falls normally on a **non-reflecting** surface of area $20\\text{ cm}^2$ for $30\\text{ minutes}$. Find the **total momentum delivered** and **average force** exerted on the surface. How do both change if the surface is **perfectly reflecting**?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Using $\\lambda = \\frac{c}{\\nu}$: for $\\nu_1 = 7.5 \\times 10^6\\text{ Hz}$, $\\lambda_1 = \\frac{3 \\times 10^8}{7.5 \\times 10^6} = \\mathbf{40\\text{ m}}$; for $\\nu_2 = 12 \\times 10^6\\text{ Hz}$, $\\lambda_2 = \\frac{3 \\times 10^8}{12 \\times 10^6} = \\mathbf{25\\text{ m}}$. Wavelength band: **$25\\text{ m}$ to $40\\text{ m}$**.",
+        "(b) Total incident energy in $t = 30 \\times 60 = 1800\\text{ s}$: $U = I A t = (18\\text{ W cm}^{-2})(20\\text{ cm}^2)(1800\\text{ s}) = 6.48 \\times 10^5\\text{ J}$.",
+        "**Non-reflecting (complete absorption):** Total momentum delivered $p = \\frac{U}{c} = \\frac{6.48 \\times 10^5}{3 \\times 10^8} = \\mathbf{2.16 \\times 10^{-3}\\text{ kg m s}^{-1}}$. Average force $F = \\frac{p}{t} = \\frac{IA}{c} = \\frac{360}{3 \\times 10^8} = \\mathbf{1.2 \\times 10^{-6}\\text{ N}}$.",
+        "**If perfectly reflecting:** The wave rebounds with equal opposite momentum, so **both momentum delivered and average force DOUBLE**: $p' = \\frac{2U}{c} = \\mathbf{4.32 \\times 10^{-3}\\text{ kg m s}^{-1}}$ and $F' = \\mathbf{2.4 \\times 10^{-6}\\text{ N}}$!"
+      ],
+      "trap": "Notice how $\\text{cm}^{-2}$ and $\\text{cm}^2$ cancel cleanly in $I \\times A = 18 \\times 20 = 360\\text{ W}$—no clumsy conversion to $\\text{m}^2$ needed! And always double $p$ and $F$ for a **mirror/reflecting** surface."
+    },
+    {
+      "id": "nc-ch08-12",
+      "bucket": "exemplar",
+      "ref": "NCERT 8.3 & Exemplar • Medium Speed, Optical Vector & Capacitor B(r)",
+      "marks": "3M • Topper Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "EM wave speed in a medium, why E is the optical vector & B vs. r inside a charging capacitor",
+      "q": "(a) Write the speed $v$ of an EM wave in a medium of relative permittivity $\\varepsilon_r$ and relative permeability $\\mu_r$. When an EM wave enters glass from vacuum, how do its **speed, wavelength, and frequency** change?\n(b) Even though $u_E = u_B$, why is the **electric vector $\\vec{E}$** responsible for the optical/retinal effect of light?\n(c) Sketch the variation of induced magnetic field **$B$ with radial distance $r$** from the axis between two circular charging capacitor plates of radius $R$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 320 164\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"42\" y1=\"136\" x2=\"296\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"296,136 288,132 288,140\" fill=\"currentColor\"/><line x1=\"42\" y1=\"136\" x2=\"42\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"42,18 38,26 46,26\" fill=\"currentColor\"/><line x1=\"120\" y1=\"36\" x2=\"120\" y2=\"136\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"42\" y1=\"136\" x2=\"120\" y2=\"36\" stroke=\"#3b82f6\" stroke-width=\"2.8\"/><polyline points=\"120,36 142,58 168,76 200,90 238,101 284,108\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.8\"/><circle cx=\"120\" cy=\"36\" r=\"4\" fill=\"#f59e0b\"/><text x=\"20\" y=\"25\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">B</text><text x=\"290\" y=\"152\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">r</text><text x=\"34\" y=\"150\" font-size=\"10.5\" fill=\"currentColor\">0</text><text x=\"107\" y=\"152\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">r = R</text><text x=\"128\" y=\"34\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">B_max = μ₀I_d / (2πR)</text><text x=\"50\" y=\"88\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">B ∝ r</text><text x=\"184\" y=\"75\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">B ∝ 1 / r</text></svg>",
+      "steps": [
+        "(a) Speed in a medium: $v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\mathbf{\\frac{c}{\\sqrt{\\mu_r \\varepsilon_r}}}$ (refractive index $n = \\sqrt{\\mu_r \\varepsilon_r}$). Entering glass ($n \\gt 1$), **frequency $\\nu$ remains strictly unchanged**, while both **speed $v = c/n$ and wavelength $\\lambda' = \\lambda/n$ decrease**.",
+        "(b) For a charge moving at speed $v \\ll c$, the ratio of magnetic force to electric force is $\\frac{F_m}{F_e} = \\frac{qvB}{qE} = \\frac{v}{c} \\ll 1$ (since $B = E/c$). Thus $\\vec{E}$ exerts vastly stronger force on atomic electrons—making $\\vec{E}$ the **light (optical) vector**.",
+        "(c) **Inside the plates ($r \\le R$):** $B = \\frac{\\mu_0 I_d}{2\\pi R^2} r \\propto r$ (rises linearly from $0$ at the axis to $B_{\\max} = \\frac{\\mu_0 I_d}{2\\pi R}$ at the edge $r = R$). **Outside ($r \\gt R$):** $B = \\frac{\\mu_0 I_d}{2\\pi r} \\propto \\frac{1}{r}$ (identical graph to a thick solid wire!)."
+      ],
+      "trap": "At the exact **center axis ($r = 0$)** between charging capacitor plates, the electric field $E$ is uniform and non-zero, **yet the induced magnetic field $B$ is ZERO** (because an Amperian loop of radius $r \\to 0$ encloses zero electric flux)!"
+    }
+  ]
+}
