@@ -1,0 +1,332 @@
+{
+  "chapter": 3,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch03-01",
+      "bucket": "ponder",
+      "ref": "NCERT 3.5 & Ex. 3.13 • Points to Ponder",
+      "marks": "2M • #1 Conceptual Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why an electric bulb glows instantaneously despite ~1 mm/s electron drift speed",
+      "q": "The electron drift speed $v_d$ in a copper wire is only a few $\\text{mm s}^{-1}$ (far smaller than their random thermal speed $\\sim 10^5\\text{ m s}^{-1}$). Then why does a room bulb light up almost **instantaneously** the moment the switch is closed?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Closing the switch establishes an electric field $\\vec{E}$ throughout the entire circuit at nearly the **speed of light** ($\\sim 3 \\times 10^8\\text{ m s}^{-1}$).",
+        "Because the metallic wire is already packed with free electrons ($n \\sim 10^{28}\\text{ m}^{-3}$), every electron—including those already inside the bulb filament—starts drifting **simultaneously**; electrons do NOT have to travel from the switch to the bulb.",
+        "Though $v_d$ is tiny, $I = neAv_d$ is still macroscopic (amperes) because the free-electron number density $n$ is huge ($\\sim 10^{28}\\text{ m}^{-3}$)."
+      ],
+      "trap": "Never write that \"electrons travel at the speed of light\" or \"thermal speed produces the current\"—random thermal velocities average to ZERO; only the electric field signal travels near $c$."
+    },
+    {
+      "id": "nc-ch03-02",
+      "bucket": "ponder",
+      "ref": "NCERT 3.2 & Points to Ponder",
+      "marks": "2M • A-R Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why electric current is a scalar while current density j is a vector",
+      "q": "Electric current has both magnitude and a clear sense of flow along a wire, yet it is treated as a **scalar** quantity. Explain why, and contrast it with **current density ($\\vec{j}$)**.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "A true vector must obey the **triangle / parallelogram law of vector addition**. When two wires carrying currents $I_1$ and $I_2$ meet at a junction at any angle $\\theta$, the outgoing current is always the simple algebraic sum $I = I_1 + I_2$, completely independent of $\\theta$.",
+        "Hence electric current $I$ is a **scalar** (the arrow on a circuit diagram shows only the sense of charge flow, not a vector direction).",
+        "By contrast, **current density** $\\vec{j} = \\sigma\\vec{E}$ (current per unit area normal to flow, $I = \\vec{j}\\cdot\\vec{A}$) is a **vector** directed along the motion of positive charge (same direction as $\\vec{E}$)."
+      ],
+      "trap": "Do NOT write \"current is a scalar because it has no direction\"—write specifically that it does **not obey vector addition**."
+    },
+    {
+      "id": "nc-ch03-03",
+      "bucket": "ponder",
+      "ref": "NCERT 3.8 • Material Selection Classic",
+      "marks": "2M • Guaranteed 2M Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why Manganin / Constantan alloys are used for standard resistance coils",
+      "q": "Why are alloys such as **Manganin** and **Constantan** preferred over pure metals like copper for making standard resistance coils and resistance boxes?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "**Negligible temperature coefficient of resistivity ($\\alpha \\approx 0$):** Their resistance stays practically constant even when temperature fluctuates due to room conditions or Joule heating.",
+        "**High resistivity ($\\rho$):** A compact, short length of alloy wire achieves a large standard resistance without bulky winding."
+      ],
+      "trap": "Always state **both** points (low $\\alpha$ AND high $\\rho$) to secure full 2/2 marks—writing only one point usually gets 1 mark."
+    },
+    {
+      "id": "nc-ch03-04",
+      "bucket": "ponder",
+      "ref": "NCERT 3.12 & Ex. 3.13(b) • Tapering Wire Trap",
+      "marks": "2M • High-Frequency A-R",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Kirchhoff conservation laws & steady current in a non-uniform cross-section wire",
+      "q": "(a) Name the fundamental conservation laws behind Kirchhoff's **Junction Rule** and **Loop Rule**.\n(b) A steady current flows through a metallic conductor of **non-uniform** cross-section. Which of the following remain constant along the conductor: **current ($I$), current density ($j$), electric field ($E$), and drift speed ($v_d$)**?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Junction Rule ($\\sum I = 0$):** Law of **Conservation of Electric Charge** (charge cannot accumulate at a junction in steady state). **Loop Rule ($\\sum \\Delta V = 0$):** Law of **Conservation of Energy** (electrostatic field is conservative).",
+        "(b) Only **current ($I$)** remains constant everywhere along the non-uniform conductor.",
+        "All three others vary inversely with cross-sectional area $A$: $j = \\frac{I}{A} \\propto \\frac{1}{A}$, $E = \\rho j = \\frac{\\rho I}{A} \\propto \\frac{1}{A}$, and $v_d = \\frac{I}{neA} \\propto \\frac{1}{A}$ (all increase at the narrower end)."
+      ],
+      "trap": "Students often claim electric field $E$ or drift speed $v_d$ stays constant along the wire—FALSE! Only **$I$** stays constant when cross-section $A$ changes."
+    },
+    {
+      "id": "nc-ch03-05",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 3.1",
+      "marks": "3M • Drift Speed Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Average drift speed of electrons in a copper wire vs. thermal speed",
+      "q": "Estimate the average drift speed of conduction electrons in a copper wire of cross-sectional area $A = 1.0 \\times 10^{-7}\\text{ m}^2$ carrying a current of $I = 1.5\\text{ A}$. Assume each copper atom contributes roughly one conduction electron (density of Cu $= 9.0 \\times 10^3\\text{ kg m}^{-3}$, atomic mass $= 63.5\\text{ u}$). Compare this with the thermal speed of electrons at $300\\text{ K}$ ($\\sim 10^5\\text{ m s}^{-1}$).",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Number density of copper atoms (= conduction electrons per $\\text{m}^3$): $n = \\frac{N_A \\cdot \\text{density}}{M} = \\frac{(6.023 \\times 10^{23})(9.0 \\times 10^3)}{63.5 \\times 10^{-3}} \\approx 8.5 \\times 10^{28}\\text{ m}^{-3}$.",
+        "From $I = neAv_d$: $v_d = \\frac{I}{neA} = \\frac{1.5}{(8.5 \\times 10^{28})(1.6 \\times 10^{-19})(1.0 \\times 10^{-7})}$.",
+        "Calculate denominator: $8.5 \\times 1.6 \\times 10^2 = 13.6 \\times 10^2 = 1.36 \\times 10^3$. Hence $v_d = \\frac{1.5}{1.36 \\times 10^3} \\approx \\mathbf{1.1 \\times 10^{-3}\\text{ m s}^{-1}}$ ($1.1\\text{ mm s}^{-1}$).",
+        "**Comparison:** $v_d$ is roughly $10^{-8}$ times smaller than the random thermal speed ($sim 10^5\\text{ m s}^{-1}$) of conduction electrons."
+      ],
+      "trap": "Convert molar mass of copper to **kg** ($63.5 \\times 10^{-3}\\text{ kg mol}^{-1}$), NOT grams—forgetting $10^{-3}$ shifts $n$ and $v_d$ by a factor of $1000$!"
+    },
+    {
+      "id": "nc-ch03-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 3.5 • Repeat Classic",
+      "marks": "2M / 3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Operating temperature of a heating element from resistance rise (100 Ω → 117 Ω)",
+      "q": "At room temperature ($T_1 = 27.0^\\circ\\text{C}$), the resistance of a heating element is $R_1 = 100\\,\\Omega$. What is the temperature of the element if its resistance rises to $R_2 = 117\\,\\Omega$, given that the temperature coefficient of resistance of the material is $\\alpha = 1.70 \\times 10^{-4}\\text{ }^\\circ\\text{C}^{-1}$?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Use the linear temperature dependence relation: $R_2 = R_1[1 + \\alpha(T_2 - T_1)] \\implies T_2 - T_1 = \\frac{R_2 - R_1}{R_1 \\alpha}$.",
+        "Substitute values: $T_2 - 27.0 = \\frac{117 - 100}{100 \\times 1.70 \\times 10^{-4}} = \\frac{17}{1.70 \\times 10^{-2}} = 1000^\\circ\\text{C}$.",
+        "Final temperature of the heating element: $T_2 = 1000 + 27.0 = \\mathbf{1027^\\circ\\text{C}}$."
+      ],
+      "trap": "Do NOT stop at $\\Delta T = 1000^\\circ\\text{C}$! Always add the initial temperature $T_1 = 27^\\circ\\text{C}$ to get $1027^\\circ\\text{C}$."
+    },
+    {
+      "id": "nc-ch03-07",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 3.8 • Sign-Trap Classic",
+      "marks": "3M • Top Cell Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Charging an 8 V storage battery from a 120 V DC supply (V = ε + Ir trap)",
+      "q": "A storage battery of emf $8.0\\text{ V}$ and internal resistance $0.5\\,\\Omega$ is being **charged** by a $120\\text{ V}$ DC supply using a series resistor of $15.5\\,\\Omega$. (a) What is the terminal voltage of the battery during charging? (b) What is the purpose of having a series resistor in the charging circuit?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 158\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"54,72 54,32 124,32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"204,32 274,32 274,62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"54,82 54,126 274,126 274,110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"274\" y1=\"72\" x2=\"274\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"124\" y=\"23\" width=\"80\" height=\"18\" rx=\"3\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"2\"/><text x=\"164\" y=\"36\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">R = 15.5 Ω</text><line x1=\"40\" y1=\"72\" x2=\"68\" y2=\"72\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><line x1=\"46\" y1=\"82\" x2=\"62\" y2=\"82\" stroke=\"#ef4444\" stroke-width=\"3.8\"/><text x=\"37\" y=\"68\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"38\" y=\"92\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">−</text><text x=\"8\" y=\"81\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">120 V</text><line x1=\"260\" y1=\"62\" x2=\"288\" y2=\"62\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><line x1=\"266\" y1=\"72\" x2=\"282\" y2=\"72\" stroke=\"#f59e0b\" stroke-width=\"3.8\"/><text x=\"292\" y=\"65\" font-size=\"10\" font-weight=\"800\" fill=\"#f59e0b\">+ 8 V</text><text x=\"292\" y=\"77\" font-size=\"11\" font-weight=\"800\" fill=\"#f59e0b\">−</text><rect x=\"265\" y=\"84\" width=\"18\" height=\"26\" rx=\"2\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><text x=\"288\" y=\"101\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">r=0.5Ω</text><polygon points=\"104,32 95,28 95,36\" fill=\"#10b981\"/><polygon points=\"274,54 270,45 278,45\" fill=\"#10b981\"/><text x=\"72\" y=\"21\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">I = 7 A →</text><text x=\"164\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">Current enters (+) terminal</text><text x=\"164\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">V = ε + Ir = 11.5 V</text></svg>",
+      "steps": [
+        "During charging, the $120\\text{ V}$ supply opposes the $8.0\\text{ V}$ battery, so effective net emf is $\\varepsilon_{\\text{net}} = 120 - 8.0 = 112\\text{ V}$.",
+        "Total circuit resistance: $R_{\\text{total}} = R + r = 15.5 + 0.5 = 16.0\\,\\Omega$.",
+        "Charging current flowing **into** the positive terminal of the battery: $I = \\frac{112}{16.0} = \\mathbf{7.0\\text{ A}}$.",
+        "(a) **Terminal voltage during charging:** $V = \\varepsilon + Ir = 8.0 + (7.0)(0.5) = 8.0 + 3.5 = \\mathbf{11.5\\text{ V}}$.",
+        "(b) **Purpose of series resistor:** It limits the charging current to a safe value ($7\\text{ A}$). Without it, current would surge to $112/0.5 = 224\\text{ A}$, dangerously overheating and damaging the battery."
+      ],
+      "trap": "#1 sign error in Chapter 3! During **discharging**, $V = \\varepsilon - Ir$; during **charging**, current enters the $+$ terminal, so **$V = \\varepsilon + Ir \\gt \\varepsilon$**!"
+    },
+    {
+      "id": "nc-ch03-08",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 3.9 • Iconic 5M KVL",
+      "marks": "5M • Guaranteed Kirchhoff Gem",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Kirchhoff's Rules on the 10 V unbalanced bridge network (all 6 branch currents)",
+      "q": "Determine the current in each branch of the network shown below ($AB = 10\\,\\Omega$, $BC = 5\\,\\Omega$, $AD = 5\\,\\Omega$, $DC = 10\\,\\Omega$, $BD = 5\\,\\Omega$, with a $10\\text{ V}$ battery in series with a $10\\,\\Omega$ resistor connected across $A$ and $C$).",
+      "qSvg": "<svg viewBox=\"0 0 340 202\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"76\" y1=\"84\" x2=\"170\" y2=\"26\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"26\" x2=\"264\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"76\" y1=\"84\" x2=\"170\" y2=\"142\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"142\" x2=\"264\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"104\" x2=\"170\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"162\" y=\"64\" width=\"16\" height=\"40\" rx=\"2\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><polyline points=\"76,84 76,176 126,176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"134\" y1=\"176\" x2=\"188\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"232,176 264,176 264,84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"164\" x2=\"126\" y2=\"188\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><line x1=\"134\" y1=\"169\" x2=\"134\" y2=\"183\" stroke=\"#ef4444\" stroke-width=\"3.6\"/><rect x=\"188\" y=\"168\" width=\"44\" height=\"16\" rx=\"2\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><circle cx=\"76\" cy=\"84\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"26\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"264\" cy=\"84\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"142\" r=\"3.2\" fill=\"currentColor\"/><text x=\"58\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"170\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">B</text><text x=\"273\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">C</text><text x=\"170\" y=\"157\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">D</text><text x=\"98\" y=\"47\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 Ω</text><text x=\"224\" y=\"47\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">5 Ω</text><text x=\"100\" y=\"128\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">5 Ω</text><text x=\"222\" y=\"128\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 Ω</text><text x=\"184\" y=\"88\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">5 Ω</text><text x=\"114\" y=\"170\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"139\" y=\"170\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">−</text><text x=\"130\" y=\"199\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">10 V</text><text x=\"210\" y=\"199\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 Ω</text></svg>",
+      "svg": "",
+      "steps": [
+        "Use bridge symmetry (swapping $A \\leftrightarrow C$ and $B \\leftrightarrow D$ leaves resistances identical): let $I_1$ flow in $AB$ (and exit via $DC$), $I_2$ flow in $AD$ (and exit via $BC$), total battery current $I = I_1 + I_2$, and current $I_3 = I_2 - I_1$ flow from $D \\to B$.",
+        "**Loop $ABDA$ (KVL):** $10I_1 - 5I_3 - 5I_2 = 0 \\implies 2I_1 - (I_2 - I_1) - I_2 = 0 \\implies 3I_1 = 2I_2 \\implies I_2 = \\frac{3}{2}I_1$.",
+        "**Outer loop ($10\\text{ V} \\to A \\to D \\to C \\to 10\\,\\Omega$):** $10(I_1 + I_2) + 5I_2 + 10I_1 = 10 \\implies 20I_1 + 15I_2 = 10$.",
+        "Substitute $I_2 = \\frac{3}{2}I_1$: $20I_1 + 22.5I_1 = 10 \\implies 42.5I_1 = 10 \\implies \\mathbf{I_1 = \\frac{4}{17}\\text{ A}}$ ($AB$ & $DC$).",
+        "Hence $\\mathbf{I_2 = \\frac{6}{17}\\text{ A}}$ ($AD$ & $BC$), $\\mathbf{I_3 = I_2 - I_1 = \\frac{2}{17}\\text{ A}}$ (from **$D$ to $B$**), and total current $\\mathbf{I = \\frac{10}{17}\\text{ A}}$."
+      ],
+      "trap": "First check the Wheatstone balance condition: $\\frac{10}{5} \\neq \\frac{5}{10}$, so the bridge is **UNBALANCED**—you CANNOT remove the central $5\\,\\Omega$ resistor!"
+    },
+    {
+      "id": "nc-ch03-09",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 3.6 • Cube Symmetry",
+      "marks": "3M / 5M • Topper Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "12-resistor cube network across a body diagonal (R_eq = 5R/6)",
+      "q": "A battery of $10\\text{ V}$ and negligible internal resistance is connected across the diagonally opposite corners $A$ and $C'$ of a cubical network consisting of $12$ identical resistors, each of resistance $R = 1\\,\\Omega$. Determine the equivalent resistance $R_{\\text{eq}}$ of the network and the current along each edge of the cube.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 180\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"152\" x2=\"140\" y2=\"152\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"152\" x2=\"60\" y2=\"72\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"152\" x2=\"102\" y2=\"118\" stroke=\"#3b82f6\" stroke-width=\"2.2\" stroke-dasharray=\"4 2\"/><line x1=\"60\" y1=\"72\" x2=\"140\" y2=\"72\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"60\" y1=\"72\" x2=\"102\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"152\" x2=\"140\" y2=\"72\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"152\" x2=\"182\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"2.3\"/><line x1=\"102\" y1=\"118\" x2=\"102\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"1.9\" stroke-dasharray=\"4 2\"/><line x1=\"102\" y1=\"118\" x2=\"182\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.9\" stroke-dasharray=\"4 2\"/><line x1=\"102\" y1=\"38\" x2=\"182\" y2=\"38\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"182\" y1=\"118\" x2=\"182\" y2=\"38\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"140\" y1=\"72\" x2=\"182\" y2=\"38\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"22\" y1=\"152\" x2=\"58\" y2=\"152\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"56,152 48,148 48,156\" fill=\"#ef4444\"/><line x1=\"184\" y1=\"38\" x2=\"218\" y2=\"38\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"218,38 210,34 210,42\" fill=\"#ef4444\"/><circle cx=\"60\" cy=\"152\" r=\"4\" fill=\"#ef4444\"/><circle cx=\"182\" cy=\"38\" r=\"4\" fill=\"#ef4444\"/><text x=\"20\" y=\"144\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">I = 12 A</text><text x=\"53\" y=\"170\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"180\" y=\"27\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">C'</text><text x=\"208\" y=\"28\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">I = 12 A</text><text x=\"206\" y=\"70\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">● 3 entry: I/3 = 4 A</text><text x=\"206\" y=\"92\" font-size=\"10\" font-weight=\"700\" fill=\"#f59e0b\">● 6 mid: I/6 = 2 A</text><text x=\"206\" y=\"114\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">● 3 exit: I/3 = 4 A</text><text x=\"206\" y=\"142\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">R_eq = (5/6)R</text></svg>",
+      "steps": [
+        "By 3-fold symmetry at entry corner $A$, total current $I$ splits equally into the **$3$ edges leaving $A$**, each carrying $\\frac{I}{3}$.",
+        "At the end of each of those $3$ edges, the path bifurcates symmetrically into two identical middle edges, so each of the **$6$ middle edges** carries $\\frac{I}{6}$.",
+        "At the $3$ corners adjacent to exit corner $C'$, two $\\frac{I}{6}$ currents merge back to $\\frac{I}{3}$ along each of the **$3$ edges entering $C'$**.",
+        "Apply KVL along any single 3-edge path from $A$ to $C'$: $\\varepsilon = \\left(\\frac{I}{3}\\right)R + \\left(\\frac{I}{6}\\right)R + \\left(\\frac{I}{3}\\right)R = \\frac{5}{6}IR \\implies R_{\\text{eq}} = \\frac{\\varepsilon}{I} = \\mathbf{\\frac{5}{6}R = \\frac{5}{6}\\,\\Omega}$.",
+        "Total current: $I = \\frac{10}{5/6} = \\mathbf{12\\text{ A}}$; edge currents are **$\\mathbf{4\\text{ A}}$** (3 entry & 3 exit edges) and **$\\mathbf{2\\text{ A}}$** (6 middle edges)."
+      ],
+      "trap": "Never try writing $6$ blind loop equations—exploiting the $I/3 \\to I/6 \\to I/3$ symmetry solves the entire cube in $4$ lines!"
+    },
+    {
+      "id": "nc-ch03-10",
+      "bucket": "graph",
+      "ref": "NCERT Figs. 3.9–3.11 • Mandatory Plots",
+      "marks": "3M • Guaranteed Graph Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Resistivity ρ vs. Temperature T: Copper, Nichrome, and Semiconductors",
+      "q": "Plot the variation of resistivity $\\rho$ with absolute temperature $T$ for (a) **Copper** (pure metal), (b) **Nichrome** (alloy), and (c) a **Semiconductor** (Si / Ge). Using $\\rho = \\frac{m}{ne^2\\tau}$, explain why $\\rho$ increases in metals but decreases in semiconductors.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 360 136\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"104\" x2=\"108\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"104\" x2=\"20\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 22 101 Q 54 96 100 28\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><text x=\"9\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">ρ</text><text x=\"103\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"64\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">Copper (Metal)</text><line x1=\"140\" y1=\"104\" x2=\"228\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"140\" y1=\"104\" x2=\"140\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"140\" y1=\"54\" x2=\"220\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/><text x=\"129\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">ρ</text><text x=\"223\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"184\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">Nichrome (Alloy)</text><line x1=\"260\" y1=\"104\" x2=\"348\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"104\" x2=\"260\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M 268 24 Q 286 84 342 96\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.5\"/><text x=\"249\" y=\"25\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">ρ</text><text x=\"343\" y=\"116\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"304\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">Semiconductor</text></svg>",
+      "steps": [
+        "**Formula link:** $\\rho = \\frac{m}{ne^2\\tau}$, where $n$ is free carrier density and $\\tau$ is average relaxation time between collisions.",
+        "(a) **Copper (Metal):** $n$ is practically constant with $T$, while thermal lattice vibrations intensify, causing $\\tau$ to **decrease** $\\implies \\rho$ **increases** (non-linearly at low $T$, linearly near room $T$; $\\alpha \\gt 0$).",
+        "(b) **Nichrome (Alloy):** Exhibits a **high residual resistivity** even at $T \\to 0$ and a very weak, nearly flat linear rise with $T$ ($\\alpha$ is very small).",
+        "(c) **Semiconductor (Si / Ge):** As $T$ rises, covalent bonds break and carrier density $n$ increases **exponentially**, completely dominating the slight drop in $\\tau$ $\\implies \\rho$ **decreases rapidly** ($\\alpha \\lt 0$)."
+      ],
+      "trap": "For Nichrome, do NOT start the line from the origin $(0,0)$! Its key feature is a **large y-intercept** (residual resistivity) with a very gentle slope."
+    },
+    {
+      "id": "nc-ch03-11",
+      "bucket": "graph",
+      "ref": "NCERT 3.10 • #1 Case-Study Graph",
+      "marks": "3M • Board Numerical Plot",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Extracting emf ε, internal resistance r, and load R from a cell V–I graph",
+      "q": "The straight-line graph below shows the variation of terminal potential difference $V$ of a cell with the current $I$ drawn from it. Using the graph, determine:\n(a) the **emf ($\\varepsilon$)** of the cell,\n(b) the **internal resistance ($r$)** of the cell, and\n(c) the external load resistance $R$ when $I = 1.0\\text{ A}$.",
+      "qSvg": "<svg viewBox=\"0 0 320 168\" width=\"100%\" style=\"max-width:335px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"52\" y1=\"134\" x2=\"290\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"52\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"290,134 282,130 282,138\" fill=\"currentColor\"/><polygon points=\"52,18 48,26 56,26\" fill=\"currentColor\"/><line x1=\"52\" y1=\"38\" x2=\"252\" y2=\"134\" stroke=\"#3b82f6\" stroke-width=\"2.8\"/><circle cx=\"52\" cy=\"38\" r=\"3.8\" fill=\"#ef4444\"/><circle cx=\"152\" cy=\"86\" r=\"3.2\" fill=\"#f59e0b\"/><circle cx=\"252\" cy=\"134\" r=\"3.8\" fill=\"#10b981\"/><line x1=\"52\" y1=\"86\" x2=\"152\" y2=\"86\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"152\" y1=\"86\" x2=\"152\" y2=\"134\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"12\" y=\"25\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">V (V)</text><text x=\"274\" y=\"153\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">I (A)</text><text x=\"26\" y=\"42\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">6.0</text><text x=\"26\" y=\"90\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">3.0</text><text x=\"38\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">0</text><text x=\"143\" y=\"151\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">1.0</text><text x=\"243\" y=\"151\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">2.0</text></svg>",
+      "svg": "",
+      "steps": [
+        "The terminal voltage obeys $V = \\varepsilon - Ir$ (a straight line of the form $y = c + mx$ with y-intercept $\\varepsilon$ and slope $-r$).",
+        "(a) **Emf ($\\varepsilon$):** Value of $V$ when $I = 0$ (y-intercept, open circuit) $\\implies \\mathbf{\\varepsilon = 6.0\\text{ V}}$.",
+        "(b) **Internal resistance ($r$):** Magnitude of the slope (or $\\varepsilon / I_{\\max}$ at $V = 0$): $r = -\\frac{\\Delta V}{\\Delta I} = \\frac{6.0 - 0}{2.0 - 0} = \\mathbf{3.0\\,\\Omega}$.",
+        "(c) **External load $R$ at $I = 1.0\\text{ A}$:** From the graph (or $V = 6.0 - 1.0 \\times 3.0$), $V = 3.0\\text{ V}$. Hence $R = \\frac{V}{I} = \\frac{3.0}{1.0} = \\mathbf{3.0\\,\\Omega}$ (note: $R = r$ is also the maximum power transfer point!)."
+      ],
+      "trap": "Always check if the graph starts at $I = 0$! If the y-axis is drawn at a non-zero $I$, compute $r$ from the **slope** first, then plug into $\\varepsilon = V + Ir$ to find $\\varepsilon$."
+    },
+    {
+      "id": "nc-ch03-12",
+      "bucket": "graph",
+      "ref": "NCERT 3.6 & Fig. 3.7 • Non-Ohmic Plot",
+      "marks": "2M / 3M • Case-Study Favorite",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Non-ohmic I–V curve of GaAs: identifying the Negative Differential Resistance region",
+      "q": "Sketch the $I$–$V$ characteristic curve of **Gallium Arsenide (GaAs)** and mark: (i) the linear ohmic region, (ii) the non-linear region, and (iii) the **negative differential resistance** region. State two key ways real devices violate Ohm's law.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 320 165\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"44\" y1=\"138\" x2=\"294\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"138\" x2=\"44\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"294,138 286,134 286,142\" fill=\"currentColor\"/><polygon points=\"44,18 40,26 48,26\" fill=\"currentColor\"/><path d=\"M 44 138 L 96 96 Q 128 70 148 44\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><path d=\"M 148 44 Q 176 58 202 86\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3\"/><path d=\"M 202 86 Q 238 72 276 28\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><circle cx=\"148\" cy=\"44\" r=\"3.6\" fill=\"#ef4444\"/><circle cx=\"202\" cy=\"86\" r=\"3.6\" fill=\"#ef4444\"/><line x1=\"148\" y1=\"44\" x2=\"148\" y2=\"138\" stroke=\"#ef4444\" stroke-opacity=\"0.4\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"202\" y1=\"86\" x2=\"202\" y2=\"138\" stroke=\"#ef4444\" stroke-opacity=\"0.4\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"20\" y=\"25\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">I</text><text x=\"286\" y=\"155\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">V</text><text x=\"144\" y=\"34\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">D</text><text x=\"202\" y=\"102\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">E</text><text x=\"58\" y=\"128\" font-size=\"9.5\" font-weight=\"600\" fill=\"#3b82f6\">Linear</text><text x=\"175\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#ef4444\">Negative R</text><text x=\"175\" y=\"129\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">(dI/dV &lt; 0)</text></svg>",
+      "steps": [
+        "In GaAs, current $I$ initially rises linearly with $V$, bends non-linearly up to a peak $D$, then **decreases as $V$ increases** across region **$DE$** before rising again.",
+        "In region **$DE$**, $\\frac{dI}{dV} \\lt 0$ (negative slope), meaning dynamic resistance $\\frac{dV}{dI} \\lt 0$ — this is the **negative differential resistance region** (also giving **more than one voltage $V$ for the same current $I$**).",
+        "**Violations of Ohm's law:** (1) $V$ ceases to be proportional to $I$; (2) $I$ depends on the sign of $V$ (e.g., p-n junction diode); (3) relation between $V$ and $I$ is non-unique (GaAs)."
+      ],
+      "trap": "Remember the exact textbook example CBSE names for negative resistance: **GaAs (Gallium Arsenide)** — not silicon or copper!"
+    },
+    {
+      "id": "nc-ch03-13",
+      "bucket": "exemplar",
+      "ref": "NCERT 3.5 & Exemplar • Stretching Trap",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Wire stretched to n times length: why R becomes n²R, ρ stays same, and v_d drops to v_d/n",
+      "q": "A uniform metallic wire of length $l$, area $A$, and resistance $R$ is **stretched uniformly** to $n$ times its original length ($l' = nl$) at constant temperature. Find the new values of (a) resistivity $\\rho'$, (b) resistance $R'$, and (c) electron drift speed $v_d'$ if the **same constant potential difference $V$** is applied across its ends.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Resistivity ($\\rho'$):** Depends only on the material and temperature, NOT geometry $\\implies \\mathbf{\\rho' = \\rho}$ (unchanged).",
+        "(b) **Resistance ($R'$):** Volume remains conserved ($A'l' = Al \\implies A' = \\frac{A}{n}$). Therefore $R' = \\rho\\frac{l'}{A'} = \\rho\\frac{nl}{A/n} = \\mathbf{n^2 R}$ (for doubling length $n = 2$, $R$ becomes $4R$; for $0.1\\%$ stretch, $\\frac{\\Delta R}{R} \\approx 2\\frac{\\Delta l}{l} = 0.2\\%$).",
+        "(c) **Drift speed ($v_d'$):** Since $v_d = \\frac{eE\\tau}{m} = \\frac{eV\\tau}{ml}$, at constant $V$ and constant $T$ ($\\tau$ fixed), $v_d \\propto \\frac{1}{l} \\implies \\mathbf{v_d' = \\frac{v_d}{n}}$."
+      ],
+      "trap": "Watch whether **$V$ is fixed** or **$I$ is fixed**! For fixed $V$, $v_d \\propto 1/l$ (decreases); if instead the same **current $I$** is forced through, $v_d = \\frac{I}{neA}$ increases $n$ times because $A$ shrinks!"
+    },
+    {
+      "id": "nc-ch03-14",
+      "bucket": "exemplar",
+      "ref": "NCERT 3.11 & Exemplar • Parallel Cells Twist",
+      "marks": "3M • High-ROI Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Two unequal cells in parallel: same polarity vs. reversed polarity",
+      "q": "Two cells of emfs $\\varepsilon_1 = 4\\text{ V}, \\varepsilon_2 = 2\\text{ V}$ and internal resistances $r_1 = 1\\,\\Omega, r_2 = 2\\,\\Omega$ are connected in parallel. Find the equivalent emf $\\varepsilon_{\\text{eq}}$ and equivalent internal resistance $r_{\\text{eq}}$ when:\n(a) their positive terminals are joined together (**same polarity**), and\n(b) the positive terminal of cell 1 is joined to the negative terminal of cell 2 (**opposing polarity**).",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Equivalent internal resistance is identical in both cases: $\\frac{1}{r_{\\text{eq}}} = \\frac{1}{r_1} + \\frac{1}{r_2} = \\frac{1}{1} + \\frac{1}{2} = \\frac{3}{2} \\implies \\mathbf{r_{\\text{eq}} = \\frac{2}{3}\\,\\Omega}$.",
+        "(a) **Same polarity:** $\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2} = \\frac{(4)(2) + (2)(1)}{1 + 2} = \\mathbf{\\frac{10}{3}\\text{ V} \\approx 3.33\\text{ V}}$.",
+        "(b) **Opposing polarity:** Replace $\\varepsilon_2$ with $-\\varepsilon_2$: $\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 - \\varepsilon_2 r_1}{r_1 + r_2} = \\frac{(4)(2) - (2)(1)}{1 + 2} = \\frac{6}{3} = \\mathbf{2.0\\text{ V}}$ (net positive terminal stays on the side of $\\varepsilon_1$ since $\\varepsilon_1 r_2 \\gt \\varepsilon_2 r_1$)."
+      ],
+      "trap": "Never average the emfs as $\\frac{\\varepsilon_1 + \\varepsilon_2}{2}$ unless $r_1 = r_2$! And remember $r_{\\text{eq}}$ is ALWAYS $\\frac{r_1 r_2}{r_1 + r_2}$ even when one cell is reversed."
+    },
+    {
+      "id": "nc-ch03-15",
+      "bucket": "exemplar",
+      "ref": "NCERT 3.9 & Exemplar • Power & Bulbs Classic",
+      "marks": "3M • Board Conceptual Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "High-voltage power transmission (P_loss ∝ 1/V²) & two bulbs in series vs. parallel",
+      "q": "(a) Show why electrical power $P$ is transmitted over long cables of resistance $R_c$ at **very high voltage $V$**.\n(b) Two bulbs rated $(220\\text{ V}, 40\\text{ W})$ and $(220\\text{ V}, 100\\text{ W})$ are connected across a $220\\text{ V}$ supply first in **series** and then in **parallel**. Which bulb glows brighter in each case?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) To deliver power $P$ at voltage $V$, line current is $I = \\frac{P}{V}$. Power wasted as heat in the cables is $P_{\\text{loss}} = I^2 R_c = \\mathbf{\\frac{P^2 R_c}{V^2}} \\propto \\frac{1}{V^2}$. Stepping up $V$ drastically slashes transmission losses.",
+        "(b) Bulb resistance from rating is $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$, so the **lower-wattage $40\\text{ W}$ bulb has higher resistance** ($R_{40} \\gt R_{100}$).",
+        "**In Series (same $I$):** Actual power dissipated is $P = I^2 R \\propto R$, so the **$40\\text{ W}$ bulb glows brighter** (and risks fusing first!).",
+        "**In Parallel (same $V = 220\\text{ V}$):** Actual power is $P = \\frac{V^2}{R} \\propto \\frac{1}{R}$, so the **$100\\text{ W}$ bulb glows brighter**."
+      ],
+      "trap": "Do NOT assume the $100\\text{ W}$ bulb always glows brighter—in **series**, the **lower-wattage bulb** has larger resistance and dissipates more heat ($I^2R$)!"
+    }
+  ]
+}
