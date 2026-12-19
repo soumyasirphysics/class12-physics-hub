@@ -1,0 +1,255 @@
+{
+  "chapter": 1,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch01-01",
+      "bucket": "ponder",
+      "ref": "NCERT 1.4.2 & Points to Ponder",
+      "marks": "2M • A-R Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why quantization of charge is ignored at macroscopic scales",
+      "q": "A charge of $q = -1.6\\,\\mu\\text{C}$ appears continuous on a laboratory body even though electric charge is strictly quantized ($q = ne$). Justify quantitatively why quantization can be ignored at macroscopic scales.",
+      "svg": "",
+      "steps": [
+        "Find the number of elementary charges involved: $n = \\frac{|q|}{e} = \\frac{1.6 \\times 10^{-6}\\text{ C}}{1.6 \\times 10^{-19}\\text{ C}} = 10^{13}$ electrons.",
+        "Adding or removing a single electron alters $q$ by only $1$ part in $10^{13}$, far below macroscopic measurement resolution.",
+        "Just as a dotted line with $10^{13}$ dots per centimetre looks continuous to the eye, macroscopic charge behaves effectively as a continuous distribution."
+      ],
+      "trap": "Never write that quantization fails or becomes false at large scales—it stays exact; only its discrete graininess becomes unobservable."
+    },
+    {
+      "id": "nc-ch01-02",
+      "bucket": "ponder",
+      "ref": "NCERT 1.9 • Field Line Properties",
+      "marks": "2M • Reasoning",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why electrostatic field lines never intersect and never form closed loops",
+      "q": "Give precise physical reasons why (a) two electrostatic field lines can never cross each other, and (b) electrostatic field lines can never form closed loops.",
+      "svg": "",
+      "steps": [
+        "(a) **No intersection:** The tangent to a field line gives the unique direction of net $\\vec{E}$ at that point. If two lines intersected, there would be two tangents—implying two different directions of electric force on a test charge at the same point, which is physically impossible.",
+        "(b) **No closed loops:** Electrostatic field is conservative ($\\oint \\vec{E}\\cdot d\\vec{l} = 0$). A closed field line would yield a non-zero work done in moving a charge around the loop, violating energy conservation. Field lines must start on positive charges and terminate on negative charges."
+      ],
+      "trap": "Do NOT confuse electrostatic field lines with magnetic field lines or induced electric field lines—induced $\\vec{E}$ (Ch 6) CAN form closed loops!"
+    },
+    {
+      "id": "nc-ch01-03",
+      "bucket": "ponder",
+      "ref": "NCERT 1.13 • Gauss's Law Subtlety",
+      "marks": "2M • High-Frequency Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Gauss's Law: What determines flux vs. what determines E on the surface",
+      "q": "In Gauss's Law $\\oint \\vec{E}\\cdot d\\vec{S} = \\frac{q_{\\text{in}}}{\\varepsilon_0}$, an external charge $Q_{\\text{out}}$ is brought just outside a closed Gaussian surface. Does $Q_{\\text{out}}$ change (a) the electric field $\\vec{E}$ at points on the surface, and (b) the total electric flux $\\Phi_E$ through the closed surface?",
+      "svg": "",
+      "steps": [
+        "(a) **Electric field $\\vec{E}$ CHANGES:** The $\\vec{E}$ appearing on the left-hand side is the resultant field due to **all charges** in space (both inside and outside the Gaussian surface).",
+        "(b) **Total flux $\\Phi_E$ DOES NOT CHANGE:** Every field line originating from $Q_{\\text{out}}$ that enters the closed surface also leaves it, contributing zero net flux; hence $\\Phi_E$ depends strictly on $q_{\\text{in}}$ alone."
+      ],
+      "trap": "Students routinely answer that $\\vec{E}$ on the surface depends only on $q_{\\text{in}}$—that is FALSE! Only the *net flux* $\\Phi_E$ ignores outside charges."
+    },
+    {
+      "id": "nc-ch01-04",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 1.12 & 1.13",
+      "marks": "3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Charge-sharing between identical metallic spheres (3/8 Force Rule)",
+      "q": "Two identical insulated copper spheres $A$ and $B$ carry equal charges $q = 6.5 \\times 10^{-7}\\text{ C}$ and are separated by $r = 50\\text{ cm}$. A third identical **uncharged** sphere $C$ is first touched to $A$, then touched to $B$, and finally removed. Find the new electrostatic force of repulsion between $A$ and $B$.",
+      "svg": "",
+      "steps": [
+        "Initial force: $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q^2}{r^2} = \\frac{9 \\times 10^9 \\times (6.5 \\times 10^{-7})^2}{(0.5)^2} = 1.521 \\times 10^{-2}\\text{ N}$.",
+        "When uncharged $C$ touches $A$, identical spheres share charge equally: $q_A' = q_C' = \\frac{q + 0}{2} = \\frac{q}{2}$.",
+        "When $C$ (now with $q/2$) touches $B$ (with $q$), they share equally: $q_B' = \\frac{q + q/2}{2} = \\frac{3q}{4}$.",
+        "New force: $F' = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(q/2)(3q/4)}{r^2} = \\frac{3}{8}F = \\frac{3}{8}(1.521 \\times 10^{-2}) \\approx \\mathbf{5.7 \\times 10^{-3}\\text{ N}}$."
+      ],
+      "trap": "Do NOT assume $C$ stays uncharged when touching $B$! Also remember equal splitting holds ONLY because the spheres are identical conductors."
+    },
+    {
+      "id": "nc-ch01-05",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 1.8",
+      "marks": "3M • Conceptual Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electron vs. proton falling through a uniform electric field",
+      "q": "An electron falls from rest through a distance $h = 1.5\\text{ cm}$ in a uniform vertical electric field of magnitude $E = 2.0 \\times 10^4\\text{ N C}^{-1}$. The field direction is then reversed (same magnitude) and a proton falls through the same distance. Compute both fall times ($t_e, t_p$) and contrast this with free fall under gravity.",
+      "svg": "",
+      "steps": [
+        "Acceleration in uniform field: $a = \\frac{eE}{m}$. From $h = \\frac{1}{2}at^2$, time of fall is $t = \\sqrt{\\frac{2hm}{eE}}$.",
+        "For electron ($m_e = 9.11 \\times 10^{-31}\\text{ kg}$): $t_e = \\sqrt{\\frac{2(1.5 \\times 10^{-2})(9.11 \\times 10^{-31})}{(1.6 \\times 10^{-19})(2.0 \\times 10^4)}} \\approx \\mathbf{2.9 \\times 10^{-9}\\text{ s}}$.",
+        "For proton ($m_p = 1.67 \\times 10^{-27}\\text{ kg}$): $t_p = \\sqrt{\\frac{2(1.5 \\times 10^{-2})(1.67 \\times 10^{-27})}{3.2 \\times 10^{-15}}} \\approx \\mathbf{1.25 \\times 10^{-7}\\text{ s}}$.",
+        "**Contrast with gravity:** Under gravity all masses fall in the same time ($a = g$, mass-independent), whereas in a uniform electric field force $eE$ is identical so the **heavier proton falls much slower** ($t \\propto \\sqrt{m}$)."
+      ],
+      "trap": "Remember to state why gravity is ignored: electric acceleration for the proton is $\\sim 1.9 \\times 10^{12}\\text{ m s}^{-2} \\gg g = 9.8\\text{ m s}^{-2}$."
+    },
+    {
+      "id": "nc-ch01-06",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 1.11",
+      "marks": "3M / 5M • Repeat Gem",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Flux & enclosed charge in a cube placed in a non-uniform field",
+      "q": "In a region, the electric field components are $E_x = \\alpha x^{1/2}$ ($\\alpha = 800\\text{ N C}^{-1}\\text{m}^{-1/2}$) and $E_y = E_z = 0$. A cube of side $a = 0.1\\text{ m}$ sits with its left face at $x = a$ and right face at $x = 2a$. Calculate (a) the net electric flux through the cube, and (b) the charge enclosed inside the cube.",
+      "svg": "",
+      "steps": [
+        "For the 4 faces perpendicular to the $y$- and $z$-axes, $\\vec{E} \\perp \\Delta\\vec{S}$, so their flux is zero.",
+        "At the left face ($x = a$, outward normal along $-\\hat{i}$): $\\Phi_L = -E_L a^2 = -\\alpha a^{1/2} a^2 = -\\alpha a^{5/2}$.",
+        "At the right face ($x = 2a$, outward normal along $+\\hat{i}$): $\\Phi_R = +E_R a^2 = +\\alpha (2a)^{1/2} a^2 = +\\sqrt{2}\\alpha a^{5/2}$.",
+        "(a) Net flux: $\\Phi = \\Phi_R + \\Phi_L = \\alpha a^{5/2}(\\sqrt{2} - 1) = 800(0.1)^{5/2}(0.4142) = 2.53 \\times 0.4142 \\approx \\mathbf{1.05\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(b) By Gauss's Law: $q_{\\text{in}} = \\varepsilon_0 \\Phi = (8.854 \\times 10^{-12})(1.05) \\approx \\mathbf{9.27 \\times 10^{-12}\\text{ C}}$."
+      ],
+      "trap": "Watch the left-face position! If the cube starts at $x = a$ (not $x = 0$), $\\Phi_L \\neq 0$ and the right face is at $x = 2a$."
+    },
+    {
+      "id": "nc-ch01-07",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 1.12",
+      "marks": "3M • Sign-Trap Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Gaussian cylinder in a symmetric bidirectional electric field",
+      "q": "An electric field is uniform and given by $\\vec{E} = +200\\hat{i}\\text{ N C}^{-1}$ for $x \\gt 0$ and $\\vec{E} = -200\\hat{i}\\text{ N C}^{-1}$ for $x \\lt 0$. A right circular cylinder of length $20\\text{ cm}$ and radius $5\\text{ cm}$ has its center at the origin and axis along the $x$-axis (flat faces at $x = \\pm 10\\text{ cm}$). Find (a) flux through each flat face, (b) flux through the curved side, (c) net outward flux, and (d) net charge inside the cylinder.",
+      "svg": "",
+      "steps": [
+        "Area of each circular end face: $A = \\pi r^2 = 3.14 \\times (0.05)^2 = 7.85 \\times 10^{-3}\\text{ m}^2$.",
+        "(a) Right face ($x = +10\\text{ cm}$): both $\\vec{E}$ and $\\Delta\\vec{S}$ point along $+\\hat{i}$ ($\\theta = 0^\\circ$) $\\implies \\Phi_R = +200(7.85 \\times 10^{-3}) = \\mathbf{+1.57\\text{ N m}^2\\text{C}^{-1}}$. Left face ($x = -10\\text{ cm}$): both $\\vec{E}$ and $\\Delta\\vec{S}$ point along $-\\hat{i}$ ($\\theta = 0^\\circ$!) $\\implies \\Phi_L = \\mathbf{+1.57\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(b) Curved side: $\\vec{E} \\perp \\Delta\\vec{S}$ everywhere $\\implies \\Phi_{\\text{side}} = \\mathbf{0}$.",
+        "(c) Net outward flux: $\\Phi = 1.57 + 1.57 + 0 = \\mathbf{3.14\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(d) Enclosed charge: $q = \\varepsilon_0 \\Phi = (8.854 \\times 10^{-12})(3.14) \\approx \\mathbf{2.78 \\times 10^{-11}\\text{ C}}$."
+      ],
+      "trap": "Classic sign trap! On the left face, BOTH $\\vec{E}$ and outward normal $\\Delta\\vec{S}$ point left ($-\\hat{i}$), so their dot product is POSITIVE—the fluxes ADD instead of cancelling!"
+    },
+    {
+      "id": "nc-ch01-08",
+      "bucket": "graph",
+      "ref": "NCERT 1.14.3 • Case-Study Plot",
+      "marks": "4M • Graph & Case Trigger",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electric field E vs. distance r for a uniformly charged thin spherical shell",
+      "q": "Plot the variation of electric field magnitude $E$ with radial distance $r$ from the center of a uniformly charged thin spherical shell of radius $R$ and total charge $+Q$. Explain the discontinuity at $r = R$ and identify the physical principle behind electrostatic shielding.",
+      "svg": "<svg viewBox=\"0 0 320 165\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"42\" y1=\"138\" x2=\"298\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"138\" x2=\"42\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"298,138 290,134 290,142\" fill=\"currentColor\"/><polygon points=\"42,18 38,26 46,26\" fill=\"currentColor\"/><line x1=\"115\" y1=\"138\" x2=\"115\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"42\" y1=\"138\" x2=\"115\" y2=\"138\" stroke=\"#3b82f6\" stroke-width=\"3.2\"/><circle cx=\"115\" cy=\"138\" r=\"3.5\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2\"/><circle cx=\"115\" cy=\"38\" r=\"3.8\" fill=\"#3b82f6\"/><path d=\"M 115 38 Q 145 102 285 130\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><text x=\"20\" y=\"24\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">E</text><text x=\"292\" y=\"155\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">r</text><text x=\"35\" y=\"153\" font-size=\"11\" fill=\"currentColor\">0</text><text x=\"103\" y=\"154\" font-size=\"11\" font-weight=\"700\" fill=\"#f59e0b\">r = R</text><text x=\"54\" y=\"124\" font-size=\"11\" font-weight=\"600\" fill=\"#3b82f6\">E = 0</text><text x=\"124\" y=\"36\" font-size=\"10.5\" fill=\"currentColor\">E_max = Q / (4πε₀R²)</text><text x=\"172\" y=\"88\" font-size=\"11\" font-weight=\"600\" fill=\"#3b82f6\">E ∝ 1 / r²</text></svg>",
+      "steps": [
+        "**Inside the shell ($r \\lt R$):** A concentric Gaussian sphere of radius $r$ encloses zero charge ($q_{\\text{in}} = 0$), so $E(4\\pi r^2) = 0 \\implies \\mathbf{E = 0}$ everywhere inside.",
+        "**On the surface ($r = R$):** $E$ jumps sharply to its maximum value $E_{\\max} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2} = \\frac{\\sigma}{\\varepsilon_0}$.",
+        "**Outside the shell ($r \\gt R$):** $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2} \\propto \\frac{1}{r^2}$, identical to a point charge $+Q$ concentrated at the center.",
+        "**Case-study link:** Because $E = 0$ inside a hollow charged conductor, sensitive instruments (or passengers inside a metallic car during lightning) are shielded from external fields."
+      ],
+      "trap": "Never draw a rising straight line from $0$ to $R$! A rising linear graph ($E \\propto r$) is for a uniformly charged *solid non-conducting sphere*, NOT a thin spherical shell."
+    },
+    {
+      "id": "nc-ch01-09",
+      "bucket": "graph",
+      "ref": "NCERT 1.11 • Dipole Dynamics Plot",
+      "marks": "3M • Graph & Equilibrium",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Torque τ vs. angle θ for an electric dipole in a uniform electric field",
+      "q": "Sketch how the magnitude of torque $\\tau = pE\\sin\\theta$ varies with angle $\\theta$ ($0^\\circ$ to $180^\\circ$) between dipole moment $\\vec{p}$ and uniform field $\\vec{E}$. Distinguish clearly between the two zero-torque orientations.",
+      "svg": "<svg viewBox=\"0 0 320 165\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"136\" x2=\"296\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"136\" x2=\"40\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"296,136 288,132 288,140\" fill=\"currentColor\"/><polygon points=\"40,18 36,26 44,26\" fill=\"currentColor\"/><path d=\"M 40 136 Q 100 32 160 32 Q 220 32 280 136\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"160\" y1=\"136\" x2=\"160\" y2=\"32\" stroke=\"#f59e0b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"40\" cy=\"136\" r=\"4\" fill=\"#10b981\"/><circle cx=\"160\" cy=\"32\" r=\"4\" fill=\"#f59e0b\"/><circle cx=\"280\" cy=\"136\" r=\"4\" fill=\"#ef4444\"/><text x=\"18\" y=\"26\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">τ</text><text x=\"290\" y=\"153\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">θ</text><text x=\"34\" y=\"153\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">0°</text><text x=\"150\" y=\"153\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">90°</text><text x=\"268\" y=\"153\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ef4444\">180°</text><text x=\"170\" y=\"34\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">τ_max = pE</text><text x=\"48\" y=\"122\" font-size=\"9.5\" fill=\"#10b981\">Stable (U = -pE)</text><text x=\"195\" y=\"122\" font-size=\"9.5\" fill=\"#ef4444\">Unstable (U = +pE)</text></svg>",
+      "steps": [
+        "Torque magnitude obeys $\\tau = pE\\sin\\theta$, tracing a positive half-sine arch peaking at $\\theta = 90^\\circ$ ($\\tau_{\\max} = pE$).",
+        "At **$\\theta = 0^\\circ$ ($\\vec{p} \\parallel \\vec{E}$):** $\\tau = 0$ and potential energy is minimum ($U = -pE$). A slight angular displacement produces a restoring torque—this is **stable equilibrium**.",
+        "At **$\\theta = 180^\\circ$ ($\\vec{p}$ antiparallel to $\\vec{E}$):** $\\tau = 0$ again, but $U = +pE$ is maximum. Any slight tilt flips the dipole around—this is **unstable equilibrium**."
+      ],
+      "trap": "Zero torque alone does NOT imply stable equilibrium! Always pair $\\tau = 0$ with minimum potential energy ($\\theta = 0^\\circ$, $U = -pE$) to justify stability."
+    },
+    {
+      "id": "nc-ch01-10",
+      "bucket": "exemplar",
+      "ref": "NCERT Exemplar Ch 1 • Symmetry Gem",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Flux through one face of a cube: charge at center vs. charge at a corner",
+      "q": "A point charge $+q$ is placed at (a) the exact center of a cube of side $a$, and (b) one **corner** of the cube. Find the electric flux passing through **each** face of the cube in both cases.",
+      "svg": "",
+      "steps": [
+        "(a) **Charge at center:** All $6$ faces are symmetrically identical, so each face receives $\\Phi_{\\text{face}} = \\mathbf{\\frac{q}{6\\varepsilon_0}}$.",
+        "(b) **Charge at a corner:** Stack $8$ identical cubes so the corner charge sits cleanly at the center of a larger $2a \\times 2a \\times 2a$ cube. Total flux through the original cube is $\\Phi_{\\text{cube}} = \\frac{q}{8\\varepsilon_0}$.",
+        "For the **3 faces touching the corner**, $\\vec{E}$ lies entirely in the plane of each face ($\\vec{E} \\perp \\Delta\\vec{S}$), giving $\\Phi = \\mathbf{0}$.",
+        "The remaining flux $\\frac{q}{8\\varepsilon_0}$ divides equally across the **3 non-adjacent (opposite) faces**, giving $\\Phi_{\\text{opp}} = \\frac{1}{3}\\left(\\frac{q}{8\\varepsilon_0}\\right) = \\mathbf{\\frac{q}{24\\varepsilon_0}}$ per face."
+      ],
+      "trap": "Dividing $\\frac{q}{8\\varepsilon_0}$ by $6$ to get $\\frac{q}{48\\varepsilon_0}$ is the #1 topper trap! The $3$ adjacent faces get ZERO flux, so divide by $3$ (not $6$)."
+    },
+    {
+      "id": "nc-ch01-11",
+      "bucket": "exemplar",
+      "ref": "NCERT 1.11 & Exemplar • Non-Uniform E",
+      "marks": "2M • Conceptual Twist",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electric dipole placed in a non-uniform electric field (aligned with E)",
+      "q": "An electric dipole $\\vec{p}$ is placed parallel ($\\theta = 0^\\circ$) and then antiparallel ($\\theta = 180^\\circ$) to a **non-uniform** electric field whose magnitude increases along $+x$. Find the net torque and the direction of the net translational force in both orientations.",
+      "svg": "",
+      "steps": [
+        "Because $\\vec{p}$ is collinear with $\\vec{E}$ ($\\theta = 0^\\circ$ or $180^\\circ$), $\\vec{\\tau} = \\vec{p} \\times \\vec{E} = \\mathbf{0}$ in both cases.",
+        "However, $+q$ and $-q$ experience unequal field magnitudes ($E_+ \\neq E_-$), so net force $\\vec{F}_{\\text{net}} \\neq 0$.",
+        "**Parallel ($\\vec{p}$ along $+x$):** $+q$ sits in the stronger field region, so $|F_{+q}| \\gt |F_{-q}|$ and $\\vec{F}_{\\text{net}}$ pulls the dipole in the direction of **increasing field ($+x$)**.",
+        "**Antiparallel ($\\vec{p}$ along $-x$):** $-q$ sits in the stronger field region, so $|F_{-q}| \\gt |F_{+q}|$ and $\\vec{F}_{\\text{net}}$ pulls the dipole in the direction of **decreasing field ($-x$)**."
+      ],
+      "trap": "Only in a *uniform* electric field is $\\vec{F}_{\\text{net}} = 0$ on a dipole. In a non-uniform field, a dipole experiences a net force even when torque is zero!"
+    },
+    {
+      "id": "nc-ch01-12",
+      "bucket": "exemplar",
+      "ref": "NCERT Exercise 1.24 & Exemplar",
+      "marks": "3M • Superposition Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Two parallel infinite plane sheets: (+σ, −σ) vs. (+σ, +σ) field map",
+      "q": "Two large thin parallel conducting/non-conducting plane sheets carry uniform surface charge densities $+\\sigma$ and $-\\sigma$. Using Gauss's Law and superposition, determine the net electric field in (i) the outer region to the left, (ii) the outer region to the right, and (iii) the region between the plates. How does the result flip if both sheets carry $+\\sigma$?",
+      "svg": "",
+      "steps": [
+        "Each infinite sheet alone creates a uniform distance-independent field of magnitude $E_1 = \\frac{\\sigma}{2\\varepsilon_0}$ directed away from $+\\sigma$ and toward $-\\sigma$.",
+        "**Opposite charges ($+\\sigma, -\\sigma$):** Outside (left & right), fields point in opposite directions and cancel completely ($\\mathbf{E_{\\text{out}} = 0}$). Between the plates, both point from $+\\sigma$ to $-\\sigma$ and add: $\\mathbf{E_{\\text{between}} = \\frac{\\sigma}{2\\varepsilon_0} + \\frac{\\sigma}{2\\varepsilon_0} = \\frac{\\sigma}{\\varepsilon_0}}$ (basis of the parallel-plate capacitor!).",
+        "**Like charges ($+\\sigma, +\\sigma$):** The pattern reverses—between the sheets fields oppose and cancel ($\\mathbf{E_{\\text{between}} = 0}$), while in both outer regions they add to $\\mathbf{E_{\\text{out}} = \\frac{\\sigma}{\\varepsilon_0}}$ directed outward."
+      ],
+      "trap": "Don't forget the factor of $2$ in a single non-conducting sheet ($\\frac{\\sigma}{2\\varepsilon_0}$); adding two sheets cancels the $2$ to give $\\frac{\\sigma}{\\varepsilon_0}$."
+    }
+  ]
+}
