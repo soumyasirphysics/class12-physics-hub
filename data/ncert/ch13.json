@@ -1,0 +1,343 @@
+{
+  "chapter": 13,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch13-01",
+      "bucket": "ponder",
+      "ref": "NCERT 13.2 & 13.3 • Nuclear Size, Density & Classification",
+      "marks": "2M / 3M • #1 Guaranteed Proof",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Proving nuclear density ρ is independent of Mass Number A (~2.3 × 10¹⁷ kg m⁻³) & Isotopes/Isobars/Isotones",
+      "q": "(a) Using the empirical nuclear radius relation $R = R_0 A^{1/3}$ ($R_0 = 1.2\\text{ fm}$), prove that **nuclear density $\\rho$ is independent of mass number $A$** and estimate its order of magnitude.\n(b) Define **isotopes, isobars, and isotones** with one nuclear example of each.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Mass of a nucleus with mass number $A$ is $M \\approx A m_u$ (where $m_u = 1.66 \\times 10^{-27}\\text{ kg}$). Volume of the spherical nucleus is $V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi (R_0 A^{1/3})^3 = \\frac{4}{3}\\pi R_0^3 A$.",
+        "Nuclear density: $\\rho = \\frac{M}{V} = \\frac{A m_u}{\\frac{4}{3}\\pi R_0^3 A} = \\mathbf{\\frac{3m_u}{4\\pi R_0^3}}$ — mass number **$A$ cancels out completely**, proving every nucleus from $^4\\text{He}$ to $^{238}\\text{U}$ has the exact same density!",
+        "Numerical value: $\\rho = \\frac{3(1.66 \\times 10^{-27})}{4\\pi(1.2 \\times 10^{-15})^3} \\approx \\mathbf{2.3 \\times 10^{17}\\text{ kg m}^{-3}}$ (density of a neutron star!).",
+        "(b) • **Isotopes** (same $Z$, different $A$): $^1_1\\text{H}, ^2_1\\text{H}, ^3_1\\text{H}$ (or $^{12}_6\\text{C}, ^{14}_6\\text{C}$).\n• **Isobars** (same $A$, different $Z$): $^3_1\\text{H}$ and $^3_2\\text{He}$ (or $^{14}_6\\text{C}$ and $^{14}_7\\text{N}$).\n• **Isotones** (same neutron number $N = A - Z$): $^{198}_{80}\\text{Hg}$ and $^{197}_{79}\\text{Au}$ (both $N = 118$), or $^{13}_6\\text{C}$ and $^{14}_7\\text{N}$ ($N = 7$)."
+      ],
+      "trap": "Classic board MCQ trick: \"What is the ratio of nuclear densities of $^{16}\\text{O}$ and $^{238}\\text{U}$?\" Answer is ALWAYS **$1 : 1$**—never cube or take cube roots for density!"
+    },
+    {
+      "id": "nc-ch13-02",
+      "bucket": "ponder",
+      "ref": "NCERT 13.5 • Strong Nuclear Force Properties",
+      "marks": "2M / 3M • Guaranteed Theory Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Four characteristic properties of the Strong Nuclear Force & Saturation property",
+      "q": "State **four characteristic properties** of the **nuclear force** that binds nucleons inside a nucleus. Explain what is meant by the **saturation property** of the nuclear force and how it shows up on the $BE/A$ vs. $A$ graph.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "**1. Strongest Fundamental Force:** Roughly $100\\times$ stronger than the electrostatic Coulomb repulsion between protons (and $\\sim 10^{38}\\times$ stronger than gravity) at nuclear distances.",
+        "**2. Short-Range Force:** Acts strongly over $\\sim 1\\text{–}2\\text{ fm}$ and drops rapidly to **zero** beyond $\\sim 3\\text{ fm}$ (non-central, spin-dependent force).",
+        "**3. Charge-Independent:** The strong nuclear force between $p\\text{–}p$, $n\\text{–}n$, and $n\\text{–}p$ pairs is **identical** (independent of electric charge!).",
+        "**4. Attractive with a Repulsive Core:** Strongly attractive for $r \\gt 0.8\\text{ fm}$, but turns **sharply repulsive for $r \\lt 0.8\\text{ fm}$** (preventing the nucleus from collapsing to a point).",
+        "**Saturation property:** Because the nuclear force is short-range, each nucleon interacts ONLY with its **immediate nearest neighbours** (not all $A - 1$ nucleons). Consequently, binding energy per nucleon **$BE/A$ stays nearly constant ($approx 8\\text{ MeV}$)** across the middle plateau $30 \\lt A \\lt 170$!"
+      ],
+      "trap": "Do NOT write that the nuclear force obeys an inverse-square law ($1/r^2$)! Unlike gravity and Coulomb force, the nuclear force is **short-range** (dies out exponentially past $\\sim 3\\text{ fm}$) and becomes **repulsive** below $0.8\\text{ fm}$."
+    },
+    {
+      "id": "nc-ch13-03",
+      "bucket": "ponder",
+      "ref": "NCERT 13.4 • Mass Defect & Binding Energy",
+      "marks": "2M • Board Core Concept",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Mass defect (Δm), Nuclear Binding Energy (E_b) & why BE/A—not total E_b—decides stability",
+      "q": "(a) Define **mass defect ($\\Delta m$)** and **nuclear binding energy ($E_b$)**. Why is the actual mass of a stable nucleus always **less** than the sum of the masses of its constituent protons and neutrons?\n(b) $^{238}\\text{U}$ has a much larger *total* binding energy ($\\sim 1800\\text{ MeV}$) than $^{56}\\text{Fe}$ ($\\sim 492\\text{ MeV}$), yet $^{56}\\text{Fe}$ is far more stable. Why?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Mass defect ($\\Delta m$):** The difference between the total mass of free constituent nucleons ($Z$ protons + $N$ neutrons) and the actual measured mass $M$ of the bound nucleus: $\\mathbf{\\Delta m = [Z m_p + (A - Z) m_n] - M}$.",
+        "**Binding energy ($E_b$):** Energy equivalent of mass defect, $\\mathbf{E_b = \\Delta m \\cdot c^2}$ (or $\\Delta m \\times 931.5\\text{ MeV}$), representing the energy released when nucleons assemble—or the minimum work needed to tear the nucleus completely apart into free nucleons.",
+        "Because energy $E_b$ is **released** during formation, by Einstein's $E = mc^2$ the bound system loses an equivalent mass $\\Delta m = E_b/c^2$, making $M \\lt Z m_p + N m_n$.",
+        "(b) **Stability metric:** Stability measures how tightly *each individual nucleon* is held—governed by **Binding Energy per Nucleon ($E_{bn} = E_b / A$)**, NOT total $E_b$! $^{56}\\text{Fe}$ has the highest $BE/A = \\mathbf{8.75\\text{ MeV}}$, versus only $\\mathbf{7.6\\text{ MeV}}$ for $^{238}\\text{U}$."
+      ],
+      "trap": "Classic A–R trap: \"A nucleus with higher total binding energy is always more stable\" — **FALSE!** Stability is governed strictly by **binding energy per nucleon ($BE/A$)**."
+    },
+    {
+      "id": "nc-ch13-04",
+      "bucket": "ponder",
+      "ref": "NCERT 13.7 • Fission vs. Fusion & Heavy-Nucleus Neutron Excess",
+      "marks": "3M • Top Conceptual Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Nuclear Fission vs. Thermonuclear Fusion, Thermal Neutrons & why heavy nuclei need N > Z",
+      "q": "(a) Distinguish clearly between **nuclear fission** and **nuclear fusion** (including energy per reaction vs. energy per nucleon).\n(b) Why does nuclear fusion require **extremely high temperatures ($\\sim 10^7\\text{–}10^9\\text{ K}$)**, whereas fission of $^{235}\\text{U}$ is triggered easily by **slow (thermal) neutrons**?\n(c) Why do heavy stable nuclei have **more neutrons than protons ($N \\gt Z$)**?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Fission:** Heavy unstable nucleus ($A \\gt 200$) splits into two lighter middle-mass nuclei, releasing $\\sim 200\\text{ MeV}$ per fission ($\\sim 0.85\\text{ MeV/nucleon}$). **Fusion:** Two light nuclei ($A \\lt 10$) combine into a heavier nucleus, releasing $\\sim 17\\text{–}26\\text{ MeV}$ per reaction—which is **$4\\text{–}7\\times$ MORE energy per nucleon ($\\sim 4\\text{–}6\\text{ MeV/nucleon}$)**!",
+        "(b) **Why ultra-high $T$ for fusion:** Both fusing nuclei are **positively charged** and strongly repel each other via Coulomb repulsion ($\\sim 400\\text{ keV}$ barrier); ultra-high thermal kinetic energy ($T \\sim 10^9\\text{ K}$) is needed to bring them within nuclear range ($\\sim 1\\text{ fm}$).",
+        "**Why thermal neutrons for $^{235}\\text{U}$ fission:** Neutrons are **electrically neutral** (feel zero Coulomb repulsion!), and slow thermal neutrons ($\\sim 0.025\\text{ eV}$) spend more time near $^{235}\\text{U}$, giving a far higher capture probability.",
+        "(c) **Why $N \\gt Z$ in heavy nuclei:** Long-range electrostatic Coulomb repulsion grows as $Z(Z-1)$ across the entire nucleus, while short-range nuclear attraction acts only between neighbours. Extra **neutral neutrons** add attractive nuclear glue without adding Coulomb repulsion!"
+      ],
+      "trap": "Compare carefully: **Per reaction**, fission releases more energy ($\\sim 200\\text{ MeV} \\gt 24\\text{ MeV}$); **per unit mass (per nucleon)**, **fusion** releases far more energy!"
+    },
+    {
+      "id": "nc-ch13-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 13.4 & Board PYQ • Nuclear Radius & Density Ratio",
+      "marks": "2M / 3M • Direct Scoring Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Nuclear radius ratio of ¹⁹⁷Au to ¹⁰⁷Ag (Ex. 13.4), ²⁷Al vs. ¹²⁵Te & density ratio 1 : 1",
+      "q": "(a) **NCERT Ex 13.4:** Obtain approximately the ratio of the **nuclear radii** of the gold isotope $^{197}_{79}\\text{Au}$ and the silver isotope $^{107}_{47}\\text{Ag}$.\n(b) The nuclear radius of $^{27}_{13}\\text{Al}$ is $3.6\\text{ fm}$. Estimate the nuclear radius of $^{125}_{52}\\text{Te}$.\n(c) What is the ratio of the **nuclear densities** of $^{27}_{13}\\text{Al}$ and $^{125}_{52}\\text{Te}$?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Use the empirical nuclear radius law $R = R_0 A^{1/3} \\implies \\frac{R_1}{R_2} = \\left(\\frac{A_1}{A_2}\\right)^{1/3}$.",
+        "(a) **$^{197}\\text{Au}$ to $^{107}\\text{Ag}$:** $\\frac{R_{\\text{Au}}}{R_{\\text{Ag}}} = \\left(\\frac{197}{107}\\right)^{1/3} = (1.841)^{1/3} \\approx \\mathbf{1.23}$.",
+        "(b) **$^{27}\\text{Al}$ to $^{125}\\text{Te}$:** $\\frac{R_{\\text{Te}}}{R_{\\text{Al}}} = \\left(\\frac{125}{27}\\right)^{1/3} = \\frac{5}{3} \\implies R_{\\text{Te}} = 3.6 \\times \\frac{5}{3} = \\mathbf{6.0\\text{ fm}}$.",
+        "(c) **Ratio of nuclear densities:** Because nuclear density $\\rho = \\frac{3m_u}{4\\pi R_0^3}$ is independent of $A$, $\\mathbf{\\rho_{\\text{Al}} : \\rho_{\\text{Te}} = 1 : 1}$."
+      ],
+      "trap": "Notice the atomic numbers $Z = 79, 47, 13, 52$ are complete distractors here! Nuclear radius depends **ONLY on mass number $A$** ($R \\propto A^{1/3}$), never on $Z$."
+    },
+    {
+      "id": "nc-ch13-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 13.3 • #1 Mass Defect & Binding Energy Numerical",
+      "marks": "3M • Guaranteed Board Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Mass defect, total Binding Energy & BE/A of a Nitrogen nucleus ¹⁴₇N (Ex. 13.3)",
+      "q": "Obtain the **binding energy (in MeV)** and **binding energy per nucleon** of a nitrogen nucleus ($^{14}_7\\text{N}$) from the following atomic mass data:\n$m(^{14}_7\\text{N}) = 14.00307\\text{ u}$, $m(^1_1\\text{H}) = 1.007825\\text{ u}$, $m_n = 1.008665\\text{ u}$, and $1\\text{ u} = 931.5\\text{ MeV}/c^2$.\nAlso explain why the **atomic mass of $^1_1\\text{H}$** is used instead of the bare proton mass $m_p$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "A $^{14}_7\\text{N}$ nucleus contains $Z = 7$ protons and $N = A - Z = 14 - 7 = 7$ neutrons.",
+        "**Total mass of constituents (using $7$ hydrogen atoms + $7$ neutrons):** $7 m(^1_1\\text{H}) + 7 m_n = 7(1.007825 + 1.008665) = 7(2.016490) = 14.11543\\text{ u}$.",
+        "**Mass defect:** $\\Delta m = 14.11543 - 14.00307 = \\mathbf{0.11236\\text{ u}}$.",
+        "**Total Binding Energy:** $E_b = \\Delta m \\times 931.5 = 0.11236 \\times 931.5 = \\mathbf{104.66\\text{ MeV}}$ ($\\approx 104.7\\text{ MeV}$).",
+        "**Binding Energy per Nucleon:** $BE/A = \\frac{104.66}{14} = \\mathbf{7.48\\text{ MeV}}$. **Why $m(^1_1\\text{H})$:** Since $14.00307\\text{ u}$ is the *atomic* mass (including $7$ orbital electrons), using $7 m(^1_1\\text{H})$ includes the same $7$ electron masses so they **cancel out cleanly** in $\\Delta m$!"
+      ],
+      "trap": "Keep **5 decimal places** throughout nuclear mass subtractions! Rounding $1.007825$ to $1.01$ destroys the tiny mass defect $\\Delta m = 0.11236\\text{ u}$ and ruins the answer."
+    },
+    {
+      "id": "nc-ch13-07",
+      "bucket": "numerical",
+      "ref": "NCERT 13.7.1 & Ex. 13.9 • Nuclear Fission Reactor Consumption",
+      "marks": "3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "1000 MW nuclear reactor (200 MeV per ²³⁵U fission): fissions/sec, fuel/day & energy from 1 kg",
+      "q": "Each fission of a $^{235}_{92}\\text{U}$ nucleus releases approximately $E_1 = 200\\text{ MeV}$ of usable energy.\n(a) Calculate the **number of fissions per second** required to generate a continuous power of **$1000\\text{ MW}$**.\n(b) How many kilograms of $^{235}\\text{U}$ are consumed per **day ($24\\text{ hours}$)** at this power level?\n(c) Estimate the total energy released by the complete fission of **$1\\text{ kg}$** of $^{235}\\text{U}$ (Avogadro's number $N_A = 6.023 \\times 10^{23}\\text{ mol}^{-1}$).",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Energy per fission in Joules: $E_1 = 200\\text{ MeV} = 200 \\times 1.6 \\times 10^{-13} = \\mathbf{3.2 \\times 10^{-11}\\text{ J}}$.",
+        "(a) **Fissions per second ($P = 1000\\text{ MW} = 10^9\\text{ W}$):** $R = \\frac{P}{E_1} = \\frac{10^9}{3.2 \\times 10^{-11}} = \\mathbf{3.125 \\times 10^{19}\\text{ fissions s}^{-1}}$.",
+        "(b) **Fissions per day ($86{,}400\\text{ s}$):** $N_{\\text{day}} = (3.125 \\times 10^{19})(86{,}400) = 2.70 \\times 10^{24}$ nuclei.",
+        "**Mass consumed per day:** $m = \\frac{N_{\\text{day}}}{N_A} \\times 235\\text{ g} = \\frac{2.70 \\times 10^{24}}{6.023 \\times 10^{23}} \\times 235 = 1053.5\\text{ g} \\approx \\mathbf{1.05\\text{ kg/day}}$.",
+        "(c) **Total energy from $1\\text{ kg}$ ($1000\\text{ g}$) of $^{235}\\text{U}$:** $N_{1\\text{kg}} = \\frac{1000}{235} \\times 6.023 \\times 10^{23} = 2.563 \\times 10^{24}$ nuclei $\\implies E = (2.563 \\times 10^{24})(3.2 \\times 10^{-11}) = \\mathbf{8.20 \\times 10^{13}\\text{ J}}$ ($\\approx 2.28 \\times 10^7\\text{ kWh}$!)."
+      ],
+      "trap": "Always check whether reactor **efficiency** (e.g., $25\\%$ thermal-to-electrical) is specified! If $\\eta = 25\\%$, the required thermal fission power is $P_{\\text{th}} = P_{\\text{elec}} / 0.25$ ($4\\times$ more fuel!)."
+    },
+    {
+      "id": "nc-ch13-08",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 13.8 & 13.10 • Fusion Q-Value Classic",
+      "marks": "3M • Guaranteed Reaction Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Q-value of D–D fusion (3.27 MeV) and D–T fusion (17.59 MeV) from exact atomic masses",
+      "q": "Calculate the **$Q$-value (energy released in MeV)** for the two key thermonuclear fusion reactions:\n(a) **D–D fusion:** $^2_1\\text{H} + ^2_1\\text{H} \\to ^3_2\\text{He} + ^1_0\\text{n} + Q_1$\n(b) **D–T fusion:** $^2_1\\text{H} + ^3_1\\text{H} \\to ^4_2\\text{He} + ^1_0\\text{n} + Q_2$\nGiven: $m(^2_1\\text{H}) = 2.014102\\text{ u}$, $m(^3_1\\text{H}) = 3.016049\\text{ u}$, $m(^3_2\\text{He}) = 3.016029\\text{ u}$, $m(^4_2\\text{He}) = 4.002603\\text{ u}$, $m_n = 1.008665\\text{ u}$. State why both are exothermic.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Use $Q = (M_{\\text{reactants}} - M_{\\text{products}}) \\times 931.5\\text{ MeV}$:",
+        "(a) **D–D fusion:** $M_{\\text{reactants}} = 2(2.014102) = 4.028204\\text{ u}$; $M_{\\text{products}} = 3.016029 + 1.008665 = 4.024694\\text{ u}$.",
+        "$\\Delta m_1 = 4.028204 - 4.024694 = 0.003510\\text{ u} \\implies \\mathbf{Q_1 = 0.003510 \\times 931.5 = +3.27\\text{ MeV}}$.",
+        "(b) **D–T fusion:** $M_{\\text{reactants}} = 2.014102 + 3.016049 = 5.030151\\text{ u}$; $M_{\\text{products}} = 4.002603 + 1.008665 = 5.011268\\text{ u}$.",
+        "$\\Delta m_2 = 5.030151 - 5.011268 = 0.018883\\text{ u} \\implies \\mathbf{Q_2 = 0.018883 \\times 931.5 = +17.59\\text{ MeV}}$. Since $Q \\gt 0$ ($M_{\\text{reactants}} \\gt M_{\\text{products}}$), both reactions are **exothermic** (releasing energy)."
+      ],
+      "trap": "Remember the sign rule: **$Q \\gt 0$** ($M_{\\text{initial}} \\gt M_{\\text{final}}$) = **exothermic** (energy released); **$Q \\lt 0$** ($M_{\\text{initial}} \\lt M_{\\text{final}}$) = **endothermic** (energy must be supplied)."
+    },
+    {
+      "id": "nc-ch13-09",
+      "bucket": "numerical",
+      "ref": "NCERT 13.7 & CBSE PYQ • #1 BE/A Energy-Release Trap",
+      "marks": "3M • Guaranteed Board Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Computing energy released Q directly from BE/A values: Fission (216 MeV) & Fusion (23.6 MeV)",
+      "q": "(a) A heavy nucleus $X$ of mass number $A = 240$ and binding energy per nucleon $7.6\\text{ MeV}$ splits into two fragments $Y$ ($A = 110$) and $Z$ ($A = 130$), each having a binding energy per nucleon of $8.5\\text{ MeV}$. Calculate the **total energy released $Q$**.\n(b) Two deuteron nuclei ($^2_1\\text{H}$, $BE/A = 1.1\\text{ MeV}$) fuse to form a helium nucleus ($^4_2\\text{He}$, $BE/A = 7.0\\text{ MeV}$). Calculate the **energy released** in this fusion.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "In ANY nuclear reaction, energy released equals **Final Total Binding Energy minus Initial Total Binding Energy**: $\\mathbf{Q = E_{b,\\text{products}} - E_{b,\\text{reactants}}}$.",
+        "(a) **Fission ($240 \\to 110 + 130$):** Initial total $BE = 240 \\times 7.6 = 1824\\text{ MeV}$. Final total $BE = (110 \\times 8.5) + (130 \\times 8.5) = 240 \\times 8.5 = 2040\\text{ MeV}$.",
+        "Energy released: $Q = 2040 - 1824 = \\mathbf{216\\text{ MeV}}$ (shortcut: $240 \\times (8.5 - 7.6) = 216\\text{ MeV}$).",
+        "(b) **Fusion ($2\\,^2_1\\text{H} \\to ^4_2\\text{He}$):** Initial total $BE = 2 \\times (2 \\times 1.1) = 4.4\\text{ MeV}$. Final total $BE = 4 \\times 7.0 = 28.0\\text{ MeV}$.",
+        "Energy released: $Q = 28.0 - 4.4 = \\mathbf{23.6\\text{ MeV}}$."
+      ],
+      "trap": "THE #1 SIGN TRAP OF CHAPTER 13: With **masses**, $Q = (M_{\\text{initial}} - M_{\\text{final}})c^2$; with **binding energies**, the order REVERSES: **$Q = BE_{\\text{final}} - BE_{\\text{initial}}$**! (More tightly bound products = energy released!)"
+    },
+    {
+      "id": "nc-ch13-10",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 13.1 • #1 Guaranteed Board Graph",
+      "marks": "3M / 5M • Must-Draw Plot",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Binding Energy per Nucleon (BE/A) vs. Mass Number A: Fission, Fusion & Saturation",
+      "q": "Plot the variation of **binding energy per nucleon ($BE/A$)** with **mass number ($A$)** for nuclei from $A = 2$ to $A = 240$. Mark the positions of $^4\\text{He}$, $^{56}\\text{Fe}$, and $^{238}\\text{U}$, and use the graph to explain why **both nuclear fission and nuclear fusion release huge energy**.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 355 182\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"46\" y1=\"148\" x2=\"334\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"334,148 326,144 326,152\" fill=\"currentColor\"/><line x1=\"46\" y1=\"148\" x2=\"46\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"46,16 42,24 50,24\" fill=\"currentColor\"/><rect x=\"86\" y=\"24\" width=\"146\" height=\"124\" fill=\"rgba(16,185,129,0.08)\" stroke=\"none\"/><line x1=\"86\" y1=\"24\" x2=\"86\" y2=\"148\" stroke=\"#10b981\" stroke-opacity=\"0.45\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"232\" y1=\"24\" x2=\"232\" y2=\"148\" stroke=\"#10b981\" stroke-opacity=\"0.45\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><polyline points=\"49,134 54,60 59,78 65,50 70,58 75,46 86,44 114,34 156,37 204,41 232,45 278,51 312,55\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"60\" r=\"3\" fill=\"#f59e0b\"/><circle cx=\"75\" cy=\"46\" r=\"3\" fill=\"#f59e0b\"/><circle cx=\"114\" cy=\"34\" r=\"3.8\" fill=\"#10b981\"/><circle cx=\"312\" cy=\"55\" r=\"3.4\" fill=\"#ef4444\"/><text x=\"10\" y=\"25\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">BE/A</text><text x=\"10\" y=\"37\" font-size=\"8.5\" font-weight=\"700\" fill=\"currentColor\">(MeV)</text><text x=\"322\" y=\"165\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"34\" y=\"148\" font-size=\"9\" fill=\"currentColor\">0</text><text x=\"27\" y=\"42\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">8.8</text><text x=\"86\" y=\"162\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#10b981\">30</text><text x=\"114\" y=\"162\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#10b981\">56</text><text x=\"232\" y=\"162\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#10b981\">170</text><text x=\"312\" y=\"162\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ef4444\">238</text><text x=\"58\" y=\"72\" font-size=\"8.4\" font-weight=\"800\" fill=\"#f59e0b\">⁴He</text><text x=\"114\" y=\"25\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#10b981\">⁵⁶Fe (8.75)</text><text x=\"302\" y=\"45\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#ef4444\">²³⁸U (7.6)</text><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#10b981\">Stable Plateau (~8 MeV)</text><line x1=\"56\" y1=\"118\" x2=\"82\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"2\"/><polygon points=\"84,118 77,114.5 77,121.5\" fill=\"#f59e0b\"/><text x=\"68\" y=\"112\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#f59e0b\">Fusion</text><line x1=\"306\" y1=\"118\" x2=\"246\" y2=\"118\" stroke=\"#ef4444\" stroke-width=\"2\"/><polygon points=\"244,118 251,114.5 251,121.5\" fill=\"#ef4444\"/><text x=\"276\" y=\"112\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#ef4444\">Fission</text></svg>",
+      "steps": [
+        "**Key features of the curve:** (1) Rises sharply for light nuclei ($A \\lt 30$) with local peaks at tightly bound even-even nuclei ($^4\\text{He}, ^{12}\\text{C}, ^{16}\\text{O}$); (2) Stays nearly **flat ($\\sim 8.0\\text{–}8.75\\text{ MeV}$)** across $30 \\lt A \\lt 170$ (due to **saturation** of short-range nuclear force), peaking at **$^{56}\\text{Fe}$ ($8.75\\text{ MeV}$)**; (3) Drops gradually for $A \\gt 170$ down to **$^{238}\\text{U}$ ($7.6\\text{ MeV}$)** due to rising Coulomb repulsion.",
+        "**Why Fission releases energy:** When a heavy nucleus ($A \\gt 200$, $BE/A \\approx 7.6\\text{ MeV}$) splits into two middle-mass fragments ($A \\approx 100\\text{–}140$, $BE/A \\approx 8.5\\text{ MeV}$), nucleons become **more tightly bound** ($BE/A$ increases by $\\sim 0.9\\text{ MeV/nucleon}$), releasing $\\sim 200\\text{ MeV}$.",
+        "**Why Fusion releases energy:** When two very light nuclei ($A \\lt 10$, low $BE/A$) fuse into a heavier nucleus (like $^4\\text{He}$ at $7.0\\text{ MeV}$), $BE/A$ jumps dramatically upward, releasing enormous energy per nucleon."
+      ],
+      "trap": "Always mark the **sharp peak at $^4\\text{He}$**, the **maximum at $^{56}\\text{Fe}$ ($8.75\\text{ MeV}$)**, the **flat region $30 \\lt A \\lt 170$**, and the **gentle slope down to $^{238}\\text{U}$ ($7.6\\text{ MeV}$)**—examiners tick off these 4 landmarks!"
+    },
+    {
+      "id": "nc-ch13-11",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 13.2 • Mandatory Nuclear Force Plot",
+      "marks": "2M / 3M • Guaranteed Graph Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Potential Energy V(r) of a pair of nucleons vs. separation r (Repulsive core vs. Attractive well)",
+      "q": "Draw a graph showing the variation of **potential energy $V(r)$** of a pair of nucleons as a function of their separation **$r$** (in $\\text{fm}$). Mark the equilibrium separation **$r_0 \\approx 0.8\\text{ fm}$** and clearly indicate the regions where the nuclear force is (a) **attractive**, (b) **repulsive**, and (c) **nearly zero**.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 176\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"74\" x2=\"316\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"316,74 308,70 308,78\" fill=\"currentColor\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"50,16 46,24 54,24\" fill=\"currentColor\"/><line x1=\"116\" y1=\"74\" x2=\"116\" y2=\"146\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M 80 22 C 86 78, 96 146, 116 146 C 142 146, 174 86, 232 76 C 262 74.5, 286 74.2, 304 74\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.8\"/><circle cx=\"116\" cy=\"146\" r=\"4\" fill=\"#ef4444\"/><text x=\"12\" y=\"25\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">V (MeV)</text><text x=\"18\" y=\"42\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">+100</text><text x=\"36\" y=\"78\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">0</text><text x=\"14\" y=\"148\" font-size=\"9\" font-weight=\"700\" fill=\"#3b82f6\">−100</text><text x=\"296\" y=\"92\" font-size=\"10.2\" font-weight=\"800\" fill=\"currentColor\">r (fm)</text><text x=\"116\" y=\"64\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#f59e0b\">r₀ ≈ 0.8 fm</text><text x=\"232\" y=\"92\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"currentColor\">3 fm</text><text x=\"96\" y=\"34\" font-size=\"9.2\" font-weight=\"800\" fill=\"#ef4444\">r &lt; r₀: Repulsive</text><text x=\"164\" y=\"128\" font-size=\"9.5\" font-weight=\"800\" fill=\"#10b981\">r &gt; r₀: Attractive</text><text x=\"164\" y=\"142\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">(F = −dV/dr = 0 at r₀)</text></svg>",
+      "steps": [
+        "The nuclear force is given by the negative gradient of potential energy: $\\mathbf{F = -\\frac{dV}{dr}}$.",
+        "**At $r = r_0 \\approx 0.8\\text{ fm}$:** Potential energy reaches its **deepest minimum ($\\approx -100\\text{ MeV}$)** where $\\frac{dV}{dr} = 0 \\implies \\mathbf{F = 0}$ (equilibrium nucleon spacing).",
+        "(a) **Attractive region ($0.8\\text{ fm} \\lt r \\lt 3\\text{ fm}$):** Slope $\\frac{dV}{dr} \\gt 0 \\implies F \\lt 0$ (**strong attraction** holding nucleons together).",
+        "(b) **Repulsive region ($r \\lt 0.8\\text{ fm}$):** $V(r)$ shoots sharply upward to positive values (slope $\\frac{dV}{dr} \\lt 0 \\implies F \\gt 0$, **strong repulsion** preventing nuclear collapse).",
+        "(c) **Zero-force region ($r \\gt 3\\text{ fm}$):** $V(r) \\to 0$ asymptotically, confirming the **short-range** nature of the nuclear force."
+      ],
+      "trap": "Never draw $V(r)$ staying negative down to $r = 0$! The curve MUST cross zero near $0.5\\text{ fm}$ and shoot steeply into **positive $+V$** for $r \\lt 0.8\\text{ fm}$ to show the **repulsive core**!"
+    },
+    {
+      "id": "nc-ch13-12",
+      "bucket": "graph",
+      "ref": "NCERT 13.4 & CBSE Case Study • BE/A Curve Data Drill",
+      "marks": "4M • Case-Study Trigger",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Case-Study Analysis on a labeled BE/A curve (Nuclei P, Q, R, S): stability & Q-value",
+      "q": "Four nuclei **$P, Q, R, S$** are marked on the binding-energy-per-nucleon curve below with their $(A, BE/A\\text{ in MeV})$ coordinates.\n(a) Identify the **most stable** nucleus and state its total binding energy.\n(b) Which nuclei can undergo **exothermic fusion** ($P + P \\to Q$) and which can undergo **exothermic fission**?\n(c) Why does nucleus $Q$ ($^4\\text{He}$) sit on a much sharper peak than its immediate neighbours?\n(d) Estimate the energy released if nucleus **$S$ ($A = 236$)** splits into two equal fragments each with $BE/A = 8.5\\text{ MeV}$.",
+      "qSvg": "<svg viewBox=\"0 0 345 172\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"46\" y1=\"142\" x2=\"326\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"326,142 318,138 318,146\" fill=\"currentColor\"/><line x1=\"46\" y1=\"142\" x2=\"46\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"46,16 42,24 50,24\" fill=\"currentColor\"/><polyline points=\"50,128 57,58 63,76 70,48 80,44 114,32 184,38 250,46 304,54\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><circle cx=\"50\" cy=\"128\" r=\"4\" fill=\"#ef4444\"/><circle cx=\"57\" cy=\"58\" r=\"4\" fill=\"#f59e0b\"/><circle cx=\"114\" cy=\"32\" r=\"4.2\" fill=\"#10b981\"/><circle cx=\"304\" cy=\"54\" r=\"4\" fill=\"#8b5cf6\"/><text x=\"10\" y=\"25\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">BE/A</text><text x=\"10\" y=\"37\" font-size=\"8.5\" font-weight=\"700\" fill=\"currentColor\">(MeV)</text><text x=\"316\" y=\"159\" font-size=\"10.5\" font-weight=\"800\" fill=\"currentColor\">A</text><text x=\"64\" y=\"132\" font-size=\"9.4\" font-weight=\"800\" fill=\"#ef4444\">P (A=2, 1.1)</text><text x=\"72\" y=\"64\" font-size=\"9.4\" font-weight=\"800\" fill=\"#f59e0b\">Q (A=4, 7.0)</text><text x=\"128\" y=\"27\" font-size=\"9.4\" font-weight=\"800\" fill=\"#10b981\">R (A=56, 8.75)</text><text x=\"278\" y=\"72\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"800\" fill=\"#8b5cf6\">S (A=236, 7.6)</text><text x=\"114\" y=\"157\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">56</text><text x=\"304\" y=\"157\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">236</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) **Most stable nucleus:** **$R$ ($^{56}\\text{Fe}$)** because it lies at the peak of the curve ($BE/A = 8.75\\text{ MeV}$). Total binding energy $= 56 \\times 8.75 = \\mathbf{490\\text{ MeV}}$.",
+        "(b) **Exothermic fusion:** Two light nuclei **$P$** ($A = 2$) fusing into **$Q$** ($A = 4$) moves *upward* on the curve ($1.1 \\to 7.0\\text{ MeV}$). **Exothermic fission:** Heavy nucleus **$S$** ($A = 236$) splitting into middle-mass fragments moves *upward* toward the plateau ($7.6 \\to 8.5\\text{ MeV}$).",
+        "(c) **Sharp $^4\\text{He}$ peak:** $^4_2\\text{He}$ has **doubly-magic closed shells** ($2$ protons + $2$ neutrons with paired spins), making it extraordinarily tightly bound compared to $^3\\text{He}$ or $^6\\text{Li}$.",
+        "(d) **Fission energy of $S$ ($236 \\to 118 + 118$):** $Q = BE_{\\text{final}} - BE_{\\text{initial}} = 236(8.5 - 7.6) = 236 \\times 0.9 = \\mathbf{212.4\\text{ MeV}}$."
+      ],
+      "trap": "Any transition that moves nuclei **UPWARD** to a higher $BE/A$ on the graph is **exothermic** (releases energy); trying to fission or fuse $^{56}\\text{Fe}$ moves *downward* and is strictly **endothermic**!"
+    },
+    {
+      "id": "nc-ch13-13",
+      "bucket": "exemplar",
+      "ref": "NCERT Solved Ex. 13.2 & 13.7.2 • 1 u = 931.5 MeV & Solar p–p Cycle",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Proving 1 u = 931.5 MeV, energy from 1 g matter (9 × 10¹³ J) & Proton–Proton fusion in the Sun",
+      "q": "(a) Show quantitatively that $1\\text{ atomic mass unit}$ ($1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg}$) is equivalent to **$931.5\\text{ MeV}$** of energy.\n(b) Calculate the energy released (in $\\text{J}$ and $\\text{kWh}$) if **$1\\text{ g}$** of matter is completely converted into energy (NCERT Solved Ex 13.2).\n(c) Write the net nuclear equation for the **proton–proton fusion cycle** powering the Sun and state how much energy is released per $^4\\text{He}$ nucleus formed.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Using $E = mc^2$ with $m = 1.660539 \\times 10^{-27}\\text{ kg}$ and $c = 2.9979 \\times 10^8\\text{ m s}^{-1}$: $E = (1.660539 \\times 10^{-27})(2.9979 \\times 10^8)^2 = 1.4924 \\times 10^{-10}\\text{ J}$.",
+        "Convert to $\\text{MeV}$ ($1\\text{ MeV} = 1.6022 \\times 10^{-13}\\text{ J}$): $E = \\frac{1.4924 \\times 10^{-10}}{1.6022 \\times 10^{-13}} = \\mathbf{931.5\\text{ MeV}}$.",
+        "(b) **Complete conversion of $1\\text{ g} = 10^{-3}\\text{ kg}$:** $E = mc^2 = (10^{-3})(3 \\times 10^8)^2 = \\mathbf{9 \\times 10^{13}\\text{ J}}$. In $\\text{kWh}$ ($1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$): $E = \\frac{9 \\times 10^{13}}{3.6 \\times 10^6} = \\mathbf{2.5 \\times 10^7\\text{ kWh}}$.",
+        "(c) **Solar Proton–Proton Cycle (net reaction):** $\\mathbf{4\\,^1_1\\text{H} + 2e^- \\to ^4_2\\text{He} + 2\\nu + 6\\gamma + 26.7\\text{ MeV}}$ (equivalently $4\\,^1_1\\text{H} \\to ^4_2\\text{He} + 2e^+ + 2\\nu + 26.7\\text{ MeV}$ after positron-electron annihilation)."
+      ],
+      "trap": "Notice the sharp contrast: complete conversion of $1\\text{ g}$ of matter gives $9 \\times 10^{13}\\text{ J}$, whereas fission of $1\\text{ g}$ of $^{235}\\text{U}$ releases only $8.2 \\times 10^{10}\\text{ J}$ (because fission converts only **$0.09\\%$** of mass into energy!)."
+    },
+    {
+      "id": "nc-ch13-14",
+      "bucket": "exemplar",
+      "ref": "ISC & WBCHSE Classic (Old NCERT 13.6) • Radioactive Decay Law & Half-Life",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Law of Radioactive Decay (N = N₀e⁻λt), Half-Life T_½, Mean Life τ & fraction-remaining drill",
+      "q": "(a) State the **law of radioactive decay**, derive $N = N_0 e^{-\\lambda t}$, and show how **half-life ($T_{1/2}$)** relates to decay constant $\\lambda$ and **mean life ($\\tau$)**.\n(b) A radioactive sample decays to **$\\frac{1}{16}$th** of its initial mass in **$20\\text{ days}$**. Find its (i) **half-life $T_{1/2}$**, (ii) **mean life $\\tau$**, and (iii) the **percentage that has DECAYED** after $15\\text{ days}$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 335 170\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"48\" y1=\"138\" x2=\"314\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"314,138 306,134 306,142\" fill=\"currentColor\"/><line x1=\"48\" y1=\"138\" x2=\"48\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"48,16 44,24 52,24\" fill=\"currentColor\"/><path d=\"M 48 26 C 72 58, 90 76, 118 82 C 148 94, 166 106, 188 110 C 218 119, 238 123, 258 124 L 300 131\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><line x1=\"48\" y1=\"82\" x2=\"118\" y2=\"82\" stroke=\"#3b82f6\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"118\" y1=\"82\" x2=\"118\" y2=\"138\" stroke=\"#3b82f6\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"48\" y1=\"110\" x2=\"188\" y2=\"110\" stroke=\"#10b981\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"188\" y1=\"110\" x2=\"188\" y2=\"138\" stroke=\"#10b981\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"48\" y1=\"124\" x2=\"258\" y2=\"124\" stroke=\"#f59e0b\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"258\" y1=\"124\" x2=\"258\" y2=\"138\" stroke=\"#f59e0b\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><circle cx=\"48\" cy=\"26\" r=\"3.4\" fill=\"#ef4444\"/><circle cx=\"118\" cy=\"82\" r=\"3.6\" fill=\"#3b82f6\"/><circle cx=\"188\" cy=\"110\" r=\"3.6\" fill=\"#10b981\"/><circle cx=\"258\" cy=\"124\" r=\"3.6\" fill=\"#f59e0b\"/><text x=\"20\" y=\"30\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">N₀</text><text x=\"12\" y=\"86\" font-size=\"9.4\" font-weight=\"800\" fill=\"#3b82f6\">N₀/2</text><text x=\"12\" y=\"114\" font-size=\"9.4\" font-weight=\"800\" fill=\"#10b981\">N₀/4</text><text x=\"12\" y=\"128\" font-size=\"9.2\" font-weight=\"800\" fill=\"#f59e0b\">N₀/8</text><text x=\"118\" y=\"153\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#3b82f6\">T_½</text><text x=\"188\" y=\"153\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#10b981\">2T_½</text><text x=\"258\" y=\"153\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#f59e0b\">3T_½</text><text x=\"308\" y=\"154\" font-size=\"10.5\" font-weight=\"800\" fill=\"currentColor\">t</text><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">N = N₀ e^(−λt) = N₀(½)ⁿ</text><text x=\"218\" y=\"66\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"currentColor\">T_½ = 0.693 / λ  |  τ = 1 / λ</text></svg>",
+      "steps": [
+        "(a) **Decay Law:** Rate of disintegration is proportional to the number of undecayed nuclei present: $\\frac{dN}{dt} = -\\lambda N \\implies \\int_{N_0}^N \\frac{dN}{N} = -\\lambda t \\implies \\mathbf{N = N_0 e^{-\\lambda t}}$ (and activity $R = \\lambda N = R_0 e^{-\\lambda t}$, SI unit: $1\\text{ Bq} = 1\\text{ decay/s}$).",
+        "**Half-life & Mean life:** Putting $N = N_0/2$ at $t = T_{1/2}$ gives $\\mathbf{T_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{\\lambda}}$, and mean life $\\mathbf{\\tau = \\frac{1}{\\lambda} = 1.443\\,T_{1/2}}$.",
+        "(b)(i) Using $\\frac{N}{N_0} = \\left(\\frac{1}{2}\\right)^n$: $\\frac{1}{16} = \\left(\\frac{1}{2}\\right)^4 \\implies n = 4$ half-lives in $20\\text{ days} \\implies \\mathbf{T_{1/2} = \\frac{20}{4} = 5\\text{ days}}$.",
+        "(b)(ii) **Mean life:** $\\tau = 1.443 \\times 5 = \\mathbf{7.21\\text{ days}}$ (decay constant $\\lambda = \\frac{0.693}{5} = 0.1386\\text{ day}^{-1}$).",
+        "(b)(iii) After $15\\text{ days}$ ($n = 15/5 = 3$ half-lives): fraction **remaining** $= \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8} = 12.5\\%$. Therefore fraction **DECAYED** $= 1 - \\frac{1}{8} = \\frac{7}{8} = \\mathbf{87.5\\%}$!"
+      ],
+      "trap": "THE #1 HALF-LIFE WORD TRAP: Always read whether the question asks for the fraction **REMAINING ($12.5\\%$)** or the fraction **DECAYED / DISINTEGRATED ($100\\% - 12.5\\% = 87.5\\%$)**!"
+    },
+    {
+      "id": "nc-ch13-15",
+      "bucket": "exemplar",
+      "ref": "ISC & WBCHSE Classic (Old NCERT 13.6) • α, β, γ Decay & Neutrino",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "α, β⁻, β⁺ & γ decay equations, Pauli's Neutrino hypothesis & ²³⁸U → ²⁰⁶Pb particle count",
+      "q": "(a) Write the general nuclear equations for **$\\alpha$-decay, $\\beta^-$-decay, and $\\beta^+$-decay**, and explain why Pauli proposed the **neutrino / antineutrino** to explain the continuous $\\beta$-energy spectrum.\n(b) How many **$\\alpha$-particles** and **$\\beta^-$-particles** are emitted when a uranium nucleus **$^{238}_{92}\\text{U}$** decays through a radioactive series into stable lead **$^{206}_{82}\\text{Pb}$**?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 355 156\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"20\" width=\"102\" height=\"104\" rx=\"6\" fill=\"rgba(239,68,68,0.09)\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><text x=\"65\" y=\"40\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">α-Decay (⁴₂He)</text><text x=\"65\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">A → A − 4</text><text x=\"65\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">Z → Z − 2</text><text x=\"65\" y=\"108\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#ef4444\">Discrete energy</text><rect x=\"126\" y=\"20\" width=\"106\" height=\"104\" rx=\"6\" fill=\"rgba(59,130,246,0.09)\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><text x=\"179\" y=\"40\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">β⁻ / β⁺ Decay</text><text x=\"179\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">A unchanged</text><text x=\"179\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">Z → Z ± 1</text><text x=\"179\" y=\"108\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#3b82f6\">Continuous (+ ν̄/ν)</text><rect x=\"242\" y=\"20\" width=\"100\" height=\"104\" rx=\"6\" fill=\"rgba(16,185,129,0.09)\" stroke=\"#10b981\" stroke-width=\"1.6\"/><text x=\"292\" y=\"40\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#10b981\">γ-Decay (Photon)</text><text x=\"292\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">A unchanged</text><text x=\"292\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">Z unchanged</text><text x=\"292\" y=\"108\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#10b981\">De-excitation</text><text x=\"178\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"currentColor\">Penetrating Power: γ ≫ β &gt; α   |   Ionizing Power: α ≫ β &gt; γ</text></svg>",
+      "steps": [
+        "(a) • **$\\alpha$-decay:** $^A_Z X \\to ^{A-4}_{Z-2} Y + ^4_2\\text{He} + Q$.\n• **$\\beta^-$-decay ($n \\to p + e^- + \\bar{\\nu}$):** $^A_Z X \\to ^A_{Z+1} Y + e^- + \\bar{\\nu}$.\n• **$\\beta^+$-decay ($p \\to n + e^+ + \\nu$):** $^A_Z X \\to ^A_{Z-1} Y + e^+ + \\nu$.\n• **$\\gamma$-decay:** Excited nucleus drops to lower nuclear level emitting a high-energy photon ($A, Z$ unchanged).",
+        "**Why Pauli proposed the neutrino ($\\nu / \\bar{\\nu}$):** Unlike discrete $\\alpha$-energies, $\\beta$-electrons emerge with a **continuous spectrum** from $0$ to $K_{\\max}$. Sharing $Q$-energy with a nearly massless, neutral, spin-$\\frac{1}{2}$ **antineutrino/neutrino** simultaneously rescues conservation of **energy, linear momentum, and angular momentum**!",
+        "(b) **$^{238}_{92}\\text{U} \\to ^{206}_{82}\\text{Pb} + n_\\alpha(^4_2\\text{He}) + n_\\beta(^0_{-1}e)$:**",
+        "Conserve mass number $A$ (only $\\alpha$ changes $A$!): $238 = 206 + 4n_\\alpha \\implies 4n_\\alpha = 32 \\implies \\mathbf{n_\\alpha = 8\\text{ }\\alpha\\text{-particles}}$.",
+        "Conserve atomic number $Z$: $92 = 82 + 2(8) - n_\\beta \\implies 92 = 98 - n_\\beta \\implies \\mathbf{n_\\beta = 6\\text{ }\\beta^-\\text{-particles}}$."
+      ],
+      "trap": "Always pair **$\\beta^-$ ($e^-$)** with an **antineutrino ($\\bar{\\nu}$)** and **$\\beta^+$ ($e^+$)** with a **neutrino ($\\nu$)**—swapping $\\nu$ and $\\bar{\\nu}$ costs 0.5 mark in ISC & WBCHSE!"
+    }
+  ]
+}
