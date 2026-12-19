@@ -1,0 +1,333 @@
+{
+  "chapter": 6,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch06-01",
+      "bucket": "ponder",
+      "ref": "NCERT 6.4 & Points to Ponder • Lenz Law Classic",
+      "marks": "2M / 3M • #1 Conceptual Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Lenz's Law as Conservation of Energy + magnet falling through closed vs. cut ring",
+      "q": "(a) Show how **Lenz's Law** is a direct consequence of the **Law of Conservation of Energy**.\n(b) A bar magnet is dropped vertically through (i) a **closed** horizontal copper ring and (ii) an identical ring with a **narrow radial cut (slit)**. Compare the magnet's acceleration with $g$ in both cases.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) When the N-pole of a magnet approaches a coil, Lenz's law induces a **North polarity** on the near face, creating magnetic **repulsion**. Mechanical work done against this opposing force converts directly into **electrical energy (Joule heat $I^2Rt$)**.",
+        "If the induced face were instead South (violating Lenz's law), the magnet would accelerate *automatically* into the coil—creating BOTH kinetic and electrical energy out of nothing, violating energy conservation.",
+        "(b) **(i) Closed copper ring:** Induced current flows and creates an upward opposing magnetic force, so the magnet falls with **acceleration $a \\lt g$**.",
+        "**(ii) Slotted (cut) ring:** An emf is still induced across the cut ends, **but no closed loop exists so induced current $I = 0$**. With zero opposing force, the magnet falls freely with **$a = g$**."
+      ],
+      "trap": "Classic A–R trap in the cut-ring case: **emf IS still induced** across the air gap ($\\varepsilon \\neq 0$), only the **induced current is ZERO** ($I = 0$)!"
+    },
+    {
+      "id": "nc-ch06-02",
+      "bucket": "ponder",
+      "ref": "NCERT 6.6 & Points to Ponder • Back EMF Spark",
+      "marks": "2M • Board Conceptual Favorite",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why a spark jumps across a switch when breaking an inductive circuit & non-inductive coils",
+      "q": "(a) Why does a bright **spark** often jump across the switch contacts when a circuit containing a large **inductance $L$** (like an electromagnet) is suddenly **switched OFF**, rather than when switched ON?\n(b) Why are wire-wound resistance coils in a resistance box **doubled back on themselves** before winding?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) When switching OFF, current plunges from $I$ to $0$ in a tiny interval $\\Delta t \\to 0$, making the rate of change $\\left|\\frac{dI}{dt}\\right|$ enormous.",
+        "By $\\varepsilon = -L\\frac{dI}{dt}$, a huge **forward self-induced emf** (often hundreds of volts) develops across the opening switch gap, ionizing the air and producing a spark (releasing stored magnetic energy $\\frac{1}{2}LI^2$).",
+        "(b) **Non-inductive winding:** Folding the wire back on itself makes equal currents flow in **opposite directions** side-by-side. Their magnetic fields cancel ($\\Phi_B \\approx 0$), reducing **self-inductance $L$ to nearly zero** so the coil acts as a pure resistor."
+      ],
+      "trap": "Remember the direction: on **switching ON**, self-induced emf *opposes* the battery (slowing current rise); on **switching OFF**, it acts in the *same* direction as the dying current (trying to keep it flowing across the air gap!)."
+    },
+    {
+      "id": "nc-ch06-03",
+      "bucket": "ponder",
+      "ref": "NCERT 6.6.1 • Coaxial Solenoids Mutual Inductance",
+      "marks": "2M / 3M • Radius & Orientation Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Mutual inductance of two coaxial solenoids: why smaller radius r₁ enters & orientation effect",
+      "q": "Two long coaxial solenoids $S_1$ (inner, radius $r_1$, turns/length $n_1$) and $S_2$ (outer, radius $r_2 \\gt r_1$, turns/length $n_2$) each have length $l$.\n(a) Show why their mutual inductance $M = \\mu_0 n_1 n_2 \\pi r_1^2 l$ depends on the **smaller radius $r_1$** (not $r_2$), and how inserting a core of relative permeability $\\mu_r$ changes $M$.\n(b) How does $M$ change if the axes of two coils are turned from **parallel ($0^\\circ$)** to **perpendicular ($90^\\circ$)**?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Pass current $I_2$ through outer solenoid $S_2$: uniform field $B_2 = \\mu_0 n_2 I_2$ fills its interior. Only the cross-section $\\pi r_1^2$ of inner solenoid $S_1$ intercepts this flux: $N_1 \\Phi_1 = (n_1 l)(B_2 \\pi r_1^2) = (\\mu_0 n_1 n_2 \\pi r_1^2 l) I_2 \\implies \\mathbf{M_{12} = \\mu_0 n_1 n_2 \\pi r_1^2 l}$.",
+        "By reciprocity ($M_{21} = M_{12}$), even if current flows in $S_1$, its magnetic field exists ONLY inside area $\\pi r_1^2$ (zero outside), so the flux linked with $S_2$ still uses **$\\pi r_1^2$**! With a ferromagnetic core, $M$ multiplies by $\\mu_r$: $M = \\mu_r \\mu_0 n_1 n_2 \\pi r_1^2 l$.",
+        "(b) **Orientation:** Flux linkage varies as $\\cos\\theta$: $M$ is **maximum** when coil axes are **coaxial/parallel ($0^\\circ$)** and drops to **ZERO** when the axes are **perpendicular ($90^\\circ$)** (zero flux from one coil threads the other)."
+      ],
+      "trap": "Never plug the **larger radius $r_2$** into $M = \\mu_0 n_1 n_2 \\pi r_1^2 l$! The magnetic flux overlap is always bounded by the **smaller cross-sectional area**."
+    },
+    {
+      "id": "nc-ch06-04",
+      "bucket": "ponder",
+      "ref": "NCERT 6.5 & Solved Ex. 6.8 • Motional EMF Energy",
+      "marks": "3M • Derivation & Energy Proof",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Motional EMF energy conservation: proving mechanical power F_ext·v equals Joule heat I²R",
+      "q": "A conducting rod $PQ$ of length $l$ slides with constant velocity $v$ on two smooth parallel rails of negligible resistance (closed by a resistor $R$) perpendicular to a uniform magnetic field $B$. Show quantitatively that the **mechanical power supplied** by the external pulling agent exactly equals the **rate of Joule heat dissipated** in $R$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Motional emf induced across $PQ$: $\\varepsilon = Blv$. Induced current in the loop: $I = \\frac{\\varepsilon}{R} = \\frac{Blv}{R}$.",
+        "Because current $I$ flows through $PQ$ in field $B$, the rod experiences a **backward magnetic drag force** opposing motion: $F_m = IlB = \\left(\\frac{Blv}{R}\\right)lB = \\frac{B^2 l^2 v}{R}$.",
+        "To maintain constant speed $v$, an external agent must apply an equal forward force $F_{\\text{ext}} = F_m$. Mechanical power supplied: $P_{\\text{mech}} = F_{\\text{ext}} v = \\mathbf{\\frac{B^2 l^2 v^2}{R}}$.",
+        "Electrical power dissipated as Joule heat in $R$: $P_{\\text{Joule}} = I^2 R = \\left(\\frac{Blv}{R}\\right)^2 R = \\mathbf{\\frac{B^2 l^2 v^2}{R}} = P_{\\text{mech}}$ (proving strict conservation of energy)."
+      ],
+      "trap": "Notice what happens if the rails are **open-circuited** ($R \\to \\infty$): $\\varepsilon = Blv$ STILL exists across the rod ends, but $I = 0 \\implies F_m = 0$, so zero pulling force is needed to keep it sliding!"
+    },
+    {
+      "id": "nc-ch06-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 6.4 • Classic Motional EMF",
+      "marks": "3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Rectangular loop (8 cm × 2 cm) moving out of 0.3 T field: longer vs. shorter side",
+      "q": "A rectangular wire loop of sides $8\\text{ cm}$ and $2\\text{ cm}$ with a small cut is moving out of a region of uniform magnetic field of magnitude $0.3\\text{ T}$ directed normal to the loop. What is the **emf developed** across the cut and **for how long** does it last if the velocity of the loop is $1\\text{ cm s}^{-1}$ in a direction normal to:\n(a) the **longer side** ($8\\text{ cm}$), and\n(b) the **shorter side** ($2\\text{ cm}$)?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 350 156\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"20\" width=\"96\" height=\"96\" rx=\"4\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#3b82f6\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"26\" y=\"42\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"58\" y=\"42\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"90\" y=\"42\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"26\" y=\"72\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"58\" y=\"72\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"90\" y=\"72\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"26\" y=\"102\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"58\" y=\"102\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"90\" y=\"102\" font-size=\"11\" fill=\"#3b82f6\">×</text><rect x=\"96\" y=\"34\" width=\"24\" height=\"68\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><line x1=\"124\" y1=\"68\" x2=\"156\" y2=\"68\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"159,68 151,64 151,72\" fill=\"#ef4444\"/><text x=\"140\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">v</text><text x=\"82\" y=\"72\" font-size=\"9.5\" font-weight=\"800\" fill=\"#f59e0b\">8cm</text><text x=\"108\" y=\"29\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\">2cm</text><text x=\"88\" y=\"132\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"currentColor\">(a) Normal to longer side</text><text x=\"88\" y=\"146\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">ε = 0.24 mV, t = 2 s</text><line x1=\"175\" y1=\"12\" x2=\"175\" y2=\"148\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><rect x=\"190\" y=\"20\" width=\"96\" height=\"96\" rx=\"4\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#3b82f6\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"202\" y=\"42\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"234\" y=\"42\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"266\" y=\"42\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"202\" y=\"72\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"234\" y=\"72\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"266\" y=\"72\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"202\" y=\"102\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"234\" y=\"102\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"266\" y=\"102\" font-size=\"11\" fill=\"#3b82f6\">×</text><rect x=\"242\" y=\"56\" width=\"68\" height=\"24\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><line x1=\"314\" y1=\"68\" x2=\"342\" y2=\"68\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"345,68 337,64 337,72\" fill=\"#ef4444\"/><text x=\"329\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">v</text><text x=\"276\" y=\"51\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"currentColor\">8 cm</text><text x=\"228\" y=\"72\" font-size=\"9.2\" font-weight=\"800\" fill=\"#f59e0b\">2cm</text><text x=\"264\" y=\"132\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"currentColor\">(b) Normal to shorter side</text><text x=\"264\" y=\"146\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">ε = 0.06 mV, t = 8 s</text></svg>",
+      "steps": [
+        "Given: $l_1 = 8\\text{ cm} = 0.08\\text{ m}$, $l_2 = 2\\text{ cm} = 0.02\\text{ m}$, $B = 0.3\\text{ T}$, $v = 1\\text{ cm s}^{-1} = 0.01\\text{ m s}^{-1}$.",
+        "(a) **Moving normal to longer side ($l = 0.08\\text{ m}$ cuts field):** $\\varepsilon_1 = B l_1 v = (0.3)(0.08)(0.01) = \\mathbf{2.4 \\times 10^{-4}\\text{ V}}$ ($0.24\\text{ mV}$). Distance to fully exit is the shorter side $0.02\\text{ m}$: $t_1 = \\frac{0.02}{0.01} = \\mathbf{2\\text{ s}}$.",
+        "(b) **Moving normal to shorter side ($l = 0.02\\text{ m}$ cuts field):** $\\varepsilon_2 = B l_2 v = (0.3)(0.02)(0.01) = \\mathbf{0.6 \\times 10^{-4}\\text{ V}}$ ($0.06\\text{ mV}$). Distance to fully exit is the longer side $0.08\\text{ m}$: $t_2 = \\frac{0.08}{0.01} = \\mathbf{8\\text{ s}}$."
+      ],
+      "trap": "Notice the total flux change $\\varepsilon_1 t_1 = \\varepsilon_2 t_2 = 4.8 \\times 10^{-4}\\text{ Wb}$ is identical in both cases! Always use the side **perpendicular to $\\vec{v}$** in $\\varepsilon = Blv$, and the side **parallel to $\\vec{v}$** for exit time $t$."
+    },
+    {
+      "id": "nc-ch06-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 6.5 & 6.7 • Rotating Rod + Jet Wingtip",
+      "marks": "3M • High-Frequency Twin Numerical",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Rotating metallic rod (ε = ½BωR² = 100 V), spoked wheel trap & jet plane wingtip (3.125 V)",
+      "q": "(a) **NCERT Ex 6.5:** A $1.0\\text{ m}$ long metallic rod is rotated at $\\omega = 400\\text{ rad s}^{-1}$ about one end in a uniform magnetic field $B = 0.5\\text{ T}$ parallel to the axis of rotation. Calculate the **emf** between the center and the rim. What happens if $10$ identical spokes are added to form a wheel?\n(b) **NCERT Ex 6.7:** A jet plane travels west at $1800\\text{ km h}^{-1}$ with wing span $25\\text{ m}$ where Earth's magnetic field is $5.0 \\times 10^{-4}\\text{ T}$ and dip angle is $30^\\circ$. Find the voltage across its wingtips.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 166\" width=\"100%\" style=\"max-width:345px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"104\" cy=\"84\" r=\"62\" fill=\"rgba(59,130,246,0.06)\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"72\" y=\"48\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"132\" y=\"48\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"64\" y=\"92\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"138\" y=\"96\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"98\" y=\"132\" font-size=\"11\" fill=\"#3b82f6\">×</text><line x1=\"104\" y1=\"84\" x2=\"156\" y2=\"52\" stroke=\"#f59e0b\" stroke-width=\"3.6\"/><line x1=\"104\" y1=\"84\" x2=\"54\" y2=\"118\" stroke=\"currentColor\" stroke-opacity=\"0.32\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/><line x1=\"104\" y1=\"84\" x2=\"104\" y2=\"22\" stroke=\"currentColor\" stroke-opacity=\"0.32\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/><circle cx=\"104\" cy=\"84\" r=\"4.2\" fill=\"#ef4444\"/><path d=\"M 152 38 A 66 66 0 0 0 130 22\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2\"/><polygon points=\"127,20 136,20 132,27\" fill=\"#10b981\"/><text x=\"148\" y=\"25\" font-size=\"11\" font-weight=\"800\" fill=\"#10b981\">ω</text><text x=\"90\" y=\"96\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">O</text><text x=\"128\" y=\"61\" font-size=\"10.5\" font-weight=\"800\" fill=\"#f59e0b\">R</text><text x=\"190\" y=\"42\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">Uniform B (⊗)</text><text x=\"190\" y=\"68\" font-size=\"11\" font-weight=\"800\" fill=\"currentColor\">ε = ½ BωR²</text><text x=\"190\" y=\"92\" font-size=\"10\" font-weight=\"700\" fill=\"#f59e0b\">= ½(0.5)(400)(1)²</text><text x=\"190\" y=\"110\" font-size=\"11\" font-weight=\"800\" fill=\"#10b981\">= 100 V</text><text x=\"190\" y=\"136\" font-size=\"9.5\" fill=\"currentColor\">All spokes in parallel:</text><text x=\"190\" y=\"149\" font-size=\"9.5\" font-weight=\"700\" fill=\"#ef4444\">ε independent of N!</text></svg>",
+      "steps": [
+        "(a) **Rotating rod:** Since linear speed grows linearly from $0$ at center to $\\omega R$ at rim (average speed $v_{\\text{avg}} = \\frac{\\omega R}{2}$): $\\varepsilon = \\int_0^R B(\\omega r)\\,dr = \\mathbf{\\frac{1}{2}B\\omega R^2}$.",
+        "Substitute $B = 0.5\\text{ T}, \\omega = 400\\text{ rad s}^{-1}, R = 1.0\\text{ m}$: $\\varepsilon = \\frac{1}{2}(0.5)(400)(1.0)^2 = \\mathbf{100\\text{ V}}$.",
+        "**10-spoked wheel:** All $10$ spokes connect in **parallel** between the common hub and metallic rim, so the emf stays **strictly $100\\text{ V}$ (independent of the number of spokes!)**.",
+        "(b) **Jet plane:** Speed $v = 1800 \\times \\frac{5}{18} = 500\\text{ m s}^{-1}$. Horizontal wings cut ONLY the **vertical component** of Earth's field: $B_V = B\\sin 30^\\circ = (5.0 \\times 10^{-4})(0.5) = 2.5 \\times 10^{-4}\\text{ T}$.",
+        "Induced wingtip emf: $\\varepsilon = B_V l v = (2.5 \\times 10^{-4})(25)(500) = \\mathbf{3.125\\text{ V}}$ ($\\approx 3.1\\text{ V}$)."
+      ],
+      "trap": "Two classic traps: (1) NEVER multiply $\\frac{1}{2}B\\omega R^2$ by the number of wheel spokes! (2) Horizontal wings cut the **vertical** field $B_V = B\\sin\\delta$, NOT $B_H = B\\cos\\delta$!"
+    },
+    {
+      "id": "nc-ch06-07",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 6.6 • AC Generator Numerical",
+      "marks": "3M / 5M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Rotating circular coil (20 turns, 8 cm, 50 rad/s): peak emf, avg emf & power loss",
+      "q": "A circular coil of radius $r = 8.0\\text{ cm}$ and $N = 20$ turns rotates about its vertical diameter at $\\omega = 50\\text{ rad s}^{-1}$ in a uniform horizontal magnetic field $B = 3.0 \\times 10^{-2}\\text{ T}$. Obtain:\n(a) the **maximum** and **average** emf induced in the coil,\n(b) the **maximum current** if the coil forms a closed loop of resistance $10\\,\\Omega$, and\n(c) the **average power loss** due to Joule heating. Where does this power come from?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Area of coil: $A = \\pi r^2 = \\pi (0.08)^2 = 6.4\\pi \\times 10^{-3} \\approx 2.01 \\times 10^{-2}\\text{ m}^2$.",
+        "(a) **Maximum emf:** $\\varepsilon_0 = NBA\\omega = (20)(3.0 \\times 10^{-2})(2.01 \\times 10^{-2})(50) = \\mathbf{0.603\\text{ V}}$.",
+        "**Average emf over one complete cycle:** Since $\\varepsilon(t) = \\varepsilon_0\\sin\\omega t$ is symmetric across positive and negative half-cycles, $\\mathbf{\\varepsilon_{\\text{avg}} = 0}$.",
+        "(b) **Maximum current:** $I_0 = \\frac{\\varepsilon_0}{R} = \\frac{0.603}{10} = \\mathbf{0.0603\\text{ A}}$ ($60.3\\text{ mA}$).",
+        "(c) **Average Joule power loss:** $P_{\\text{avg}} = \\frac{1}{2}\\varepsilon_0 I_0 = \\frac{1}{2}(0.603)(0.0603) \\approx \\mathbf{0.0182\\text{ W}}$ ($18.2\\text{ mW}$). This power comes from the **external mechanical rotor** doing work against the opposing electromagnetic torque."
+      ],
+      "trap": "Never forget the factor of **$\\frac{1}{2}$** in $P_{\\text{avg}} = \\frac{1}{2}\\varepsilon_0 I_0 = \\varepsilon_{\\text{rms}} I_{\\text{rms}}$! Using $\\varepsilon_0 I_0$ gives peak power (twice the average power)."
+    },
+    {
+      "id": "nc-ch06-08",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 6.3 & 6.8 • Solenoid & Mutual Inductance",
+      "marks": "3M • Direct Formula Gems",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Small loop inside a long solenoid (Ex. 6.3) & Mutual inductance flux change (Ex. 6.8)",
+      "q": "(a) **NCERT Ex 6.3:** A long solenoid with $15$ turns per $\\text{cm}$ has a small loop of area $2.0\\text{ cm}^2$ placed inside normal to its axis. If the solenoid current changes steadily from $2.0\\text{ A}$ to $4.0\\text{ A}$ in $0.1\\text{ s}$, calculate the induced emf in the loop.\n(b) **NCERT Ex 6.8:** A pair of adjacent coils has a mutual inductance of $M = 1.5\\text{ H}$. If the current in one coil changes from $0$ to $20\\text{ A}$ in $0.5\\text{ s}$, find the **change of flux linkage** and the **average induced emf** in the other coil.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Convert units to SI carefully: $n = 15\\text{ cm}^{-1} = \\mathbf{1500\\text{ m}^{-1}}$, $A = 2.0\\text{ cm}^2 = \\mathbf{2.0 \\times 10^{-4}\\text{ m}^2}$, $\\Delta I = 4.0 - 2.0 = 2.0\\text{ A}$, $\\Delta t = 0.1\\text{ s}$.",
+        "Since $B = \\mu_0 n I$, induced emf is: $\\varepsilon = A\\frac{\\Delta B}{\\Delta t} = \\mu_0 n A\\frac{\\Delta I}{\\Delta t} = (4\\pi \\times 10^{-7})(1500)(2.0 \\times 10^{-4})\\left(\\frac{2.0}{0.1}\\right) = 24\\pi \\times 10^{-7} \\approx \\mathbf{7.54 \\times 10^{-6}\\text{ V}}$ ($7.5\\,\\mu\\text{V}$).",
+        "(b) **Change in flux linkage:** $\\Delta\\Phi = M\\Delta I = (1.5)(20 - 0) = \\mathbf{30\\text{ Wb}}$.",
+        "**Average induced emf:** $|\\varepsilon| = \\frac{\\Delta\\Phi}{\\Delta t} = \\frac{30}{0.5} = \\mathbf{60\\text{ V}}$."
+      ],
+      "trap": "Two unit-conversion traps in Part (a): $15\\text{ turns/cm} = 15 \\times 10^2 = 1500\\text{ m}^{-1}$ (multiply, do NOT divide by $100$!) and $2.0\\text{ cm}^2 = 2.0 \\times 10^{-4}\\text{ m}^2$ (NOT $10^{-2}$!)."
+    },
+    {
+      "id": "nc-ch06-09",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 6.7 (Old) & 6.6.2 • Self-Inductance & Energy",
+      "marks": "2M / 3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Self-inductance L = 4 H from current drop & magnetic energy U = ½LI² = 50 J",
+      "q": "Current in a circuit falls steadily from $5.0\\text{ A}$ to $0.0\\text{ A}$ in $0.1\\text{ s}$.\n(a) If an average emf of $200\\text{ V}$ is induced, estimate the **self-inductance $L$** of the circuit.\n(b) Calculate the **magnetic potential energy $U$** originally stored in the inductor at $5.0\\text{ A}$.\n(c) Name the mechanical analogue of self-inductance $L$ and magnetic energy $\\frac{1}{2}LI^2$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Magnitude of self-induced emf: $|\\varepsilon| = L\\left|\\frac{\\Delta I}{\\Delta t}\\right| \\implies 200 = L\\left(\\frac{5.0 - 0.0}{0.1}\\right) = 50L \\implies \\mathbf{L = 4.0\\text{ H}}$.",
+        "(b) Magnetic energy stored at $I = 5.0\\text{ A}$: $U = \\frac{1}{2}LI^2 = \\frac{1}{2}(4.0)(5.0)^2 = 2.0 \\times 25 = \\mathbf{50\\text{ J}}$.",
+        "(c) **Mechanical analogue:** Self-inductance $L$ plays the exact role of **mass (electrical inertia)**, and magnetic energy $\\frac{1}{2}LI^2$ is the analogue of **kinetic energy $\\frac{1}{2}mv^2$**."
+      ],
+      "trap": "Note the minus sign in $\\varepsilon = -L\\frac{dI}{dt}$: because current is *falling* ($\\frac{dI}{dt} = -50\\text{ A s}^{-1}$), the induced emf is **positive** ($+200\\text{ V}$), opposing the drop in current."
+    },
+    {
+      "id": "nc-ch06-10",
+      "bucket": "graph",
+      "ref": "NCERT Exercise 6.1 • #1 Lenz Law Visual Drill",
+      "marks": "4M • Case-Study / Visual Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Predicting induced current direction across 4 classic NCERT Lenz's Law scenarios",
+      "q": "Use **Lenz's Law** to predict the direction of induced current (**Clockwise** or **Anticlockwise**) in the closed conducting loop for each of the four situations shown below:\n(a) North pole of a bar magnet moves toward the loop (as viewed from the magnet).\n(b) Rectangular loop is pulled out of a uniform magnetic field directed into the page ($\\otimes$).\n(c) Circular loop enters a uniform magnetic field directed into the page ($\\otimes$).\n(d) Current $I$ in the long straight wire increases upward.",
+      "qSvg": "<svg viewBox=\"0 0 360 198\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"180\" y1=\"8\" x2=\"180\" y2=\"190\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><line x1=\"8\" y1=\"99\" x2=\"352\" y2=\"99\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><text x=\"14\" y=\"20\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">(a) Magnet approaching</text><rect x=\"18\" y=\"46\" width=\"32\" height=\"22\" fill=\"rgba(59,130,246,0.16)\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/><rect x=\"50\" y=\"46\" width=\"32\" height=\"22\" fill=\"rgba(239,68,68,0.16)\" stroke=\"#ef4444\" stroke-width=\"1.6\"/><text x=\"34\" y=\"61\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3b82f6\">S</text><text x=\"66\" y=\"61\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ef4444\">N</text><line x1=\"88\" y1=\"57\" x2=\"112\" y2=\"57\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"116,57 108,53 108,61\" fill=\"#f59e0b\"/><text x=\"100\" y=\"49\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">v</text><ellipse cx=\"144\" cy=\"57\" rx=\"14\" ry=\"27\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"144\" y=\"94\" text-anchor=\"middle\" font-size=\"9\" fill=\"currentColor\">View from magnet →</text><text x=\"192\" y=\"20\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">(b) Loop exiting B (⊗)</text><rect x=\"194\" y=\"28\" width=\"90\" height=\"60\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#3b82f6\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"206\" y=\"48\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"236\" y=\"48\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"266\" y=\"48\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"206\" y=\"76\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"236\" y=\"76\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"266\" y=\"76\" font-size=\"11\" fill=\"#3b82f6\">×</text><rect x=\"262\" y=\"38\" width=\"44\" height=\"38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"312\" y1=\"57\" x2=\"342\" y2=\"57\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"346,57 338,53 338,61\" fill=\"#f59e0b\"/><text x=\"328\" y=\"49\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">v</text><text x=\"14\" y=\"116\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">(c) Loop entering B (⊗)</text><rect x=\"78\" y=\"124\" width=\"90\" height=\"62\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#3b82f6\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"92\" y=\"145\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"122\" y=\"145\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"150\" y=\"145\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"92\" y=\"174\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"122\" y=\"174\" font-size=\"11\" fill=\"#3b82f6\">×</text><text x=\"150\" y=\"174\" font-size=\"11\" fill=\"#3b82f6\">×</text><circle cx=\"72\" cy=\"155\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"20\" y1=\"155\" x2=\"44\" y2=\"155\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"48,155 40,151 40,159\" fill=\"#f59e0b\"/><text x=\"33\" y=\"147\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">v</text><text x=\"192\" y=\"116\" font-size=\"10\" font-weight=\"800\" fill=\"currentColor\">(d) Wire I increasing ↑</text><line x1=\"232\" y1=\"186\" x2=\"232\" y2=\"124\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><polygon points=\"232,122 227.5,131 236.5,131\" fill=\"#ef4444\"/><text x=\"198\" y=\"158\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">I ↑</text><rect x=\"266\" y=\"132\" width=\"52\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"292\" y=\"158\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">Loop</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) **Anticlockwise (as viewed from the magnet):** Approaching N-pole increases flux into the loop; to repel it, the near face becomes a **North pole** $\\implies$ **Anticlockwise** current.",
+        "(b) **Clockwise:** Pulling the loop out **decreases** the inward ($\\otimes$) flux. To oppose this decrease, the loop creates its own **inward ($\\otimes$)** field $\\implies$ **Clockwise** current (Right-Hand Thumb Rule).",
+        "(c) **Anticlockwise:** Entering the field **increases** the inward ($\\otimes$) flux. To oppose this increase, the loop creates an **outward ($\\odot$)** field $\\implies$ **Anticlockwise** current.",
+        "(d) **Anticlockwise:** By Right-Hand Thumb Rule, the upward wire creates an **inward ($\\otimes$)** field through the loop on its right. As $I$ increases, inward flux increases, so the loop generates an **outward ($\\odot$)** field $\\implies$ **Anticlockwise** current."
+      ],
+      "trap": "Use the 3-second Lenz checklist every time: **(1) Existing field direction ($\\otimes$ or $\\odot$)? $\\to$ (2) Flux increasing or decreasing? $\\to$ (3) Oppose (add same if $\\downarrow$, create opposite if $\\uparrow$)!**"
+    },
+    {
+      "id": "nc-ch06-11",
+      "bucket": "graph",
+      "ref": "NCERT 6.7 (AC Generator) • Mandatory Phase Plot",
+      "marks": "3M • Guaranteed Graph Q",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "AC Generator: Magnetic flux Φ(t) vs. Induced EMF ε(t) (90° phase difference)",
+      "q": "For an AC generator coil rotating uniformly at angular speed $\\omega$ in a magnetic field $B$, write the expressions for instantaneous **magnetic flux $\\Phi(t)$** and **induced emf $\\varepsilon(t)$**. Plot **both** on the same time axis from $t = 0$ to $T$ and explain why $\\varepsilon$ is maximum when $\\Phi = 0$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 174\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36\" y1=\"88\" x2=\"322\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"322,88 314,84 314,92\" fill=\"currentColor\"/><line x1=\"36\" y1=\"158\" x2=\"36\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"36,16 32,24 40,24\" fill=\"currentColor\"/><line x1=\"100\" y1=\"24\" x2=\"100\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"164\" y1=\"24\" x2=\"164\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"228\" y1=\"24\" x2=\"228\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"292\" y1=\"24\" x2=\"292\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M 36 36 C 59 36, 77 62, 100 88 C 123 114, 141 140, 164 140 C 187 140, 205 114, 228 88 C 251 62, 269 36, 292 36\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/><path d=\"M 36 88 C 59 62, 77 36, 100 36 C 123 36, 141 62, 164 88 C 187 114, 205 140, 228 140 C 251 140, 269 114, 292 88\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.8\"/><text x=\"10\" y=\"24\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">Φ, ε</text><text x=\"316\" y=\"104\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">t</text><text x=\"100\" y=\"167\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">T/4</text><text x=\"164\" y=\"167\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">T/2</text><text x=\"228\" y=\"167\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">3T/4</text><text x=\"292\" y=\"167\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">T</text><text x=\"43\" y=\"29\" font-size=\"9.8\" font-weight=\"700\" fill=\"#3b82f6\">Φ = NBA cos ωt (dashed)</text><text x=\"184\" y=\"29\" font-size=\"9.8\" font-weight=\"800\" fill=\"#ef4444\">ε = ε₀ sin ωt (solid)</text></svg>",
+      "steps": [
+        "Starting with the coil plane perpendicular to $\\vec{B}$ at $t = 0$ ($\\theta = \\omega t = 0$): **Flux** $\\Phi(t) = NBA\\cos\\omega t$.",
+        "By Faraday's Law: **Induced emf** $\\varepsilon(t) = -\\frac{d\\Phi}{dt} = \\mathbf{NBA\\omega\\sin\\omega t = \\varepsilon_0\\sin\\omega t}$ (where peak emf $\\varepsilon_0 = NBA\\omega$).",
+        "**$90^\\circ$ ($pi/2$) phase shift:** At $t = 0, T/2, T$ (plane $\\perp \\vec{B}$), flux is maximum ($\\pm NBA$) but its *rate of change* is zero $\\implies \\mathbf{\\varepsilon = 0}$.",
+        "At $t = T/4, 3T/4$ (plane $\\parallel \\vec{B}$), flux crosses zero at its **steepest slope**, so induced emf hits peak **$\\pm\\varepsilon_0$**."
+      ],
+      "trap": "Students often think maximum flux gives maximum emf—**FALSE!** Emf depends on the **rate of change** of flux ($-d\\Phi/dt$), so $|\\varepsilon|$ is **maximum when $\\Phi = 0$** (coil plane parallel to $\\vec{B}$)!"
+    },
+    {
+      "id": "nc-ch06-12",
+      "bucket": "graph",
+      "ref": "NCERT Solved Ex. 6.7 & Exemplar • #1 Case-Study Graph",
+      "marks": "3M / 4M • Graph & Case Trigger",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Square loop of side b passing through a uniform B region of width 2b: Φ(x) & ε(x) plots",
+      "q": "A square conducting loop of side $b$ moves with constant velocity $v$ completely through a region of uniform magnetic field $B$ (width $2b$, directed into the page). Plot the variation of (a) **magnetic flux $\\Phi$** and (b) **induced emf $\\varepsilon$** with position $x$ of the leading edge from $x = 0$ to $x = 3b$.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 186\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"74\" x2=\"318\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"318,74 311,70.5 311,77.5\" fill=\"currentColor\"/><line x1=\"40\" y1=\"78\" x2=\"40\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"40,14 36.5,21 43.5,21\" fill=\"currentColor\"/><polyline points=\"40,74 114,26 188,26 262,74 304,74\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><text x=\"18\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#3b82f6\">Φ</text><text x=\"151\" y=\"20\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3b82f6\">Φ_max = Bb² (constant inside)</text><line x1=\"114\" y1=\"26\" x2=\"114\" y2=\"174\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/><line x1=\"188\" y1=\"26\" x2=\"188\" y2=\"174\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/><line x1=\"262\" y1=\"74\" x2=\"262\" y2=\"174\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/><line x1=\"40\" y1=\"136\" x2=\"318\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"318,136 311,132.5 311,139.5\" fill=\"currentColor\"/><line x1=\"40\" y1=\"176\" x2=\"40\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.4\"/><polygon points=\"40,96 36.5,103 43.5,103\" fill=\"currentColor\"/><polyline points=\"40,136 40,164 114,164 114,136 188,136 188,108 262,108 262,136 304,136\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><text x=\"18\" y=\"106\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">ε</text><text x=\"314\" y=\"150\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">x</text><text x=\"114\" y=\"184\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">b</text><text x=\"188\" y=\"184\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">2b</text><text x=\"262\" y=\"184\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">3b</text><text x=\"77\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ef4444\">−Bbv</text><text x=\"151\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#10b981\">ε = 0 (inside)</text><text x=\"225\" y=\"103\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ef4444\">+Bbv</text></svg>",
+      "steps": [
+        "**Stage 1 — Entering ($0 \\le x \\lt b$):** Flux rises linearly $\\Phi = B b x$ from $0$ to $Bb^2$. Constant induced emf $\\varepsilon = -\\frac{d\\Phi}{dt} = \\mathbf{-Bbv}$ (anticlockwise current).",
+        "**Stage 2 — Completely inside ($b \\le x \\lt 2b$):** Flux stays **constant** at $\\Phi_{\\max} = Bb^2$ (flat plateau). Since $\\frac{d\\Phi}{dt} = 0$, induced emf is **$\\varepsilon = 0$** (zero current, zero magnetic drag force!).",
+        "**Stage 3 — Exiting ($2b \\le x \\le 3b$):** Flux drops linearly from $Bb^2$ back to $0$. Constant induced emf of **opposite polarity** $\\varepsilon = \\mathbf{+Bbv}$ (clockwise current). For $x \\gt 3b$, both $\\Phi = 0$ and $\\varepsilon = 0$."
+      ],
+      "trap": "Remember the **zero-emf dead zone** ($b \\le x \\lt 2b$) when the loop is completely immersed in uniform $\\vec{B}$—moving a closed loop inside a *uniform* field induces **ZERO** emf!"
+    },
+    {
+      "id": "nc-ch06-13",
+      "bucket": "exemplar",
+      "ref": "NCERT Solved Ex. 6.9 & Ex. 6.2 • Coplanar Coils + Area Deformation",
+      "marks": "3M • 95+ Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Two concentric coplanar circular coils (M = μ₀πr₁² / 2r₂) & irregular loop stretched to circle",
+      "q": "(a) **NCERT Solved Ex 6.9:** Two concentric circular coils of radii $r_1$ and $r_2$ ($r_1 \\ll r_2$) are placed coaxially in the same plane. Obtain the expression for their **mutual inductance $M$**. Why do we pass current through the *larger* coil first?\n(b) **NCERT Ex 6.2:** A flexible irregular wire loop lying in a uniform inward field ($\\otimes$) is stretched into a **circular shape**. Predict the direction of induced current and justify.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Pass current $I_2$ through the **outer coil ($r_2$)** because its field across the tiny central region ($r_1 \\ll r_2$) is **approximately uniform**: $B_2 \\approx \\frac{\\mu_0 I_2}{2r_2}$.",
+        "Flux linked with inner coil ($A_1 = \\pi r_1^2$): $\\Phi_1 = B_2 A_1 = \\left(\\frac{\\mu_0 I_2}{2r_2}\\right)(\\pi r_1^2) \\implies \\mathbf{M = \\frac{\\Phi_1}{I_2} = \\frac{\\mu_0 \\pi r_1^2}{2r_2}}$ (if $N_1, N_2$ turns: multiply by $N_1 N_2$).",
+        "(Passing current in the small inner coil first produces a highly non-uniform field across $r_2$, making direct integration very hard—reciprocity $M_{12} = M_{21}$ avoids that!)",
+        "(b) **Irregular loop $\\to$ Circle:** For a fixed perimeter (wire length), a **circle encloses the MAXIMUM possible area**. Thus area $A$ **increases**, inward ($\\otimes$) flux increases, and by Lenz's law an **anticlockwise** current is induced (to produce an opposing outward $\\odot$ field)."
+      ],
+      "trap": "For **Ex 6.2(b)** (if a *circular* loop is instead deformed into a *narrow straight wire* or *square* in $\\odot$ outward field), area **decreases** so the induced current creates a field in the **same** direction as $\\vec{B}$!"
+    },
+    {
+      "id": "nc-ch06-14",
+      "bucket": "exemplar",
+      "ref": "NCERT Solved Ex. 6.7 & 6.6.2 • Loop Shape + Energy Density",
+      "marks": "3M • Topper Twist",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Rectangular vs. circular loop entering B + Magnetic energy density u_B = B² / (2μ₀)",
+      "q": "(a) A **rectangular** loop and a **circular** loop move out of a uniform magnetic field at the same constant speed $v$. In which loop is the induced emf **constant** during exit, and why?\n(b) Derive the expression for **magnetic energy density ($u_B$)** inside a long solenoid ($u_B = \\frac{B^2}{2\\mu_0}$) and compare it with electrostatic energy density ($u_E$).",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Induced emf depends on the rate of area leaving the field: $|\\varepsilon| = B\\frac{dA}{dt} = B l_{\\text{eff}} v$, where $l_{\\text{eff}}$ is the chord length cutting the boundary.",
+        "For the **rectangular loop**, $l_{\\text{eff}}$ stays **constant** throughout exit $\\implies$ **constant emf**. For the **circular loop** (or a triangular loop), the boundary chord length $l_{\\text{eff}}$ continuously changes $\\implies$ **non-uniform (varying) emf**.",
+        "(b) For a long solenoid of length $l$, area $A$, turns/length $n$: $L = \\mu_0 n^2 A l$ and $B = \\mu_0 n I \\implies I = \\frac{B}{\\mu_0 n}$.",
+        "Magnetic energy: $U = \\frac{1}{2}LI^2 = \\frac{1}{2}(\\mu_0 n^2 A l)\\left(\\frac{B}{\\mu_0 n}\\right)^2 = \\frac{B^2}{2\\mu_0}(Al)$. Dividing by volume $Al$: $\\mathbf{u_B = \\frac{B^2}{2\\mu_0}}$ (strictly analogous to electrostatic energy density $u_E = \\frac{1}{2}\\varepsilon_0 E^2$, both scaling as field squared!)."
+      ],
+      "trap": "Notice the placement of $\\mu_0$ vs. $\\varepsilon_0$: in $u_E = \\frac{1}{2}\\varepsilon_0 E^2$, $\\varepsilon_0$ is in the **numerator**, whereas in $u_B = \\frac{B^2}{2\\mu_0}$, $\\mu_0$ is in the **denominator**!"
+    },
+    {
+      "id": "nc-ch06-15",
+      "bucket": "exemplar",
+      "ref": "ISC & WBCHSE Board Classic • Eddy Currents",
+      "marks": "3M • ISC & WBCHSE Staple",
+      "boards": [
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Eddy Currents: origin, minimization by laminated cores, and 3 key applications",
+      "q": "(a) What are **eddy currents** (Foucault currents) and why do they cause undesirable heating in transformer and motor cores?\n(b) How are eddy current losses minimized in practice?\n(c) State **three important practical applications** of eddy currents.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 156\" width=\"100%\" style=\"max-width:355px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"24\" width=\"110\" height=\"84\" rx=\"5\" fill=\"rgba(239,68,68,0.12)\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"85\" cy=\"66\" rx=\"42\" ry=\"30\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><ellipse cx=\"85\" cy=\"66\" rx=\"24\" ry=\"16\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\"/><polygon points=\"127,66 123,58 131,58\" fill=\"#ef4444\"/><text x=\"85\" y=\"126\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">(a) Solid Core</text><text x=\"85\" y=\"141\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"currentColor\">Large eddy loops → High heat</text><line x1=\"170\" y1=\"12\" x2=\"170\" y2=\"146\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><rect x=\"196\" y=\"24\" width=\"22\" height=\"84\" rx=\"2\" fill=\"rgba(16,185,129,0.12)\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"224\" y=\"24\" width=\"22\" height=\"84\" rx=\"2\" fill=\"rgba(16,185,129,0.12)\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"252\" y=\"24\" width=\"22\" height=\"84\" rx=\"2\" fill=\"rgba(16,185,129,0.12)\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"280\" y=\"24\" width=\"22\" height=\"84\" rx=\"2\" fill=\"rgba(16,185,129,0.12)\" stroke=\"currentColor\" stroke-width=\"1.6\"/><ellipse cx=\"207\" cy=\"66\" rx=\"6\" ry=\"26\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><ellipse cx=\"235\" cy=\"66\" rx=\"6\" ry=\"26\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><ellipse cx=\"263\" cy=\"66\" rx=\"6\" ry=\"26\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><ellipse cx=\"291\" cy=\"66\" rx=\"6\" ry=\"26\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><text x=\"249\" y=\"126\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#10b981\">(b) Laminated Core</text><text x=\"249\" y=\"141\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"currentColor\">Varnish insulation → Tiny loss</text></svg>",
+      "steps": [
+        "(a) **Eddy currents:** Swirling closed loops of induced current produced inside the **bulk volume** of a solid conductor whenever the magnetic flux linked with it changes. Because a solid metal block has very low resistance, large currents circulate and waste energy as Joule heat ($I^2R$).",
+        "(b) **Minimization:** Replace the solid iron core with a stack of thin **laminated sheets** insulated from each other by **varnish/lacquer** (aligned parallel to $\\vec{B}$), or cut **radial slots** in metal plates. This breaks up large current loops, drastically increasing electrical resistance and slashing eddy heat loss.",
+        "(c) **Three key applications:** (1) **Magnetic braking in high-speed trains** (smooth braking with zero mechanical wear); (2) **Electromagnetic damping** in dead-beat moving-coil galvanometers; (3) **Induction furnace** (melting metals cleanly by eddy heat) and **electric power meters**."
+      ],
+      "trap": "Remember the orientation of laminations: thin insulated sheets must be stacked **parallel** to the magnetic field lines so the insulation planes **block** the swirling current loops perpendicular to $\\vec{B}$!"
+    }
+  ]
+}
