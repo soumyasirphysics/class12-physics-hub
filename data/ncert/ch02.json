@@ -1,0 +1,350 @@
+{
+  "chapter": 2,
+  "lang": "en",
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "nc-ch02-01",
+      "bucket": "ponder",
+      "ref": "NCERT 2.5 & Points to Ponder",
+      "marks": "2M • Reasoning / A-R",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why work is zero on an equipotential surface & why surfaces never intersect",
+      "q": "Answer concisely with physical proof:\n(a) Why is no work done in moving a test charge along an equipotential surface?\n(b) Prove that the electric field $\\vec{E}$ is always perpendicular to an equipotential surface.\n(c) Why can two equipotential surfaces never intersect each other?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Between any two points $A$ and $B$ on the same equipotential surface, $V_A = V_B$. Thus $W_{AB} = q(V_B - V_A) = \\mathbf{0}$.",
+        "(b) For a small displacement $d\\vec{l}$ along the surface, $dW = -q\\vec{E}\\cdot d\\vec{l} = -qE\\,dl\\cos\\theta = 0$. Since $q, E, dl \\neq 0$, we must have $\\cos\\theta = 0 \\implies \\theta = \\mathbf{90^\\circ}$ ($\\vec{E} \\perp$ surface).",
+        "(c) If two surfaces of different potentials intersected, the point of intersection would simultaneously possess **two distinct values of electric potential** (and two directions of normal $\\vec{E}$), which is physically impossible."
+      ],
+      "trap": "Work done is zero ONLY between points on the same equipotential surface—moving a charge *from one* equipotential surface to another requires work $W = q\\Delta V$."
+    },
+    {
+      "id": "nc-ch02-02",
+      "bucket": "ponder",
+      "ref": "NCERT 2.9 & Points to Ponder",
+      "marks": "2M • Top A-R Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Zero electric field inside a hollow conductor does NOT mean zero potential",
+      "q": "Inside a uniformly charged hollow spherical conductor of radius $R$ and charge $+Q$, the electrostatic field is zero everywhere. Does this imply that the electrostatic potential inside the conductor is also zero? Justify using $E = -\\frac{dV}{dr}$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "No! $E = -\\frac{dV}{dr} = 0$ implies only that **$V$ is constant** (zero spatial gradient), NOT that $V$ equals zero.",
+        "Because zero work is done in moving a test charge from the surface ($r = R$) to any interior point ($r \\lt R$), the interior remains at the same constant potential as the surface: $V_{\\text{inside}} = V_{\\text{surface}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R} \\neq 0$."
+      ],
+      "trap": "One of CBSE's favorite Assertion–Reason traps: \"$E = 0 \\implies V = 0$\" is FALSE! $E = 0$ only guarantees $V = \\text{constant}$."
+    },
+    {
+      "id": "nc-ch02-03",
+      "bucket": "ponder",
+      "ref": "NCERT 2.10 • Dielectric Polarization",
+      "marks": "2M • Conceptual",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Why net electric field reduces to E₀/K inside a dielectric (unlike a conductor)",
+      "q": "Explain what happens when a rectangular dielectric slab is placed inside a uniform external electric field $\\vec{E}_0$. Contrast the final net electric field inside a **dielectric** with that inside a **conductor**.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "In an external field $\\vec{E}_0$, non-polar molecules develop induced dipole moments and polar molecules align with $\\vec{E}_0$. Inside the bulk, opposite ends cancel, leaving **bound surface charges** ($-\\sigma_p$ on the left face, $+\\sigma_p$ on the right face).",
+        "These bound charges produce an opposing internal polarization field $\\vec{E}_p$. Because dielectrics lack free electrons, $\\vec{E}_p$ only *partially* cancels $\\vec{E}_0$, giving a reduced net field $E_{\\text{net}} = E_0 - E_p = \\frac{E_0}{K}$ ($K \\gt 1$).",
+        "**Contrast with a conductor:** Conductors have mobile free electrons that drift until $E_p$ completely cancels $E_0$, leaving $E_{\\text{net}} = 0$ (equivalent to $K \\to \\infty$)."
+      ],
+      "trap": "Never write that dielectrics have \"free electrons that move to cancel $E_0$.\" Dielectrics have only **bound** dipole charges that stretch or align."
+    },
+    {
+      "id": "nc-ch02-04",
+      "bucket": "ponder",
+      "ref": "NCERT 2.4 & Points to Ponder",
+      "marks": "2M • Counter-Example Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Points where V = 0 with E ≠ 0, and E = 0 with V ≠ 0",
+      "q": "State one clear electrostatic configuration each where:\n(a) Electric potential $V = 0$, yet electric field $\\vec{E} \\neq 0$.\n(b) Electric field $\\vec{E} = 0$, yet electric potential $V \\neq 0$.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **$V = 0$ but $\\vec{E} \\neq 0$:** Any point on the **equatorial plane** of an electric dipole ($+q, -q$). Scalar potentials cancel ($V = \\frac{kq}{r} - \\frac{kq}{r} = 0$), while the vector fields add parallel to $-\\vec{p}$ ($E = \\frac{p}{4\\pi\\varepsilon_0 r^3} \\neq 0$).",
+        "(b) **$E = 0$ but $V \\neq 0$:** The exact **midpoint** between two equal like charges ($+q, +q$) separated by $d$ (or any point inside a charged hollow conductor). Vector fields cancel ($\\vec{E} = 0$), while scalar potentials add ($V = \\frac{4kq}{d} \\neq 0$)."
+      ],
+      "trap": "Potential $V$ is a **scalar** (adds algebraically with sign), whereas field $\\vec{E}$ is a **vector** (cancels when equal and opposite). Do not confuse the two zero conditions!"
+    },
+    {
+      "id": "nc-ch02-05",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 2.1 • Repeat Classic",
+      "marks": "3M • Two-Solution Trap",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Both points of zero electric potential for (+3×10⁻⁸ C, −2×10⁻⁸ C)",
+      "q": "Two charges $q_1 = +3 \\times 10^{-8}\\text{ C}$ and $q_2 = -2 \\times 10^{-8}\\text{ C}$ are located $15\\text{ cm}$ apart. At what point(s) on the line joining the two charges is the electric potential zero? Take the potential at infinity to be zero.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Place $q_1$ at $x = 0$ and $q_2$ at $x = 15\\text{ cm}$.",
+        "**Case 1 — Point $P_1$ between the charges ($0 \\lt x \\lt 15\\text{ cm}$):** $\\frac{kq_1}{x} + \\frac{kq_2}{15 - x} = 0 \\implies \\frac{3}{x} = \\frac{2}{15 - x} \\implies 45 - 3x = 2x \\implies \\mathbf{x = 9\\text{ cm}}$ from $q_1$ ($6\\text{ cm}$ from $q_2$).",
+        "**Case 2 — Point $P_2$ outside, closer to smaller-magnitude charge $q_2$ ($x \\gt 15\\text{ cm}$):** $\\frac{kq_1}{x} + \\frac{kq_2}{x - 15} = 0 \\implies \\frac{3}{x} = \\frac{2}{x - 15} \\implies 3x - 45 = 2x \\implies \\mathbf{x = 45\\text{ cm}}$ from $q_1$ ($30\\text{ cm}$ beyond $q_2$).",
+        "No solution exists for $x \\lt 0$ because $|q_1| \\gt |q_2|$ and $q_1$ would always be closer."
+      ],
+      "trap": "Most students stop after finding $x = 9\\text{ cm}$ and lose 1.5 marks for missing the **second zero-potential point at $45\\text{ cm}$**!"
+    },
+    {
+      "id": "nc-ch02-06",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 2.2",
+      "marks": "2M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electric potential and field at the center of a regular hexagon",
+      "q": "A regular hexagon of side $10\\text{ cm}$ has a charge of $+5\\,\\mu\\text{C}$ at each of its six vertices. Calculate the electric potential at the center of the hexagon (and state the electric field there).",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "A regular hexagon splits into $6$ equilateral triangles, so the distance from the center $O$ to every vertex equals the side length: $r = 10\\text{ cm} = 0.10\\text{ m}$.",
+        "Potential is scalar, so all $6$ positive contributions add directly: $V = 6 \\times \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r} = 6 \\times \\frac{(9 \\times 10^9)(5 \\times 10^{-6})}{0.10} = 6 \\times 4.5 \\times 10^5 = \\mathbf{2.7 \\times 10^6\\text{ V}}$.",
+        "Electric field at $O$ is **$\\vec{E} = 0$** because the fields from opposite vertex pairs are equal in magnitude and opposite in direction."
+      ],
+      "trap": "Remember the center-to-vertex distance in a regular hexagon equals its **side** ($r = a$), NOT $a/\\sqrt{2}$ (which is for a square)."
+    },
+    {
+      "id": "nc-ch02-07",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 2.4",
+      "marks": "3M • System Energy Gem",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Work required to assemble 4 alternating charges on a square & bring q₀ to center",
+      "q": "Four charges $+q, -q, +q, -q$ are placed at the four consecutive corners $A, B, C, D$ of a square of side $d$.\n(a) Find the work required to put together this arrangement.\n(b) A charge $q_0$ is brought from infinity to the center $O$ of the square (the four charges remaining fixed). How much extra work is needed?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) Total work to assemble equals the total electrostatic potential energy $U$ summed over all $\\binom{4}{2} = 6$ distinct pairs.",
+        "**4 adjacent side pairs** ($AB, BC, CD, DA$, each $+q, -q$ at distance $d$): $U_{\\text{sides}} = 4\\left(-\\frac{kq^2}{d}\\right) = -\\frac{4kq^2}{d}$.",
+        "**2 diagonal pairs** ($AC$ with $+q,+q$ and $BD$ with $-q,-q$, each at distance $d\\sqrt{2}$): $U_{\\text{diag}} = 2\\left(+\\frac{kq^2}{d\\sqrt{2}}\\right) = +\\frac{\\sqrt{2}kq^2}{d}$.",
+        "Total work: $W = U = -\\frac{q^2}{4\\pi\\varepsilon_0 d}(4 - \\sqrt{2})$ (negative sign means the system releases energy / external agent does negative work).",
+        "(b) At center $O$ (distance $d/\\sqrt{2}$ from all corners): $V_O = \\frac{k}{d/\\sqrt{2}}(+q - q + q - q) = 0 \\implies W_{\\text{extra}} = q_0 V_O = \\mathbf{0}$."
+      ],
+      "trap": "Do NOT double-count pairs (there are $6$ pairs, NOT $12$!), and remember the work needed to *separate* the charges back to $\\infty$ is $-U = +\\frac{q^2}{4\\pi\\varepsilon_0 d}(4 - \\sqrt{2})$."
+    },
+    {
+      "id": "nc-ch02-08",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 2.8",
+      "marks": "3M • Dielectric Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Parallel-plate capacitor with a partial dielectric slab (t = 3d/4)",
+      "q": "A parallel-plate capacitor has capacitance $C_0$ in air with plate separation $d$. A dielectric slab of dielectric constant $K$ and thickness $t = \\frac{3}{4}d$ (same plate area $A$) is inserted between the plates. Express the new capacitance $C$ in terms of $C_0$ and $K$. What happens if the slab is instead a **metal** plate of the same thickness?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 166\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"68\" y1=\"26\" x2=\"68\" y2=\"124\" stroke=\"#ef4444\" stroke-width=\"4.5\"/><line x1=\"244\" y1=\"26\" x2=\"244\" y2=\"124\" stroke=\"#3b82f6\" stroke-width=\"4.5\"/><text x=\"51\" y=\"45\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"51\" y=\"80\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"51\" y=\"115\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"252\" y=\"45\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"252\" y=\"80\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"252\" y=\"115\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><rect x=\"90\" y=\"28\" width=\"132\" height=\"94\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"95\" y=\"44\" font-size=\"12\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"95\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"208\" y=\"44\" font-size=\"12\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"208\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#ef4444\">+</text><line x1=\"71\" y1=\"75\" x2=\"88\" y2=\"75\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><polygon points=\"90,75 84,72 84,78\" fill=\"#3b82f6\"/><line x1=\"224\" y1=\"75\" x2=\"241\" y2=\"75\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><polygon points=\"243,75 237,72 237,78\" fill=\"#3b82f6\"/><text x=\"72\" y=\"19\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">E₀</text><text x=\"227\" y=\"19\" font-size=\"10\" font-weight=\"700\" fill=\"#3b82f6\">E₀</text><text x=\"156\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">Dielectric (K)</text><text x=\"156\" y=\"87\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#f59e0b\">E = E₀ / K</text><line x1=\"90\" y1=\"136\" x2=\"222\" y2=\"136\" stroke=\"#f59e0b\" stroke-width=\"1.4\"/><text x=\"156\" y=\"133\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">t = 3d / 4</text><line x1=\"68\" y1=\"154\" x2=\"244\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"68\" y1=\"149\" x2=\"68\" y2=\"159\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"244\" y1=\"149\" x2=\"244\" y2=\"159\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"156\" y=\"151\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">d (air gap = d / 4)</text></svg>",
+      "steps": [
+        "Total potential difference splits across the air gap $(d - t)$ with field $E_0$ and the dielectric slab $t$ with reduced field $E_0/K$: $V = E_0(d - t) + \\frac{E_0}{K}t = \\frac{\\sigma}{\\varepsilon_0}\\left(d - t + \\frac{t}{K}\\right)$.",
+        "Since $C = \\frac{Q}{V} = \\frac{\\sigma A}{V}$, we get $C = \\frac{\\varepsilon_0 A}{d - t + \\frac{t}{K}}$.",
+        "Substituting $t = \\frac{3d}{4}$ and air gap $d - t = \\frac{d}{4}$: $C = \\frac{\\varepsilon_0 A}{\\frac{d}{4} + \\frac{3d}{4K}} = \\frac{4K}{K + 3}\\left(\\frac{\\varepsilon_0 A}{d}\\right) = \\mathbf{\\frac{4K}{K + 3}C_0}$.",
+        "**If a metal slab ($K \\to \\infty$):** $\\frac{t}{K} \\to 0$, so $C = \\frac{\\varepsilon_0 A}{d - 3d/4} = \\mathbf{4C_0}$."
+      ],
+      "trap": "Never multiply $C_0$ directly by $K$ when the slab fills only *part* of the gap! Quick sanity check: setting $K = 1$ must return $C = C_0$."
+    },
+    {
+      "id": "nc-ch02-09",
+      "bucket": "numerical",
+      "ref": "NCERT Solved Example 2.9 • Network Classic",
+      "marks": "3M • Top Circuit Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "4-capacitor network (three 10 μF in series, one 10 μF in parallel across 500 V)",
+      "q": "Four identical $10\\,\\mu\\text{F}$ capacitors are connected to a $500\\text{ V}$ DC supply as shown in the figure. Determine:\n(a) the equivalent capacitance of the network across $AD$, and\n(b) the charge stored on each capacitor.",
+      "qSvg": "<svg viewBox=\"0 0 330 188\" width=\"100%\" style=\"max-width:345px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"90,71 90,34 160,34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"170,34 240,34 240,71\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"81\" x2=\"90\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"240\" y1=\"81\" x2=\"240\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"118\" x2=\"160\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"118\" x2=\"240\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"90,118 90,158 161,158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"169,158 240,158 240,118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"76\" y1=\"71\" x2=\"104\" y2=\"71\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"76\" y1=\"81\" x2=\"104\" y2=\"81\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"48\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"48\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"226\" y1=\"71\" x2=\"254\" y2=\"71\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"226\" y1=\"81\" x2=\"254\" y2=\"81\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><line x1=\"160\" y1=\"104\" x2=\"160\" y2=\"132\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"170\" y1=\"104\" x2=\"170\" y2=\"132\" stroke=\"#10b981\" stroke-width=\"2.6\"/><line x1=\"161\" y1=\"145\" x2=\"161\" y2=\"171\" stroke=\"#ef4444\" stroke-width=\"2\"/><line x1=\"169\" y1=\"151\" x2=\"169\" y2=\"165\" stroke=\"#ef4444\" stroke-width=\"3.6\"/><circle cx=\"90\" cy=\"118\" r=\"3\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"118\" r=\"3\" fill=\"currentColor\"/><text x=\"14\" y=\"80\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">C₁ = 10 μF</text><text x=\"165\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">C₂ = 10 μF</text><text x=\"260\" y=\"80\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">C₃ = 10 μF</text><text x=\"165\" y=\"96\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">C₄ = 10 μF</text><text x=\"165\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#ef4444\">500 V</text><text x=\"148\" y=\"152\" font-size=\"10\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"174\" y=\"152\" font-size=\"11\" font-weight=\"800\" fill=\"#ef4444\">−</text><text x=\"73\" y=\"123\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">A</text><text x=\"75\" y=\"34\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">B</text><text x=\"247\" y=\"34\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">C</text><text x=\"247\" y=\"123\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">D</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) **$C_1, C_2, C_3$ are in series** along path $A$-$B$-$C$-$D$: $\\frac{1}{C_s} = \\frac{1}{10} + \\frac{1}{10} + \\frac{1}{10} = \\frac{3}{10} \\implies C_s = \\frac{10}{3}\\,\\mu\\text{F}$.",
+        "This branch is in **parallel with $C_4$** across $AD$: $C_{\\text{eq}} = C_s + C_4 = \\frac{10}{3} + 10 = \\mathbf{\\frac{40}{3}\\,\\mu\\text{F} \\approx 13.3\\,\\mu\\text{F}}$.",
+        "(b) **Charge on $C_4$** (full $500\\text{ V}$ across it): $q_4 = C_4 V = (10 \\times 10^{-6})(500) = \\mathbf{5.0 \\times 10^{-3}\\text{ C}}$ ($5\\text{ mC}$).",
+        "**Charge on each of $C_1, C_2, C_3$** (equal in series): $q_1 = q_2 = q_3 = C_s V = \\left(\\frac{10}{3} \\times 10^{-6}\\right)(500) = \\mathbf{1.67 \\times 10^{-3}\\text{ C}}$ ($\\approx 1.67\\text{ mC}$; $500/3 \\approx 166.7\\text{ V}$ across each)."
+      ],
+      "trap": "In a series branch, do NOT divide the charge by $3$! Each series capacitor carries the **exact same charge** $q = C_s V$—it is the *voltage* $500\\text{ V}$ that divides equally ($500/3\\text{ V}$ each)."
+    },
+    {
+      "id": "nc-ch02-10",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 2.11 • Energy-Loss Staple",
+      "marks": "3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electrostatic energy lost when sharing charge with an uncharged capacitor",
+      "q": "A $600\\text{ pF}$ capacitor is charged by a $200\\text{ V}$ supply. It is then disconnected from the supply and connected across another uncharged $600\\text{ pF}$ capacitor. How much electrostatic energy is lost in the process, and where does it go?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Initial energy ($C_1 = 600\\text{ pF} = 6 \\times 10^{-10}\\text{ F}$, $V_1 = 200\\text{ V}$): $U_i = \\frac{1}{2}C_1 V_1^2 = \\frac{1}{2}(6 \\times 10^{-10})(200)^2 = 1.2 \\times 10^{-5}\\text{ J}$.",
+        "By charge conservation, the common final potential is: $V_c = \\frac{C_1 V_1 + C_2(0)}{C_1 + C_2} = \\frac{600(200)}{1200} = 100\\text{ V}$.",
+        "Final energy stored across both capacitors: $U_f = \\frac{1}{2}(C_1 + C_2)V_c^2 = \\frac{1}{2}(12 \\times 10^{-10})(100)^2 = 0.6 \\times 10^{-5}\\text{ J}$.",
+        "Energy lost: $\\Delta U = U_i - U_f = 1.2 \\times 10^{-5} - 0.6 \\times 10^{-5} = \\mathbf{6.0 \\times 10^{-6}\\text{ J}}$ ($6\\,\\mu\\text{J}$, exactly $50\\%$ lost as **heat and electromagnetic radiation** during transient current flow)."
+      ],
+      "trap": "Verify using the shortcut formula $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$. Never assume energy is conserved when charge is shared between capacitors—only **total charge** is conserved!"
+    },
+    {
+      "id": "nc-ch02-11",
+      "bucket": "graph",
+      "ref": "NCERT Fig. 2.4 • Mandatory Plot",
+      "marks": "2M • Board Graph Repeat",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Comparison graph: E (∝ 1/r²) vs. V (∝ 1/r) for a positive point charge",
+      "q": "On the same set of axes, sketch how the magnitude of electric field $E$ and electrostatic potential $V$ vary with distance $r$ from a positive point charge $+q$. Identify which curve lies higher for (i) $r \\lt 1$ and (ii) $r \\gt 1$ (in consistent units where $E = V$ at $r = 1$).",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 175\" width=\"100%\" style=\"max-width:345px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"44\" y1=\"144\" x2=\"304\" y2=\"144\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"144\" x2=\"44\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"304,144 296,140 296,148\" fill=\"currentColor\"/><polygon points=\"44,16 40,24 48,24\" fill=\"currentColor\"/><polyline points=\"87,24 102,54 116,72 152,96 188,108 224,115 260,120 289,123\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.5\"/><polyline points=\"99,23 105,44 116,72 134,98 152,112 188,126 224,132 260,136 289,138\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><line x1=\"116\" y1=\"72\" x2=\"116\" y2=\"144\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><circle cx=\"116\" cy=\"72\" r=\"4\" fill=\"#f59e0b\"/><text x=\"12\" y=\"25\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">E, V</text><text x=\"296\" y=\"160\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">r</text><text x=\"34\" y=\"159\" font-size=\"10.5\" fill=\"currentColor\">0</text><text x=\"103\" y=\"160\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">r = 1</text><text x=\"125\" y=\"68\" font-size=\"9.5\" font-weight=\"700\" fill=\"#f59e0b\">Intersection (E = V)</text><text x=\"196\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#10b981\">V ∝ 1 / r</text><text x=\"196\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#3b82f6\">E ∝ 1 / r²</text></svg>",
+      "steps": [
+        "For a point charge $+q$: $V = \\frac{kq}{r} \\propto \\frac{1}{r}$ and $E = \\frac{kq}{r^2} \\propto \\frac{1}{r^2}$. Both approach $\\infty$ as $r \\to 0$ and approach $0$ asymptotically as $r \\to \\infty$.",
+        "The two curves intersect at $r = 1$ unit (where $1/r^2 = 1/r = 1$).",
+        "**For $r \\lt 1$:** $E$ falls more steeply, so **$E \\gt V$** ($E$ curve lies **above** $V$). **For $r \\gt 1$:** $1/r^2 \\lt 1/r$, so **$V \\gt E$** ($V$ curve lies **above** $E$)."
+      ],
+      "trap": "Students frequently swap the two curves! Always check at large $r$: the steeper drop ($E \\propto 1/r^2$) MUST sit *below* $V \\propto 1/r$ for $r \\gt 1$."
+    },
+    {
+      "id": "nc-ch02-12",
+      "bucket": "graph",
+      "ref": "NCERT Figs. 2.9–2.11 & Ex. 2.3",
+      "marks": "3M • Mandatory Drawing Set",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Equipotential surfaces: uniform E, single +q charge, and electric dipole",
+      "q": "Sketch the equipotential surfaces for (a) a uniform electric field along $+x$, (b) a single positive point charge $+q$, and (c) an electric dipole ($+q, -q$). Explain how surface spacing reveals the strength of $\\vec{E}$ in each case.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 360 138\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"36\" x2=\"104\" y2=\"36\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"104,36 97,33 97,39\" fill=\"#3b82f6\"/><line x1=\"14\" y1=\"64\" x2=\"104\" y2=\"64\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"104,64 97,61 97,67\" fill=\"#3b82f6\"/><line x1=\"14\" y1=\"92\" x2=\"104\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"104,92 97,89 97,95\" fill=\"#3b82f6\"/><line x1=\"34\" y1=\"20\" x2=\"34\" y2=\"108\" stroke=\"#10b981\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"108\" stroke=\"#10b981\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"86\" y1=\"20\" x2=\"86\" y2=\"108\" stroke=\"#10b981\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"59\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">(a) Uniform E</text><line x1=\"118\" y1=\"12\" x2=\"118\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-width=\"1\"/><circle cx=\"178\" cy=\"64\" r=\"46\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"178\" cy=\"64\" r=\"29\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"178\" cy=\"64\" r=\"16\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"178\" y1=\"14\" x2=\"178\" y2=\"114\" stroke=\"#3b82f6\" stroke-width=\"1.1\"/><line x1=\"128\" y1=\"64\" x2=\"228\" y2=\"64\" stroke=\"#3b82f6\" stroke-width=\"1.1\"/><circle cx=\"178\" cy=\"64\" r=\"8\" fill=\"#ef4444\"/><text x=\"178\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">+</text><text x=\"178\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">(b) Point +q (dr ↑)</text><line x1=\"238\" y1=\"12\" x2=\"238\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-width=\"1\"/><ellipse cx=\"270\" cy=\"64\" rx=\"22\" ry=\"25\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><ellipse cx=\"276\" cy=\"64\" rx=\"11\" ry=\"12\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/><ellipse cx=\"332\" cy=\"64\" rx=\"22\" ry=\"25\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><ellipse cx=\"326\" cy=\"64\" rx=\"11\" ry=\"12\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/><line x1=\"301\" y1=\"22\" x2=\"301\" y2=\"108\" stroke=\"#f59e0b\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"301\" y=\"17\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#f59e0b\">V = 0</text><circle cx=\"278\" cy=\"64\" r=\"6.5\" fill=\"#ef4444\"/><text x=\"278\" y=\"67.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">+</text><circle cx=\"324\" cy=\"64\" r=\"6.5\" fill=\"#3b82f6\"/><text x=\"324\" y=\"67.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">−</text><text x=\"301\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">(c) Dipole (crowded inside)</text></svg>",
+      "steps": [
+        "From $E = -\\frac{dV}{dr}$, for a fixed potential step $|dV|$, surface spacing obeys $dr \\propto \\frac{1}{E}$ (surfaces **crowd together** where $E$ is stronger).",
+        "(a) **Uniform $\\vec{E}$:** Parallel, **equally spaced** flat planes strictly perpendicular to $\\vec{E}$ (spacing constant since $E$ is uniform).",
+        "(b) **Point charge $+q$:** Concentric spherical shells whose **spacing increases outward** as $E \\propto 1/r^2$ weakens.",
+        "(c) **Electric dipole ($+q, -q$):** Closed oval surfaces **crowded closer in the region between the two charges** (strongest $\\vec{E}$) and spaced farther apart on the outer sides, with the perpendicular bisector plane at $V = 0$."
+      ],
+      "trap": "Drawing evenly spaced concentric circles for a point charge costs marks! Show visibly **wider radial gaps** as you move outward from $+q$."
+    },
+    {
+      "id": "nc-ch02-13",
+      "bucket": "graph",
+      "ref": "NCERT 2.4 & Case-Study Plot",
+      "marks": "3M / 4M • Graph & Case Trigger",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Electrostatic potential V vs. radial distance r for a thin spherical shell",
+      "q": "Plot the variation of electrostatic potential $V$ with radial distance $r$ from the center of a uniformly charged thin spherical shell of radius $R$ and charge $+Q$. Contrast its continuity at $r = R$ with the $E$ vs. $r$ graph from Chapter 1.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 320 165\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"42\" y1=\"138\" x2=\"298\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"138\" x2=\"42\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"298,138 290,134 290,142\" fill=\"currentColor\"/><polygon points=\"42,18 38,26 46,26\" fill=\"currentColor\"/><line x1=\"116\" y1=\"46\" x2=\"116\" y2=\"138\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"42\" y1=\"46\" x2=\"116\" y2=\"46\" stroke=\"#10b981\" stroke-width=\"3\"/><polyline points=\"116,46 138,67 160,81 190,92 227,101 264,107 286,110\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.6\"/><circle cx=\"116\" cy=\"46\" r=\"3.8\" fill=\"#10b981\"/><text x=\"20\" y=\"24\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">V</text><text x=\"292\" y=\"155\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">r</text><text x=\"34\" y=\"153\" font-size=\"10.5\" fill=\"currentColor\">0</text><text x=\"103\" y=\"154\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">r = R</text><text x=\"48\" y=\"37\" font-size=\"9.8\" font-weight=\"700\" fill=\"#10b981\">V = Q / (4πε₀R) (const.)</text><text x=\"176\" y=\"76\" font-size=\"11\" font-weight=\"700\" fill=\"#10b981\">V ∝ 1 / r</text><text x=\"49\" y=\"96\" font-size=\"9.5\" fill=\"currentColor\">Inside: E = 0,</text><text x=\"49\" y=\"109\" font-size=\"9.5\" fill=\"currentColor\">but V ≠ 0!</text></svg>",
+      "steps": [
+        "**Inside the shell ($0 \\le r \\le R$):** Since $E = -\\frac{dV}{dr} = 0$, the potential stays constant and equal to its surface value: $V = \\mathbf{\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R}}$ (horizontal flat plateau).",
+        "**Outside the shell ($r \\gt R$):** The shell acts like a point charge $+Q$ at the center: $V = \\mathbf{\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r}} \\propto \\frac{1}{r}$.",
+        "**Continuity contrast:** Unlike $E(r)$, which jumps discontinuously from $0$ to $\\frac{Q}{4\\pi\\varepsilon_0 R^2}$ at $r = R$, **$V(r)$ is continuous everywhere** (only its slope changes sharply at $r = R$)."
+      ],
+      "trap": "Do NOT drop $V$ to zero inside the shell ($r \\lt R$)! Dropping to zero at $r = R$ is the $E(r)$ graph, NOT the $V(r)$ graph."
+    },
+    {
+      "id": "nc-ch02-14",
+      "bucket": "exemplar",
+      "ref": "NCERT 2.12 & Exemplar • #1 Board Matrix",
+      "marks": "3M / 5M • Guaranteed Comparison",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Dielectric slab inserted: Battery CONNECTED vs. Battery DISCONNECTED",
+      "q": "A parallel-plate air capacitor is charged by a battery of potential $V_0$. A dielectric slab of constant $K \\gt 1$ is then inserted to completely fill the gap. State clearly how **Capacitance ($C$), Charge ($Q$), Potential ($V$), Electric field ($E$), and Stored energy ($U$)** change when:\n(a) the battery remains **connected**, and\n(b) the battery is **disconnected** before insertion.",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "(a) **Battery CONNECTED ($V = V_0$ fixed):** $C \\to \\mathbf{KC}$ (increases) | $V \\to \\mathbf{V_0}$ (unchanged) | $E = V/d \\to \\mathbf{E_0}$ (unchanged) | $Q = CV \\to \\mathbf{KQ_0}$ (increases; battery pushes extra charge) | $U = \\frac{1}{2}CV^2 \\to \\mathbf{KU_0}$ (increases $K$ times).",
+        "(b) **Battery DISCONNECTED ($Q = Q_0$ fixed):** $C \\to \\mathbf{KC}$ (increases) | $Q \\to \\mathbf{Q_0}$ (unchanged; isolated plates) | $V = Q/C \\to \\mathbf{V_0 / K}$ (decreases) | $E = V/d \\to \\mathbf{E_0 / K}$ (decreases) | $U = \\frac{Q^2}{2C} \\to \\mathbf{U_0 / K}$ (decreases $K$ times; positive work done pulling the slab in)."
+      ],
+      "trap": "Pick the right energy formula: use $U = \\frac{1}{2}CV^2$ when $V$ is fixed ($U \\uparrow$), and use $U = \\frac{Q^2}{2C}$ when $Q$ is fixed ($U \\downarrow$)."
+    },
+    {
+      "id": "nc-ch02-15",
+      "bucket": "exemplar",
+      "ref": "NCERT Exemplar Ch 2 • Axis-Swap Trap",
+      "marks": "2M / 3M • Topper Differentiator",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "V vs. q graph trap: series vs. parallel combination & energy stored",
+      "q": "The $V$–$q$ graph below shows two straight lines $A$ and $B$ for the **series** and **parallel** combinations of two unequal capacitors $C_1$ and $C_2$. (a) Identify which line represents the **parallel** combination and justify. (b) How is the energy stored at a given charge determined from this graph?",
+      "qSvg": "<svg viewBox=\"0 0 320 165\" width=\"100%\" style=\"max-width:335px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"46\" y1=\"136\" x2=\"294\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"136\" x2=\"46\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polygon points=\"294,136 286,132 286,140\" fill=\"currentColor\"/><polygon points=\"46,18 42,26 50,26\" fill=\"currentColor\"/><line x1=\"46\" y1=\"136\" x2=\"170\" y2=\"32\" stroke=\"#ef4444\" stroke-width=\"2.6\"/><line x1=\"46\" y1=\"136\" x2=\"268\" y2=\"56\" stroke=\"#3b82f6\" stroke-width=\"2.6\"/><text x=\"176\" y=\"36\" font-size=\"12\" font-weight=\"800\" fill=\"#ef4444\">Line A</text><text x=\"272\" y=\"60\" font-size=\"12\" font-weight=\"800\" fill=\"#3b82f6\">Line B</text><text x=\"12\" y=\"25\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">V</text><text x=\"282\" y=\"153\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">q</text><text x=\"35\" y=\"152\" font-size=\"10.5\" fill=\"currentColor\">0</text><text x=\"108\" y=\"154\" font-size=\"10\" fill=\"currentColor\">Charge stored (q) →</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) Check the axes carefully! **$V$ is on the y-axis and $q$ is on the x-axis**, so from $V = \\left(\\frac{1}{C}\\right)q$, the **slope equals $\\frac{1}{C}$** (inversely proportional to capacitance!).",
+        "Since $C_{\\text{parallel}} = C_1 + C_2 \\gt C_{\\text{series}} = \\frac{C_1 C_2}{C_1 + C_2}$, the parallel combination has the **smaller slope**.",
+        "Line **$B$** is less steep (smaller slope $\\implies$ larger $C$), so **Line $B$ = Parallel combination** and **Line $A$ = Series combination**.",
+        "(b) The **area under the $V$–$q$ line** (shaded triangle $\\frac{1}{2}qV = \\frac{1}{2}CV^2 = \\frac{q^2}{2C}$) equals the **electrostatic energy stored**."
+      ],
+      "trap": "60% of students memorize \"steeper line = parallel\" blindly—that holds ONLY for **$q$–$V$** graphs! Whenever **$V$ is on the y-axis**, the **gentler line ($B$)** has the larger capacitance."
+    },
+    {
+      "id": "nc-ch02-16",
+      "bucket": "exemplar",
+      "ref": "NCERT 2.9 & Exemplar • Corona Discharge Link",
+      "marks": "2M / 3M • High-Frequency Twist",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Two charged spheres connected by a wire: σ₁/σ₂ and sharp-tip discharge",
+      "q": "Two insulated conducting spheres of radii $R_1$ and $R_2$ ($R_1 \\gt R_2$) are widely separated and connected by a long, thin conducting wire. Derive the ratio of their (a) final charges ($q_1 / q_2$), (b) surface charge densities ($\\sigma_1 / \\sigma_2$), and (c) surface electric fields ($E_1 / E_2$). Why does charge leak faster from sharp pointed tips?",
+      "qSvg": "",
+      "svg": "",
+      "steps": [
+        "Charge flows until both spheres reach the **same common potential**: $V_1 = V_2 \\implies \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1}{R_1} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_2}{R_2}$.",
+        "(a) **Charge ratio:** $\\frac{q_1}{q_2} = \\mathbf{\\frac{R_1}{R_2}}$ (the larger sphere holds *more* charge).",
+        "(b) **Surface charge density ratio:** Since $\\sigma = \\frac{q}{4\\pi R^2}$, $\\frac{\\sigma_1}{\\sigma_2} = \\frac{q_1}{q_2}\\left(\\frac{R_2}{R_1}\\right)^2 = \\frac{R_1}{R_2}\\cdot\\frac{R_2^2}{R_1^2} = \\mathbf{\\frac{R_2}{R_1}}$.",
+        "(c) **Surface field ratio:** Since $E = \\frac{\\sigma}{\\varepsilon_0}$, $\\frac{E_1}{E_2} = \\frac{\\sigma_1}{\\sigma_2} = \\mathbf{\\frac{R_2}{R_1}}$. Thus a **sharp tip** (very small local radius $R$) develops extremely high $\\sigma$ and $E$, ionizing surrounding air and causing **corona discharge**."
+      ],
+      "trap": "Notice the flip: the **larger** sphere gets more total charge ($q \\propto R$), while the **smaller** sphere gets higher surface charge density and stronger field ($\\sigma, E \\propto 1/R$)."
+    }
+  ]
+}
