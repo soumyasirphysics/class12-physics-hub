@@ -1,19 +1,106 @@
 {
   "defaultChapter": "ch09-ray-optics",
   "chapters": [
-    { "id": "ch01-charges-fields", "num": "CH 1", "title": "Electric Charges & Fields", "unit": "Unit I: Electrostatics", "ready": true },
-    { "id": "ch02-potential-cap", "num": "CH 2", "title": "Electrostatic Potential & Capacitance", "unit": "Unit I: Electrostatics", "ready": true },
-    { "id": "ch03-current-elec", "num": "CH 3", "title": "Current Electricity", "unit": "Unit II: Current Electricity", "ready": true },
-    { "id": "ch04-moving-charges", "num": "CH 4", "title": "Moving Charges & Magnetism", "unit": "Unit III: Magnetic Effects of Current", "ready": true },
-    { "id": "ch05-magnetism-matter", "num": "CH 5", "title": "Magnetism & Matter", "unit": "Unit III: Magnetic Effects of Current", "ready": true },
-    { "id": "ch06-emi", "num": "CH 6", "title": "Electromagnetic Induction", "unit": "Unit IV: EMI & AC", "ready": true },
-    { "id": "ch07-ac", "num": "CH 7", "title": "Alternating Current", "unit": "Unit IV: EMI & AC", "ready": true },
-    { "id": "ch08-em-waves", "num": "CH 8", "title": "Electromagnetic Waves", "unit": "Unit V: EM Waves", "ready": true },
-    { "id": "ch09-ray-optics", "num": "CH 9", "title": "Ray Optics & Optical Instruments", "unit": "Unit VI: Optics", "ready": true },
-    { "id": "ch10-wave-optics", "num": "CH 10", "title": "Wave Optics", "unit": "Unit VI: Optics", "ready": true },
-    { "id": "ch11-dual-nature", "num": "CH 11", "title": "Dual Nature of Radiation & Matter", "unit": "Unit VII: Dual Nature", "ready": true },
-    { "id": "ch12-atoms", "num": "CH 12", "title": "Atoms", "unit": "Unit VIII: Atoms & Nuclei", "ready": true },
-    { "id": "ch13-nuclei", "num": "CH 13", "title": "Nuclei", "unit": "Unit VIII: Atoms & Nuclei", "ready": true },
-    { "id": "ch14-semiconductors", "num": "CH 14", "title": "Semiconductor Electronics", "unit": "Unit IX: Electronic Devices", "ready": true }
+    {
+      "id": "ch01-charges-fields",
+      "num": "CH 1",
+      "title": "Electric Charges & Fields",
+      "unit": "Unit I: Electrostatics",
+      "ready": true
+    },
+    {
+      "id": "ch02-potential-cap",
+      "num": "CH 2",
+      "title": "Electrostatic Potential & Capacitance",
+      "unit": "Unit I: Electrostatics",
+      "ready": true
+    },
+    {
+      "id": "ch03-current-elec",
+      "num": "CH 3",
+      "title": "Current Electricity",
+      "unit": "Unit II: Current Electricity",
+      "ready": true
+    },
+    {
+      "id": "ch04-moving-charges",
+      "num": "CH 4",
+      "title": "Moving Charges & Magnetism",
+      "unit": "Unit III: Magnetic Effects of Current",
+      "ready": true
+    },
+    {
+      "id": "ch05-magnetism-matter",
+      "num": "CH 5",
+      "title": "Magnetism & Matter",
+      "unit": "Unit III: Magnetic Effects of Current",
+      "ready": true
+    },
+    {
+      "id": "ch06-emi",
+      "num": "CH 6",
+      "title": "Electromagnetic Induction",
+      "unit": "Unit IV: EMI & AC",
+      "ready": true
+    },
+    {
+      "id": "ch07-ac",
+      "num": "CH 7",
+      "title": "Alternating Current",
+      "unit": "Unit IV: EMI & AC",
+      "ready": true
+    },
+    {
+      "id": "ch08-em-waves",
+      "num": "CH 8",
+      "title": "Electromagnetic Waves",
+      "unit": "Unit V: EM Waves",
+      "ready": true
+    },
+    {
+      "id": "ch09-ray-optics",
+      "num": "CH 9",
+      "title": "Ray Optics & Optical Instruments",
+      "unit": "Unit VI: Optics",
+      "ready": true
+    },
+    {
+      "id": "ch10-wave-optics",
+      "num": "CH 10",
+      "title": "Wave Optics",
+      "unit": "Unit VI: Optics",
+      "ready": true
+    },
+    {
+      "id": "ch11-dual-nature",
+      "num": "CH 11",
+      "title": "Dual Nature of Radiation & Matter",
+      "unit": "Unit VII: Dual Nature",
+      "ready": true
+    },
+    {
+      "id": "ch12-atoms",
+      "num": "CH 12",
+      "title": "Atoms",
+      "unit": "Unit VIII: Atoms & Nuclei",
+      "ready": true
+    },
+    {
+      "id": "ch13-nuclei",
+      "num": "CH 13",
+      "title": "Nuclei",
+      "unit": "Unit VIII: Atoms & Nuclei",
+      "ready": true
+    },
+    {
+      "id": "ch14-semiconductors",
+      "num": "CH 14",
+      "title": "Semiconductor Electronics",
+      "unit": "Unit IX: Electronic Devices",
+      "ready": true
+    }
+  ],
+  "ncertChapters": [
+    1
   ]
 }
