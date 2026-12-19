@@ -192,23 +192,24 @@
     {
       "id": "nc-ch01-10",
       "bucket": "exemplar",
-      "ref": "NCERT Exemplar অধ্যায় ১ • প্রতিসাম্যের অঙ্ক",
+      "ref": "NCERT অনুশীলনী 1.18 ও Exemplar • ঘনক প্রতিসাম্য",
       "marks": "3M • 95+ পার্থক্যকারী",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "title": "ঘনকের একটি তলের ফ্লাক্স: আধান কেন্দ্রে বনাম শীর্ষবিন্দুতে (Corner)",
-      "q": "$a$ বাহুবিশিষ্ট একটি ঘনকের (ক) ঠিক কেন্দ্রে এবং (খ) একটি **শীর্ষবিন্দুতে (Corner)** $+q$ বিন্দু আধান রাখা আছে। উভয় ক্ষেত্রে ঘনকের **প্রতিটি** তলের মধ্য দিয়ে অতিক্রান্ত তড়িৎ ফ্লাক্স নির্ণয় করো।",
-      "svg": "",
+      "title": "কাল্পনিক ঘনক প্রতিসাম্য: 10 cm বর্গক্ষেত্রের 5 cm ওপরে আধান বনাম শীর্ষবিন্দুতে আধান",
+      "q": "(ক) **NCERT অনুশীলনী 1.18:** $10\\text{ cm}$ বাহুবিশিষ্ট একটি বর্গক্ষেত্রের কেন্দ্রের ঠিক $5\\text{ cm}$ ওপরে $+10\\,\\mu\\text{C}$ বিন্দু আধান রাখা আছে। বর্গক্ষেত্রটির মধ্য দিয়ে অতিক্রান্ত তড়িৎ ফ্লাক্স নির্ণয় করো।\n(খ) **Exemplar মোড়:** একটি $+q$ আধানকে যদি $a$ বাহুবিশিষ্ট ঘনকের একটি **শীর্ষবিন্দুতে (Corner)** রাখা হয়, তবে ঘনকের প্রতিটি তলের মধ্য দিয়ে তড়িৎ ফ্লাক্স কত হবে?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 176\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"82,146 170,146 204,120 116,120\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><polygon points=\"82,58 170,58 204,32 116,32\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"82\" y1=\"146\" x2=\"82\" y2=\"58\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"146\" x2=\"170\" y2=\"58\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"204\" y1=\"120\" x2=\"204\" y2=\"32\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"116\" y1=\"120\" x2=\"116\" y2=\"32\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"143\" y1=\"89\" x2=\"143\" y2=\"133\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/><circle cx=\"143\" cy=\"133\" r=\"2.6\" fill=\"#3b82f6\"/><circle cx=\"143\" cy=\"89\" r=\"4.5\" fill=\"#ef4444\"/><text x=\"152\" y=\"88\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ef4444\">+q (+10 μC)</text><text x=\"149\" y=\"115\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">5 cm</text><text x=\"108\" y=\"163\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 cm</text><text x=\"195\" y=\"142\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 cm</text><text x=\"212\" y=\"54\" font-size=\"10\" fill=\"currentColor\">কাল্পনিক 10 cm</text><text x=\"212\" y=\"67\" font-size=\"10\" fill=\"currentColor\">গাউসীয় ঘনক</text><text x=\"212\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">Φ_তল = q / 6ε₀</text></svg>",
       "steps": [
-        "(ক) **আধান কেন্দ্রে:** ৬টি তলই প্রতিসম হওয়ায় প্রতিটি তলের মধ্য দিয়ে ফ্লাক্স $\\Phi_{\\text{face}} = \\mathbf{\\frac{q}{6\\varepsilon_0}}$।",
-        "(খ) **আধান শীর্ষবিন্দুতে:** $8$ টি অভিন্ন ঘনক পাশাপাশি সাজালে ওই শীর্ষবিন্দুটি $2a \\times 2a \\times 2a$ বৃহৎ ঘনকের ঠিক কেন্দ্রে আসে। ফলে মূল ঘনকটির মধ্য দিয়ে মোট ফ্লাক্স $\\Phi_{\\text{cube}} = \\frac{q}{8\\varepsilon_0}$।",
-        "**শীর্ষবিন্দু স্পর্শকারী ৩টি তলের** ক্ষেত্রে $\\vec{E}$ তলের সমতলেই অবস্থিত ($\\vec{E} \\perp \\Delta\\vec{S}$), তাই এই ৩টি তলের ফ্লাক্স $\\Phi = \\mathbf{0}$।",
-        "বাকি সম্পূর্ণ ফ্লাক্স $\\frac{q}{8\\varepsilon_0}$ **অসংলগ্ন বিপরীত ৩টি তলের** মধ্যে সমানভাবে ভাগ হয়ে যায়: $\\Phi_{\\text{opp}} = \\frac{1}{3}\\left(\\frac{q}{8\\varepsilon_0}\\right) = \\mathbf{\\frac{q}{24\\varepsilon_0}}$।"
+        "(ক) $10\\text{ cm} \\times 10\\text{ cm}$ বর্গক্ষেত্রটিকে $10\\text{ cm}$ বাহুবিশিষ্ট একটি **কাল্পনিক গাউসীয় ঘনকের** নিচের তল হিসেবে কল্পনা করো। যেহেতু আধানটি $5\\text{ cm} = \\frac{10\\text{ cm}}{2}$ উচ্চতায় আছে, তাই $+q$ ঠিক এই ঘনকের কেন্দ্রে অবস্থিত।",
+        "প্রতিসাম্য অনুযায়ী ৬টি তলের মধ্য দিয়ে সমান ফ্লাক্স নির্গত হয়: $\\Phi_{\\text{বর্গক্ষেত্র}} = \\frac{q}{6\\varepsilon_0} = \\frac{10 \\times 10^{-6}}{6 \\times 8.854 \\times 10^{-12}} \\approx \\mathbf{1.88 \\times 10^5\\text{ N m}^2\\text{C}^{-1}}$।",
+        "(খ) **আধান শীর্ষবিন্দুতে:** $8$ টি অভিন্ন ঘনক পাশাপাশি সাজালে ওই শীর্ষবিন্দুটি $2a \\times 2a \\times 2a$ বৃহৎ ঘনকের কেন্দ্রে আসে, ফলে মূল ঘনকটির মধ্য দিয়ে মোট ফ্লাক্স $\\Phi_{\\text{ঘনক}} = \\frac{q}{8\\varepsilon_0}$।",
+        "**শীর্ষবিন্দু স্পর্শকারী ৩টি তলের** ক্ষেত্রে $\\vec{E}$ তলের সমতলেই থাকে ($\\vec{E} \\perp \\Delta\\vec{S} \\implies \\Phi = \\mathbf{0}$)। বাকি সম্পূর্ণ ফ্লাক্স $\\frac{q}{8\\varepsilon_0}$ **বিপরীত ৩টি তলের** মধ্যে সমানভাবে ভাগ হয়: $\\Phi_{\\text{বিপরীত}} = \\frac{1}{3}\\left(\\frac{q}{8\\varepsilon_0}\\right) = \\mathbf{\\frac{q}{24\\varepsilon_0}}$।"
       ],
-      "trap": "$\\frac{q}{8\\varepsilon_0}$-কে $6$ দিয়ে ভাগ করে $\\frac{q}{48\\varepsilon_0}$ লেখা টপারদেরও #১ ভুল! সংলগ্ন ৩টি তলে ফ্লাক্স শূন্য হওয়ায় $6$ নয়, $3$ দিয়ে ভাগ করতে হয়।"
+      "trap": "(ক) অংশে কখনোই সরাসরি $\\int \\vec{E}\\cdot d\\vec{S}$ সমাকলন করতে যেও না! (খ) অংশে $\\frac{q}{8\\varepsilon_0}$-কে $6$ দিয়ে ভাগ করে $\\frac{q}{48\\varepsilon_0}$ লেখা টপারদেরও #১ ভুল—সংলগ্ন ৩টি তলে ফ্লাক্স শূন্য হওয়ায় $3$ দিয়ে ভাগ করতে হয়।"
     },
     {
       "id": "nc-ch01-11",
@@ -250,6 +251,71 @@
         "**সমআধান ($+\\sigma, +\\sigma$):** চিত্রটি ঠিক উল্টে যায়—মাঝের অঞ্চলে ক্ষেত্র দুটি বিপরীতমুখী হয়ে শূন্য হয় ($\\mathbf{E_{\\text{between}} = 0}$), আর বাইরের উভয় অঞ্চলে যোগ হয়ে বহির্মুখী $\\mathbf{E_{\\text{out}} = \\frac{\\sigma}{\\varepsilon_0}}$ হয়।"
       ],
       "trap": "একক অসীম অপরিবাহী পাতের সূত্রে হরের $2$ ($\\frac{\\sigma}{2\\varepsilon_0}$) ভুলো না; দুটি পাতের ক্ষেত্র যোগ হলে তবেই $2$ কেটে $\\frac{\\sigma}{\\varepsilon_0}$ আসে।"
+    },
+    {
+      "id": "nc-ch01-13",
+      "bucket": "graph",
+      "ref": "NCERT অনুশীলনী 1.14 • চিত্রভিত্তিক রিপিট",
+      "marks": "2M / 3M • হাই-ফ্রিকোয়েন্সি চিত্র",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "সুষম তড়িৎক্ষেত্রে তিনটি আহিত কণার গতিপথ (সর্বাধিক q/m অনুপাত)",
+      "q": "নিচের চিত্রে বিপরীতভাবে আহিত দুটি সমান্তরাল পাতের মধ্যবর্তী সুষম তড়িৎক্ষেত্রে সমান প্রাথমিক অনুভূমিক বেগ $v_0$ নিয়ে প্রবেশকারী তিনটি আহিত কণার গতিপথ দেখানো হয়েছে। (ক) তিনটি কণার আধানের **প্রকৃতি (চিহ্ন)** লেখো। (খ) কোন কণাটির **আধান-ভর অনুপাত ($q/m$) সর্বাধিক**? গাণিতিকভাবে যুক্তি দাও।",
+      "qSvg": "<svg viewBox=\"0 0 330 176\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"56\" y1=\"30\" x2=\"262\" y2=\"30\" stroke=\"#ef4444\" stroke-width=\"3\"/><text x=\"68\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"102\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"136\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"170\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"204\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"238\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><line x1=\"56\" y1=\"146\" x2=\"262\" y2=\"146\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"68\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"102\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"136\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"170\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"204\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"238\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><line x1=\"56\" y1=\"34\" x2=\"56\" y2=\"142\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"262\" y1=\"34\" x2=\"262\" y2=\"142\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M 18 72 L 56 72 Q 159 72 262 39\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.4\"/><polygon points=\"48,72 40,68.5 40,75.5\" fill=\"#10b981\"/><text x=\"270\" y=\"43\" font-size=\"11.5\" font-weight=\"800\" fill=\"#10b981\">(1)</text><path d=\"M 18 86 L 56 86 Q 159 86 262 65\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.4\"/><polygon points=\"48,86 40,82.5 40,89.5\" fill=\"#f59e0b\"/><text x=\"270\" y=\"69\" font-size=\"11.5\" font-weight=\"800\" fill=\"#f59e0b\">(2)</text><path d=\"M 18 95 L 56 95 Q 159 95 262 141\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"2.4\"/><polygon points=\"48,95 40,91.5 40,98.5\" fill=\"#8b5cf6\"/><text x=\"270\" y=\"143\" font-size=\"11.5\" font-weight=\"800\" fill=\"#8b5cf6\">(3)</text><text x=\"14\" y=\"62\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">v₀ →</text></svg>",
+      "svg": "",
+      "steps": [
+        "(ক) **আধানের চিহ্ন:** **(1) এবং (2)** নং কণা দুটি ওপরের ধনাত্মক পাতের দিকে বেঁকে গেছে, তাই **(1) ও (2) উভয়ই ঋণাত্মক আধানগ্রস্ত ($-$)**। **(3)** নং কণাটি নিচের ঋণাত্মক পাতের দিকে বেঁকে গেছে, তাই **(3) ধনাত্মক আধানগ্রস্ত ($+$)**।",
+        "(খ) **আধান-ভর অনুপাত ($q/m$):** $L$ দৈর্ঘ্যের পাতের ভেতরে অনুভূমিক গতি সমবেগযুক্ত ($t = \\frac{L}{v_0}$) এবং উল্লম্ব ত্বরণ $a_y = \\frac{|q|E}{m}$।",
+        "নির্গমন প্রান্তে উল্লম্ব বিচ্যুতি: $|y| = \\frac{1}{2}a_y t^2 = \\frac{1}{2}\\left(\\frac{|q|}{m}\\right)\\frac{E L^2}{v_0^2}$।",
+        "তিনটি কণার ক্ষেত্রেই $E$, $L$ এবং $v_0$ সমান হওয়ায় $|y| \\propto \\frac{|q|}{m}$। যেহেতু **(3) নং কণার** উল্লম্ব বিচ্যুতি $|y|$ সর্বাধিক, তাই **(3) নং কণার $q/m$ অনুপাত সর্বাধিক**।"
+      ],
+      "trap": "কখনোই বলবে না যে (3) নং কণার *আধান* সবচেয়ে বেশি বা *ভর* সবচেয়ে কম—উল্লম্ব বিচ্যুতি $|y|$ কেবল **$q/m$ অনুপাতটিই** নির্দেশ করে!"
+    },
+    {
+      "id": "nc-ch01-14",
+      "bucket": "numerical",
+      "ref": "NCERT অনুশীলনী 1.15 ও 1.16 • কোণ-ফাঁদের ক্লাসিক",
+      "marks": "3M • বোর্ড নিশ্চিত অঙ্ক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "সুষম তড়িৎক্ষেত্রের ফ্লাক্স: আনত বর্গক্ষেত্র (0° বনাম 60°) এবং বদ্ধ ঘনকের মোট ফ্লাক্স",
+      "q": "একটি সুষম তড়িৎক্ষেত্র $\\vec{E} = 3 \\times 10^3\\hat{i}\\text{ N C}^{-1}$ বিবেচনা করো।\n(ক) $10\\text{ cm}$ বাহুবিশিষ্ট একটি বর্গক্ষেত্রের তল $yz$-তলের সমান্তরাল থাকলে এর মধ্য দিয়ে ফ্লাক্স কত?\n(খ) ওই বর্গক্ষেত্রের তলের **অভিলম্ব (Normal)** যদি $x$-অক্ষের সাথে $60^\\circ$ কোণ করে, তবে ফ্লাক্স কত হবে?\n(গ) স্থানাঙ্ক তলগুলির সমান্তরালে রাখা $20\\text{ cm}$ বাহুবিশিষ্ট একটি বদ্ধ ঘনকের মধ্য দিয়ে এই একই ক্ষেত্রের মোট তড়িৎ ফ্লাক্স কত?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 156\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"12\" y1=\"48\" x2=\"148\" y2=\"48\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"148,48 141,45 141,51\" fill=\"#3b82f6\"/><line x1=\"12\" y1=\"82\" x2=\"148\" y2=\"82\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"148,82 141,79 141,85\" fill=\"#3b82f6\"/><line x1=\"12\" y1=\"116\" x2=\"148\" y2=\"116\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"148,116 141,113 141,119\" fill=\"#3b82f6\"/><line x1=\"45\" y1=\"62\" x2=\"115\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"3.2\"/><line x1=\"80\" y1=\"82\" x2=\"105\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"107,35 99.5,39.5 106,43.5\" fill=\"#f59e0b\"/><path d=\"M 102 82 A 22 22 0 0 0 91 63\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"36\" font-size=\"11\" font-weight=\"700\" fill=\"#f59e0b\">n̂</text><text x=\"101\" y=\"70\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">θ=60°</text><text x=\"14\" y=\"42\" font-size=\"11\" font-weight=\"700\" fill=\"#3b82f6\">E</text><text x=\"14\" y=\"143\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">1.15: Φ = EA cos 60°</text><line x1=\"170\" y1=\"16\" x2=\"170\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"44\" width=\"62\" height=\"62\" fill=\"rgba(59,130,246,0.1)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"184\" y1=\"58\" x2=\"326\" y2=\"58\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"326,58 319,55 319,61\" fill=\"#3b82f6\"/><line x1=\"184\" y1=\"75\" x2=\"326\" y2=\"75\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"326,75 319,72 319,78\" fill=\"#3b82f6\"/><line x1=\"184\" y1=\"92\" x2=\"326\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"326,92 319,89 319,95\" fill=\"#3b82f6\"/><line x1=\"224\" y1=\"75\" x2=\"202\" y2=\"75\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"199,75 206,71.5 206,78.5\" fill=\"#ef4444\"/><line x1=\"286\" y1=\"75\" x2=\"308\" y2=\"75\" stroke=\"#10b981\" stroke-width=\"2.2\"/><polygon points=\"311,75 304,71.5 304,78.5\" fill=\"#10b981\"/><text x=\"184\" y=\"124\" font-size=\"10\" font-weight=\"700\" fill=\"#ef4444\">Φ_বাম = −EA</text><text x=\"268\" y=\"124\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">Φ_ডান = +EA</text><text x=\"206\" y=\"143\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">1.16: Φ_মোট = 0</text></svg>",
+      "steps": [
+        "বর্গক্ষেত্রটির ক্ষেত্রফল: $A = (0.10\\text{ m})^2 = 10^{-2}\\text{ m}^2$।",
+        "(ক) তলটি $yz$-তলের সমান্তরাল হওয়ায় ক্ষেত্রফল ভেক্টর $+x$ বরাবর: $\\vec{A} = 10^{-2}\\hat{i}\\text{ m}^2$ ($\\theta = 0^\\circ$)। অতএব $\\Phi_1 = \\vec{E}\\cdot\\vec{A} = (3 \\times 10^3)(10^{-2})\\cos 0^\\circ = \\mathbf{30\\text{ N m}^2\\text{C}^{-1}}$।",
+        "(খ) তলের অভিলম্ব $\\vec{E}$ ($+x$)-এর সাথে $\\theta = 60^\\circ$ কোণ করলে: $\\Phi_2 = EA\\cos 60^\\circ = 30 \\times \\frac{1}{2} = \\mathbf{15\\text{ N m}^2\\text{C}^{-1}}$।",
+        "(গ) $0.20\\text{ m}$ বাহুর বদ্ধ ঘনকের ক্ষেত্রে: $\\vec{E}$-এর সমান্তরাল ৪টি তলে $\\Phi = 0$। বাম তলে ($\\hat{n} = -\\hat{i}$) $\\Phi_L = -E(0.20)^2 = -120\\text{ N m}^2\\text{C}^{-1}$ এবং ডান তলে ($\\hat{n} = +\\hat{i}$) $\\Phi_R = +120\\text{ N m}^2\\text{C}^{-1}$, ফলে **$\\Phi_{\\text{মোট}} = -120 + 120 = \\mathbf{0}$**।"
+      ],
+      "trap": "প্রশ্নের ভাষা ভালো করে পড়ো! যদি অভিলম্বের বদলে **বর্গক্ষেত্রের তলটি** $\\vec{E}$-এর সাথে $60^\\circ$ কোণ করে বলা থাকে, তবে $\\theta = 90^\\circ - 60^\\circ = 30^\\circ$ ধরে $\\cos 30^\\circ$ বসাতে হবে।"
+    },
+    {
+      "id": "nc-ch01-15",
+      "bucket": "ponder",
+      "ref": "NCERT অনুশীলনী 1.20 • গাউসীয় তলের ব্যাসার্ধ-নিরপেক্ষতা",
+      "marks": "2M / 3M • বোর্ড ক্লাসিক",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "গাউসীয় গোলকের ব্যাসার্ধ দ্বিগুণ (10 cm → 20 cm) ও অন্তর্মুখী ফ্লাক্সের চিহ্ন-ফাঁদ",
+      "q": "একটি বিন্দু আধানকে কেন্দ্র করে অঙ্কিত $10.0\\text{ cm}$ ব্যাসার্ধের গোলীয় গাউসীয় তলের মধ্য দিয়ে তড়িৎ ফ্লাক্স $\\Phi = -1.0 \\times 10^3\\text{ N m}^2\\text{C}^{-1}$।\n(ক) গাউসীয় তলটির ব্যাসার্ধ **দ্বিগুণ** করে $20.0\\text{ cm}$ করা হলে নতুন তলের মধ্য দিয়ে কত ফ্লাক্স অতিক্রম করবে?\n(খ) আবদ্ধ বিন্দু আধানটির সঠিক মান ও চিহ্ন নির্ণয় করো।",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 168\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"122\" cy=\"84\" r=\"68\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/><circle cx=\"122\" cy=\"84\" r=\"36\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#3b82f6\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><line x1=\"196\" y1=\"84\" x2=\"134\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"166,84 173,80.5 173,87.5\" fill=\"#3b82f6\"/><line x1=\"48\" y1=\"84\" x2=\"110\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"78,84 71,80.5 71,87.5\" fill=\"#3b82f6\"/><line x1=\"122\" y1=\"10\" x2=\"122\" y2=\"72\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"122,40 118.5,33 125.5,33\" fill=\"#3b82f6\"/><line x1=\"122\" y1=\"158\" x2=\"122\" y2=\"96\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"122,128 118.5,135 125.5,135\" fill=\"#3b82f6\"/><line x1=\"174\" y1=\"32\" x2=\"130\" y2=\"76\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"153,53 160,51 155,46\" fill=\"#3b82f6\"/><line x1=\"70\" y1=\"136\" x2=\"114\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"91,115 84,117 89,122\" fill=\"#3b82f6\"/><line x1=\"70\" y1=\"32\" x2=\"114\" y2=\"76\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"91,53 89,46 84,51\" fill=\"#3b82f6\"/><line x1=\"174\" y1=\"136\" x2=\"130\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"153,115 155,122 160,117\" fill=\"#3b82f6\"/><circle cx=\"122\" cy=\"84\" r=\"9\" fill=\"#ef4444\"/><text x=\"115\" y=\"88\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">−q</text><text x=\"202\" y=\"44\" font-size=\"11\" font-weight=\"700\" fill=\"#3b82f6\">ভেতরের: R = 10 cm</text><text x=\"202\" y=\"64\" font-size=\"11\" font-weight=\"700\" fill=\"#f59e0b\">বাইরের: 2R = 20 cm</text><text x=\"202\" y=\"92\" font-size=\"10.5\" fill=\"currentColor\">সব ৮টি অন্তর্মুখী রেখা</text><text x=\"202\" y=\"106\" font-size=\"10.5\" fill=\"currentColor\">উভয় গোলককেই ভেদ করে</text><text x=\"202\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#10b981\">Φ(2R) = Φ(R)</text></svg>",
+      "steps": [
+        "(ক) **ফ্লাক্স সম্পূর্ণ অপরিবর্তিত থাকবে:** গাউসের উপপাদ্য অনুযায়ী $\\Phi = \\frac{q_{\\text{in}}}{\\varepsilon_0}$ কেবল আবদ্ধ আধানের ওপর নির্ভর করে—গাউসীয় তলের ব্যাসার্ধ বা আকারের ওপর নয়। ব্যাসার্ধ দ্বিগুণ করলে পৃষ্ঠের ক্ষেত্রফল ৪ গুণ ($4\\pi r^2$) বাড়ে এবং তড়িৎক্ষেত্র $E \\propto 1/r^2$ এক-চতুর্থাংশ হয়, ফলে ফ্লাক্স অপরিবর্তিত থাকে: $\\Phi = \\mathbf{-1.0 \\times 10^3\\text{ N m}^2\\text{C}^{-1}}$।",
+        "(খ) **আধানের মান ও চিহ্ন:** $q = \\varepsilon_0 \\Phi = (8.854 \\times 10^{-12})(-1.0 \\times 10^3) = -8.854 \\times 10^{-9}\\text{ C} \\approx \\mathbf{-8.85\\text{ nC}}$।",
+        "ফ্লাক্সের ঋণাত্মক চিহ্ন বোঝায় বলরেখাগুলি ব্যাসার্ধ বরাবর ভেতরের দিকে প্রবেশ করছে, অর্থাৎ আবদ্ধ আধানটি **ঋণাত্মক**।"
+      ],
+      "trap": "ব্যাসার্ধ দ্বিগুণ হলে কখনোই ফ্লাক্সকে $4$ দিয়ে গুণ কোরো না! ক্ষেত্রফল $r^2$ হারে বাড়লেও $E$ ঠিক $1/r^2$ হারে কমে যায়, তাই উভয় গোলককেই একই সংখ্যক বলরেখা অতিক্রম করে।"
     }
   ]
 }
