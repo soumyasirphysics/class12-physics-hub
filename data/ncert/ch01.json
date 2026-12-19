@@ -192,23 +192,24 @@
     {
       "id": "nc-ch01-10",
       "bucket": "exemplar",
-      "ref": "NCERT Exemplar Ch 1 • Symmetry Gem",
+      "ref": "NCERT Exercise 1.18 & Exemplar • Cube Symmetry",
       "marks": "3M • 95+ Differentiator",
       "boards": [
         "CBSE",
         "ISC",
         "WBCHSE"
       ],
-      "title": "Flux through one face of a cube: charge at center vs. charge at a corner",
-      "q": "A point charge $+q$ is placed at (a) the exact center of a cube of side $a$, and (b) one **corner** of the cube. Find the electric flux passing through **each** face of the cube in both cases.",
-      "svg": "",
+      "title": "Imaginary cube symmetry: charge 5 cm above a 10 cm square vs. corner charge",
+      "q": "(a) **NCERT Ex 1.18:** A point charge $+10\\,\\mu\\text{C}$ is placed $5\\text{ cm}$ directly above the center of a square of side $10\\text{ cm}$. Calculate the electric flux through the square.\n(b) **Exemplar Twist:** If a charge $+q$ is instead placed at one **corner** of a cube of side $a$, find the electric flux through each face of the cube.",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 176\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"82,146 170,146 204,120 116,120\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#3b82f6\" stroke-width=\"2.2\"/><polygon points=\"82,58 170,58 204,32 116,32\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"82\" y1=\"146\" x2=\"82\" y2=\"58\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"146\" x2=\"170\" y2=\"58\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"204\" y1=\"120\" x2=\"204\" y2=\"32\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"116\" y1=\"120\" x2=\"116\" y2=\"32\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"143\" y1=\"89\" x2=\"143\" y2=\"133\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/><circle cx=\"143\" cy=\"133\" r=\"2.6\" fill=\"#3b82f6\"/><circle cx=\"143\" cy=\"89\" r=\"4.5\" fill=\"#ef4444\"/><text x=\"152\" y=\"88\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ef4444\">+q (+10 μC)</text><text x=\"149\" y=\"115\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">5 cm</text><text x=\"108\" y=\"163\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 cm</text><text x=\"195\" y=\"142\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3b82f6\">10 cm</text><text x=\"212\" y=\"54\" font-size=\"10\" fill=\"currentColor\">Imaginary 10 cm</text><text x=\"212\" y=\"67\" font-size=\"10\" fill=\"currentColor\">Gaussian cube</text><text x=\"212\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10b981\">Φ_face = q / 6ε₀</text></svg>",
       "steps": [
-        "(a) **Charge at center:** All $6$ faces are symmetrically identical, so each face receives $\\Phi_{\\text{face}} = \\mathbf{\\frac{q}{6\\varepsilon_0}}$.",
-        "(b) **Charge at a corner:** Stack $8$ identical cubes so the corner charge sits cleanly at the center of a larger $2a \\times 2a \\times 2a$ cube. Total flux through the original cube is $\\Phi_{\\text{cube}} = \\frac{q}{8\\varepsilon_0}$.",
-        "For the **3 faces touching the corner**, $\\vec{E}$ lies entirely in the plane of each face ($\\vec{E} \\perp \\Delta\\vec{S}$), giving $\\Phi = \\mathbf{0}$.",
-        "The remaining flux $\\frac{q}{8\\varepsilon_0}$ divides equally across the **3 non-adjacent (opposite) faces**, giving $\\Phi_{\\text{opp}} = \\frac{1}{3}\\left(\\frac{q}{8\\varepsilon_0}\\right) = \\mathbf{\\frac{q}{24\\varepsilon_0}}$ per face."
+        "(a) Treat the $10\\text{ cm} \\times 10\\text{ cm}$ square as the bottom face of an **imaginary Gaussian cube** of side $10\\text{ cm}$. Since the charge is at height $5\\text{ cm} = \\frac{10\\text{ cm}}{2}$, $+q$ sits at the exact center of this cube.",
+        "By symmetry, all $6$ faces share the total flux equally: $\\Phi_{\\text{square}} = \\frac{q}{6\\varepsilon_0} = \\frac{10 \\times 10^{-6}}{6 \\times 8.854 \\times 10^{-12}} \\approx \\mathbf{1.88 \\times 10^5\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(b) **Charge at a corner:** Stack $8$ identical cubes so the corner charge sits at the center of a $2a \\times 2a \\times 2a$ cube. Flux through the original cube is $\\Phi_{\\text{cube}} = \\frac{q}{8\\varepsilon_0}$.",
+        "For the **3 faces touching the corner**, $\\vec{E}$ lies in the plane of each face ($\\vec{E} \\perp \\Delta\\vec{S} \\implies \\Phi = \\mathbf{0}$). The entire flux $\\frac{q}{8\\varepsilon_0}$ divides equally across the **3 opposite faces**, giving $\\Phi_{\\text{opp}} = \\frac{1}{3}\\left(\\frac{q}{8\\varepsilon_0}\\right) = \\mathbf{\\frac{q}{24\\varepsilon_0}}$ per face."
       ],
-      "trap": "Dividing $\\frac{q}{8\\varepsilon_0}$ by $6$ to get $\\frac{q}{48\\varepsilon_0}$ is the #1 topper trap! The $3$ adjacent faces get ZERO flux, so divide by $3$ (not $6$)."
+      "trap": "In Part (a), never try to integrate $\\int \\vec{E}\\cdot d\\vec{S}$ directly! In Part (b), dividing $\\frac{q}{8\\varepsilon_0}$ by $6$ (wrongly getting $\\frac{q}{48\\varepsilon_0}$) is the #1 topper trap—divide by $3$ because the $3$ adjacent faces get ZERO flux."
     },
     {
       "id": "nc-ch01-11",
@@ -250,6 +251,71 @@
         "**Like charges ($+\\sigma, +\\sigma$):** The pattern reverses—between the sheets fields oppose and cancel ($\\mathbf{E_{\\text{between}} = 0}$), while in both outer regions they add to $\\mathbf{E_{\\text{out}} = \\frac{\\sigma}{\\varepsilon_0}}$ directed outward."
       ],
       "trap": "Don't forget the factor of $2$ in a single non-conducting sheet ($\\frac{\\sigma}{2\\varepsilon_0}$); adding two sheets cancels the $2$ to give $\\frac{\\sigma}{\\varepsilon_0}$."
+    },
+    {
+      "id": "nc-ch01-13",
+      "bucket": "graph",
+      "ref": "NCERT Exercise 1.14 • Diagram Repeat",
+      "marks": "2M / 3M • High-Frequency Visual",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Tracks of three charged particles in a uniform electric field (highest q/m)",
+      "q": "The figure below shows the tracks of three charged particles entering a uniform electrostatic field between two oppositely charged parallel plates with the same initial horizontal velocity $v_0$. (a) Give the **signs** of the three charges. (b) Which particle has the **highest charge-to-mass ratio ($q/m$)**? Justify mathematically.",
+      "qSvg": "<svg viewBox=\"0 0 330 176\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"56\" y1=\"30\" x2=\"262\" y2=\"30\" stroke=\"#ef4444\" stroke-width=\"3\"/><text x=\"68\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"102\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"136\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"170\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"204\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><text x=\"238\" y=\"21\" font-size=\"13\" font-weight=\"800\" fill=\"#ef4444\">+</text><line x1=\"56\" y1=\"146\" x2=\"262\" y2=\"146\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"68\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"102\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"136\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"170\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"204\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><text x=\"238\" y=\"164\" font-size=\"14\" font-weight=\"800\" fill=\"#3b82f6\">−</text><line x1=\"56\" y1=\"34\" x2=\"56\" y2=\"142\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"262\" y1=\"34\" x2=\"262\" y2=\"142\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M 18 72 L 56 72 Q 159 72 262 39\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.4\"/><polygon points=\"48,72 40,68.5 40,75.5\" fill=\"#10b981\"/><text x=\"270\" y=\"43\" font-size=\"11.5\" font-weight=\"800\" fill=\"#10b981\">(1)</text><path d=\"M 18 86 L 56 86 Q 159 86 262 65\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.4\"/><polygon points=\"48,86 40,82.5 40,89.5\" fill=\"#f59e0b\"/><text x=\"270\" y=\"69\" font-size=\"11.5\" font-weight=\"800\" fill=\"#f59e0b\">(2)</text><path d=\"M 18 95 L 56 95 Q 159 95 262 141\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"2.4\"/><polygon points=\"48,95 40,91.5 40,98.5\" fill=\"#8b5cf6\"/><text x=\"270\" y=\"143\" font-size=\"11.5\" font-weight=\"800\" fill=\"#8b5cf6\">(3)</text><text x=\"14\" y=\"62\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">v₀ →</text></svg>",
+      "svg": "",
+      "steps": [
+        "(a) **Signs of the charges:** Particles **(1) and (2)** deflect upward toward the positively charged upper plate, so both **(1) and (2) are negatively charged ($-$)**. Particle **(3)** deflects downward toward the negatively charged lower plate, so **(3) is positively charged ($+$)**.",
+        "(b) **Charge-to-mass ratio ($q/m$):** Inside plates of length $L$, horizontal motion is uniform ($t = \\frac{L}{v_0}$), while vertical acceleration is $a_y = \\frac{|q|E}{m}$.",
+        "Vertical deflection at exit is $|y| = \\frac{1}{2}a_y t^2 = \\frac{1}{2}\\left(\\frac{|q|}{m}\\right)\\frac{E L^2}{v_0^2}$.",
+        "Since $E$, $L$, and $v_0$ are identical for all three particles, $|y| \\propto \\frac{|q|}{m}$. Because **particle (3)** shows the largest vertical deflection $|y|$, **particle (3) has the highest $q/m$ ratio**."
+      ],
+      "trap": "Never claim particle (3) has the largest *charge* or smallest *mass* individually—the deflection $|y|$ determines only the **ratio $q/m$**!"
+    },
+    {
+      "id": "nc-ch01-14",
+      "bucket": "numerical",
+      "ref": "NCERT Exercise 1.15 & 1.16 • Angle-Trap Classic",
+      "marks": "3M • Board Staple",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Uniform field flux: tilted square (0° vs. 60°) and closed cube net flux",
+      "q": "Consider a uniform electric field $\\vec{E} = 3 \\times 10^3\\hat{i}\\text{ N C}^{-1}$.\n(a) Find the flux through a square of side $10\\text{ cm}$ whose plane is parallel to the $yz$-plane.\n(b) What is the flux through the same square if the **normal** to its plane makes a $60^\\circ$ angle with the $x$-axis?\n(c) What is the net flux of this same field through a closed cube of side $20\\text{ cm}$ oriented with its faces parallel to the coordinate planes?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 340 156\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"12\" y1=\"48\" x2=\"148\" y2=\"48\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"148,48 141,45 141,51\" fill=\"#3b82f6\"/><line x1=\"12\" y1=\"82\" x2=\"148\" y2=\"82\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"148,82 141,79 141,85\" fill=\"#3b82f6\"/><line x1=\"12\" y1=\"116\" x2=\"148\" y2=\"116\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"148,116 141,113 141,119\" fill=\"#3b82f6\"/><line x1=\"45\" y1=\"62\" x2=\"115\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"3.2\"/><line x1=\"80\" y1=\"82\" x2=\"105\" y2=\"38\" stroke=\"#f59e0b\" stroke-width=\"2.2\"/><polygon points=\"107,35 99.5,39.5 106,43.5\" fill=\"#f59e0b\"/><path d=\"M 102 82 A 22 22 0 0 0 91 63\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"36\" font-size=\"11\" font-weight=\"700\" fill=\"#f59e0b\">n̂</text><text x=\"101\" y=\"70\" font-size=\"10.5\" font-weight=\"700\" fill=\"#f59e0b\">θ=60°</text><text x=\"14\" y=\"42\" font-size=\"11\" font-weight=\"700\" fill=\"#3b82f6\">E</text><text x=\"16\" y=\"143\" font-size=\"10\" font-weight=\"700\" fill=\"currentColor\">Ex 1.15: Φ = EA cos 60°</text><line x1=\"170\" y1=\"16\" x2=\"170\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"44\" width=\"62\" height=\"62\" fill=\"rgba(59,130,246,0.1)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"184\" y1=\"58\" x2=\"326\" y2=\"58\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"326,58 319,55 319,61\" fill=\"#3b82f6\"/><line x1=\"184\" y1=\"75\" x2=\"326\" y2=\"75\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"326,75 319,72 319,78\" fill=\"#3b82f6\"/><line x1=\"184\" y1=\"92\" x2=\"326\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/><polygon points=\"326,92 319,89 319,95\" fill=\"#3b82f6\"/><line x1=\"224\" y1=\"75\" x2=\"202\" y2=\"75\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><polygon points=\"199,75 206,71.5 206,78.5\" fill=\"#ef4444\"/><line x1=\"286\" y1=\"75\" x2=\"308\" y2=\"75\" stroke=\"#10b981\" stroke-width=\"2.2\"/><polygon points=\"311,75 304,71.5 304,78.5\" fill=\"#10b981\"/><text x=\"184\" y=\"124\" font-size=\"10\" font-weight=\"700\" fill=\"#ef4444\">Φ_L = −EA</text><text x=\"272\" y=\"124\" font-size=\"10\" font-weight=\"700\" fill=\"#10b981\">Φ_R = +EA</text><text x=\"206\" y=\"143\" font-size=\"10.5\" font-weight=\"700\" fill=\"currentColor\">Ex 1.16: Φ_net = 0</text></svg>",
+      "steps": [
+        "Area of the square: $A = (0.10\\text{ m})^2 = 10^{-2}\\text{ m}^2$.",
+        "(a) Plane parallel to $yz$-plane means its area vector points along $+x$: $\\vec{A} = 10^{-2}\\hat{i}\\text{ m}^2$ ($\\theta = 0^\\circ$). Hence $\\Phi_1 = \\vec{E}\\cdot\\vec{A} = (3 \\times 10^3)(10^{-2})\\cos 0^\\circ = \\mathbf{30\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(b) Normal makes $\\theta = 60^\\circ$ with $\\vec{E}$ (along $+x$): $\\Phi_2 = EA\\cos 60^\\circ = 30 \\times \\frac{1}{2} = \\mathbf{15\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(c) For the closed cube of side $0.20\\text{ m}$: the $4$ faces parallel to $\\vec{E}$ have $\\Phi = 0$. The left face ($\\hat{n} = -\\hat{i}$) gives $\\Phi_L = -E(0.20)^2 = -120\\text{ N m}^2\\text{C}^{-1}$ and the right face ($\\hat{n} = +\\hat{i}$) gives $\\Phi_R = +120\\text{ N m}^2\\text{C}^{-1}$, so **$\\Phi_{\\text{net}} = -120 + 120 = \\mathbf{0}$**."
+      ],
+      "trap": "Read the wording carefully! If a question says the **plane** (not the normal) makes $60^\\circ$ with $\\vec{E}$, then $\\theta = 90^\\circ - 60^\\circ = 30^\\circ$ and you must use $\\cos 30^\\circ$ instead of $\\cos 60^\\circ$."
+    },
+    {
+      "id": "nc-ch01-15",
+      "bucket": "ponder",
+      "ref": "NCERT Exercise 1.20 • Gauss Surface Invariance",
+      "marks": "2M / 3M • Board Classic",
+      "boards": [
+        "CBSE",
+        "ISC",
+        "WBCHSE"
+      ],
+      "title": "Gaussian surface radius doubled (10 cm → 20 cm) & inward flux sign trap",
+      "q": "A point charge produces an electric flux of $\\Phi = -1.0 \\times 10^3\\text{ N m}^2\\text{C}^{-1}$ through a spherical Gaussian surface of radius $10.0\\text{ cm}$ centered on the charge.\n(a) If the radius of the Gaussian surface is **doubled** to $20.0\\text{ cm}$, how much flux would pass through the new surface?\n(b) What is the exact value and sign of the enclosed point charge?",
+      "qSvg": "",
+      "svg": "<svg viewBox=\"0 0 330 168\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"122\" cy=\"84\" r=\"68\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/><circle cx=\"122\" cy=\"84\" r=\"36\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#3b82f6\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><line x1=\"196\" y1=\"84\" x2=\"134\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"166,84 173,80.5 173,87.5\" fill=\"#3b82f6\"/><line x1=\"48\" y1=\"84\" x2=\"110\" y2=\"84\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"78,84 71,80.5 71,87.5\" fill=\"#3b82f6\"/><line x1=\"122\" y1=\"10\" x2=\"122\" y2=\"72\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"122,40 118.5,33 125.5,33\" fill=\"#3b82f6\"/><line x1=\"122\" y1=\"158\" x2=\"122\" y2=\"96\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"122,128 118.5,135 125.5,135\" fill=\"#3b82f6\"/><line x1=\"174\" y1=\"32\" x2=\"130\" y2=\"76\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"153,53 160,51 155,46\" fill=\"#3b82f6\"/><line x1=\"70\" y1=\"136\" x2=\"114\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"91,115 84,117 89,122\" fill=\"#3b82f6\"/><line x1=\"70\" y1=\"32\" x2=\"114\" y2=\"76\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"91,53 89,46 84,51\" fill=\"#3b82f6\"/><line x1=\"174\" y1=\"136\" x2=\"130\" y2=\"92\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><polygon points=\"153,115 155,122 160,117\" fill=\"#3b82f6\"/><circle cx=\"122\" cy=\"84\" r=\"9\" fill=\"#ef4444\"/><text x=\"115\" y=\"88\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">−q</text><text x=\"206\" y=\"44\" font-size=\"11\" font-weight=\"700\" fill=\"#3b82f6\">Inner: R = 10 cm</text><text x=\"206\" y=\"64\" font-size=\"11\" font-weight=\"700\" fill=\"#f59e0b\">Outer: 2R = 20 cm</text><text x=\"206\" y=\"92\" font-size=\"10.5\" fill=\"currentColor\">All 8 inward lines</text><text x=\"206\" y=\"106\" font-size=\"10.5\" fill=\"currentColor\">cross BOTH spheres</text><text x=\"206\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#10b981\">Φ(2R) = Φ(R)</text></svg>",
+      "steps": [
+        "(a) **Flux remains strictly unchanged:** By Gauss's Law, $\\Phi = \\frac{q_{\\text{in}}}{\\varepsilon_0}$ depends ONLY on the net charge enclosed—it is completely independent of the radius or shape of the Gaussian surface. Doubling the radius quadruples the surface area ($4\\pi r^2$) while $E \\propto 1/r^2$ drops to one-fourth, leaving $\\Phi = \\mathbf{-1.0 \\times 10^3\\text{ N m}^2\\text{C}^{-1}}$.",
+        "(b) **Value & sign of charge:** $q = \\varepsilon_0 \\Phi = (8.854 \\times 10^{-12})(-1.0 \\times 10^3) = -8.854 \\times 10^{-9}\\text{ C} \\approx \\mathbf{-8.85\\text{ nC}}$.",
+        "The negative sign of $\\Phi$ indicates field lines enter the sphere radially inward, confirming that the enclosed charge is **negative**."
+      ],
+      "trap": "Never multiply the flux by $4$ when the radius doubles! Area scales as $r^2$ while $E$ falls as $1/r^2$, so the exact same number of field lines pierce both spheres."
     }
   ]
 }
